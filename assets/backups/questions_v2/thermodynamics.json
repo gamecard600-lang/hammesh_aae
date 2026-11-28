@@ -1,0 +1,4670 @@
+[
+  {
+    "id": "10001",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "01.થર્મોડાયનેમિક સિસ્ટમમાં 'આઈસોલેટેડ સિસ્ટમ' (Isolated system) એટલે શું?",
+    "options": [
+      "જેમાં માત્ર એનર્જી બાઉન્ડ્રી ક્રોસ કરી શકે છે",
+      "જેમાં માત્ર માસ બાઉન્ડ્રી ક્રોસ કરી શકે છે",
+      "જેમાં માસ અને એનર્જી બંને બાઉન્ડ્રી ક્રોસ કરી શકે છે",
+      "જેમાં માસ કે એનર્જી કોઈ પણ બાઉન્ડ્રી ક્રોસ કરી શકતું નથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "જેમાં માસ કે એનર્જી કોઈ પણ બાઉન્ડ્રી ક્રોસ કરી શકતું નથી",
+    "explanation": "આઈસોલેટેડ સિસ્ટમમાં માસ કે એનર્જી કોઈ પણ સિસ્ટમની બાઉન્ડ્રી ક્રોસ કરી શકતા નથી.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10005",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "010. થર્મોડાયનેમિક્સમાં વૅરિયેબલ ફલો પ્રોસેસનું (Variable flow process) ઉદાહરણ નીચેનામાંથી કયું છે?",
+    "options": [
+      "ખાલી ગેસ સિલિન્ડર ભરવાની પ્રોસેસ",
+      "પાઈપમાં પાણીનો સ્ટીડી ફ્લો (Steady flow)",
+      "નોઝલમાં સ્ટીમનો સ્ટીડી ફ્લો",
+      "સીલબંધ પિસ્ટન-સિલિન્ડર એસેમ્બલીમાં ગેસનું વિસ્તરણ (Expansion)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ખાલી ગેસ સિલિન્ડર ભરવાની પ્રોસેસ",
+    "explanation": "ખાલી સિલિન્ડર ભરવાની પ્રોસેસ દરમિયાન સમય સાથે કંટ્રોલ વોલ્યુમમાં માસ બદલાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10006",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "011. બરફ અને પાણીનું મિશ્રણ (Mixture of ice and water) કઈ સિસ્ટમ બનાવે છે?",
+    "options": [
+      "ક્લોઝ્ડ સિસ્ટમ",
+      "ઓપન સિસ્ટમ",
+      "આઈસોલેટેડ સિસ્ટમ",
+      "આપેલ પૈકી એકપણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "આઈસોલેટેડ સિસ્ટમ",
+    "explanation": "ઇન્સ્યુલેટેડ પાત્રમાં બરફ અને પાણીનું મિશ્રણ આઈસોલેટેડ સિસ્ટમ બનાવે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10007",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "012. ક્લોઝ્ડ સિસ્ટમ (Closed system) એટલે શું?",
+    "options": [
+      "માસ અને એનર્જી બંને બાઉન્ડ્રી ક્રોસ કરી શકે છે",
+      "માસ બાઉન્ડ્રી ક્રોસ કરી શકતું નથી, પરંતુ એનર્જી ક્રોસ કરી શકે છે",
+      "માસ ક્રોસ કરી શકે છે, પરંતુ એનર્જી ક્રોસ કરી શકતી નથી",
+      "માસ કે એનર્જી ક્રોસ કરી શકતા નથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "માસ બાઉન્ડ્રી ક્રોસ કરી શકતું નથી, પરંતુ એનર્જી ક્રોસ કરી શકે છે",
+    "explanation": "ક્લોઝ્ડ સિસ્ટમમાં માસ ટ્રાન્સફર થતું નથી પરંતુ એનર્જીની આપ-લે થઈ શકે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10015",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "022. થર્મોડાયનેમિક સિસ્ટમમાં કંટ્રોલ વોલ્યુમ (Control volume) કોને દર્શાવે છે?",
+    "options": [
+      "ક્લોઝ્ડ સિસ્ટમને",
+      "આઇસોલેટેડ સિસ્ટમને",
+      "સ્પેસમાં ફિક્સડ રીજનને",
+      "સિસ્ટમના ફિક્સડ માસને"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સ્પેસમાં ફિક્સડ રીજનને",
+    "explanation": "કંટ્રોલ વોલ્યુમ સ્પેસમાં નક્કી કરેલા ફિક્સડ રીજનને દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10031",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "043. આઈસોલેટેડ સિસ્ટમ (Isolated system) માટે નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "હીટ ટ્રાન્સફર શૂન્ય છે (Q = 0)",
+      "વર્ક ડન શૂન્ય છે (W = 0)",
+      "ઈન્ટરનલ એનર્જી અચળ રહે છે (U = 0)",
+      "આપેલા તમામ વિકલ્પો સાચા છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "આપેલા તમામ વિકલ્પો સાચા છે",
+    "explanation": "આઈસોલેટેડ સિસ્ટમ માટે Q=0, W=0 અને U=0 ત્રણેય સાચા છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10035",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "048. એડિઆબેટિક બાઉન્ડ્રી (Adiabatic boundary) એટલે એવી બાઉન્ડ્રી જે:",
+    "options": [
+      "હીટ ટ્રાન્સફરને અટકાવે છે",
+      "હીટ ટ્રાન્સફર થવા દે છે",
+      "વર્ક ટ્રાન્સફરને અટકાવે છે",
+      "વર્ક ટ્રાન્સફર થવા દે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "હીટ ટ્રાન્સફરને અટકાવે છે",
+    "explanation": "એડિઆબેટિક બાઉન્ડ્રી હીટ ટ્રાન્સફરને થવા દેતી નથી.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10037",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "051. દિવાલોથી ઇન્સ્યુલેટ કરેલા થર્મો-ફ્લાસ્કમાં રાખેલો બરફ એ કઈ સિસ્ટમનું ઉદાહરણ છે?",
+    "options": [
+      "ક્લોઝ્ડ સિસ્ટમ",
+      "આઇસોલેટેડ સિસ્ટમ",
+      "ઓપન સિસ્ટમ",
+      "નોન-ફ્લો એડિઆબેટિક સિસ્ટમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "આઇસોલેટેડ સિસ્ટમ",
+    "explanation": "ઇન્સ્યુલેટેડ ફ્લાસ્કમાં માસ અને ઊર્જા કોઈ ક્રોસ ન થતા હોવાથી તે આઈસોલેટેડ સિસ્ટમ છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10146",
+    "subject": "Thermodynamics",
+    "topic": "Thermodynamic Systems Control Volume",
+    "question": "થર્મોડાયનેમિક્સમાં નીચેનામાંથી કયું આઇસોલેટેડ સિસ્ટમ (Isolated System) નું ઉત્કૃષ્ટ ઉદાહરણ દર્શાવે છે?",
+    "options": [
+      "A perfectly insulated sealed thermos flask (સીલ કરેલ ઇન્સ્યુલેટેડ થર્મોસ ફ્લાસ્ક)",
+      "A centrifugal pump under steady flow (સેન્ટ્રીફ્યુગલ પંપ)",
+      "A piston-cylinder engine without insulation (પિસ્ટન-સિલિન્ડર)",
+      "A steam boiler under constant pressure (સ્ટીમ બોઇલર)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "A perfectly insulated sealed thermos flask (સીલ કરેલ ઇન્સ્યુલેટેડ થર્મોસ ફ્લાસ્ક)",
+    "explanation": "આઇસોલેટેડ સિસ્ટમ (Isolated System) માં બાઉન્ડ્રીમાંથી માસ (Mass) કે એનર્જી/હીટ/વર્ક કોઈપણ બાબતની આપલે થતી નથી. સીલ કરેલ ઇન્સ્યુલેટેડ થર્મોસ ફ્લાસ્ક અને આખું યુનિવર્સ (Universe) તેના ઉત્કૃષ્ટ ઉદાહરણો છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10148",
+    "subject": "Thermodynamics",
+    "topic": "અને આખું યુનિવર્સ (Universe) તેના ઉત્કૃષ્ટ ઉદાહરણો છે.",
+    "question": "કયું થર્મોડાયનેમિક તંત્ર પોતાની સીમામાંથી ઉર્જાનું સ્થાનાંતરણ થવા દે છે પણ દળનું સ્થાનાંતરણ થવા દેતું નથી?",
+    "options": [
+      "Open System",
+      "Closed System",
+      "Isolated System",
+      "Adiabatic System"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Closed System",
+    "explanation": "Closed system (Control Mass) માં માસ બોઉન્ડ્રી ક્રોસ કરી શકતું નથી (dm = 0), પણ એનર્જી (Heat Work) બાઉન્ડ્રી ક્રોસ કરી શકે છે. [GSSSB AAE 2023]",
+    "sourceLabel": "GSSSB AAE 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10149",
+    "subject": "Thermodynamics",
+    "topic": "2023]",
+    "question": "નીચેનામાંથી કયો ઇન્ટેન્સિવ થર્મોડાયનેમિક ગુણધર્મ (Intensive Property) છે?",
+    "options": [
+      "Temperature (તાપમાન)",
+      "Total Volume (કુલ કદ)",
+      "Total Internal Energy (કુલ આંતરિક ઊર્જા)",
+      "Entropy (એન્ટ્રોપી)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Temperature (તાપમાન)",
+    "explanation": "ઇન્ટેન્સિવ ગુણધર્મો દળ (Mass) પર આધાર રાખતા નથી. તાપમાન, દબાણ, અને ઘનતા એ ઇન્ટેન્સિવ ગુણધર્મો છે.",
+    "sourceLabel": "GSSSB AAE Mechanical 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10257",
+    "subject": "Thermodynamics",
+    "topic": "2023]",
+    "question": "064. સ્ટીડી ફલો એનર્જી ઈક્વેશન (SFEE) સામાન્ય રીતે કયા ઉપકરણો માટે લાગુ પડે છે?",
+    "options": [
+      "નોઝલ અને ડિફ્યુઝર",
+      "ટર્બાઈન અને કોમ્પ્રેસર",
+      "બોઈલર",
+      "આપેલા તમામ વિકલ્પો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "આપેલા તમામ વિકલ્પો",
+    "explanation": "SFEE તમામ સતત ફ્લોવાળા ઓપન સિસ્ટમ સાધનોને લાગુ પડે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10004",
+    "subject": "Thermodynamics",
+    "topic": "Zeroth Law Temperature",
+    "question": "09. ટેમ્પરેચરના મેઝરમેન્ટ માટે થર્મોડાયનેમિક્સનો કયો નિયમ આધાર પૂરો પાડે છે?",
+    "options": [
+      "ઝીરોથ લૉ",
+      "ફર્સ્ટ લૉ",
+      "સેકન્ડ લો",
+      "થર્ડ લૉ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ઝીરોથ લૉ",
+    "explanation": "ઝીરોથ લૉ થર્મલ ઇક્વિલિબ્રિયમની વ્યાખ્યા આપે છે અને ટેમ્પરેચર માપનનો આધાર છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10008",
+    "subject": "Thermodynamics",
+    "topic": "Zeroth Law Temperature",
+    "question": "014. જો બે સિસ્ટમ કોઈ ત્રીજી સિસ્ટમ સાથે થર્મલ ઇક્વિલિબ્રિયમ (Thermal equilibrium) માં હોય, તો તે બંને પણ એકબીજા સાથે થર્મલ ઇક્વિલિબ્રિયમમાં હશે. આ કયો નિયમ છે?",
+    "options": [
+      "ઝીરોથ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "ફર્સ્ટ લો ઓફ થર્મોડાયનેમિક્સ",
+      "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "જુલનો નિયમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ઝીરોથ લૉ ઓફ થર્મોડાયનેમિક્સ",
+    "explanation": "આ વિધાન થર્મોડાયનેમિક્સનો ઝીરોથ લૉ દર્શાવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10011",
+    "subject": "Thermodynamics",
+    "topic": "એકબીજા સાથે થર્મલ ઇક્વિલિબ્રિયમમાં હશે. આ કયો નિયમ છે?",
+    "question": "018. એબ્સોલ્યુટ ઝીરો ટેમ્પરેચર (Absolute zero temperature) પર ગેસની કઈ લાક્ષણિકતા જોવા મળે છે?",
+    "options": [
+      "ગેસનું પ્રેશર શૂન્ય થાય છે",
+      "મોલેક્યુલની કાઈનેટિક એનર્જી શૂન્ય થાય છે",
+      "ગેસનું માસ શૂન્ય થાય છે",
+      "ગેસનું વૉલ્યુમ અનંત થાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મોલેક્યુલની કાઈનેટિક એનર્જી શૂન્ય થાય છે",
+    "explanation": "0 K ટેમ્પરેચરે વાયુના અણુઓની ગતિજ ઊર્જા (કાઈનેટિક એનર્જી) શૂન્ય બને છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10092",
+    "subject": "Thermodynamics",
+    "topic": "એકબીજા સાથે થર્મલ ઇક્વિલિબ્રિયમમાં હશે. આ કયો નિયમ છે?",
+    "question": "0120. થર્મોડાયનેમિક્સનો કયો નિયમ જણાવે છે કે જો બે થર્મોડાયનેમિક સિસ્ટમ કોઈ ત્રીજી સિસ્ટમ સાથે અલગ-અલગ થર્મલ સંતુલનમાં (Thermal equilibrium) હોય, તો તે એકબીજા સાથે પણ થર્મલ સંતુલનમાં હશે?",
+    "options": [
+      "ઝીરોથ લો",
+      "ફર્સ્ટ લૉ",
+      "સેકન્ડ લૉ (ક્લોસિયસ સ્ટેટમેન્ટ)",
+      "સેકન્ડ લૉ (કેલ્વિન-પ્લાન્ક સ્ટેટમેન્ટ)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ઝીરોથ લો",
+    "explanation": "આ થર્મોડાયનેમિક્સનો ઝીરોથ લો છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10108",
+    "subject": "Thermodynamics",
+    "topic": "થર્મલ સંતુલનમાં (Thermal equilibrium) હોય, તો તે એકબીજા સાથે પણ થર્મલ સંતુલનમાં હશે?",
+    "question": "0139. કોઇપણ પદ્ધતિ દ્વારા, ભલે તે ગમે તેટલી આદર્શ હોય, પરિમિત કામગીરીમાં કોઈપણ સિસ્ટમના ટેમ્પરેચરને એબ્સોલ્યુટ ઝીરો સુધી ઘટાડવું અશક્ય છે. આ કયો નિયમ છે?",
+    "options": [
+      "ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "થર્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "ઊર્જા સંરક્ષણનો નિયમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "થર્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+    "explanation": "આ થર્મોડાયનેમિક્સનો ત્રીજો નિયમ (થર્ડ લૉ) છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10150",
+    "subject": "Thermodynamics",
+    "topic": "એબ્સોલ્યુટ ઝીરો સુધી ઘટાડવું અશક્ય છે. આ કયો નિયમ છે?",
+    "question": "થર્મોડાયનેમિક્સનો શૂન્યમો નિયમ (Zeroth Law) કઈ ભૌતિક રાશિના માપનનો આધાર છે?",
+    "options": [
+      "Temperature (તાપમાન)",
+      "Pressure (દબાણ)",
+      "Work (કાર્ય)",
+      "Heat (ઉષ્મા)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Temperature (તાપમાન)",
+    "explanation": "શૂન્યમો નિયમ થર્મલ સંતુલન (Thermal Equilibrium) પર આધારિત છે અને તાપમાન માપવાનો પાયો નાખે છે.",
+    "sourceLabel": "GPSC AE Mechanical 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10272",
+    "subject": "Thermodynamics",
+    "topic": "એબ્સોલ્યુટ ઝીરો સુધી ઘટાડવું અશક્ય છે. આ કયો નિયમ છે?",
+    "question": "ઝીરોથ લો ઓફ થર્મોડાયનેમિક્સ (Zeroth Law of Thermodynamics) કઈ ભૌતિક રાશિના માપનનો વિજ્ઞાનિક પાયો પૂરો પાડે છે?",
+    "options": [
+      "Temperature measurement (ટેમ્પરેચર માપન)",
+      "Pressure measurement (પ્રેશર માપન)",
+      "Enthalpy calculation (એન્થાલ્પી ગણતરી)",
+      "Entropy generation (એન્ટ્રોપી નિર્માણ)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Temperature measurement (ટેમ્પરેચર માપન)",
+    "explanation": "Zeroth law ના સિદ્ધાંત મુજબ જો બે સિસ્ટમ્સ (A અને B) ત્રીજી સિસ્ટમ (C) સાથે સ્વતંત્ર રીતે થર્મલ ઇક્વિલિબ્રિયમમાં હોય તો તે બંને પરસ્પર થર્મલ ઇક્વિલિબ્રિયમમાં રહે છે, જે ટેમ્પરેચર (Temperature) ની ચોક્કસ વ્યાખ્યા આપે છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10003",
+    "subject": "Thermodynamics",
+    "topic": "First Law - Energy Enthalpy",
+    "question": "06. હીટ (Heat) અને વર્ક (Work) એ કયા પ્રકારના ફંક્શન છે?",
+    "options": [
+      "પોઈન્ટ ફંક્શન",
+      "પાથ ફંક્શન",
+      "એક્સટેન્સિવ પ્રોપર્ટી",
+      "ઇન્ટેન્સિવ પ્રોપર્ટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પાથ ફંક્શન",
+    "explanation": "હીટ અને વર્ક એ બાઉન્ડ્રી ફિનોમિના અને પાથ પર આધારિત હોવાથી પાથ ફંક્શન છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10012",
+    "subject": "Thermodynamics",
+    "topic": "First Law - Energy Enthalpy",
+    "question": "019. નીચેનામાંથી કોને ઊર્જા સંરક્ષણનો નિયમ (Law of conservation of energy) કહેવામાં આવે છે?",
+    "options": [
+      "ઝીરોથ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "થર્ડ લૉ ઓફ થર્મોડાયનેમિક્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ",
+    "explanation": "ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ એ ઊર્જા સંરક્ષણનો નિયમ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10019",
+    "subject": "Thermodynamics",
+    "topic": "First Law - Energy Enthalpy",
+    "question": "027. ફ્રી એક્સપાન્શન પ્રોસેસમાં ગેસ દ્વારા થતું વર્ક ડન (Work done) કેટલું હોય છે?",
+    "options": [
+      "મહત્તમ",
+      "ન્યૂનતમ",
+      "શૂન્ય",
+      "પ્રેશર અને વોલ્યુમના ગુણાકાર બરાબર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "બાહ્ય પ્રેશર શૂન્ય હોવાથી ફ્રી એક્સપાન્શન દરમિયાન વર્ક શૂન્ય હોય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10026",
+    "subject": "Thermodynamics",
+    "topic": "First Law - Energy Enthalpy",
+    "question": "037. ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ (First law of thermodynamics) એ કયો નિયમ છે?",
+    "options": [
+      "કન્ઝર્વેશન ઓફ માસ",
+      "કન્ઝર્વેશન ઓફ એનર્જી",
+      "કન્ઝર્વેશન ઓફ મોમેન્ટમ",
+      "કન્ઝર્વેશન ઓફ હીટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કન્ઝર્વેશન ઓફ એનર્જી",
+    "explanation": "પ્રથમ નિયમ એ કન્ઝર્વેશન ઓફ એનર્જી દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10027",
+    "subject": "Thermodynamics",
+    "topic": "First Law - Energy Enthalpy",
+    "question": "039. ક્લોઝ્ડ સિસ્ટમમાં ઇન્ટરનલ એનર્જી (Internal energy) માં થતો ફેરફાર એ ટ્રાન્સફર થયેલી હીટ બરાબર હોય છે, જો પ્રોસેસ કઈ સ્થિતિમાં થાય?",
+    "options": [
+      "કોન્સ્ટન્ટ પ્રેશર",
+      "કોન્સ્ટન્ટ ટેમ્પરેચર",
+      "કોન્સ્ટન્ટ વોલ્યુમ",
+      "કોન્સ્ટન્ટ એન્ટ્રોપી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોન્સ્ટન્ટ વોલ્યુમ",
+    "explanation": "કોન્સ્ટન્ટ વોલ્યુમ પ્રોસેસમાં વર્ક શૂન્ય હોવાથી Q = U થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10028",
+    "subject": "Thermodynamics",
+    "topic": "જો પ્રોસેસ કઈ સ્થિતિમાં થાય?",
+    "question": "040. થર્મોડાયનેમિક્સના ફર્સ્ટ લૉ માટેનું સામાન્ય સમીકરણ (Equation) કયું છે?",
+    "options": [
+      "Q = dU + W",
+      "Q = dU - W",
+      "W = dU + Q",
+      "dU = Q + W"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Q = dU + W",
+    "explanation": "પ્રથમ નિયમનું સમીકરણ Q = dU + W છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10030",
+    "subject": "Thermodynamics",
+    "topic": "જો પ્રોસેસ કઈ સ્થિતિમાં થાય?",
+    "question": "042. સિસ્ટમની એન્થેલ્પી (Enthalpy) માં થતો ફેરફાર એ કઈ સ્થિતિમાં સપ્લાય કરેલી હીટ બરાબર હોય છે?",
+    "options": [
+      "કોન્સ્ટન્ટ વોલ્યુમ",
+      "કોન્સ્ટન્ટ પ્રેશર",
+      "કોન્સ્ટન્ટ ટેમ્પરેચર",
+      "કોન્સ્ટન્ટ એન્ટ્રોપી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કોન્સ્ટન્ટ પ્રેશર",
+    "explanation": "કોન્સ્ટન્ટ પ્રેશર પર સપ્લાય કરેલી હીટ એન્થેલ્પીના ફેરફાર (H) બરાબર હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10032",
+    "subject": "Thermodynamics",
+    "topic": "જો પ્રોસેસ કઈ સ્થિતિમાં થાય?",
+    "question": "044. ઈન્ટરનલ એનર્જી (U) અને પ્રેશર-વોલ્યુમના ગુણાકાર (PV) ના સરવાળાને શું કહેવાય છે?",
+    "options": [
+      "એન્ટ્રોપી",
+      "એન્થેલ્પી",
+      "સ્પેસિફિક હીટ",
+      "વર્ક ડન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એન્થેલ્પી",
+    "explanation": "H = U + PV ને એન્થેલ્પી કહેવામાં આવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10034",
+    "subject": "Thermodynamics",
+    "topic": "જો પ્રોસેસ કઈ સ્થિતિમાં થાય?",
+    "question": "047. થ્રોટલિંગ પ્રોસેસ (Throttling process) માટે શું સાચું છે?",
+    "options": [
+      "તે આઈસોથર્મલ પ્રોસેસ છે",
+      "તે આઈસેન્ટ્રોપિક પ્રોસેસ છે",
+      "તે કોન્સ્ટન્ટ એન્થેલ્પી પ્રોસેસ છે",
+      "તે કોન્સ્ટન્ટ વોલ્યુમ પ્રોસેસ છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "તે કોન્સ્ટન્ટ એન્થેલ્પી પ્રોસેસ છે",
+    "explanation": "થ્રોટલિંગ દરમિયાન એન્થેલ્પી અચળ રહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10036",
+    "subject": "Thermodynamics",
+    "topic": "જો પ્રોસેસ કઈ સ્થિતિમાં થાય?",
+    "question": "049. જ્યારે સિસ્ટમને આપવામાં આવતી હીટ (Heat supplied) એ સિસ્ટમ દ્વારા થતા વર્ક ટ્રાન્સફર કરતા વધારે હોય, ત્યારે ઈન્ટરનલ એનર્જી (Internal energy) પર શું અસર થાય છે?",
+    "options": [
+      "ઇન્ટરનલ એનર્જી વધે છે",
+      "ઇન્ટરનલ એનર્જી ઘટે છે",
+      "ઈન્ટરનલ એનર્જી સમાન રહે છે",
+      "શૂન્ય થઈ જાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ઇન્ટરનલ એનર્જી વધે છે",
+    "explanation": "Q > W હોવાથી U ધન બને છે અને આંતરિક ઊર્જા વધે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10038",
+    "subject": "Thermodynamics",
+    "topic": "ત્યારે ઈન્ટરનલ એનર્જી (Internal energy) પર શું અસર થાય છે?",
+    "question": "053. 1.5 kg માસ ધરાવતા લિક્વિડની સ્પેસિફિક હીટ 3 kJ/kg-K છે. તેને હલાવવાથી તેનું ટેમ્પરેચર 10C વધે છે. જો સિસ્ટમ ઈન્સ્યુલેટેડ હોય, તો પ્રોસેસ માટે વર્ક ડન (Work done in KJ) કેટલું થશે?",
+    "options": [
+      "45",
+      "-45",
+      "0",
+      "60"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "-45",
+    "explanation": "Q = 0 હોવાથી W = -U = -(1.5 * 3 * 10) = -45 kJ. 11",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10039",
+    "subject": "Thermodynamics",
+    "topic": "ઈન્સ્યુલેટેડ હોય, તો પ્રોસેસ માટે વર્ક ડન (Work done in KJ) કેટલું થશે?",
+    "question": "055. એક સિસ્ટમ માટે હીટ Q=30+1t kJ છે. જો સિસ્ટમ 2 kJ/K જેટલું વર્ક (W) કરે છે, તો પ્રતિ ડિગ્રી ટેમ્પરેચરે ઈન્ટરનલ એનર્જીમાં કેટલો ફેરફાર થશે?",
+    "options": [
+      "1",
+      "0",
+      "-1",
+      "2"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "-1",
+    "explanation": "dU/dt = dQ/dt - dW/dt = 1 - 2 = -1 kJ/K.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10041",
+    "subject": "Thermodynamics",
+    "topic": "એનર્જીમાં કેટલો ફેરફાર થશે?",
+    "question": "057. એક ક્લોઝ્ડ સિસ્ટમ 60 KJ હીટ મેળવે છે પરંતુ તેની ઈન્ટરનલ એનર્જી 30 KJ જેટલી ઘટે છે. તો સિસ્ટમ દ્વારા થતું વર્ક ડન (Work done) કેટલું થશે?",
+    "options": [
+      "90 kJ",
+      "-30 kJ",
+      "30 kJ",
+      "-90 kJ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "90 kJ",
+    "explanation": "W = Q - U = 60 - (-30) = 90 kJ.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10044",
+    "subject": "Thermodynamics",
+    "topic": "ડન (Work done) કેટલું થશે?",
+    "question": "060. કોઈપણ પ્રોસેસ માટે (dQ - dW) નો સાયક્લિક ઇન્ટિગ્રલ (Cyclic integral) શું હોય છે?",
+    "options": [
+      "પોઝિટિવ",
+      "નેગેટિવ",
+      "શૂન્ય",
+      "અનપેક્ષિત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "(dQ - dW) = dU = 0 કારણ કે આંતરિક ઊર્જા પોઈન્ટ ફંક્શન છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10045",
+    "subject": "Thermodynamics",
+    "topic": "ડન (Work done) કેટલું થશે?",
+    "question": "061. એક સાયક્લિક પ્રોસેસ (Cyclic process) માં હીટ ટ્રાન્સફર અનુક્રમે 15 kJ, -23 KJ, -3 kJ અને 40 kJ છે. તો સાયકલ માટે નેટ વર્ક ડન (Net work done) કેટલું થશે?",
+    "options": [
+      "15 kJ",
+      "19 kJ",
+      "21 kJ",
+      "29 kJ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "29 kJ",
+    "explanation": "W_net = Q = 15 - 23 - 3 + 40 = 29 kJ.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10046",
+    "subject": "Thermodynamics",
+    "topic": "સાયકલ માટે નેટ વર્ક ડન (Net work done) કેટલું થશે?",
+    "question": "062. ફ્રી એક્સપાન્શન (Free expansion) પ્રોસેસ માટે નીચેનામાંથી કયું સમીકરણ સાચું છે?",
+    "options": [
+      "Q = W",
+      "Q = U",
+      "U = 0",
+      "W = U"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "U = 0",
+    "explanation": "ફ્રી એક્સપાન્શનમાં Q = 0 અને W = 0 હોવાથી U = 0 થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10047",
+    "subject": "Thermodynamics",
+    "topic": "સાયકલ માટે નેટ વર્ક ડન (Net work done) કેટલું થશે?",
+    "question": "063. થર્મોડાયનેમિક્સનો ફર્સ્ટ લૉ એ કયો નિયમ છે?",
+    "options": [
+      "માસ સંરક્ષણનો નિયમ",
+      "ઊર્જા સંરક્ષણનો નિયમ",
+      "વેલોસિટીમાન સંરક્ષણનો નિયમ",
+      "ટેમ્પરેચર સંરક્ષણનો નિયમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઊર્જા સંરક્ષણનો નિયમ",
+    "explanation": "પ્રથમ નિયમ એ ઊર્જા સંરક્ષણનો નિયમ છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10050",
+    "subject": "Thermodynamics",
+    "topic": "સાયકલ માટે નેટ વર્ક ડન (Net work done) કેટલું થશે?",
+    "question": "067. આપેલ છે કે 1-2-3 માર્ગ પર એક સિસ્ટમ 100 KJ ગરમી શોષી લે છે અને 60 KJ કામ કરે છે જ્યારે 1-4-3 માર્ગ પર તે 20 KJ કામ કરે છે (આકૃતિ જુઓ). સાયકલ 1-4-3 દરમિયાન શોષાયેલી ગરમી શોધો.",
+    "options": [
+      "140 kJ",
+      "- 80 kJ",
+      "- 40 kJ",
+      "60 kJ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "60 kJ",
+    "explanation": "U = 100 - 60 = 40 kJ. તેથી Q(1-4-3) = U + W = 40 + 20 = 60 kJ.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10056",
+    "subject": "Thermodynamics",
+    "topic": "KJ કામ કરે છે (આકૃતિ જુઓ). સાયકલ 1-4-3 દરમિયાન શોષાયેલી ગરમી શોધો.",
+    "question": "073. ફ્રી એક્સપાન્શન પ્રોસેસમાં (Free expansion process) થતું વર્ક ડન કેટલું હોય છે?",
+    "options": [
+      "શૂન્ય",
+      "ન્યૂનતમ",
+      "મહત્તમ",
+      "પોઝિટિવ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "શૂન્ય",
+    "explanation": "અનરેઝિસ્ટેડ મુક્ત વિસ્તરણમાં થતું વર્ક શૂન્ય હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10094",
+    "subject": "Thermodynamics",
+    "topic": "KJ કામ કરે છે (આકૃતિ જુઓ). સાયકલ 1-4-3 દરમિયાન શોષાયેલી ગરમી શોધો.",
+    "question": "0123. એવું કોઈ મશીન ન હોઈ શકે જે અન્ય કોઈ પ્રકારની ઊર્જાનો વ્યય કર્યા વિના સતત મિકેનિકલ વર્ક પૂરું પાડે. આ મશીન કયું છે?",
+    "options": [
+      "PMM1",
+      "PMM2",
+      "PMM3",
+      "લૉ ઓફ અવેલેબિલિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "PMM1",
+    "explanation": "ઊર્જા ઇનપુટ વિના સતત વર્ક આપતું કાલ્પનિક યંત્ર PMM1 છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10106",
+    "subject": "Thermodynamics",
+    "topic": "મશીન કયું છે?",
+    "question": "0137. T-s ડાયાગ્રામ પર કોઈપણ રિવર્સિબલ થર્મોડાયનેમિક પ્રોસેસ માટે કર્વની નીચેનો એરિયા (Area under the curve) શું દર્શાવે છે?",
+    "options": [
+      "વર્ક ડન",
+      "ઇન્ટરનલ એનર્જીમાં ફેરફાર",
+      "હીટ ટ્રાન્સફર",
+      "એન્થેલ્પીમાં ફેરફાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "હીટ ટ્રાન્સફર",
+    "explanation": "T-s આલેખ નીચેનો ક્ષેત્રફળ T ds = હીટ ટ્રાન્સફર દર્શાવે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10126",
+    "subject": "Thermodynamics",
+    "topic": "curve) શું દર્શાવે છે?",
+    "question": "0158. આઈસોથર્મલ સ્થિતિમાં આદર્શ વાયુને આપવામાં આવતી હીટનો ઉપયોગ શેના માટે થાય છે?",
+    "options": [
+      "ટેમ્પરેચર વધારવા માટે",
+      "બાહ્ય વર્ક કરવા માટે",
+      "ટેમ્પરેચર વધારવા અને બાહ્ય વર્ક કરવા માટે",
+      "ઇન્ટરનલ એનર્જી વધારવા માટે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બાહ્ય વર્ક કરવા માટે",
+    "explanation": "આઈસોથર્મલ સ્થિતિમાં U = 0 હોવાથી બધી જ હીટ બાહ્ય વર્ક કરવામાં વપરાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10128",
+    "subject": "Thermodynamics",
+    "topic": "curve) શું દર્શાવે છે?",
+    "question": "0161. એક વાયુ સિસ્ટમમાં 110 જુલ હીટ ઉમેરવામાં આવે છે, જેની ઈન્ટરનલ એનર્જી 40 J છે. તો બાહ્ય વર્ક ડનની (External work done) માત્રા કેટલી હશે?",
+    "options": [
+      "150 J",
+      "70 J",
+      "110 J",
+      "40 J"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "70 J",
+    "explanation": "W = Q - U = 110 - 40 = 70 J.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10142",
+    "subject": "Thermodynamics",
+    "topic": "(External work done) માત્રા કેટલી હશે?",
+    "question": "Steady-flow adiabatic turbineમાં KE અને PE negligible હોય તો specific work output કયા જેટલું હોય છે?",
+    "options": [
+      "Enthalpy rise",
+      "Enthalpy drop",
+      "Pressure drop only",
+      "Entropy rise"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Enthalpy drop",
+    "explanation": "Expected MCQ: For an adiabatic turbine, wh1−h2 when KE/PE changes are negligible.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10151",
+    "subject": "Thermodynamics",
+    "topic": "(External work done) માત્રા કેટલી હશે?",
+    "question": "રિવર્સિબલ સાયકલમાંથી પસાર થતી બંધ સિસ્ટમ માટે, નેટ હીટ ઇનપુટ શેના સમાન હોય છે?",
+    "options": [
+      "Net work output (નેટ વર્ક આઉટપુટ)",
+      "Zero",
+      "Change in internal energy",
+      "Enthalpy change"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Net work output (નેટ વર્ક આઉટપુટ)",
+    "explanation": "પ્રથમ નિયમ મુજબ સાયકલ માટે dQ = dW થાય છે. આથી નેટ હીટ ઇનપુટ = નેટ વર્ક આઉટપુટ.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10251",
+    "subject": "Thermodynamics",
+    "topic": "(External work done) માત્રા કેટલી હશે?",
+    "question": "034. વર્ક (Work) અથવા એનર્જી (Energy) નો S.I. એકમ શું છે?",
+    "options": [
+      "ન્યૂટન",
+      "જૂલ",
+      "પાસ્કલ",
+      "વોટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જૂલ",
+    "explanation": "વર્ક અને ઊર્જાનો SI એકમ જૂલ (Joule) છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10252",
+    "subject": "Thermodynamics",
+    "topic": "(External work done) માત્રા કેટલી હશે?",
+    "question": "038. સાયક્લિક પ્રોસેસમાં (Cyclic process), સિસ્ટમની ઇન્ટરનલ એનર્જીમાં (Internal energy) થતો ફેરફાર કેટલો હોય છે?",
+    "options": [
+      "પોઝિટિવ",
+      "નેગેટિવ",
+      "શૂન્ય (Zero)",
+      "નક્કી કરી શકાય નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય (Zero)",
+    "explanation": "પૂર્ણ સાયકલ માટે આંતરિક ઊર્જામાં થતો નેટ ફેરફાર શૂન્ય (U = 0) હોય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10253",
+    "subject": "Thermodynamics",
+    "topic": "હોય છે?",
+    "question": "046. ક્લોઝડ સિસ્ટમ માટે સાયક્લિક પ્રોસેસ (Cyclic process) માં ફર્સ્ટ લૉ મુજબ શું સાચું છે?",
+    "options": [
+      "dQ = dW",
+      "dQ < dW",
+      "dQ > dW",
+      "dQ = 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "dQ = dW",
+    "explanation": "સાયક્લિક પ્રોસેસ માટે dQ = dW થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10255",
+    "subject": "Thermodynamics",
+    "topic": "હોય છે?",
+    "question": "052. પદાર્થની કુલ હીટ (Total heat of a substance) ને બીજા કયા નામથી ઓળખવામાં આવે છે?",
+    "options": [
+      "ઈન્ટરનલ એનર્જી",
+      "એન્ટ્રોપી",
+      "થર્મલ કેપેસિટી",
+      "એન્થેલ્પી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "એન્થેલ્પી",
+    "explanation": "પદાર્થની કુલ હીટ સામગ્રીને એન્થેલ્પી કહેવામાં આવે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10271",
+    "subject": "Thermodynamics",
+    "topic": "હોય છે?",
+    "question": "0170. પોલિટ્રોપિક પ્રોસેસ દરમિયાન શોષાયેલી કે રિજેક્ટ થયેલી હીટનું સૂત્ર શું છે?",
+    "options": [
+      "(( - n) / ( - 1)) × work done",
+      "(( - n) / ( - 1))^2 × work done",
+      "(( - n) / ( - 1))^(1/2) × work done",
+      "(( - n) / ( - 1))^3 × work done"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "(( - n) / ( - 1)) × work done",
+    "explanation": "પોલિટ્રોપિક પ્રોસેસ માટે Q = (( - n) / ( - 1)) × Work done.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10024",
+    "subject": "Thermodynamics",
+    "topic": "Kelvin-Planck Clausius Statements",
+    "question": "035. જો કોઈ હીટ એન્જિન માત્ર એક જ સોર્સ સાથે આંતરક્રિયા કરીને વર્ક ઉત્પન્ન કરે, તો આ કયા પ્રકારનું મશીન છે?",
+    "options": [
+      "PMM1",
+      "PMM2",
+      "PMM3",
+      "આપેલ પૈકી એકપણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "PMM1",
+    "explanation": "આ પ્રકારનું કાલ્પનિક યંત્ર આન્સર કી અનુસાર PMM1 દર્શાવેલ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10052",
+    "subject": "Thermodynamics",
+    "topic": "Kelvin-Planck Clausius Statements",
+    "question": "069. સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ (Second law of thermodynamics) નો કેલ્વિન-પ્લાન્ક સ્ટેટમેન્ટ (Kelvin-Planck statement) કોની સાથે સંબંધિત છે?",
+    "options": [
+      "હીટના કન્ઝર્વેશન",
+      "વર્કના કન્ઝર્વેશન",
+      "હીટનું વર્કમાં રૂપાંતર",
+      "વર્કનું હીટમાં રૂપાંતર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "હીટનું વર્કમાં રૂપાંતર",
+    "explanation": "કેલ્વિન-પ્લાન્ક વિધાન હીટ એન્જિન દ્વારા હીટનું વર્કમાં રૂપાંતર દર્શાવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10054",
+    "subject": "Thermodynamics",
+    "topic": "(Kelvin-Planck statement) કોની સાથે સંબંધિત છે?",
+    "question": "071. ક્લોસિયસ સ્ટેટમેન્ટ (Clausius statement) મુજબ, બાહ્ય વર્ક (External work) વગર હીટનું ટ્રાન્સફર કઈ દિશામાં અશક્ય છે?",
+    "options": [
+      "હાઈ ટેમ્પરેચરથી લો ટેમ્પરેચર",
+      "લો ટેમ્પરેચરથી હાઈ ટેમ્પરેચર",
+      "સમાન ટેમ્પરેચર પર",
+      "આપેલ તમામ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "લો ટેમ્પરેચરથી હાઈ ટેમ્પરેચર",
+    "explanation": "બાહ્ય વર્ક વગર નીચા ટેમ્પરેચરેથી ઊંચા ટેમ્પરેચરે હીટ ટ્રાન્સફર અશક્ય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10058",
+    "subject": "Thermodynamics",
+    "topic": "દિશામાં અશક્ય છે?",
+    "question": "075. PMM-2 (Perpetual Motion Machine of Second Kind) એ કયા નિયમનું ઉલ્લંઘન કરે છે?",
+    "options": [
+      "ઝીરોથ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "કેલ્વિન-પ્લાન્ક સ્ટેટમેન્ટ",
+      "ક્લોસિયસ સ્ટેટમેન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કેલ્વિન-પ્લાન્ક સ્ટેટમેન્ટ",
+    "explanation": "PMM-2 એ કેલ્વિન-પ્લાન્ક સ્ટેટમેન્ટનું સીધું ઉલ્લંઘન કરે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10059",
+    "subject": "Thermodynamics",
+    "topic": "દિશામાં અશક્ય છે?",
+    "question": "077. જો કોઈ હીટ એન્જિન (Heat engine) માત્ર એક જ ટેમ્પરેચર રિઝર્વોયર સાથે હીટની આપ-લે કરીને નેટ વર્ક ઉત્પન્ન કરે, તો તેને શું કહેવાય છે?",
+    "options": [
+      "PMM-1",
+      "PMM-2",
+      "PMM-3",
+      "રિવર્સિબલ એન્જિન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "PMM-2",
+    "explanation": "આ પ્રકારના કાલ્પનિક યંત્રને PMM-2 કહેવામાં આવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10066",
+    "subject": "Thermodynamics",
+    "topic": "કરે, તો તેને શું કહેવાય છે?",
+    "question": "087. કેલ્વિન-પ્લાન્ક અને ક્લોસિયસ સ્ટેટમેન્ટ્સ એકબીજા સાથે કઈ રીતે જોડાયેલા છે?",
+    "options": [
+      "બંને ફર્સ્ટ લૉના ભાગ છે",
+      "બંને એકબીજાના વિરોધી છે",
+      "તે બંને સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સના સમાંતર વિધાનો છે",
+      "બંને વચ્ચે કોઈ સંબંધ નથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "તે બંને સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સના સમાંતર વિધાનો છે",
+    "explanation": "બંને સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સના સમાંતર (સમકક્ષ) વિધાનો છે. 16",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10078",
+    "subject": "Thermodynamics",
+    "topic": "કરે, તો તેને શું કહેવાય છે?",
+    "question": "0102. જો કોઈ સાયક્લિક ડિવાઈસ માત્ર એક જ ટેમ્પરેચર સોર્સ સાથે હીટની આપ-લે કરે અને 100% વર્ક ઉત્પન્ન કરે, તો કેલ્વિન-પ્લાન્ક સ્ટેટમેન્ટ મુજબ dQ/T નું ગાણિતિક સ્વરૂપ શું થશે?",
+    "options": [
+      "= 0",
+      "> 0",
+      "< 0",
+      ">= 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "< 0",
+    "explanation": "ક્લોસિયસ અસમતા અનુસાર ઇરરિવર્સિબલ સાયકલ માટે dQ/T < 0 થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10099",
+    "subject": "Thermodynamics",
+    "topic": "કેલ્વિન-પ્લાન્ક સ્ટેટમેન્ટ મુજબ dQ/T નું ગાણિતિક સ્વરૂપ શું થશે?",
+    "question": "0129. એવું કોઈ ઉપકરણ બનાવવું અશક્ય છે જે સાયકલમાં વર્ક કરતું હોય અને ઠંડા પદાર્થથી ગરમ પદાર્થમાં હીટ ટ્રાન્સફર સિવાય બીજું કોઈ પરિણામ ઉત્પન્ન ન કરે. આ શું છે?",
+    "options": [
+      "ક્લોસિયસ સ્ટેટમેન્ટ",
+      "ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "કેલ્વિન-પ્લાન્ક સ્ટેટમેન્ટ",
+      "કન્ઝર્વેશન ઓફ એન્થેલ્પી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ક્લોસિયસ સ્ટેટમેન્ટ",
+    "explanation": "આ સેકન્ડ લૉનું ક્લોસિયસ સ્ટેટમેન્ટ છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "20115",
+    "subject": "Thermodynamics",
+    "topic": "સિવાય બીજું કોઈ પરિણામ ઉત્પન્ન ન કરે. આ શું છે?",
+    "question": "Q138. હીટ ટ્રાન્સફર કયા નિયમ અનુસાર થાય છે?",
+    "options": [
+      "ઝીરોથ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "કિર્ચહોફનો નિયમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+    "explanation": "ગરમી હંમેશા ઊંચા ટેમ્પરેચરથી નીચા ટેમ્પરેચર તરફ આપમેળે વહે છે, જે થર્મોડાયનેમિક્સનો બીજો નિયમ નક્કી કરે છે. Entropy Clausius Inequality",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10081",
+    "subject": "Thermodynamics",
+    "topic": "Entropy Clausius Inequality",
+    "question": "0106. ક્લોસિયસ ઇનઇક્વાલિટી (Clausius inequality) મુજબ, ઇરરિવર્સિબલ સાયકલ (Irreversible cycle) માટે નીચેનામાંથી કયું સમીકરણ સાચું છે?",
+    "options": [
+      "dQ / T = 0",
+      "dQ / T > 0",
+      "dQ / T < 0",
+      "dQ / T >= 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "dQ / T < 0",
+    "explanation": "ઇરરિવર્સિબલ સાયકલ માટે (dQ/T) < 0 હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10083",
+    "subject": "Thermodynamics",
+    "topic": "નીચેનામાંથી કયું સમીકરણ સાચું છે?",
+    "question": "0108. રિવર્સિબલ સાયકલ (Reversible cycle) માટે સાયક્લિક ઈન્ટિગ્રલ dQ/T નું મૂલ્ય શું હોય છે?",
+    "options": [
+      "શૂન્ય",
+      "શૂન્ય કરતાં વધુ",
+      "શૂન્ય કરતાં ઓછું",
+      "1"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "શૂન્ય",
+    "explanation": "રિવર્સિબલ સાયકલ માટે (dQ/T) = 0 થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10084",
+    "subject": "Thermodynamics",
+    "topic": "નીચેનામાંથી કયું સમીકરણ સાચું છે?",
+    "question": "0109. જ્યારે સિસ્ટમમાં રેન્ડમનેસ (Degree of randomness) વધે છે, ત્યારે એન્ટ્રોપી (Entropy) માં શું ફેરફાર થાય છે?",
+    "options": [
+      "ઘટે છે",
+      "વધે છે",
+      "અચળ રહે છે",
+      "અનપેક્ષિત રહે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વધે છે",
+    "explanation": "રેન્ડમનેસ વધતાં એન્ટ્રોપી વધે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10085",
+    "subject": "Thermodynamics",
+    "topic": "છે?",
+    "question": "0110. રિવર્સિબલ એડિઆબેટિક પ્રોસેસ (Reversible adiabatic process) માટે એન્ટ્રોપી (Entropy) માં થતો ફેરફાર કેટલો હોય છે?",
+    "options": [
+      "ન્યૂનતમ",
+      "મહત્તમ",
+      "શૂન્ય",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "રિવર્સિબલ એડિઆબેટિકમાં dQ = 0 હોવાથી S = 0 (શૂન્ય) હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10086",
+    "subject": "Thermodynamics",
+    "topic": "કેટલો હોય છે?",
+    "question": "0112. પ્રિન્સિપલ ઓફ ઇન્ક્રીઝ ઓફ એન્ટ્રોપી (Principle of increase of entropy) મુજબ, આઈસોલેટેડ સિસ્ટમ (Isolated system) ની એન્ટ્રોપી:",
+    "options": [
+      "હંમેશા ઘટે છે",
+      "ક્યારેય ઘટતી નથી (S >= 0)",
+      "હંમેશા શૂન્ય રહે છે",
+      "બાહ્ય વર્ક પર આધાર રાખે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ક્યારેય ઘટતી નથી (S >= 0)",
+    "explanation": "આઈસોલેટેડ સિસ્ટમની એન્ટ્રોપી ક્યારેય ઘટતી નથી (S >= 0).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10087",
+    "subject": "Thermodynamics",
+    "topic": "(Isolated system) ની એન્ટ્રોપી:",
+    "question": "0113. એન્ટ્રોપી (Entropy) ની વ્યાખ્યા થર્મોડાયનેમિક્સના કયા નિયમ પરથી મળે છે?",
+    "options": [
+      "ઝીરોથ લૉ",
+      "ફર્સ્ટ લૉ",
+      "સેકન્ડ લૉ",
+      "થર્ડ લો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સેકન્ડ લૉ",
+    "explanation": "એન્ટ્રોપીની વ્યાખ્યા સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ પરથી મળે છે. 18",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10089",
+    "subject": "Thermodynamics",
+    "topic": "(Isolated system) ની એન્ટ્રોપી:",
+    "question": "0115. થર્મોડાયનેમિક્સનો કયો નિયમ દર્શાવે છે કે એબ્સોલ્યુટ ઝીરો ટેમ્પરેચર (Absolute zero temperature) પર શુદ્ધ સ્ફટિકની એન્ટ્રોપી શૂન્ય હોય છે?",
+    "options": [
+      "ઝીરોથ લૉ",
+      "ફર્સ્ટ લો",
+      "સેકન્ડ લૉ",
+      "થર્ડ લો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "થર્ડ લો",
+    "explanation": "થર્ડ લૉ દર્શાવે છે કે 0 K પર શુદ્ધ સ્ફટિકની એન્ટ્રોપી શૂન્ય હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10093",
+    "subject": "Thermodynamics",
+    "topic": "શુદ્ધ સ્ફટિકની એન્ટ્રોપી શૂન્ય હોય છે?",
+    "question": "0121. ઈરરિવર્સિબલ પ્રોસેસ (Irreversible process) માટે એન્ટ્રોપીમાં થતો ફેરફાર (S) કેવો હોય છે?",
+    "options": [
+      "S = dQ / T",
+      "S > dQ / T",
+      "S < dQ / T",
+      "S = 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "S > dQ / T",
+    "explanation": "ઇરરિવર્સિબિલિટીને લીધે S > (dQ/T) થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10095",
+    "subject": "Thermodynamics",
+    "topic": "શુદ્ધ સ્ફટિકની એન્ટ્રોપી શૂન્ય હોય છે?",
+    "question": "0124. કોઈ પણ ઇમ્પોસિબલ સાયકલ (Impossible cycle) માટે સાયક્લિક ઈન્ટિગ્રલ dQ/T નું મૂલ્ય કેવું હોય છે?",
+    "options": [
+      "dQ / T = 0",
+      "dQ / T < 0",
+      "dQ / T > 0",
+      "dQ / T ="
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "dQ / T > 0",
+    "explanation": "(dQ/T) > 0 અસંભવ (ઇમ્પોસિબલ) સાયકલ દર્શાવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10096",
+    "subject": "Thermodynamics",
+    "topic": "શુદ્ધ સ્ફટિકની એન્ટ્રોપી શૂન્ય હોય છે?",
+    "question": "0125. ફ્રી એક્સપાન્શન પ્રોસેસ (Free expansion process) માં એન્ટ્રોપી પર શું અસર થાય છે?",
+    "options": [
+      "એન્ટ્રોપી ઘટે છે",
+      "એન્ટ્રોપી વધે છે",
+      "એન્ટ્રોપી સમાન રહે છે",
+      "શૂન્ય થઈ જાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એન્ટ્રોપી વધે છે",
+    "explanation": "ઇરરિવર્સિબલ પ્રોસેસ હોવાથી ફ્રી એક્સપાન્શનમાં એન્ટ્રોપી વધે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10097",
+    "subject": "Thermodynamics",
+    "topic": "શુદ્ધ સ્ફટિકની એન્ટ્રોપી શૂન્ય હોય છે?",
+    "question": "0127. થ્રોટલિંગ પ્રોસેસ (Throttling process) દરમિયાન સિસ્ટમની એન્ટ્રોપી (Entropy):",
+    "options": [
+      "હંમેશા વધે છે",
+      "હંમેશા ઘટે છે",
+      "અચળ રહે છે",
+      "પહેલા વધે અને પછી ઘટે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "હંમેશા વધે છે",
+    "explanation": "થ્રોટલિંગ ઇરરિવર્સિબલ એડિઆબેટિક પ્રોસેસ હોવાથી એન્ટ્રોપી હંમેશા વધે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10098",
+    "subject": "Thermodynamics",
+    "topic": "શુદ્ધ સ્ફટિકની એન્ટ્રોપી શૂન્ય હોય છે?",
+    "question": "0128. 1000 K ટેમ્પરેચર પર એક રિઝર્વોયરમાંથી 3000 kJ હીટ દૂર કરવામાં આવે છે (Heat rejected). રિઝર્વોયરના એન્ટ્રોપી ફેરફાર (Entropy change) નું મૂલ્ય કેટલું હશે?",
+    "options": [
+      "+3 kJ/K",
+      "-3 kJ/K",
+      "+3000 kJ/K",
+      "-3000 kJ/K"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "-3 kJ/K",
+    "explanation": "S = -3000 / 1000 = -3 kJ/K.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10100",
+    "subject": "Thermodynamics",
+    "topic": "એન્ટ્રોપી ફેરફાર (Entropy change) નું મૂલ્ય કેટલું હશે?",
+    "question": "0130. બ્રહ્માંડ (Universe) ની કુલ એન્ટ્રોપીનું વલણ કેવું હોય છે?",
+    "options": [
+      "તે સતત ઘટી રહી છે",
+      "તે સતત વધી રહી છે",
+      "તે હંમેશા અચળ રહે છે",
+      "તે માત્ર ટેમ્પરેચર પર આધારિત છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "તે સતત વધી રહી છે",
+    "explanation": "કુદરતી અપરિવર્તનીય પ્રોસેસીસને લીધે બ્રહ્માંડની એન્ટ્રોપી સતત વધી રહી છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10101",
+    "subject": "Thermodynamics",
+    "topic": "એન્ટ્રોપી ફેરફાર (Entropy change) નું મૂલ્ય કેટલું હશે?",
+    "question": "0131. એન્ટ્રોપીનો S.I. એકમ (Unit) કયો છે?",
+    "options": [
+      "kJ/kg",
+      "kJ/K",
+      "kW/K",
+      "J/kg"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "kJ/K",
+    "explanation": "એન્ટ્રોપીનો SI એકમ kJ/K અથવા J/K છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10104",
+    "subject": "Thermodynamics",
+    "topic": "એન્ટ્રોપી ફેરફાર (Entropy change) નું મૂલ્ય કેટલું હશે?",
+    "question": "0134. ક્લોસિયસ ઈનઈક્વાલિટી (Clausius inequality) અનુસાર, ઇરરિવર્સિબલ પ્રોસેસ (Irreversible process) માટે dQ/T નું મૂલ્ય શું હોય છે?",
+    "options": [
+      "શૂન્યની બરાબર (= 0)",
+      "શૂન્ય કરતાં વધુ (> 0)",
+      "શૂન્ય કરતાં ઓછું (< 0)",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય કરતાં ઓછું (< 0)",
+    "explanation": "ઇરરિવર્સિબલ પ્રોસેસ માટે (dQ/T) શૂન્ય કરતાં ઓછું (< 0) હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10105",
+    "subject": "Thermodynamics",
+    "topic": "માટે dQ/T નું મૂલ્ય શું હોય છે?",
+    "question": "0135. સિસ્ટમની એન્ટ્રોપી (Entropy) માં થતો વધારો એ એનર્જીનું શું દર્શાવે છે?",
+    "options": [
+      "અપગ્રેડેશન",
+      "ડીગ્રેડેશન",
+      "કન્ઝર્વેશન",
+      "જનરેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડીગ્રેડેશન",
+    "explanation": "એન્ટ્રોપી વધવી એટલે ઉપયોગી ઊર્જાનું ડીગ્રેડેશન થવું.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10111",
+    "subject": "Thermodynamics",
+    "topic": "માટે dQ/T નું મૂલ્ય શું હોય છે?",
+    "question": "0142. સાયકલની રિવર્સિબિલિટી (Reversibility) માટેનો માપદંડ કોના દ્વારા પૂરો પાડવામાં આવે છે?",
+    "options": [
+      "ક્લોસિયસ ઇનઇક્વાલિટી",
+      "હીટ એન્જિન",
+      "રિવર્સિબલ આઇસોથર્મ્સ",
+      "રિવર્સિબલ ઍડિઆબેટિક્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ક્લોસિયસ ઇનઇક્વાલિટી",
+    "explanation": "ક્લોસિયસ ઇનઇક્વાલિટી રિવર્સિબિલિટીનો ચોક્કસ માપદંડ પૂરો પાડે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10114",
+    "subject": "Thermodynamics",
+    "topic": "માટે dQ/T નું મૂલ્ય શું હોય છે?",
+    "question": "0145. કોઈપણ થર્મોડાયનેમિક પ્રોસેસ એન્ટ્રોપી જનરેશન (Entropy generation) સાથે સંકળાયેલી હોય છે. આ સ્થિતિ કોના પર આધારિત છે?",
+    "options": [
+      "ફર્સ્ટ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "થર્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "લૉ ઓફ ઇરરિવર્સિબિલિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+    "explanation": "વાસ્તવિક પ્રોસેસીસમાં એન્ટ્રોપી જનરેશન સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ પર આધારિત છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10137",
+    "subject": "Thermodynamics",
+    "topic": "કોના પર આધારિત છે?",
+    "question": "0172. થર્મોડાયનેમિક સાયકલ માટે જો dQ/T = 0 હોય, તો આ સમીકરણ કઈ સાયકલ દર્શાવે છે?",
+    "options": [
+      "ઈરરિવર્સિબલ સાયકલ",
+      "રિવર્સિબલ સાયકલ",
+      "ઈમ્પોસિબલ સાયકલ",
+      "રેન્કિન સાયકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "રિવર્સિબલ સાયકલ",
+    "explanation": "(dQ/T) = 0 રિવર્સિબલ સાયકલ દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10144",
+    "subject": "Thermodynamics",
+    "topic": "કોના પર આધારિત છે?",
+    "question": "Reversible adiabatic processમાં entropy change કેટલો હોય છે?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Infinite"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "Zero",
+    "explanation": "Expected MCQ: Reversible adiabatic means isentropic.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10261",
+    "subject": "Thermodynamics",
+    "topic": "કોના પર આધારિત છે?",
+    "question": "098. વર્કિંગ સબસ્ટન્સની એવી પ્રોપર્ટી જે રિવર્સિબલ પ્રોસેસમાં હીટ આપવાથી કે દૂર કરવાથી વધે કે ઘટે છે, તેને શું કહેવાય છે?",
+    "options": [
+      "એન્થેલ્પી",
+      "ઈન્ટરનલ એનર્જી",
+      "એન્ટ્રોપી",
+      "એક્સટર્નલ એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એન્ટ્રોપી",
+    "explanation": "dS = (dQ/T)_rev મુજબ આ પ્રોપર્ટી એન્ટ્રોપી છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10265",
+    "subject": "Thermodynamics",
+    "topic": "છે?",
+    "question": "0119. રિવર્સિબલ આઇસોથર્મલ પ્રોસેસ (Reversible isothermal process) દરમિયાન એન્ટ્રોપી ફેરફાર (Change in entropy) નું સમીકરણ કયું છે?",
+    "options": [
+      "S = Q * T",
+      "S = Q / T",
+      "S = T / Q",
+      "S = Q + T"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "S = Q / T",
+    "explanation": "આઈસોથર્મલ પ્રોસેસ માટે S = Q / T.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "20101",
+    "subject": "Thermodynamics",
+    "topic": "in entropy) નું સમીકરણ કયું છે?",
+    "question": "0123. એક સિસ્ટમમાં થતા એડિઆબેટિક એક્સપાન્શન દરમિયાન તેનું ટેમ્પરેચર T1 થી T2 બદલાય છે, તો એન્ટ્રોપીમાં શું ફેરફાર થશે?",
+    "options": [
+      "વધશે",
+      "ઘટશે",
+      "અચળ રહેશે (શૂન્ય ફેરફાર)",
+      "T1/T2 ગુણોત્તરના આધારે વધશે કે ઘટશે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "અચળ રહેશે (શૂન્ય ફેરફાર)",
+    "explanation": "રિવર્સિબલ એડિઆબેટિક પ્રોસેસમાં હીટ ટ્રાન્સફર dQ = 0 હોવાથી એન્ટ્રોપી અચળ રહે છે (dS = 0).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10010",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "017. S.I. સિસ્ટમમાં પ્રેશર (Pressure) નો એકમ કયો છે?",
+    "options": [
+      "પાસ્કલ",
+      "ન્યૂટન",
+      "જૂલ",
+      "વોટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "પાસ્કલ",
+    "explanation": "પ્રેશરનો SI એકમ પાસ્કલ (N/m) છે. 22",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10013",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "020. કોન્સ્ટન્ટ વૉલ્યુમ પ્રોસેસ (Constant volume process) ને બીજા કયા નામથી ઓળખવામાં આવે છે?",
+    "options": [
+      "આઇસોબેરિક પ્રોસેસ",
+      "આઈસોથર્મલ પ્રોસેસ",
+      "આઈસોકોરિક પ્રોસેસ",
+      "આઈસેન્ટ્રોપિક પ્રોસેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "આઈસોકોરિક પ્રોસેસ",
+    "explanation": "કોન્સ્ટન્ટ વૉલ્યુમ પ્રોસેસને આઈસોકોરિક પ્રોસેસ કહેવાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10014",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "021. કોન્સ્ટન્ટ પ્રેશર પ્રોસેસ (Constant pressure process) ને બીજા કયા નામથી ઓળખવામાં આવે છે?",
+    "options": [
+      "આઇસોપિએસ્ટિક પ્રોસેસ",
+      "આઈસોકોરિક પ્રોસેસ",
+      "આઈસોથર્મલ પ્રોસેસ",
+      "હાઈપરબોલિક પ્રોસેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "આઇસોપિએસ્ટિક પ્રોસેસ",
+    "explanation": "કોન્સ્ટન્ટ પ્રેશર પ્રોસેસને આઇસોપિએસ્ટિક પ્રોસેસ પણ કહે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10016",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "024. પોલિટ્રોપિક પ્રોસેસમાં જો n=1 હોય, તો તે કઈ પ્રોસેસ દર્શાવે છે?",
+    "options": [
+      "રિવર્સિબલ પ્રોસેસ",
+      "આઇસોથર્મલ પ્રોસેસ",
+      "એડિઆબેટિક પ્રોસેસ",
+      "ફ્રી એક્સપાન્શન પ્રોસેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "આઇસોથર્મલ પ્રોસેસ",
+    "explanation": "PV^n = C માં n = 1 મૂકતાં PV = C બને છે, જે આઇસોથર્મલ પ્રોસેસ છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10018",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "026. ક્વાસી-સ્ટેટિક પ્રોસેસ (Quasi-static process) વિશે નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "ક્વાસી-સ્ટેટિક પ્રોસેસમાં અપરિવર્તનીયતા (Irreversibility) પ્રબળ હોય છે.",
+      "ક્વાસી-સ્ટેટિક પ્રોસેસમાં અપરિવર્તનીયતા હાજર હોતી નથી.",
+      "બધી સ્વયંસ્ફુરિત (Spontaneous) પ્રોસેસીસ ક્વાસી-સ્ટેટિક હોય છે.",
+      "ક્વાસી-સ્ટેટિક પ્રોસેસમાં સિસ્ટમ અને વાતાવરણ સંતુલનમાં (Equilibrium) હોતા નથી."
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ક્વાસી-સ્ટેટિક પ્રોસેસમાં અપરિવર્તનીયતા હાજર હોતી નથી.",
+    "explanation": "ક્વાસી-સ્ટેટિક પ્રોસેસ અત્યંત ધીમી હોવાથી તેમાં અપરિવર્તનીયતા હાજર હોતી નથી.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10020",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "028. અર્ધ-સ્થિર પ્રોસેસ (Quasi-static process) વિશે નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "અર્ધ-સ્થિર પ્રોસેસમાં અપરિવર્તનીયતા પ્રબળ છે",
+      "અર્ધ-સ્થિર પ્રોસેસમાં અપરિવર્તનીયતા હાજર નથી",
+      "બધી સ્વયંસ્ફુરિત પ્રોસેસીસ અર્ધ-સ્થિર હોય છે",
+      "પ્રણાલી અને આસપાસના વાતાવરણ સંતુલનમાં હોતા નથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "અર્ધ-સ્થિર પ્રોસેસમાં અપરિવર્તનીયતા હાજર નથી",
+    "explanation": "અર્ધ-સ્થિર પ્રોસેસમાં સિસ્ટમ સતત સંતુલનમાં રહેતી હોવાથી અપરિવર્તનીયતા રહેતી નથી.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10021",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "031. નીચેનામાંથી કયું એક્ઝેક્ટ ડિફરન્શિયલ (Exact differential) છે?",
+    "options": [
+      "હીટ",
+      "વર્ક",
+      "પ્રેશર",
+      "હીટ ટ્રાન્સફર રેટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પ્રેશર",
+    "explanation": "પ્રેશર પોઈન્ટ ફંક્શન હોવાથી તે એક્ઝેક્ટ ડિફરન્શિયલ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10022",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "032. 1 kg માસ ધરાવતા પદાર્થનું ટેમ્પરેચર 1C વધારવા માટે જરૂરી ઊર્જાની માત્રાને શું કહેવાય છે?",
+    "options": [
+      "સ્પેસિફિક એન્ટ્રોપી",
+      "સ્પેસિફિક હીટ કેપેસિટી",
+      "સેન્સિબલ હીટ",
+      "લેટન્ટ હીટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સ્પેસિફિક હીટ કેપેસિટી",
+    "explanation": "1 kg દ્રવ્યનું ટેમ્પરેચર 1C વધારવા માટે જરૂરી ઊર્જા સ્પેસિફિક હીટ કેપેસિટી કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10025",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "036. આઈસોથર્મલ પ્રોસેસમાં નીચેનામાંથી શું કોન્સ્ટન્ટ (Constant) રહે છે?",
+    "options": [
+      "પ્રેશર",
+      "વોલ્યુમ",
+      "ટેમ્પરેચર",
+      "એન્થેલ્પી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ટેમ્પરેચર",
+    "explanation": "આઈસોથર્મલ પ્રોસેસ દરમિયાન ટેમ્પરેચર (ટેમ્પરેચર) અચળ રહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10033",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "045. એવી થર્મોડાયનેમિક પ્રોસેસ જેમાં આસપાસના વાતાવરણ સાથે કોઈ હીટની આપ-લે થતી નથી, તે કઈ પ્રોસેસ છે?",
+    "options": [
+      "આઇસોથર્મલ",
+      "એડિઆબેટિક",
+      "આઈસોબેરિક",
+      "આઇસોટ્રોપિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એડિઆબેટિક",
+    "explanation": "જે પ્રોસેસમાં હીટની આપ-લે ન થાય તેને એડિઆબેટિક પ્રોસેસ કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10040",
+    "subject": "Thermodynamics",
+    "topic": "Properties, Process State",
+    "question": "056. એવી પ્રોસેસ જેમાં સિસ્ટમમાં હીટ દાખલ થતી નથી કે બહાર જતી નથી (No heat enters or leaves), તેને શું કહેવાય છે?",
+    "options": [
+      "આઈસોબેરિક પ્રોસેસ",
+      "આઇસોથર્મલ પ્રોસેસ",
+      "એડિઆબેટિક પ્રોસેસ",
+      "આઇસોકોરિક પ્રોસેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એડિઆબેટિક પ્રોસેસ",
+    "explanation": "જેમાં હીટ ટ્રાન્સફર શૂન્ય હોય તેને એડિઆબેટિક પ્રોસેસ કહેવાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10042",
+    "subject": "Thermodynamics",
+    "topic": "કહેવાય છે?",
+    "question": "058. કોન્સ્ટન્ટ પ્રેશર પર ગેસમાં હીટ ઉમેરવાથી (Addition of heat) શું પરિણામ મળે છે?",
+    "options": [
+      "તેનું ટેમ્પરેચર ઘટે છે",
+      "તેનું પ્રેશર વધે છે",
+      "માત્ર તેનું વોલ્યુમ વધે છે",
+      "તેનું ટેમ્પરેચર વધે છે અને બાહ્ય વર્ક થાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "તેનું ટેમ્પરેચર વધે છે અને બાહ્ય વર્ક થાય છે",
+    "explanation": "કોન્સ્ટન્ટ પ્રેશર પર ગરમી આપવાથી ટેમ્પરેચર વધે છે અને વિસ્તરણ દ્વારા બાહ્ય વર્ક થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10049",
+    "subject": "Thermodynamics",
+    "topic": "કહેવાય છે?",
+    "question": "066. સ્ટીમ નોઝલ (Steam nozzle) માં વરાળના વિસ્તરણ (expansion) ને સામાન્ય રીતે કઈ પ્રોસેસ તરીકે ગણવામાં આવે છે?",
+    "options": [
+      "આઈસોથર્મલ પ્રોસેસ",
+      "એડિઆબેટિક પ્રોસેસ",
+      "થ્રોટલિંગ પ્રોસેસ",
+      "આઈસોકોરિક પ્રોસેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એડિઆબેટિક પ્રોસેસ",
+    "explanation": "ઝડપી ફ્લોને લીધે હીટ લોસ અવગણીને નોઝલમાં વિસ્તરણ એડિઆબેટિક ગણાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10090",
+    "subject": "Thermodynamics",
+    "topic": "આવે છે?",
+    "question": "0116. T-s ડાયાગ્રામ (Temperature-Entropy diagram) માં આઈસોથર્મલ પ્રોસેસ (Isothermal process) કેવી રેખા વડે દર્શાવવામાં આવે છે?",
+    "options": [
+      "વર્ટિકલ લાઇન",
+      "હોરિઝોન્ટલ લાઇન",
+      "વળાંકવાળી લાઈન",
+      "ઈન્કલાઈન્ડ લાઈન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હોરિઝોન્ટલ લાઇન",
+    "explanation": "T-s ચાર્ટ પર અચળ ટેમ્પરેચર આડી (હોરિઝોન્ટલ) લાઇન વડે દર્શાવાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10091",
+    "subject": "Thermodynamics",
+    "topic": "રેખા વડે દર્શાવવામાં આવે છે?",
+    "question": "0118. T-s ડાયાગ્રામમાં રિવર્સિબલ એડિઆબેટિક પ્રોસેસ (આઈસેન્ટ્રોપિક પ્રોસેસ) કઈ લાઈન વડે દર્શાવાય છે?",
+    "options": [
+      "હોરિઝોન્ટલ લાઈન",
+      "વર્ટિકલ લાઇન",
+      "પેરાબોલિક કર્વ",
+      "કોઈ નહિ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વર્ટિકલ લાઇન",
+    "explanation": "આઈસેન્ટ્રોપિક પ્રોસેસ T-s ડાયાગ્રામ પર વર્ટિકલ લાઈન વડે દર્શાવાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10102",
+    "subject": "Thermodynamics",
+    "topic": "રેખા વડે દર્શાવવામાં આવે છે?",
+    "question": "0132. T-s ડાયાગ્રામ પર રિવર્સિબલ એડિઆબેટિક પ્રોસેસ (આઈસેન્ટ્રોપિક પ્રોસેસ) કઈ રીતે દર્શાવવામાં આવે છે?",
+    "options": [
+      "હોરિઝોન્ટલ લાઈન",
+      "વર્ટિકલ લાઈન",
+      "પેરાબોલિક કર્વ",
+      "ઈન્કલાઈન્ડ લાઈન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વર્ટિકલ લાઈન",
+    "explanation": "આઈસેન્ટ્રોપિક પ્રોસેસ T-s ડાયાગ્રામ પર વર્ટિકલ લાઈન વડે દર્શાવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10120",
+    "subject": "Thermodynamics",
+    "topic": "રેખા વડે દર્શાવવામાં આવે છે?",
+    "question": "0151. કઈ પ્રોસેસમાં સિસ્ટમ દ્વારા શોષાયેલી કે મુક્ત થયેલી હીટ શૂન્ય હોય છે?",
+    "options": [
+      "આઈસોબેરિક પ્રોસેસ",
+      "આઇસોથર્મિક પ્રોસેસ",
+      "એડિઆબેટિક પ્રોસેસ",
+      "આઈસોકોરિક પ્રોસેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એડિઆબેટિક પ્રોસેસ",
+    "explanation": "એડિઆબેટિક પ્રોસેસમાં સિસ્ટમ દ્વારા શોષાયેલી કે મુક્ત થયેલી હીટ શૂન્ય હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10141",
+    "subject": "Thermodynamics",
+    "topic": "રેખા વડે દર્શાવવામાં આવે છે?",
+    "question": "Ideal Stirling cycleમાં કઈ processes હોય છે?",
+    "options": [
+      "Two constant-volume and two isentropic",
+      "Two constant-volume and two isothermal",
+      "Two constant-pressure and two isothermal",
+      "One constant-volume, one constant-pressure and two isentropic"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Two constant-volume and two isothermal",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. Stirling cycle consists of two isothermal and two constant-volume regenerative processes.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10242",
+    "subject": "Thermodynamics",
+    "topic": "constant-volume regenerative processes.",
+    "question": "02.નીચેનામાંથી કઈ થર્મોડાયનેમિક સિસ્ટમની પ્રોપર્ટી (Property) નથી?",
+    "options": [
+      "પ્રેશર",
+      "ટેમ્પરેચર",
+      "હીટ",
+      "સ્પેસિફિક વોલ્યુમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "હીટ",
+    "explanation": "હીટ એ પાથ ફંક્શન છે, તે સિસ્ટમની પ્રોપર્ટી (પોઈન્ટ ફંક્શન) નથી.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10245",
+    "subject": "Thermodynamics",
+    "topic": "constant-volume regenerative processes.",
+    "question": "07. P-V ડાયાગ્રામ પર, આદર્શ વાયુની આઈસોબેરિક પ્રોસેસ (Isobaric process) કેવી દેખાશે?",
+    "options": [
+      "પ્રેશર લાઇનને સમાંતર વર્ટિકલ લાઈન",
+      "પ્રેશર અને વોલ્યુમ બંને લાઈનને 45 ના ખૂણે નમેલી લાઈન",
+      "વૉલ્યુમ લાઈનને સમાંતર હોરિઝોન્ટલ લાઈન",
+      "વળાંકવાળી હાઈપરબોલિક લાઈન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "વૉલ્યુમ લાઈનને સમાંતર હોરિઝોન્ટલ લાઈન",
+    "explanation": "આઈસોબેરિક એટલે કોન્સ્ટન્ટ પ્રેશર, જે P-V ડાયાગ્રામ પર આડી (હોરિઝોન્ટલ) લાઈન વડે દર્શાવાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10256",
+    "subject": "Thermodynamics",
+    "topic": "constant-volume regenerative processes.",
+    "question": "054. નીચેના પ્રોપર્ટીઝ ધ્યાનમાં લો: 1. ટેમ્પરેચર 2. વિસ્કોસિટી 3. સ્પેસિફિક એન્ટ્રોપી 4. થર્મલ કન્ડક્ટિવિટી. સિસ્ટમની ઉપરોક્ત પ્રોપર્ટીઓમાંથી કઈ ઇન્ટેન્સિવ પ્રોપર્ટી (Intensive property) છે?",
+    "options": [
+      "માત્ર 1",
+      "માત્ર 2 અને 3",
+      "માત્ર 2, 3 અને 4",
+      "1, 2, 3 અને 4"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "1, 2, 3 અને 4",
+    "explanation": "આ ચારેય પ્રોપર્ટીઝ સિસ્ટમના માસ પર આધારિત ન હોવાથી ઇન્ટેન્સિવ છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10266",
+    "subject": "Thermodynamics",
+    "topic": "ઉપરોક્ત પ્રોપર્ટીઓમાંથી કઈ ઇન્ટેન્સિવ પ્રોપર્ટી (Intensive property) છે?",
+    "question": "0122. એન્ટ્રોપી (Entropy) એ કયા પ્રકારની થર્મોડાયનેમિક પ્રોપર્ટી છે?",
+    "options": [
+      "ઇન્ટેન્સિવ પ્રોપર્ટી",
+      "એક્સટેન્સિવ પ્રોપર્ટી",
+      "પાથ ફંક્શન",
+      "કોઈ પ્રોપર્ટી નથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એક્સટેન્સિવ પ્રોપર્ટી",
+    "explanation": "કુલ એન્ટ્રોપી માસ પર આધારિત હોવાથી એક્સટેન્સિવ પ્રોપર્ટી છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10267",
+    "subject": "Thermodynamics",
+    "topic": "ઉપરોક્ત પ્રોપર્ટીઓમાંથી કઈ ઇન્ટેન્સિવ પ્રોપર્ટી (Intensive property) છે?",
+    "question": "0136. થર્મોડાયનેમિક સિસ્ટમની ઈન્ટેન્સિવ પ્રોપર્ટી (Intensive property) નીચેનામાંથી કઈ છે?",
+    "options": [
+      "વોલ્યુમ",
+      "ડેન્સિટી",
+      "ટેમ્પરેચર",
+      "2 અને 3 બંને"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "2 અને 3 બંને",
+    "explanation": "ડેન્સિટી અને ટેમ્પરેચર બંને ઇન્ટેન્સિવ પ્રોપર્ટી છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "100063",
+    "subject": "Thermodynamics",
+    "topic": "ઉપરોક્ત પ્રોપર્ટીઓમાંથી કઈ ઇન્ટેન્સિવ પ્રોપર્ટી (Intensive property) છે?",
+    "question": "Reversible adiabatic compression constant-pressure heat addition reversible adiabatic expansion constant-volume rejection કયા cycleનું sequence છે?",
+    "options": [
+      "Otto",
+      "Diesel",
+      "Dual",
+      "Brayton"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Diesel",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. Constant-pressure heat addition with isentropic compression/expansion and constant-volume rejection is the ideal Diesel sequence.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10023",
+    "subject": "Thermodynamics",
+    "topic": "Pure Substances Ideal/Real Gases",
+    "question": "033. એવોગેડ્રોના નિયમ (Avogadro's law) અનુસાર, આપેલા પ્રેશર અને ટેમ્પરેચર પર કોઇપણ ગેસનો દરેક મોલેક્યુલ કેટલું વોલ્યુમ રોકે છે?",
+    "options": [
+      "સમાન વોલ્યુમ",
+      "મોલેક્યુલર વેઈટના સમપ્રમાણમાં",
+      "સ્પેસિફિક વેઇટના સમપ્રમાણમાં",
+      "મોલેક્યુલર વેઇટના વ્યસ્ત પ્રમાણમાં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "સમાન વોલ્યુમ",
+    "explanation": "સમાન પ્રેશર અને ટેમ્પરેચર પર તમામ આદર્શ વાયુઓ સમાન વોલ્યુમ રોકે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10043",
+    "subject": "Thermodynamics",
+    "topic": "કેટલું વોલ્યુમ રોકે છે?",
+    "question": "059. એક પરફેક્ટ ગેસને 27C થી કોન્સ્ટન્ટ પ્રેશર પર ત્યાં સુધી ગરમ કરવામાં આવે છે જ્યાં સુધી તેનું વોલ્યુમ બમણું ન થાય. ફાઈનલ ટેમ્પરેચર કેટલું હશે?",
+    "options": [
+      "54C",
+      "327C",
+      "108C",
+      "600C"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "327C",
+    "explanation": "T2 = T1 * (V2/V1) = (27 + 273) * 2 = 600 K = 327C. 27",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10048",
+    "subject": "Thermodynamics",
+    "topic": "ફાઈનલ ટેમ્પરેચર કેટલું હશે?",
+    "question": "065. આદર્શ વાયુ (Ideal gas) ની ઇન્ટરનલ એનર્જી એ માત્ર કોનું ફંક્શન છે?",
+    "options": [
+      "પ્રેશર",
+      "વૉલ્યુમ",
+      "ટેમ્પરેચર",
+      "એન્ટ્રોપી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ટેમ્પરેચર",
+    "explanation": "જૂલના નિયમ મુજબ આદર્શ વાયુની આંતરિક ઊર્જા માત્ર ટેમ્પરેચર પર આધારિત છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10080",
+    "subject": "Thermodynamics",
+    "topic": "ફાઈનલ ટેમ્પરેચર કેટલું હશે?",
+    "question": "0104. જે ગેસનો જૂલ થોમસન કો-એફિશિયન્ટ (Joule Thomson co-efficient) નેગેટિવ ( < 0) હોય, તેનું થ્રોટલિંગ કરવાથી તે:",
+    "options": [
+      "ઠંડો થશે",
+      "ગરમ થશે",
+      "સમાન ટેમ્પરેચરે રહેશે",
+      "ગેસના પ્રકારના આધારે ઠંડો અથવા ગરમ થશે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ગરમ થશે",
+    "explanation": "< 0 હોય ત્યારે થ્રોટલિંગ દરમિયાન વાયુ ગરમ થશે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10082",
+    "subject": "Thermodynamics",
+    "topic": "કરવાથી તે:",
+    "question": "0107. મોલિયર ડાયાગ્રામ (Mollier diagram) એ કોનો પ્લોટ છે?",
+    "options": [
+      "ટેમ્પરેચર અને એન્ટ્રોપી",
+      "એન્થેલ્પી અને એન્ટ્રોપી",
+      "પ્રેશર અને એન્થેલ્પી",
+      "પ્રેશર અને વોલ્યુમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એન્થેલ્પી અને એન્ટ્રોપી",
+    "explanation": "મોલિયર ડાયાગ્રામ એ એન્થેલ્પી અને એન્ટ્રોપી (h-s) નો આલેખ છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10088",
+    "subject": "Thermodynamics",
+    "topic": "કરવાથી તે:",
+    "question": "0114. કયા ગેસ માટે સ્પેસિફિક હીટ રેશિયો () ની કિંમત મહત્તમ હોય છે?",
+    "options": [
+      "ઓક્સિજન",
+      "હિલિયમ",
+      "નાઇટ્રોજન",
+      "કાર્બન ડાયોક્સાઇડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હિલિયમ",
+    "explanation": "મોનોએટોમિક ગેસ હિલિયમ માટે 1.67 મહત્તમ હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10143",
+    "subject": "Thermodynamics",
+    "topic": "કરવાથી તે:",
+    "question": "Ideal gas માટે કયું relation સાચું છે?",
+    "options": [
+      "pv=RT",
+      "p/v=RT",
+      "pT=Rv",
+      "pv=R/T"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "pv=RT",
+    "explanation": "Expected MCQ: The characteristic gas equation is pv=RT on a mass basis.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10248",
+    "subject": "Thermodynamics",
+    "topic": "કરવાથી તે:",
+    "question": "015. થર્મોડાયનેમિક્સમાં જનરલ ગેસ ઈક્વેશન (General gas equation) કયું છે?",
+    "options": [
+      "PV = mRT",
+      "P = mVT",
+      "PV = mRT",
+      "PT = mRV"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "PV = mRT",
+    "explanation": "આદર્શ વાયુ માટે સામાન્ય વાયુ સમીકરણ PV = mRT છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10057",
+    "subject": "Thermodynamics",
+    "topic": "Second Law - Heat Engines COP",
+    "question": "074. થર્મોડાયનેમિક્સનો કયો નિયમ દર્શાવે છે કે કોઈ પણ હીટ એન્જિનની વર્કક્ષમતા 100% હોઈ શકે નહીં?",
+    "options": [
+      "ઝીરોથ લૉ",
+      "ફર્સ્ટ લૉ",
+      "સેકન્ડ લૉ",
+      "થર્ડ લૉ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સેકન્ડ લૉ",
+    "explanation": "સેકન્ડ લૉ દર્શાવે છે કે કોઈ હીટ એન્જિન 100% વર્કક્ષમ ન હોઈ શકે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10061",
+    "subject": "Thermodynamics",
+    "topic": "Second Law - Heat Engines COP",
+    "question": "080. નીચેનામાંથી કોને હાઈ-ગ્રેડ એનર્જી (High-grade energy) માનવામાં આવે છે?",
+    "options": [
+      "હીટ",
+      "વર્ક",
+      "ઈન્ટરનલ એનર્જી",
+      "એન્થેલ્પી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વર્ક",
+    "explanation": "મિકેનિકલ વર્ક સંપૂર્ણપણે અન્ય ઊર્જામાં રૂપાંતરિત થઈ શકતું હોવાથી હાઈ-ગ્રેડ એનર્જી છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10063",
+    "subject": "Thermodynamics",
+    "topic": "Second Law - Heat Engines COP",
+    "question": "083. હીટ એન્જિન (Heat engine) ની થર્મલ એફિશિયન્સી (Thermal efficiency) નું સૂત્ર કયું છે?",
+    "options": [
+      "હીટ રિજેક્ટેડ / વર્ક ડન",
+      "હીટ સપ્લાયડ / વર્ક ડન",
+      "વર્ક ડન / હીટ સપ્લાયડ",
+      "વર્ક ડન / હીટ રિજેક્ટેડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "વર્ક ડન / હીટ સપ્લાયડ",
+    "explanation": "થર્મલ વર્કક્ષમતા = વર્ક ડન / હીટ સપ્લાયડ.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10064",
+    "subject": "Thermodynamics",
+    "topic": "Second Law - Heat Engines COP",
+    "question": "084. એક હીટ એન્જિન પ્રતિ સાયકલ 100 KJ વર્ક ડન કરે છે અને તેની વર્કક્ષમતા 50% છે. તો પ્રતિ સાયકલ હીટ રિજેક્ટેડ (Heat rejected) કેટલી થશે?",
+    "options": [
+      "50 kJ",
+      "100 kJ",
+      "150 kJ",
+      "200 kJ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "100 kJ",
+    "explanation": "Q_s = 100 / 0.5 = 200 kJ. Heat rejected = 200 - 100 = 100 kJ. 29",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10069",
+    "subject": "Thermodynamics",
+    "topic": "(Heat rejected) કેટલી થશે?",
+    "question": "091. એક એન્જિન સોર્સમાંથી હીટ મેળવે છે અને તેમાંથી 30% હીટ રિજેક્ટ કરે છે. સોર્સ 500 K અને સિંક 200 K પર છે. આ એન્જિન કયા પ્રકારનું હશે?",
+    "options": [
+      "આઇડિયલ એન્જિન",
+      "ઇમ્પોસિબલ એન્જિન",
+      "પ્રેક્ટિકલ એન્જિન",
+      "રિવર્સિબલ એન્જિન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઇમ્પોસિબલ એન્જિન",
+    "explanation": "કાર્નોટ વર્કક્ષમતા 60% છે જ્યારે એન્જિન 70% આપે છે જે અશક્ય (ઇમ્પોસિબલ) છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10071",
+    "subject": "Thermodynamics",
+    "topic": "એન્જિન કયા પ્રકારનું હશે?",
+    "question": "093. હીટ ટ્રાન્સફર (Heat transfer) ની પ્રોસેસ થર્મોડાયનેમિક્સના કયા નિયમ દ્વારા નિયંત્રિત થાય છે?",
+    "options": [
+      "ઝીરોથ લો",
+      "ફર્સ્ટ લૉ",
+      "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+      "થર્ડ લૉ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સેકન્ડ લૉ ઓફ થર્મોડાયનેમિક્સ",
+    "explanation": "હીટ ટ્રાન્સફરની દિશા સેકન્ડ લૉ દ્વારા નિયંત્રિત થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10072",
+    "subject": "Thermodynamics",
+    "topic": "એન્જિન કયા પ્રકારનું હશે?",
+    "question": "094. એક હીટ ઍન્જિનની એફિશિયન્સી 30% છે. જો હીટ ઇનપુટ 20000 J/s હોય, તો એન્જિન દ્વારા કેટલું આઉટપુટ વર્ક (Output work) મળશે?",
+    "options": [
+      "3000 W",
+      "6000 W",
+      "9000 W",
+      "12000 W"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "6000 W",
+    "explanation": "આઉટપુટ વર્ક = 0.30 * 20000 = 6000 W.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10073",
+    "subject": "Thermodynamics",
+    "topic": "(Output work) મળશે?",
+    "question": "096. નીચેનામાંથી કોનું સંપૂર્ણપણે વર્ક (Work) માં રૂપાંતર કરી શકાતું નથી?",
+    "options": [
+      "ઈલેક્ટ્રિકલ એનર્જી",
+      "કાઈનેટિક એનર્જી",
+      "મિકેનિકલ એનર્જી",
+      "લો-ગ્રેડ એનર્જી / હીટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "લો-ગ્રેડ એનર્જી / હીટ",
+    "explanation": "લો-ગ્રેડ એનર્જી (હીટ) નું સંપૂર્ણપણે વર્કમાં રૂપાંતર થઈ શકતું નથી.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10117",
+    "subject": "Thermodynamics",
+    "topic": "(Output work) મળશે?",
+    "question": "0148. એક પ્રોસેસમાં મહત્તમ ઉપયોગી વર્ક (Maximum useful work) જે પ્રાપ્ત કરી શકાય છે, જેમાં સિસ્ટમ આસપાસના વાતાવરણ સાથે સંતુલનમાં આવે છે, તેને શું કહેવાય છે?",
+    "options": [
+      "આપેલ સિસ્ટમની અવેલેબિલિટી",
+      "આપેલ સિસ્ટમની એનર્જી",
+      "આપેલ સિસ્ટમનું મિકેનિકલ વર્ક",
+      "સિસ્ટમની કાઇનેટિક એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "આપેલ સિસ્ટમની અવેલેબિલિટી",
+    "explanation": "મહત્તમ પ્રાપ્ય ઉપયોગી વર્કને અવેલેબિલિટી (Exergy) કહે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10258",
+    "subject": "Thermodynamics",
+    "topic": "આસપાસના વાતાવરણ સાથે સંતુલનમાં આવે છે, તેને શું કહેવાય છે?",
+    "question": "076. એક આદર્શ વાયુ જેનો હીટ કેપેસિટી રેશિયો 2 છે, તેનો ઉપયોગ એક આદર્શ ઓટો સાયકલમાં (Otto cycle) થાય છે જે 200 K અને 1800 K ના ન્યૂનતમ અને મહત્તમ ટેમ્પરેચર વચ્ચે વર્ક કરે છે. મહત્તમ વર્ક આઉટપુટ માટે સાયકલનો કમ્પ્રેશન રૅશિયો (Compression ratio) કેટલો હશે?",
+    "options": [
+      "1.5",
+      "2",
+      "3",
+      "4"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "3",
+    "explanation": "મહત્તમ વર્ક માટે T2 = (200 * 1800) = 600 K. r^(2-1) = 600/200 = 3 => r = 3.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10002",
+    "subject": "Thermodynamics",
+    "topic": "Carnot Cycle Reversibility",
+    "question": "04. કાર્નોટ સાયકલમાં (Carnot cycle) કેટલી આઈસોથર્મલ પ્રોસેસીસ (Isothermal processes) હોય છે?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "2",
+    "explanation": "કાર્નોટ સાયકલમાં 2 આઈસોથર્મલ અને 2 આઈસેન્ટ્રોપિક પ્રોસેસીસ હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10017",
+    "subject": "Thermodynamics",
+    "topic": "Carnot Cycle Reversibility",
+    "question": "025. ફ્રી એક્સપાન્શન પ્રોસેસ (Free expansion process) માટે શું સાચું છે?",
+    "options": [
+      "તે રિવર્સિબલ પ્રોસેસ છે",
+      "તે ઇરરિવર્સિબલ પ્રોસેસ છે",
+      "તેમાં હીટ ટ્રાન્સફર મહત્તમ હોય છે",
+      "તે આઈસેન્ટ્રોપિક પ્રોસેસ છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "તે ઇરરિવર્સિબલ પ્રોસેસ છે",
+    "explanation": "ફ્રી એક્સપાન્શન એ ઘર્ષણયુક્ત અને અવરોધ વિનાનું હોવાથી ઇરરિવર્સિબલ પ્રોસેસ છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10029",
+    "subject": "Thermodynamics",
+    "topic": "Carnot Cycle Reversibility",
+    "question": "041. જો સોર્સનું ટેમ્પરેચર વધારવામાં આવે, તો કાર્નોટ એન્જિનની (Carnot engine) એફિશિયન્સી પર શું અસર થાય છે?",
+    "options": [
+      "વધે છે",
+      "ઘટે છે",
+      "અચળ રહે છે",
+      "પહેલા વધે છે અને પછી અચળ થઈ જાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "વધે છે",
+    "explanation": "સોર્સનું ટેમ્પરેચર વધારતાં કાર્નોટ વર્કક્ષમતા વધે છે. 31",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10053",
+    "subject": "Thermodynamics",
+    "topic": "Carnot Cycle Reversibility",
+    "question": "070. કાર્નોટ એન્જિનમાં (Carnot engine), જ્યારે વર્કિંગ સબસ્ટન્સ સિંકને (Sink) હીટ આપે છે ત્યારે:",
+    "options": [
+      "સિંકનું ટેમ્પરેચર વધે છે",
+      "સિંકનું ટેમ્પરેચર સમાન રહે છે",
+      "સોર્સનું ટેમ્પરેચર ઘટે છે",
+      "સિંક અને સોર્સ બંનેનું ટેમ્પરેચર ઘટે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સિંકનું ટેમ્પરેચર સમાન રહે છે",
+    "explanation": "સિંકની અનંત હીટક્ષમતા હોવાથી હીટ રિજેક્શન દરમિયાન તેનું ટેમ્પરેચર અચળ રહે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10055",
+    "subject": "Thermodynamics",
+    "topic": "Carnot Cycle Reversibility",
+    "question": "072. કાર્નોટ સાયકલ (Carnot cycle) માં કુલ કઈ 4 પ્રોસેસ હોય છે?",
+    "options": [
+      "2 આઈસોથર્મલ અને 2 આઈસેન્ટ્રોપિક",
+      "2 આઈસોબેરિક અને 2 આઈસોકોરિક",
+      "2 આઈસોબેરિક અને 2 આઈસેન્ટ્રોપિક",
+      "2 આઇસોથર્મલ અને 2 આઈસોબેરિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "2 આઈસોથર્મલ અને 2 આઈસેન્ટ્રોપિક",
+    "explanation": "કાર્નોટ સાયકલમાં 2 આઈસોથર્મલ અને 2 આઈસેન્ટ્રોપિક પ્રોસેસીસ હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10060",
+    "subject": "Thermodynamics",
+    "topic": "Carnot Cycle Reversibility",
+    "question": "078. 1000 K અને 300 K ટેમ્પરેચર વચ્ચે વર્ક કરતા કાર્નોટ એન્જિન (Carnot engine) ની આદર્શ વર્કક્ષમતા (Ideal efficiency) કેટલી હશે?",
+    "options": [
+      "30%",
+      "70%",
+      "100%",
+      "50%"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "70%",
+    "explanation": "= 1 - (300 / 1000) = 0.70 એટલે કે 70%.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10065",
+    "subject": "Thermodynamics",
+    "topic": "efficiency) કેટલી હશે?",
+    "question": "086. 1000 K (Source) અને 100 K (Sink) વચ્ચે કામ કરતા કાર્નોટ એન્જિન દ્વારા 1 J હીટ સપ્લાય માટે મહત્તમ કેટલું વર્ક ડન મળશે?",
+    "options": [
+      "0.1 J",
+      "0.5 J",
+      "0.9 J",
+      "0.99 J"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "0.9 J",
+    "explanation": "= 1 - 100/1000 = 0.9. W = 0.9 * 1 = 0.9 J.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10074",
+    "subject": "Thermodynamics",
+    "topic": "વર્ક ડન મળશે?",
+    "question": "097. એબ્સોલ્યુટ થર્મોડાયનેમિક ટેમ્પરેચર સ્કેલ (Absolute thermodynamic temperature scale) કઈ સાયકલ પર આધારિત છે?",
+    "options": [
+      "બ્રેટન સાયકલ",
+      "ઓટો સાયકલ",
+      "કાર્નોટ સાયકલ",
+      "રેન્કિંન સાયકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કાર્નોટ સાયકલ",
+    "explanation": "એબ્સોલ્યુટ થર્મોડાયનેમિક ટેમ્પરેચર સ્કેલ કાર્નોટ સાયકલ પર આધારિત છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10075",
+    "subject": "Thermodynamics",
+    "topic": "પર આધારિત છે?",
+    "question": "099. નીચેનામાંથી કઈ શરત રિવર્સિબલ હીટ એન્જિન (Reversible heat engine) માટે સાચી છે?",
+    "options": [
+      "Efficiency = 1 - (T_L / T_H)",
+      "Efficiency = 1 - (T_H / T_L)",
+      "Efficiency = (T_L / T_H) - 1",
+      "Efficiency = T_H / T_L"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Efficiency = 1 - (T_L / T_H)",
+    "explanation": "રિવર્સિબલ એન્જિનની વર્કક્ષમતા = 1 - (T_L / T_H) છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10076",
+    "subject": "Thermodynamics",
+    "topic": "પર આધારિત છે?",
+    "question": "0100. કાર્નોટ સાયકલ (Carnot cycle) ની વર્કક્ષમતા મહત્તમ ક્યારે થાય છે?",
+    "options": [
+      "જ્યારે સોર્સનું ટેમ્પરેચર ન્યૂનતમ હોય",
+      "જ્યારે સિંકનું અંતિમ ટેમ્પરેચર 0 K હોય",
+      "જ્યારે સોર્સ અને સિંકનું ટેમ્પરેચર સમાન હોય",
+      "જ્યારે હીટ સપ્લાય ન્યૂનતમ હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જ્યારે સિંકનું અંતિમ ટેમ્પરેચર 0 K હોય",
+    "explanation": "સિંકનું અંતિમ ટેમ્પરેચર 0 K થાય ત્યારે વર્કક્ષમતા મહત્તમ (100%) થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10079",
+    "subject": "Thermodynamics",
+    "topic": "પર આધારિત છે?",
+    "question": "0103. ક્લોસિયસ થિયરમમાં રિવર્સિબલ પાથ (Reversible path) ને કઈ રીતે દર્શાવવામાં આવે છે?",
+    "options": [
+      "રિવર્સિબલ આઇસોબેરિક",
+      "રિવર્સિબલ આઇસોથર્મલ અને એડિઆબેટિક",
+      "રિવર્સિબલ આઇસોકોરિક",
+      "રિવર્સિબલ કોન્સ્ટન્ટ એન્થેલ્પી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "રિવર્સિબલ આઇસોથર્મલ અને એડિઆબેટિક",
+    "explanation": "ક્લોસિયસ પ્રમેય મુજબ પાથ રિવર્સિબલ આઇસોથર્મલ અને એડિઆબેટિક દ્વારા દર્શાવાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10103",
+    "subject": "Thermodynamics",
+    "topic": "પર આધારિત છે?",
+    "question": "0133. રિવર્સિબલ સાયકલ (Reversible cycle) માટે, એફિશિયન્સી સંપૂર્ણપણે કોના પર આધારિત છે?",
+    "options": [
+      "વર્કિંગ ટેમ્પરેચર",
+      "વર્કિંગ પ્રેશર",
+      "વર્કિંગ ફ્લુઇડના જથ્થા પર",
+      "વર્કિંગ ફ્લુઇડની પ્રકૃતિ પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "વર્કિંગ ટેમ્પરેચર",
+    "explanation": "રિવર્સિબલ સાયકલની વર્કક્ષમતા માત્ર વર્કકારી ટેમ્પરેચર (વર્કિંગ ટેમ્પરેચર) પર આધાર રાખે છે. 33",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10123",
+    "subject": "Thermodynamics",
+    "topic": "પર આધારિત છે?",
+    "question": "0155. એક કાર્નોટ એન્જિન 227 C અને 127C ટેમ્પરેચર વચ્ચે વર્ક કરે છે. જો એન્જિનનું વર્ક આઉટપુટ 10^4 J હોય, તો સિંકમાં રિજેક્ટ થતી હીટની માત્રા કેટલી હશે?",
+    "options": [
+      "1 × 10^4 J",
+      "2 × 10^4 J",
+      "5 × 10^4 J",
+      "4 × 10^4 J"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "5 × 10^4 J",
+    "explanation": "TH = 500 K, TL = 400 K. = 0.2. Q_supplied = 10^4 / 0.2 = 5 × 10^4 J.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10124",
+    "subject": "Thermodynamics",
+    "topic": "તો સિંકમાં રિજેક્ટ થતી હીટની માત્રા કેટલી હશે?",
+    "question": "0156. આદર્શ કાર્નોટ સાયકલ (Carnot cycle) માં કઈ 4 પ્રોસેસ હોય છે?",
+    "options": [
+      "2 આઇસોથર્મલ અને 2 આઈસેન્ટ્રોપિક",
+      "2 આઈસોબેરિક અને 2 આઈસોકોરિક",
+      "2 આઈસોબેરિક અને 2 આઈસેન્ટ્રોપિક",
+      "2 આઇસોથર્મલ અને 2 આઈસોબેરિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "2 આઇસોથર્મલ અને 2 આઈસેન્ટ્રોપિક",
+    "explanation": "કાર્નોટ સાયકલમાં 2 આઇસોથર્મલ અને 2 આઈસેન્ટ્રોપિક પ્રોસેસીસ હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10131",
+    "subject": "Thermodynamics",
+    "topic": "તો સિંકમાં રિજેક્ટ થતી હીટની માત્રા કેટલી હશે?",
+    "question": "0164. કાર્નોટ એન્જિનની 70% એફિશિયન્સી મેળવવા માટે જરૂરી સોર્સનું ટેમ્પરેચર K માં કેટલું હોવું જોઈએ? જો સિંકનું ટેમ્પરેચર 27C આપેલું હોય.",
+    "options": [
+      "1000 K",
+      "90 K",
+      "270 K",
+      "727 K"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "1000 K",
+    "explanation": "TL = 300 K. 0.70 = 1 - 300/TH => TH = 300 / 0.3 = 1000 K.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10134",
+    "subject": "Thermodynamics",
+    "topic": "ટેમ્પરેચર 27C આપેલું હોય.",
+    "question": "0167. કાર્નોટ એન્જિનમાં, જ્યારે વર્કિંગ સબસ્ટન્સ સિંકને હીટ આપે છે ત્યારે:",
+    "options": [
+      "સિંકનું ટેમ્પરેચર વધે છે",
+      "સિંકનું ટેમ્પરેચર સમાન રહે છે",
+      "સોર્સનું ટેમ્પરેચર ઘટે છે",
+      "સિંક અને સોર્સ બંનેનું ટેમ્પરેચર ઘટે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સિંકનું ટેમ્પરેચર સમાન રહે છે",
+    "explanation": "રિઝર્વોયર હોવાથી સિંકનું ટેમ્પરેચર અચળ (સમાન) રહે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10135",
+    "subject": "Thermodynamics",
+    "topic": "ટેમ્પરેચર 27C આપેલું હોય.",
+    "question": "0169. જો કોઈ એન્જિનની એફિશિયન્સી સૌથી વધુ જોઈતી હોય, તો તે કઈ આદર્શ સાયકલ પર વર્ક કરતું હોવું જોઈએ?",
+    "options": [
+      "બ્રેટન સાયકલ",
+      "રેન્કિન સાયકલ",
+      "કાર્નોટ સાયકલ",
+      "ઓટો સાયકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કાર્નોટ સાયકલ",
+    "explanation": "મહત્તમ સૈદ્ધાંતિક વર્કક્ષમતા માટે કાર્નોટ સાયકલ આદર્શ છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10136",
+    "subject": "Thermodynamics",
+    "topic": "ટેમ્પરેચર 27C આપેલું હોય.",
+    "question": "0171. એરિક્સન સાયકલ (Ericsson cycle) અને સ્ટર્લિંગ સાયકલ (Stirling cycle) માટે નીચેનામાંથી શું સાચું છે?",
+    "options": [
+      "તે રિવર્સિબલ સાયકલ છે",
+      "તે ઇરરિવર્સિબલ સાયકલ છે",
+      "તે માત્ર આઇસોથર્મલ પ્રોસેસ ધરાવે છે",
+      "તે માત્ર એડિઆબેટિક પ્રોસેસ ધરાવે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "તે રિવર્સિબલ સાયકલ છે",
+    "explanation": "એરિક્સન અને સ્ટર્લિંગ સાયકલ બંને સંપૂર્ણ રિવર્સિબલ સાયકલ છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10145",
+    "subject": "Thermodynamics",
+    "topic": "ટેમ્પરેચર 27C આપેલું હોય.",
+    "question": "Carnot engineની efficiency કયા પર આધારિત છે?",
+    "options": [
+      "Working-fluid mass",
+      "Source and sink absolute temperatures",
+      "Engine speed",
+      "Cylinder size"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Source and sink absolute temperatures",
+    "explanation": "Expected MCQ: =1−TL/TH for the reversible Carnot cycle.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10147",
+    "subject": "Thermodynamics",
+    "topic": "ટેમ્પરેચર 27C આપેલું હોય.",
+    "question": "૩૦૦ K અને ૬૦૦ K ના બે ટેમ્પરેચર લિમિટ્સ વચ્ચે કાર્ય કરતા કાર્નોટ એન્જિન (Carnot Engine) ની ઇફિશિયન્સી () કેટલી થશે?",
+    "options": [
+      "50%",
+      "33.3%",
+      "66.6%",
+      "75%"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "50%",
+    "explanation": "કાર્નોટ ઇફિશિયન્સી સમીકરણ: = 1 - (T_L / T_H) = 1 - (300 / 600) = 1 - 0.5 = 0.50 અથવા 50%.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10247",
+    "subject": "Thermodynamics",
+    "topic": "કેટલી થશે?",
+    "question": "013. નીચેનામાંથી કઈ પ્રોસેસ રિવર્સિબલ પ્રોસેસ (Reversible process) છે?",
+    "options": [
+      "અનંત સૂક્ષ્મ ટેમ્પરેચર તફાવત (Infinitesimal temperature difference) દ્વારા હીટ ટ્રાન્સફર",
+      "રેફ્રિજરેટરના એક્સપાન્શન વાલ્વમાં થ્રોટલિંગ પ્રોસેસ",
+      "ખાલી સિલિન્ડરની અંદર ગેસનું ફ્રી એક્સપાન્શન",
+      "વાહનના ફૂલાવેલા રબરના પૈડાંનું ફાટવું"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "અનંત સૂક્ષ્મ ટેમ્પરેચર તફાવત (Infinitesimal temperature difference) દ્વારા હીટ ટ્રાન્સફર",
+    "explanation": "અનંત સૂક્ષ્મ ટેમ્પરેચર તફાવત દ્વારા થતી હીટ ટ્રાન્સફર રિવર્સિબલ પ્રોસેસ છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10262",
+    "subject": "Thermodynamics",
+    "topic": "કેટલી થશે?",
+    "question": "0105. સમાન ટેમ્પરેચર લિમિટ્સ વચ્ચે વર્ક કરતી તમામ હીટ એન્જિનોમાં સૌથી વધુ વર્કક્ષમતા કોની હોય છે?",
+    "options": [
+      "ઓટો એન્જિન",
+      "ડીઝલ એન્જિન",
+      "કાર્નોટ એન્જિન",
+      "રેન્કિન એન્જિન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કાર્નોટ એન્જિન",
+    "explanation": "કાર્નોટ એન્જિનની વર્કક્ષમતા સમાન ટેમ્પરેચર મર્યાદાઓમાં સૌથી વધુ હોય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10268",
+    "subject": "Thermodynamics",
+    "topic": "કેટલી થશે?",
+    "question": "0154. કાર્નોટ સાયકલ (Carnot cycle) ની એફિશિયન્સી (Efficiency) કોના પર આધાર રાખે છે?",
+    "options": [
+      "વર્કિંગ ફ્લુઇડની પ્રોપર્ટી પર",
+      "ટેમ્પરેચર રેન્જ પર",
+      "એન્જિનની કન્ડિશન પર",
+      "પ્રેશર રેશિયો પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ટેમ્પરેચર રેન્જ પર",
+    "explanation": "કાર્નોટ વર્કક્ષમતા માત્ર સોર્સ અને સિંકની ટેમ્પરેચર રેન્જ પર આધાર રાખે છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10269",
+    "subject": "Thermodynamics",
+    "topic": "કેટલી થશે?",
+    "question": "0159. સમાન ટેમ્પરેચર લિમિટ્સ (same temperature limits) વચ્ચે વર્ક કરતી સાયકલોમાં સૌથી મહત્તમ (maximum) એફિશિયન્સી કઈ સાયકલની હોય છે?",
+    "options": [
+      "રેન્કિન સાયકલ",
+      "બ્રેટન સાયકલ",
+      "કાર્નોટ સાયકલ",
+      "ઓટો સાયકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કાર્નોટ સાયકલ",
+    "explanation": "સમાન ટેમ્પરેચર મર્યાદા વચ્ચે કાર્નોટ સાયકલની વર્કક્ષમતા મહત્તમ હોય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10009",
+    "subject": "Thermodynamics",
+    "topic": "Rankine, Brayton Vapor Compression Cycles",
+    "question": "016. રેન્કિન સાયકલની (Rankine cycle) સાયક્લિક એફિશિયન્સી છે. તેનો હીટ રેટ (Heat rate - એકમ વર્ક ઉત્પન્ન કરવા માટે જરૂરી હીટ KJ/KWh માં) શેના દ્વારા દર્શાવવામાં આવે છે?",
+    "options": [
+      "1 /",
+      "3600 /",
+      "/ 3600",
+      "1 / (3600)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "3600 /",
+    "explanation": "હીટ રેટ (kJ/kWh) = 3600 / વડે વ્યાખ્યાયિત થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10051",
+    "subject": "Thermodynamics",
+    "topic": "કરવા માટે જરૂરી હીટ KJ/KWh માં) શેના દ્વારા દર્શાવવામાં આવે છે?",
+    "question": "068. સ્ટીડી ફ્લૉ એનર્જી ઈક્વેશન (SFEE) મુજબ, રોટરી કોમ્પ્રેસર (Rotary compressor) માં જો ગતિજ અને સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "options": [
+      "એન્ટ્રોપીમાં વધારો",
+      "ટેમ્પરેચરમાં ઘટાડો",
+      "એન્થેલ્પીમાં ફેરફાર",
+      "વોલ્યુમમાં વધારો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એન્થેલ્પીમાં ફેરફાર",
+    "explanation": "SFEE મુજબ કોમ્પ્રેસરનું વર્ક એન્થેલ્પીમાં થતા ફેરફાર (h) બરાબર હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10062",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "082. ઓટો સાયકલની (Otto cycle) એર સ્ટાન્ડર્ડ એફિશિયન્સી શું છે?",
+    "options": [
+      "= 1 - r^( - 1)",
+      "= 1 - 1 / r^( - 1)",
+      "= 1 - r / r^( - 1)",
+      "= 1 - r^"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "= 1 - 1 / r^( - 1)",
+    "explanation": "ઓટો સાયકલની વર્કક્ષમતાનું સૂત્ર = 1 - 1 / r^(-1) છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10067",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "089. ફોર-સ્ટ્રોક પેટ્રોલ એન્જિન સૈદ્ધાંતિક રીતે કઈ સાયકલ પર વર્ક કરે છે?",
+    "options": [
+      "ઓટો સાયકલ",
+      "બ્રેટન સાયકલ",
+      "જૂલ સાયકલ",
+      "બેલ કોલમેન સાયકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ઓટો સાયકલ",
+    "explanation": "પેટ્રોલ એન્જિન સૈદ્ધાંતિક રીતે ઓટો સાયકલ પર વર્ક કરે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10068",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "090. રિવર્સડ કાર્નોટ સાયકલ (Reversed Carnot cycle) નો ઉપયોગ નીચેનામાંથી કોના આધાર તરીકે થાય છે?",
+    "options": [
+      "હીટ એન્જિન",
+      "ગેસ ટર્બાઇન",
+      "રેફ્રિજરેશન સિસ્ટમ",
+      "બોઇલર સિસ્ટમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "રેફ્રિજરેશન સિસ્ટમ",
+    "explanation": "રિવર્સ્ડ કાર્નોટ સાયકલ રેફ્રિજરેશન સિસ્ટમનો આધાર છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10070",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "092. ડીઝલ એન્જિનમાં, ઈન્જેક્શનના સમય અને ઇગ્નિશનના સમય વચ્ચેના ગાળાને શું કહેવાય છે?",
+    "options": [
+      "ઈગ્નિશન પિરિયડ",
+      "એક્સપ્લોઝન પિરિયડ",
+      "પ્રિ-ઇગ્નિશન પિરિયડ",
+      "ડિલે પિરિયડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ડિલે પિરિયડ",
+    "explanation": "ઇન્જેક્શન અને ઇગ્નીશન વચ્ચેના સમયગાળાને ડિલે પિરિયડ કહેવાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10077",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0101. ગેસ ટર્બાઈન સિસ્ટમ માટે, વર્ક રેશિયોને (Work ratio) કયા ગુણોત્તર તરીકે વ્યાખ્યાયિત કરવામાં આવે છે?",
+    "options": [
+      "ટર્બાઇનમાં એક્ચ્યુઅલ હીટ ડ્રોપ અને આઈસેન્ટ્રોપિક હીટ ડ્રોપનો ગુણોત્તર",
+      "કોમ્પ્રેસર વર્ક અને ટર્બાઇન વર્કનો ગુણોત્તર",
+      "નેટ વર્ક આઉટપુટ અને ટર્બાઇન વર્કનો ગુણોત્તર",
+      "નેટ વર્ક આઉટપુટ અને કોમ્પ્રેસર વર્કનો ગુણોત્તર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "નેટ વર્ક આઉટપુટ અને ટર્બાઇન વર્કનો ગુણોત્તર",
+    "explanation": "વર્ક રેશિયો એટલે નેટ વર્ક આઉટપુટ અને ટર્બાઇન વર્કનો ગુણોત્તર.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10109",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0140. રેન્કિન સાયકલ (Rankine cycle) માં કઈ ચાર પ્રોસેસનો સમાવેશ થાય છે?",
+    "options": [
+      "2 આઇસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ વોલ્યુમ",
+      "2 આઇસોથર્મલ અને 2 કોન્સ્ટન્ટ પ્રેશર",
+      "2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ પ્રેશર",
+      "2 આઇસોથર્મલ અને 2 કોન્સ્ટન્ટ વોલ્યુમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ પ્રેશર",
+    "explanation": "રેન્કિન સાયકલમાં 2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ પ્રેશર પ્રોસેસ હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10110",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0141. નીચેનામાંથી કયા ઉપકરણનો રેન્કિન સાયકલ (Rankine cycle) માં સમાવેશ થતો નથી?",
+    "options": [
+      "પંપ",
+      "બોઈલર",
+      "ટર્બાઈન",
+      "કોમ્પ્રેસર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "કોમ્પ્રેસર",
+    "explanation": "રેન્કિન સાયકલમાં પંપ વપરાય છે, કોમ્પ્રેસર નહીં.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10113",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0144. બ્રેટન સાયકલ (Brayton cycle) માં કઈ પ્રોસેસનો સમાવેશ થાય છે?",
+    "options": [
+      "2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ પ્રેશર",
+      "2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ વોલ્યુમ",
+      "2 આઇસોથર્મલ અને 2 કોન્સ્ટન્ટ પ્રેશર",
+      "2 આઇસોથર્મલ અને 2 કોન્સ્ટન્ટ વોલ્યુમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ પ્રેશર",
+    "explanation": "બ્રેટન સાયકલમાં 2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ પ્રેશર પ્રોસેસીસ હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10115",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0146. ઓટો સાયકલ (Otto cycle) માં કઈ ચાર પ્રોસેસ હોય છે?",
+    "options": [
+      "2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ પ્રેશર",
+      "2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ વોલ્યુમ",
+      "2 આઇસોથર્મલ અને 2 કોન્સ્ટન્ટ વોલ્યુમ",
+      "2 આઇસોથર્મલ અને 2 કોન્સ્ટન્ટ પ્રેશર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ વોલ્યુમ",
+    "explanation": "ઓટો સાયકલમાં 2 આઈસેન્ટ્રોપિક અને 2 કોન્સ્ટન્ટ વોલ્યુમ પ્રોસેસીસ હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10116",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0147. ડીઝલ સાયકલ (Diesel cycle) માં હીટ એડિશન (Heat addition) કઈ પ્રોસેસ પર થાય છે?",
+    "options": [
+      "કોન્સ્ટન્ટ પ્રેશર",
+      "કોન્સ્ટન્ટ વોલ્યુમ",
+      "કોન્સ્ટન્ટ ટેમ્પરેચર",
+      "આઈસેન્ટ્રોપિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કોન્સ્ટન્ટ પ્રેશર",
+    "explanation": "ડીઝલ સાયકલમાં હીટ એડિશન કોન્સ્ટન્ટ પ્રેશર પર થાય છે. 38",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10118",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0149. ડીઝલ સાયકલ (Diesel cycle) માં હીટ રિજેક્શન (Heat rejection) કઈ પ્રોસેસ પર થાય છે?",
+    "options": [
+      "કોન્સ્ટન્ટ પ્રેશર",
+      "કોન્સ્ટન્ટ વૉલ્યુમ",
+      "કોન્સ્ટન્ટ ટેમ્પરેચર",
+      "આઈસેન્ટ્રોપિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કોન્સ્ટન્ટ વૉલ્યુમ",
+    "explanation": "ડીઝલ સાયકલમાં હીટ રિજેક્શન કોન્સ્ટન્ટ વોલ્યુમ પર થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10121",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0152. રિવર્સ્ડ બ્રેટન સાયકલ (Reversed Brayton cycle) ને બીજા કયા નામથી ઓળખવામાં આવે છે?",
+    "options": [
+      "બેલ-કોલમેન સાયકલ",
+      "સ્ટર્લિંગ સાયકલ",
+      "એરિક્સન સાયકલ",
+      "રિવર્સ્ડ રેન્કિન સાયકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "બેલ-કોલમેન સાયકલ",
+    "explanation": "રિવર્સ્ડ બ્રેટન સાયકલને બેલ-કોલમેન સાયકલ તરીકે પણ ઓળખવામાં આવે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10125",
+    "subject": "Thermodynamics",
+    "topic": "સ્થિતિજ ઉર્જાના ફેરફારો અવગણવામાં આવે, તો વર્ક ડન (Work done) કોના બરાબર હોય છે?",
+    "question": "0157. નીચેનામાંથી કઈ સાયકલમાં હીટ એડિશન (Heat addition) અંશત: કોન્સ્ટન્ટ વૉલ્યુમ પર અને અંશતઃ કોન્સ્ટન્ટ પ્રેશર પર થાય છે?",
+    "options": [
+      "ઓટો સાયકલ",
+      "ડીઝલ સાયકલ",
+      "ડ્યુઅલ સાયકલ",
+      "બ્રેટન સાયકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ડ્યુઅલ સાયકલ",
+    "explanation": "ડ્યુઅલ સાયકલમાં હીટ એડિશન અંશતઃ અચળ વોલ્યુમે અને અંશતઃ અચળ પ્રેશરે થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10127",
+    "subject": "Thermodynamics",
+    "topic": "પ્રેશર પર થાય છે?",
+    "question": "0160. રેન્કિન સાયકલમાં ટર્બાઈનમાં થતું સ્ટીમનું એક્સપાન્શન (Expansion) કઈ પ્રોસેસ તરીકે ધારવામાં આવે છે?",
+    "options": [
+      "આઈસોથર્મલ",
+      "આઈસેન્ટ્રોપિક",
+      "પોલિટ્રોપિક",
+      "હાઈપરબોલિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "આઈસેન્ટ્રોપિક",
+    "explanation": "આદર્શ રેન્કિન સાયકલમાં ટર્બાઇન વિસ્તરણ આઈસેન્ટ્રોપિક ધારવામાં આવે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10129",
+    "subject": "Thermodynamics",
+    "topic": "પ્રેશર પર થાય છે?",
+    "question": "0162. એક રેન્કિન સાયકલમાં ટર્બાઈન દ્વારા થતું વર્ક 1000 kJ/kg છે અને પંપમાં અપાતું વર્ક 50 kJ/kg છે. તો તેનો વર્ક રેશિયો (Work ratio) કેટલો થશે?",
+    "options": [
+      "0.99",
+      "0.97",
+      "0.95",
+      "0.90"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "0.95",
+    "explanation": "Work ratio = (1000 - 50) / 1000 = 0.95.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10130",
+    "subject": "Thermodynamics",
+    "topic": "રેશિયો (Work ratio) કેટલો થશે?",
+    "question": "0163. ઓટો સાયકલ (Otto cycle) માં હીટ એડિશન (Heat addition) કઈ પ્રોસેસ દરમિયાન થાય છે?",
+    "options": [
+      "કોન્સ્ટન્ટ પ્રેશર",
+      "કોન્સ્ટન્ટ વૉલ્યુમ",
+      "કોન્સ્ટન્ટ ટેમ્પરેચર",
+      "આઈસેન્ટ્રોપિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કોન્સ્ટન્ટ વૉલ્યુમ",
+    "explanation": "ઓટો સાયકલમાં હીટ એડિશન કોન્સ્ટન્ટ વોલ્યુમ પર થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10133",
+    "subject": "Thermodynamics",
+    "topic": "રેશિયો (Work ratio) કેટલો થશે?",
+    "question": "0166. રેન્કિન સાયકલની (Rankine cycle) એફિશિયન્સી કઈ રીતે વધારી શકાય છે?",
+    "options": [
+      "બોઈલરનું પ્રેશર ઘટાડીને",
+      "સ્ટીમનું સુપરહીટિંગ ઘટાડીને",
+      "કન્ડેન્સરનું પ્રેશર ઘટાડીને",
+      "ફીડ પંપનું વર્ક વધારીને"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કન્ડેન્સરનું પ્રેશર ઘટાડીને",
+    "explanation": "કન્ડેન્સરનું પ્રેશર ઘટાડવાથી એન્થાલ્પી ડ્રોપ વધે છે અને વર્કક્ષમતા સુધરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10138",
+    "subject": "Thermodynamics",
+    "topic": "રેશિયો (Work ratio) કેટલો થશે?",
+    "question": "Ideal regenerative Rankine cycle practical રીતે શા માટે મુશ્કેલ છે?",
+    "options": [
+      "Reversible heat transfer requires infinite time",
+      "Heat exchange becomes mechanically impossible",
+      "Turbine moisture must always be very high",
+      "All of the above"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Reversible heat transfer requires infinite time",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. Perfectly reversible heat transfer requires an infinitesimal temperature difference and therefore an impractically large area/time.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10139",
+    "subject": "Thermodynamics",
+    "topic": "temperature difference and therefore an impractically large area/time.",
+    "question": "કયા cycleમાં heat addition અને rejection બંને constant volume પર થાય છે અને compression/expansion isentropic છે?",
+    "options": [
+      "Otto cycle",
+      "Diesel cycle",
+      "Dual cycle",
+      "Brayton cycle"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Otto cycle",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. This is the defining ideal Otto-cycle sequence. 40",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10140",
+    "subject": "Thermodynamics",
+    "topic": "paraphrased for this app; answer checked from engineering principles. This is the defining ideal Otto-cycle sequence.",
+    "question": "સમાન compression ratio પર Otto cycle ની efficiency Diesel cycle કરતાં વધુ કેમ હોય છે?",
+    "options": [
+      "Constant volume",
+      "Constant pressure",
+      "Higher maximum temperature only",
+      "Lower heat rejection"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Constant volume",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. Constant-volume heat addition yields the higher ideal efficiency at equal compression ratio.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10249",
+    "subject": "Thermodynamics",
+    "topic": "efficiency at equal compression ratio.",
+    "question": "023. રેન્કિન સાયકલમાં (Rankine cycle), ટર્બાઈન દ્વારા થતું વર્ક 1000 KJ/Kg સ્ટીમ છે. પંપમાં અપાતું વર્ક 50 KJ/Kg સ્ટીમ છે. વર્ક રેશિયો (Work ratio) શોધો.",
+    "options": [
+      "0.99",
+      "0.97",
+      "0.95",
+      "0.90"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "0.95",
+    "explanation": "Work ratio = (1000 - 50) / 1000 = 0.95.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10263",
+    "subject": "Thermodynamics",
+    "topic": "સ્ટીમ છે. વર્ક રેશિયો (Work ratio) શોધો.",
+    "question": "0111. સમાન કમ્પ્રેશન રેશિયો અને સમાન હીટ સપ્લાય માટે, ડીઝલ સાયકલની સરખામણીમાં ઓટો સાયકલની (Otto cycle) એર સ્ટાન્ડર્ડ એફિશિયન્સી કેવી હોય છે?",
+    "options": [
+      "ઓછી",
+      "વધુ",
+      "સમાન",
+      "અનપેક્ષિત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વધુ",
+    "explanation": "સમાન કમ્પ્રેશન રેશિયો અને હીટ સપ્લાય માટે ઓટો સાયકલની વર્કક્ષમતા વધુ હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10264",
+    "subject": "Thermodynamics",
+    "topic": "એર સ્ટાન્ડર્ડ એફિશિયન્સી કેવી હોય છે?",
+    "question": "0117. રેન્કિન સાયકલમાં (Rankine cycle), રિજનરેશનના (Regeneration) કારણે થર્મલ એફિશિયન્સી વધે છે કારણ કે:",
+    "options": [
+      "બોઈલરની અંદર પ્રેશરમાં વધારો થાય છે",
+      "ટર્બાઈન દ્વારા મળતા કુલ વર્કમાં વધારો થાય છે",
+      "સ્ટીમ લો પ્રેશર ટર્બાઈનમાં પ્રવેશે તે પહેલાં વધારાની હીટ ઉમેરવામાં આવે છે",
+      "બોઈલરમાં જે સરેરાશ ટેમ્પરેચરે હીટ ઉમેરવામાં આવે છે તેમાં વધારો થાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "બોઈલરમાં જે સરેરાશ ટેમ્પરેચરે હીટ ઉમેરવામાં આવે છે તેમાં વધારો થાય છે",
+    "explanation": "રિજનરેશન સરેરાશ ટેમ્પરેચર (મીન ટેમ્પરેચર ઓફ હીટ એડિશન) વધારે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "10273",
+    "subject": "Thermodynamics",
+    "topic": "એર સ્ટાન્ડર્ડ એફિશિયન્સી કેવી હોય છે?",
+    "question": "થમર્મોડાયનેમિક્સનો ઝીરોથ લો (Zeroth Law) કયો ગુણધર્મ દર્શાવવા વપરાય છે?",
+    "options": [
+      "Internal Energy",
+      "Entropy",
+      "Temperature",
+      "Enthalpy"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "Temperature",
+    "explanation": "Zeroth law thermal equilibrium નો આધાર છે અને તે તાપમાન (Temperature) ની સ્પષ્ટ ભૌતિક વ્યાખ્યા આપે છે. [GSSSB AAE 2020]",
+    "sourceLabel": "GSSSB AAE 2020",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "50207",
+    "subject": "Thermodynamics",
+    "topic": "એર સ્ટાન્ડર્ડ એફિશિયન્સી કેવી હોય છે?",
+    "question": "085. એક આદર્શ ગેસ કે જેનો હીટ કેપેસિટી રેશિયો 2 છે તેનો ઉપયોગ 200 K અને 1800 K ના મિનિમમ અને મેક્સિમમ ટેમ્પરેચર વચ્ચે ઓપરેટ થતી આદર્શ ઓટો સાયકલમાં થાય છે. મેક્સિમમ વર્ક આઉટપુટ માટે આ સાયકલનો કમ્પ્રેશન રેશિયો કેટલો હશે?",
+    "options": [
+      "1.5",
+      "2",
+      "3",
+      "4"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "3",
+    "explanation": "મહત્તમ વર્ક માટે T2 = (T1 × T3) = (200 × 1800) = 600 K. r^(-1) = T2/T1 = 600/200 = 3 => r^(2-1) = 3 => r = 3.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "100032",
+    "subject": "Thermodynamics",
+    "topic": "ટેમ્પરેચર વચ્ચે ઓપરેટ થતી આદર્શ ઓટો સાયકલમાં થાય છે. મેક્સિમમ વર્ક આઉટપુટ માટે આ સાયકલનો કમ્પ્રેશન રેશિયો કેટલો હશે?",
+    "question": "0119. સ્ટીમ એન્જિન કઈ આદર્શ સાયકલ પર વર્ક કરે છે?",
+    "options": [
+      "કાર્નોટ સાયકલ",
+      "રેન્કિન સાયકલ",
+      "ઓટો સાયકલ",
+      "જૂલ સાયકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "રેન્કિન સાયકલ",
+    "explanation": "સ્ટીમ પાવર સાયકલ આદર્શ રેન્કિન સાયકલ (Rankine cycle) પર વર્ક કરે છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  }
+]

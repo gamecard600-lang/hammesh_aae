@@ -3,4 +3,6 @@ enum QuestionStatus {
   answered,
   markedForReview,
   answeredAndMarked,
+  correct,
+  incorrect,
 }

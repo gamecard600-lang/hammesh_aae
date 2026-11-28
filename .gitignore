@@ -39,3 +39,9 @@ app-debug.apk
 *.iws
 *.ipr
 out/
+
+# Manim & Temporary Backups
+media/
+backup_*/
+*TEMP_MPY*
+

@@ -1,0 +1,2886 @@
+[
+  {
+    "id": "110013",
+    "subject": "Metrology & Inspection",
+    "topic": "Limits, Fits Tolerances",
+    "question": "જો શાફ્ટની મેક્સિમમ મટિરિયલ કન્ડિશન (MMC) મેટિંગ હોલની મિનિમમ મટિરિયલ કન્ડિશન (LMC) કરતા વધી જાય, તો પરિણામી ફિટ (fit) કયો હશે?",
+    "options": [
+      "ક્લિયરન્સ ફિટ",
+      "ઇન્ટરફિયરન્સ ફિટ",
+      "ટ્રાન્ઝિશન ફિટ",
+      "લૂઝ ફિટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઇન્ટરફિયરન્સ ફિટ",
+    "explanation": "જ્યારે શાફ્ટનું મહત્તમ માપ હોલના લઘુત્તમ માપ કરતાં મોટું હોય ત્યારે એસેમ્બલીમાં હંમેશા ઇન્ટરફિયરન્સ ફિટ (Interference fit) સર્જાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110028",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "ઇન્ટરફિયરન્સ ફિટ માટે આવશ્યક શરત એ છે કે શાફ્ટની લોઅર લિમિટ કેટલી હોવી જોઈએ?",
+    "options": [
+      "હોલની અપર લિમિટ કરતા ઓછી",
+      "હોલની લોઅર લિમિટ કરતા વધારે",
+      "હોલની લોઅર લિમિટ કરતા ઓછી",
+      "હોલની અપર લિમિટ કરતા વધારે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "હોલની અપર લિમિટ કરતા વધારે",
+    "explanation": "ચોક્કસ ઇન્ટરફિયરન્સ માટે શાફ્ટનું સૌથી નાનું માપ (લોઅર લિમિટ) હોલના સૌથી મોટા માપ (અપર લિમિટ) કરતાં મોટું હોવું જોઈએ.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110029",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "ડાયમેન્શનને 25.30.05 mm તરીકે દર્શાવવામાં આવે, તો તે શેનો કિસ્સો (case) છે?",
+    "options": [
+      "યુનિલેટરલ ટોલરન્સ",
+      "બાઈલેટરલ ટોલરન્સ",
+      "લિમિટિંગ ડાયમેન્શન્સ",
+      "ઉપરના તમામ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બાઈલેટરલ ટોલરન્સ",
+    "explanation": "મૂળ માપની બંને બાજુ (+ અને -) સમાન કે અસમાન છૂટછાટ આપવામાં આવે ત્યારે તેને બાઇલેટરલ ટોલરન્સ (Bilateral tolerance) કહેવાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110031",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "નીચેનામાંથી કયું ફોર્મ ટોલરન્સ (form tolerance) દર્શાવે છે?",
+    "options": [
+      "ફ્લેટનેસ",
+      "પેરેલલિઝમ",
+      "કોન્સેન્ટ્રિસિટી",
+      "ટોટલ રન આઉટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ફ્લેટનેસ",
+    "explanation": "GD&T માં ફ્લેટનેસ (Flatness), સ્ટ્રેટનેસ, સર્ક્યુલારિટી અને સિલિન્ડ્રિસિટી એ ફોર્મ ટોલરન્સ (Form tolerance) છે.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110032",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "વિયર એલાઉન્સ (Wear allowance) શેના પર આપવામાં આવે છે?",
+    "options": [
+      "ગો (Go) ગેજ",
+      "નો ગો (No go) ગેજ",
+      "ગો અને નો ગો ગેજ બંને પર",
+      "જ્યારે બંને એક જ ગેજમાં સંયુક્ત હોય ત્યારે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ગો (Go) ગેજ",
+    "explanation": "ગો (GO) ગેજ દરેક સ્વીવર્ક પાર્ટમાં પ્રવેશતો હોવાથી ઘસારો પામે છે, જેથી તેના પર વિયર એલાઉન્સ અપાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110044",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "લિમિટ્સ અને ફિટ્સમાં \"એલાઉન્સ (allowance)\" શબ્દનો ઉપયોગ સામાન્ય રીતે શેના માટે થાય છે?",
+    "options": [
+      "શાફ્ટ અને હોલ વચ્ચેનું ન્યૂનતમ ક્લિયરન્સ",
+      "શાફ્ટ અને હોલ વચ્ચેનું મહત્તમ ક્લિયરન્સ",
+      "શાફ્ટ અને હોલ પરના ટોલરન્સનો તફાવત",
+      "હોલની મેક્સિમમ અને મિનિમમ સાઈઝ વચ્ચેનો તફાવત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "શાફ્ટ અને હોલ વચ્ચેનું ન્યૂનતમ ક્લિયરન્સ",
+    "explanation": "એલાઉન્સ એ બે મેટિંગ પાર્ટ્સ વચ્ચે જાણીજોઈને રાખવામાં આવતો પૂર્વનિર્ધારિત તફાવત (ન્યૂનતમ ક્લિયરન્સ અથવા મહત્તમ ઇન્ટરફિયરન્સ) છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110048",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "ડાયમેન્શનને 42.5/42. 3 mm તરીકે દર્શાવવામાં આવે, તો તે શેનો કિસ્સો (case) છે?",
+    "options": [
+      "યુનિલેટરલ ટોલરન્સ",
+      "બાઈલેટરલ ટોલરન્સ",
+      "લિમિટિંગ ડાયમેન્શન્સ",
+      "ઉપરનામાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "લિમિટિંગ ડાયમેન્શન્સ",
+    "explanation": "જ્યારે મહત્તમ અને લઘુત્તમ સ્વીવર્ક સાઇઝ સીધી જ દર્શાવવામાં આવે ત્યારે તેને લિમિટિંગ ડાયમેન્શન્સ (Limits of size) કહે છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110050",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "30h7 શાફ્ટની ડાયમેન્શન લિમિટ્સ શું હશે?",
+    "options": [
+      "30.000, 29.979",
+      "30.000, 30.021",
+      "30.000, 30.007",
+      "30.000, 29.993"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "30.000, 29.979",
+    "explanation": "30 mm માટે IT7 ટોલરન્સ 21 m (0.021 mm) છે અને 'h' માટે અપર ડેવિએશન 0 હોવાથી લિમિટ્સ 30.000 mm અને 29.979 mm થાય.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110069",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "20G7h8 નું ડેઝિગ્નેશન ધરાવતા એન્જિનિયરિંગ ડ્રોઈંગમાં હોલના ટોલરન્સની પોઝિશન કોના દ્વારા દર્શાવવામાં આવે છે?",
+    "options": [
+      "અક્ષર G",
+      "અક્ષર h",
+      "નંબર 7",
+      "નંબર 8"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "અક્ષર G",
+    "explanation": "કેપિટલ અક્ષર 'G' એ બેઝિક સાઈઝની સાપેક્ષે હોલના ફંડામેન્ટલ ડેવિએશન (Tolerance position) ને દર્શાવે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110080",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "લિમિટ્સ અને ફિટ્સમાં \"એલાઉન્સ\" (Allowance) શબ્દ શેનો સંદર્ભ આપે છે?",
+    "options": [
+      "શાફ્ટ અને હોલ વચ્ચેનું મહત્તમ ક્લિયરન્સ",
+      "શાફ્ટ અને હોલ વચ્ચેનું ન્યૂનતમ ક્લિયરન્સ",
+      "હોલની મેક્સિમમ અને મિનિમમ સાઈઝ વચ્ચેનો તફાવત",
+      "શાફ્ટની મેક્સિમમ અને મિનિમમ સાઈઝ વચ્ચેનો તફાવત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "શાફ્ટ અને હોલ વચ્ચેનું ન્યૂનતમ ક્લિયરન્સ",
+    "explanation": "એલાઉન્સ એ મેટિંગ પાર્ટ્સની મહત્તમ મટીરીયલ કન્ડિશન (MMC) વચ્ચેનો પૂર્વનિર્ધારિત તફાવત એટલે કે ન્યૂનતમ ક્લિયરન્સ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110091",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "Tolerance કયા બે values વચ્ચેનો difference છે?",
+    "options": [
+      "Basic size and nominal size",
+      "Upper and lower limits of size",
+      "Mass and volume",
+      "Pitch and lead"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Upper and lower limits of size",
+    "explanation": "Expected MCQ: Tolerance = upper limit − lower limit.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110104",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "Cp is a process capability index based mainly on: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "specification width relative to process spread",
+      "operator age",
+      "machine power only",
+      "inspection cost"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "specification width relative to process spread",
+    "explanation": "Cp compares tolerance width with process variation, typically using 6.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110108",
+    "subject": "Metrology & Inspection",
+    "topic": "પરિણામી ફિટ (fit) કયો હશે?",
+    "question": "હોલ બેસિસ સિસ્ટમ (Hole Basis System) માં મૂળભૂત હોલ H નું લોઅર ડેવિયેશન (Lower deviation) કેટલું હોય છે?",
+    "options": [
+      "Zero (શૂન્ય)",
+      "Positive",
+      "Negative",
+      "Infinite"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Zero (શૂન્ય)",
+    "explanation": "Hole Basis System માં 'H' હોલ માટે મૂળભૂત નીચલું વિચલન (Lower Deviation) શૂન્ય રખાય છે (Basic Size = Minimum Hole Size).",
+    "sourceLabel": "GSSSB AAE Mechanical 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110019",
+    "subject": "Metrology & Inspection",
+    "topic": "Comparators",
+    "question": "ઇલેક્ટ્રિકલ કમ્પેરેટરનું આઉટપુટ સામાન્ય રીતે કેવું હોય છે?",
+    "options": [
+      "મિલિમીટરમાં ડાયરેક્ટ રીડિંગ",
+      "માત્ર ડાયલ રીડિંગ",
+      "ઇલેક્ટ્રિકલ સિગ્નલ જેને ડિસ્પ્લે અથવા રેકોર્ડ કરી શકાય",
+      "મિકેનિકલ ડિફ્લેક્શન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ઇલેક્ટ્રિકલ સિગ્નલ જેને ડિસ્પ્લે અથવા રેકોર્ડ કરી શકાય",
+    "explanation": "ઇલેક્ટ્રિકલ કમ્પેરેટર પ્લન્જરના યાંત્રિક હલનચલનને વિદ્યુત સંકેતમાં ફેરવે છે જેને ડિજિટલ ડિસ્પ્લે કે ચાર્ટ પર રેકોર્ડ કરી શકાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110042",
+    "subject": "Metrology & Inspection",
+    "topic": "Comparators",
+    "question": "નીચેનામાંથી કયું ઈન્સ્ટ્રુમેન્ટ એક કમ્પેરેટર છે?",
+    "options": [
+      "ટૂલ મેકર્સ માઈક્રોસ્કોપ",
+      "GO-No GO ગેજ",
+      "ઓપ્ટિકલ ઈન્ટરફેરોમીટર",
+      "ડાયલ ગેજ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ડાયલ ગેજ",
+    "explanation": "ડાયલ ગેજ (Dial indicator) એ યાંત્રિક કમ્પેરેટર છે જે પ્રમાણિત માપની સાપેક્ષે તફાવત દર્શાવે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110089",
+    "subject": "Metrology & Inspection",
+    "topic": "Comparators",
+    "question": "Comparator મુખ્યત્વે શે માટે વપરાય છે?",
+    "options": [
+      "Measure absolute length directly with high range",
+      "Compare a dimension with a standard",
+      "Cut threads",
+      "Generate pressure"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Compare a dimension with a standard",
+    "explanation": "Expected MCQ: Comparators magnify small deviations from a reference dimension.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110150",
+    "subject": "Metrology & Inspection",
+    "topic": "Comparators",
+    "question": "કયો કમ્પરેટર ક્લિયરન્સમાં ફેરફાર થવાથી હવાના દબાણમાં થતા ફેરફારના સિદ્ધાંત પર કામ કરે છે?",
+    "options": [
+      "Pneumatic Comparator (ન્યુમેટિક કમ્પરેટર)",
+      "Mechanical Comparator",
+      "Optical Comparator",
+      "Electrical Comparator"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Pneumatic Comparator (ન્યુમેટિક કમ્પરેટર)",
+    "explanation": "ન્યુમેટિક કમ્પરેટર (Pneumatic Comparator) જેમ કે Solex Air Gauge માં હવાનો પ્રવાહ અને દબાણ માપન આધાર બને છે.",
+    "sourceLabel": "GSSSB AAE Mechanical 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110151",
+    "subject": "Metrology & Inspection",
+    "topic": "Comparators",
+    "question": "સિગ્મા કમ્પરેટર (Sigma Comparator) એ કયા પ્રકારનો કમ્પરેટર છે?",
+    "options": [
+      "Mechanical Comparator (મિકેનિકલ કમ્પરેટર)",
+      "Optical Comparator",
+      "Pneumatic Comparator",
+      "Hydraulic Comparator"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Mechanical Comparator (મિકેનિકલ કમ્પરેટર)",
+    "explanation": "સિગ્મા કમ્પરેટર એ મિકેનિકલ કમ્પરેટર છે જેમાં લીવર અને ક્રોસ સ્પ્રિંગ પિવોટ મિકેનિઝમ દ્વારા મેગ્નિફિકેશન મેળવાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110157",
+    "subject": "Metrology & Inspection",
+    "topic": "Comparators",
+    "question": "કયો કમ્પરેટર ડિસ્પ્લેસમેન્ટ માપવા માટે પ્રવાહી કોલમ (Liquid Column) નો ઉપયોગ કરે છે?",
+    "options": [
+      "Fluid / Pneumatic Comparator (ફ્લુઇડ / ન્યુમેટિક કમ્પરેટર)",
+      "Mechanical Comparator",
+      "Optical Comparator",
+      "Electrical Comparator"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Fluid / Pneumatic Comparator (ફ્લુઇડ / ન્યુમેટિક કમ્પરેટર)",
+    "explanation": "ફ્લુઇડ કમ્પરેટરમાં હેડ ચેન્જના કારણે પ્રવાહી સ્તંભની ઊંચાઈમાં થતો ફેરફાર પરિમાણ દર્શાવે છે. Interferometry",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110027",
+    "subject": "Metrology & Inspection",
+    "topic": "Interferometry",
+    "question": "1.000mm અને 1.002mm માપ ધરાવતા 10mm પહોળાઈના બે સ્લિપ ગેજને એકબીજાની સાથે લંબાઈની દિશામાં સંપર્કમાં રાખવામાં આવ્યા છે. આકૃતિમાં દર્શાવ્યા મુજબ સ્લિપ ગેજ પર ઓપ્ટિકલ ફ્લેટ મૂકવામાં આવેલ છે. ઇન્સ્પેક્શનમાં 0.0058928mm તરંગલંબાઈ (wavelength) ધરાવતો મોનોક્રોમેટિક પ્રકાશ વપરાય છે. બંને સ્લિપ ગેજ પર જોવા મળતી સ્ટ્રેટ ફ્રિન્જીસ (straight fringes) ની કુલ સંખ્યા કેટલી હશે?",
+    "options": [
+      "2",
+      "6",
+      "8",
+      "13"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "2",
+    "explanation": "ફ્રિન્જ સંખ્યા N = 2 (h2 - h1) / = 2 (0.002) / 0.0058928 0.678 (Answer Key A મુજબ 2 ફ્રિન્જીસ).",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110030",
+    "subject": "Metrology & Inspection",
+    "topic": "ફ્રિન્જીસ (straight fringes) ની કુલ સંખ્યા કેટલી હશે?",
+    "question": "લંબાઈ માપવા માટે નીચેનામાંથી કયું ડિવાઈસ સૌથી વધુ ચોક્કસ (precise) છે?",
+    "options": [
+      "સ્લાઈડિંગ સ્કેલ પર 20 ડિવિઝન ધરાવતું વર્નિયર કેલિપર",
+      "1mm પિચ અને સર્ક્યુલર સ્કેલ પર 100 ડિવિઝન ધરાવતું સ્ક્રૂ ગેજ",
+      "એક ઓપ્ટિકલ ઇન્સ્ટ્રુમેન્ટ જે પ્રકાશની તરંગલંબાઈ સુધીની લંબાઈ માપી શકે છે",
+      "ઉપરના તમામ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એક ઓપ્ટિકલ ઇન્સ્ટ્રુમેન્ટ જે પ્રકાશની તરંગલંબાઈ સુધીની લંબાઈ માપી શકે છે",
+    "explanation": "પ્રકાશની તરંગલંબાઈ (Interferometry) પર આધારિત ઓપ્ટિકલ સાધનો સબ-માઇક્રોન લેવલની સર્વોચ્ચ ચોકસાઈ આપે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110043",
+    "subject": "Metrology & Inspection",
+    "topic": "ફ્રિન્જીસ (straight fringes) ની કુલ સંખ્યા કેટલી હશે?",
+    "question": "ઓપ્ટિકલ ગેજ કયા સિદ્ધાંત (principle) પર કામ કરે છે?",
+    "options": [
+      "રિફ્લેક્શન (પરાવર્તન)",
+      "રિફ્રેક્શન (વક્રીભવન)",
+      "ડિસ્પર્ઝન",
+      "પ્રકાશના કિરણોનું ઇન્ટરફિયરન્સ (વ્યતિકરણ)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "પ્રકાશના કિરણોનું ઇન્ટરફિયરન્સ (વ્યતિકરણ)",
+    "explanation": "ઓપ્ટિકલ ફ્લેટ્સ અને ગેજ પ્રકાશના વ્યતિકરણ એટલે કે ઇન્ટરફિયરન્સ ઓફ લાઇટ (Interference) ના સિદ્ધાંત પર વર્ક કરે છે.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110045",
+    "subject": "Metrology & Inspection",
+    "topic": "ફ્રિન્જીસ (straight fringes) ની કુલ સંખ્યા કેટલી હશે?",
+    "question": "1.000mm અને 1.015mm માપ ધરાવતા 10mm પહોળાઈના બે સ્લિપ ગેજને એકબીજાની સાથે લંબાઈની દિશામાં સંપર્કમાં રાખવામાં આવ્યા છે. તેમના પર એક ઓપ્ટિકલ ફ્લેટ મૂકવામાં આવે છે અને 0.0058928mm તરંગલંબાઈ ધરાવતા મોનોક્રોમેટિક પ્રકાશનો ઉપયોગ કરીને ઇન્સ્પેક્શન કરવામાં આવે છે. બંને સ્લિપ ગેજ પર જોવા મળતી સ્ટ્રેટ ફ્રિન્જીસ ની કુલ સંખ્યા કેટલી હશે?",
+    "options": [
+      "4",
+      "6",
+      "3",
+      "8"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "6",
+    "explanation": "ફ્રિન્જીસની સંખ્યા હાઇટ ડિફરન્સ અને તરંગલંબાઈ પર આધારિત છે, જે આ સેટઅપ માટે 6 ફ્રિન્જીસ આપે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110090",
+    "subject": "Metrology & Inspection",
+    "topic": "પ્રકાશનો ઉપયોગ કરીને ઇન્સ્પેક્શન કરવામાં આવે છે. બંને સ્લિપ ગેજ પર જોવા મળતી સ્ટ્રેટ ફ્રિન્જીસ ની કુલ સંખ્યા કેટલી હશે?",
+    "question": "Interferometry કયા phenomenon પર આધારિત છે?",
+    "options": [
+      "Interference of waves",
+      "Magnetism only",
+      "Combustion",
+      "Plastic deformation"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Interference of waves",
+    "explanation": "Expected MCQ: Optical interferometers use wave interference to measure very small differences.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110152",
+    "subject": "Metrology & Inspection",
+    "topic": "પ્રકાશનો ઉપયોગ કરીને ઇન્સ્પેક્શન કરવામાં આવે છે. બંને સ્લિપ ગેજ પર જોવા મળતી સ્ટ્રેટ ફ્રિન્જીસ ની કુલ સંખ્યા કેટલી હશે?",
+    "question": "ઓપ્ટિકલ ફ્લેટ (Optical Flat) કયા સિદ્ધાંત પર કામ કરે છે?",
+    "options": [
+      "Interference of light waves (પ્રકાશના તરંગોનું વ્યુતિકરણ)",
+      "Refraction of light",
+      "Dispersion of light",
+      "Polarization"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Interference of light waves (પ્રકાશના તરંગોનું વ્યુતિકરણ)",
+    "explanation": "ઓપ્ટિકલ ફ્લેટ મનોક્રોમેટિક લાઈટના ઇન્ટરફિરન્સ (Interference) ના આધારે ફ્લેટનેસ અને માઇક્રોન-લેવલ ગેપ માપે છે.",
+    "sourceLabel": "GPSC AE Mechanical 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110158",
+    "subject": "Metrology & Inspection",
+    "topic": "પ્રકાશનો ઉપયોગ કરીને ઇન્સ્પેક્શન કરવામાં આવે છે. બંને સ્લિપ ગેજ પર જોવા મળતી સ્ટ્રેટ ફ્રિન્જીસ ની કુલ સંખ્યા કેટલી હશે?",
+    "question": "લાઇટ વેવ ઇન્ટરફિરોમેટ્રીમાં સામાન્ય રીતે વપરાતો મોનોક્રોમેટિક પ્રકાશ સ્ત્રોત કયો છે?",
+    "options": [
+      "Sodium Vapor Lamp / Helium-Neon Laser",
+      "Incandescent Bulb",
+      "Fluorescent Tube",
+      "Mercury Arc Lamp only"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Sodium Vapor Lamp / Helium-Neon Laser",
+    "explanation": "સોડિયમ વેપર લેમ્પ (Wavelength = 0.589 micron) અને હેલિયમ-નિયોન લેઝર ચોક્કસ તરંગલંબાઇ માટે વપરાય છે.",
+    "sourceLabel": "GPSC AE Mechanical 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110092",
+    "subject": "Metrology & Inspection",
+    "topic": "Alignment Testing Methods",
+    "question": "Alignment checking of rotating shafts is mainly performed to reduce: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "misalignment-related vibration and bearing loads",
+      "material hardness",
+      "electrical resistance",
+      "surface temperature only"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "misalignment-related vibration and bearing loads",
+    "explanation": "Correct alignment reduces unwanted forces, vibration, coupling stress and bearing loading.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110153",
+    "subject": "Metrology & Inspection",
+    "topic": "Alignment Testing Methods",
+    "question": "ઓટોકોલિમેટર (Autocollimator) નો ઉપયોગ શેનું માપન કરવા માટે થાય છે?",
+    "options": [
+      "Small angular deflections straightness (નાના ખૂણાકીય વિચલનો)",
+      "Linear length",
+      "Surface roughness",
+      "Hardness"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Small angular deflections straightness (નાના ખૂણાકીય વિચલનો)",
+    "explanation": "ઓટોકોલિમેટર પ્રકાશના પરાવર્તન દ્વારા ખુબ જ નાના એન્ગ્યુલર ફેરફારો (અંશના સેકન્ડમાં) અને સ્ટ્રેટનેસ માપે છે.",
+    "sourceLabel": "GSSSB AAE Mechanical 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110159",
+    "subject": "Metrology & Inspection",
+    "topic": "Alignment Testing Methods",
+    "question": "લેથ મશીન સ્પિન્ડલ માટે એલાઇનમેન્ટ ટેસ્ટ કયા સાધન વડે કરવામાં આવે છે?",
+    "options": [
+      "Test mandrel and dial indicator (ટેસ્ટ મેન્ડ્રેલ અને ડાયલ ઇન્ડિકેટર)",
+      "Micrometer",
+      "Feeler gauge",
+      "Sine bar"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Test mandrel and dial indicator (ટેસ્ટ મેન્ડ્રેલ અને ડાયલ ઇન્ડિકેટર)",
+    "explanation": "સ્પિન્ડલની રન-આઉટ અને પેરેલલિઝમ ચકાસવા પ્રિસિઝન ટેસ્ટ મેન્ડ્રેલ અને ડાયલ ગેજ વપરાય છે. Surface Finish Concepts",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110012",
+    "subject": "Metrology & Inspection",
+    "topic": "Surface Finish Concepts",
+    "question": "Q78. ફિનિશિંગમાં નીચેનામાંથી કઈ પ્રોસેસિસનો સમાવેશ થાય છે?",
+    "options": [
+      "હોનિંગ અને વેલ્ડિંગ",
+      "પોલિશિંગ અને લેપિંગ",
+      "કોટિંગ અને મિલિંગ",
+      "મોલ્ડિંગ અને પ્લેટિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પોલિશિંગ અને લેપિંગ",
+    "explanation": "પોલિશિંગ અને લેપિંગ (Lapping and Polishing) અતિ-ઉચ્ચ સપાટી ફિનિશિંગ પ્રોસેસીસ છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110096",
+    "subject": "Metrology & Inspection",
+    "topic": "Surface Finish Concepts",
+    "question": "A lower Ra value generally indicates a surface that is: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "smoother",
+      "rougher",
+      "harder by definition",
+      "more porous by definition"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "smoother",
+    "explanation": "Lower arithmetic average roughness corresponds to a smoother measured surface.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110097",
+    "subject": "Metrology & Inspection",
+    "topic": "Surface Finish Concepts",
+    "question": "Surface roughness is commonly measured using a: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "stylus-type profilometer",
+      "spring balance",
+      "vernier caliper only",
+      "hydraulic press"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "stylus-type profilometer",
+    "explanation": "A stylus profilometer traces the surface profile and calculates roughness parameters.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "100488",
+    "subject": "Metrology & Inspection",
+    "topic": "Inspection Practices",
+    "question": "Q129. નીચેનામાંથી કઈ પદ્ધતિ Non-contact inspection માં આવે છે?",
+    "options": [
+      "CMM probe",
+      "Limit gauge",
+      "Machine vision (ઓપ્ટિકલ સિસ્ટમ)",
+      "Vernier caliper"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "Machine vision (ઓપ્ટિકલ સિસ્ટમ)",
+    "explanation": "મશીન વિઝન (Machine Vision) કેમેરા અને ઇમેજ પ્રોસેસિંગ વડે પાર્ટને સ્પર્શ કર્યા વગર નોન-કોન્ટેક્ટ ઇન્સ્પેક્શન કરે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "100522",
+    "subject": "Metrology & Inspection",
+    "topic": "Inspection Practices",
+    "question": "095.100% ઈન-લાઈન ઈન્સ્પેક્શન માટે કઈ મેટ્રોલોજી સિસ્ટમ સૌથી વધુ યોગ્ય છે?",
+    "options": [
+      "ટેક્ટાઇલ CMM",
+      "મેન્યુઅલ વર્નિયર કેલિપર",
+      "મશીન વિઝન અને ઓપ્ટિકલ સિસ્ટમ્સ (Machine Vision / Optical Sensors)",
+      "માઈક્રોમીટર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મશીન વિઝન અને ઓપ્ટિકલ સિસ્ટમ્સ (Machine Vision / Optical Sensors)",
+    "explanation": "મશીન વિઝન અને નોન-કોન્ટેક્ટ ઓપ્ટિકલ સ્કેનર્સ પાર્ટને સ્પર્શ કર્યા વિના મિલીસેકન્ડ્સમાં ડાયમેન્શનલ ઇન્સ્પેક્શન કરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110015",
+    "subject": "Metrology & Inspection",
+    "topic": "Inspection Practices",
+    "question": "મલ્ટિ-ગેજિંગ સેટઅપમાં, ઈન્સ્પેક્શન કઈ રીતે થાય છે?",
+    "options": [
+      "રેન્ડમલી કરવામાં આવે છે",
+      "દરેક ડાયમેન્શન માટે ક્રમશઃ (sequential) થાય છે",
+      "તમામ ક્રિટિકલ ડાયમેન્શન્સ માટે એકસાથે કરવામાં આવે છે",
+      "માત્ર એસેમ્બલી પછી જ કરવામાં આવે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "તમામ ક્રિટિકલ ડાયમેન્શન્સ માટે એકસાથે કરવામાં આવે છે",
+    "explanation": "મલ્ટિ-ગેજિંગ સેટઅપ એક જ ઓપરેશનમાં પાર્ટના તમામ મહત્વના પરિમાણો (Dimensions) નું એકસાથે માપન કરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "120123",
+    "subject": "Metrology & Inspection",
+    "topic": "Inspection Practices",
+    "question": "Q124. CMM નું પૂરું નામ શું છે, જે Inspection માટે વપરાય છે?",
+    "options": [
+      "Computer Manufacturing Machine",
+      "Coordinate Measuring Machine",
+      "Custom Measuring Machine",
+      "Control Measuring Mechanism"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Coordinate Measuring Machine",
+    "explanation": "CMM એટલે Coordinate Measuring Machine. Linear Angular Measurements",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110016",
+    "subject": "Metrology & Inspection",
+    "topic": "Linear Angular Measurements",
+    "question": "ક્લિનોમીટર્સ કયો એંગલ માપે છે?",
+    "options": [
+      "ટેપર અને કર્વેચર",
+      "હોરિઝોન્ટલ પ્લેનની સાપેક્ષે સ્લોપ અથવા ઈન્ક્લિનેશન (ઝુકાવ)",
+      "ઈન્ટરનલ થ્રેડ્સ",
+      "ગિયર્સમાં એંગ્યુલર ડિસ્પ્લેસમેન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હોરિઝોન્ટલ પ્લેનની સાપેક્ષે સ્લોપ અથવા ઈન્ક્લિનેશન (ઝુકાવ)",
+    "explanation": "ક્લિનોમીટર ગુરુત્વાકર્ષણ આધારિત આડી સપાટીની સાપેક્ષે ઢોળાવ કે ખૂણો (Inclination angle) ચોકસાઈથી માપે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110018",
+    "subject": "Metrology & Inspection",
+    "topic": "Linear Angular Measurements",
+    "question": "થ્રેડ માઈક્રોમીટર્સનું વર્ગીકરણ (classification) શેના આધારે કરવામાં આવે છે?",
+    "options": [
+      "એરણ (anvil) ના મટિરિયલ પર",
+      "થ્રેડ એંગલ પર (દા.ત. 55, 60)",
+      "માઈક્રોમીટરની લંબાઈ પર",
+      "માત્ર સ્પિન્ડલ સ્ક્રૂના પ્રકાર પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "થ્રેડ એંગલ પર (દા.ત. 55, 60)",
+    "explanation": "સ્ક્રૂ થ્રેડ માઇક્રોમીટરના એનવિલ અને સ્પિન્ડલ ટીપ માપવાના થ્રેડના ખૂણા (દા.ત. મેટ્રિક 60 અથવા વિટવર્થ 55) અનુસાર વર્ગીકૃત થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110026",
+    "subject": "Metrology & Inspection",
+    "topic": "Linear Angular Measurements",
+    "question": "ઈન્ટરનલ કમ્બશન (IC) એન્જિનના વાલ્વ અને ટેપેટ વચ્ચેનું ક્લિયરન્સ માપવા માટે કયા ડિવાઈસનો ઉપયોગ થાય છે?",
+    "options": [
+      "સ્નેપ ગેજ",
+      "માઈક્રોમીટર",
+      "સ્લિપ ગેજ",
+      "ફિલર ગેજ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ફિલર ગેજ",
+    "explanation": "બે મેટિંગ સપાટીઓ વચ્ચેનો અત્યંત નાનો ગેપ કે ક્લિયરન્સ માપવા માટે ચોક્કસ જાડાઈની સ્ટીલ પટ્ટીઓ ધરાવતો ફીલર ગેજ (Feeler gauge) વપરાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110073",
+    "subject": "Metrology & Inspection",
+    "topic": "Linear Angular Measurements",
+    "question": "સ્લિપ ગેજની ફ્લેટનેસ ચેક કરવા માટે યોગ્ય ઇન્સ્ટ્રુમેન્ટ કયું છે?",
+    "options": [
+      "ડાયલ ઇન્ડિકેટર",
+      "ન્યુમેટિક કમ્પેરેટર",
+      "ઑપ્ટિકલ ઈન્ટરફેરોમીટર",
+      "પ્રોજેક્શન ફેસિલિટી ધરાવતું ટૂલ મેકર્સ માઈક્રોસ્કોપ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ઑપ્ટિકલ ઈન્ટરફેરોમીટર",
+    "explanation": "સ્લિપ ગેજની ઉચ્ચ ચોકસાઈવાળી ફ્લેટનેસ અને સમાંતરતા ચકાસવા માટે ઓપ્ટિકલ ફ્લેટ અથવા ઓપ્ટિકલ ઇન્ટરફેરોમીટર વપરાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110087",
+    "subject": "Metrology & Inspection",
+    "topic": "Linear Angular Measurements",
+    "question": "IC engineમાં valve અને tappet વચ્ચેનું clearance કયા સાધનથી માપાય છે?",
+    "options": [
+      "Snap gauge",
+      "Micrometer",
+      "Slip gauge",
+      "Feeler gauge"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "Feeler gauge",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. A feeler gauge is used for small clearances.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110041",
+    "subject": "Metrology & Inspection",
+    "topic": "Gauge Design",
+    "question": "રિંગ ગેજનો ઉપયોગ શેના ચેકિંગ માટે થાય છે?",
+    "options": [
+      "રિંગની જાડાઈ",
+      "ગોળાઓનો વ્યાસ",
+      "હોલો શાફ્ટનો અંદરનો વ્યાસ",
+      "શાફ્ટનો બહારનો વ્યાસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "શાફ્ટનો બહારનો વ્યાસ",
+    "explanation": "રિંગ ગેજ (Ring Gauge) નો ઉપયોગ નળાકાર શાફ્ટ કે પિનનો બહારનો વ્યાસ (External diameter) ચેક કરવા માટે થાય છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110046",
+    "subject": "Metrology & Inspection",
+    "topic": "Gauge Design",
+    "question": "ટેલરના સિદ્ધાંત મુજબ, \"નો ગો\" (No Go) ગેજ શું ચેક કરે છે?",
+    "options": [
+      "એક સમયે માત્ર અગત્યના ડાયમેન્શન્સ",
+      "એક સમયે તમામ ડાયમેન્શન્સ",
+      "એક સમયે માત્ર એક જ ફીચર",
+      "એક સમયે માત્ર સંબંધિત ડાયમેન્શન્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એક સમયે માત્ર એક જ ફીચર",
+    "explanation": "ટેલરના સિદ્ધાંત મુજબ GO ગેજ તમામ સંયુક્ત ડાયમેન્શન્સ ચેક કરે છે, જ્યારે NO-GO ગેજ એક સમયે માત્ર એક જ પરિમાણ (Single element) ચેક કરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110052",
+    "subject": "Metrology & Inspection",
+    "topic": "Gauge Design",
+    "question": "\"ગો\" (Go) સ્નેપ ગેજની સાઈઝ પર ઘસારા (wear) ની શું અસર થાય છે?",
+    "options": [
+      "ઘટાડો (Decrease)",
+      "વધારો (Increase)",
+      "વધી કે ઘટી શકે છે",
+      "કોઈ અસર નહિ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વધારો (Increase)",
+    "explanation": "સ્નેપ ગેજ શાફ્ટ પરથી વારંવાર પસાર થતાં તેના જડબાં ઘસાય છે, જેથી તેનું માપ વધે (Increase થાય) છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110054",
+    "subject": "Metrology & Inspection",
+    "topic": "Gauge Design",
+    "question": "નવા \"ગો\" (Go) પ્લગ ગેજને નોમિનલ સાઈઝમાંથી કયા ડેવિએશન પૂરા પાડવામાં આવે છે?",
+    "options": [
+      "એક પોઝિટિવ ડેવિએશન",
+      "એક નેગેટિવ ડેવિએશન",
+      "બે પોઝિટિવ ડેવિએશન",
+      "બે નેગેટિવ ડેવિએશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બે પોઝિટિવ ડેવિએશન",
+    "explanation": "પ્લગ ગેજનો GO છેડો હોલની લઘુત્તમ લિમિટ સાથે ટોલરન્સ અને વિયર એલાઉન્સ મેળવીને બંને પોઝિટિવ ડેવિએશન ધરાવે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110105",
+    "subject": "Metrology & Inspection",
+    "topic": "Gauge Design",
+    "question": "ટેલર ગેજ ડિઝાઇન નિયમ મુજબ GO gauge કોની ચકાસણી માટે ડિઝાઇન કરાય છે?",
+    "options": [
+      "Maximum Material Condition (MMC)",
+      "Least Material Condition (LMC)",
+      "Minimum Limit of Hole",
+      "Maximum Limit of Shaft"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Maximum Material Condition (MMC)",
+    "explanation": "GO gauge MMC (Maximum Material Condition) ચકાસે છે, જ્યારે NO-GO gauge LMC (Least Material Condition) ચકાસે છે. [GSSSB AAE 2023]",
+    "sourceLabel": "GSSSB AAE 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110035",
+    "subject": "Metrology & Inspection",
+    "topic": "Form Finish Measurement",
+    "question": "CMM નું પૂરું નામ શું છે?",
+    "options": [
+      "Centre marker machine",
+      "Central geometry measuring machine",
+      "Centroid measuring machine",
+      "Coordinate measuring machine"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "Coordinate measuring machine",
+    "explanation": "CMM એટલે Coordinate Measuring Machine, જે 3D કાર્ટેશિયન કોઓર્ડિનેટ્સ પર માપન કરે છે.",
+    "sourceLabel": "GSECL Junior Engineer Mechanical 2020",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110147",
+    "subject": "Metrology & Inspection",
+    "topic": "Form Finish Measurement",
+    "question": "Crankshaft main journalsમાં કયા defects check કરવામાં આવે છે?",
+    "options": [
+      "Bend and stretch",
+      "Taper, ridges and out-of-round",
+      "Spots and colour only",
+      "All of the above"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Taper, ridges and out-of-round",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. Journal inspection commonly checks taper, out-of-roundness and ridges.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110154",
+    "subject": "Metrology & Inspection",
+    "topic": "and ridges.",
+    "question": "પ્રોફાઇલોમીટર અને ટોમલિન્સન સરફેસ મીટર શેનું માપન કરવા માટે વપરાય છે?",
+    "options": [
+      "Surface Roughness / Texture (સપાટીની રફનેસ)",
+      "Straightness",
+      "Roundness",
+      "Thread Pitch"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Surface Roughness / Texture (સપાટીની રફનેસ)",
+    "explanation": "પ્રોફાઇલોમીટર સ્ટાઇલસ પદ્ધતિથી સપાટીની માઇક્રો-રફનેસ (Ra, Rz મૂલ્યો) માપે છે. Tolerance Analysis in Assembly",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110098",
+    "subject": "Metrology & Inspection",
+    "topic": "Tolerance Analysis in Assembly",
+    "question": "In worst-case tolerance analysis, maximum variation is obtained by: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "adding absolute individual tolerances",
+      "averaging all tolerances",
+      "multiplying nominal dimensions",
+      "ignoring tolerances"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "adding absolute individual tolerances",
+    "explanation": "Worst-case analysis assumes all dimensional deviations occur in the unfavourable direction.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110099",
+    "subject": "Metrology & Inspection",
+    "topic": "Tolerance Analysis in Assembly",
+    "question": "Statistical tolerance analysis differs from worst-case analysis because it considers: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "probability/distribution of dimensional variation",
+      "only maximum limits",
+      "no dimensional data",
+      "only material strength"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "probability/distribution of dimensional variation",
+    "explanation": "Statistical methods use distributions and process variation rather than assuming every part is at its limit.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110148",
+    "subject": "Metrology & Inspection",
+    "topic": "Tolerance Analysis in Assembly",
+    "question": "Tolerance stack-up analysis is used to determine: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "combined variation of assembly dimensions",
+      "material density",
+      "cutting speed",
+      "heat-treatment temperature"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "combined variation of assembly dimensions",
+    "explanation": "Stack-up evaluates how individual dimensional tolerances combine in an assembly.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110155",
+    "subject": "Metrology & Inspection",
+    "topic": "Tolerance Analysis in Assembly",
+    "question": "વર્સ્ટ-કેસ ટોલરન્સ વિશ્લેષણમાં, એસેમ્બલી ટોલરન્સ શેના સમાન હોય છે?",
+    "options": [
+      "Sum of individual component tolerances (ઘટકોના ટોલરન્સનો સરવાળો)",
+      "Square root of sum of squares of tolerances",
+      "Average of tolerances",
+      "Minimum tolerance"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Sum of individual component tolerances (ઘટકોના ટોલરન્સનો સરવાળો)",
+    "explanation": "Worst-case Method માં એસેમ્બલીનો મહત્તમ ફેરફાર T_total = T1 + T2 + ... + Tn થાય છે. Measurement Standards",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110100",
+    "subject": "Metrology & Inspection",
+    "topic": "Measurement Standards",
+    "question": "A primary measurement standard is maintained to provide: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "highest available reference accuracy",
+      "maximum production rate",
+      "minimum surface finish",
+      "zero uncertainty"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "highest available reference accuracy",
+    "explanation": "Primary standards provide the highest-level reference within a measurement system.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110126",
+    "subject": "Metrology & Inspection",
+    "topic": "Measurement Standards",
+    "question": "ગ્રેડ IT7 માટે, ટોલરન્સનું મૂલ્ય કોના બરાબર હોય છે?",
+    "options": [
+      "7i",
+      "10i",
+      "16i",
+      "25i"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "16i",
+    "explanation": "સ્ટાન્ડર્ડ ટોલરન્સ ગ્રેડ મુજબ IT6 = 10i, IT7 = 16i, IT8 = 25i, IT9 = 40i થાય છે.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110021",
+    "subject": "Metrology & Inspection",
+    "topic": "Accuracy Precision",
+    "question": "પ્રોફાઈલ પ્રોજેક્ટરની સચોટતા (accuracy) શેના પર આધાર રાખે છે?",
+    "options": [
+      "ઓપરેટરની આંખની દૃષ્ટિ પર",
+      "રૂમની સાઈઝ પર",
+      "મેગ્નિફિકેશન અને ઓપ્ટિકલ ક્લેરિટી પર",
+      "સાઉન્ડ ઇન્સ્યુલેશન પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મેગ્નિફિકેશન અને ઓપ્ટિકલ ક્લેરિટી પર",
+    "explanation": "પ્રોફાઇલ પ્રોજેક્ટરની સચોટતા લેન્સની મેગ્નિફિકેશન ક્ષમતા અને ઓપ્ટિકલ સિસ્ટમની સ્પષ્ટતા પર નિર્ભર કરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110049",
+    "subject": "Metrology & Inspection",
+    "topic": "Accuracy Precision",
+    "question": "નીચેનામાંથી સૌથી સચોટ (accurate) ઇન્સ્ટ્રુમેન્ટ કયું છે?",
+    "options": [
+      "વર્નિયર કેલિપર",
+      "સ્ક્રૂ ગેજ",
+      "સ્લિપ ગેજ",
+      "ઓપ્ટિકલ પ્રોજેક્ટર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ઓપ્ટિકલ પ્રોજેક્ટર",
+    "explanation": "જટિલ પ્રોફાઇલ્સના બિન-સંપર્ક મેગ્નિફાઇડ નિરીક્ષણ માટે ઓપ્ટિકલ પ્રોજેક્ટર ઉત્તમ ચોકસાઈ આપે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110088",
+    "subject": "Metrology & Inspection",
+    "topic": "Accuracy Precision",
+    "question": "Precisionનો અર્થ શું છે?",
+    "options": [
+      "Closeness to true value",
+      "Repeatability/consistency of measurements",
+      "Unit conversion",
+      "Instrument size"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Repeatability/consistency of measurements",
+    "explanation": "Expected MCQ: Precision concerns repeatability; accuracy concerns closeness to the true value.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110101",
+    "subject": "Metrology & Inspection",
+    "topic": "Accuracy Precision",
+    "question": "Calibration primarily establishes the relationship between: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "instrument indication and reference value",
+      "cutting speed and feed only",
+      "temperature and hardness only",
+      "mass and density only"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "instrument indication and reference value",
+    "explanation": "Calibration compares an instrument against a known reference and determines its measurement relationship.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110149",
+    "subject": "Metrology & Inspection",
+    "topic": "Accuracy Precision",
+    "question": "Traceability in measurement means: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "an unbroken documented calibration chain to a reference",
+      "using any measuring instrument",
+      "measuring without uncertainty",
+      "using only digital instruments"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "an unbroken documented calibration chain to a reference",
+    "explanation": "Traceability connects a measurement result to a reference through documented calibrations.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110014",
+    "subject": "Metrology & Inspection",
+    "topic": "Quality Control Statistical Quality Control",
+    "question": "થ્રેડ મેઝરમેન્ટમાં લીડ એરર શેના કારણે થાય છે?",
+    "options": [
+      "ઘસાઈ ગયેલા માઇક્રોમીટર સ્પિન્ડલ",
+      "પિચ ડાયામીટરના ખોટા માપન",
+      "પ્રતિ રિવોલ્યુશન (ચક્કર) એક્સિયલ એડવાન્સમેન્ટમાં ફેરફાર",
+      "માઈનોર ડાયામીટરમાં વિચલન (deviation)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પ્રતિ રિવોલ્યુશન (ચક્કર) એક્સિયલ એડવાન્સમેન્ટમાં ફેરફાર",
+    "explanation": "સ્ક્રૂ થ્રેડના એક સંપૂર્ણ ચક્કર દીઠ થતા અક્ષીય આગળ વધવા (Axial advancement) માં અનિયમિતતા લીડ એરર પેદા કરે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110017",
+    "subject": "Metrology & Inspection",
+    "topic": "Quality Control Statistical Quality Control",
+    "question": "મોલ્ડમાં કોરને ટેકો આપવા માટે વપરાતા ધાતુના ટુકડાને શું કહે છે?",
+    "options": [
+      "રાઇઝર",
+      "ચેપલેટ",
+      "સ્પુ બેસિન",
+      "ડ્રાફ્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ચેપલેટ",
+    "explanation": "મોલ્ડની અંદર ગુરુત્વાકર્ષણ કે બળ સામે કોરને તેના સ્થાને ટેકો આપવા ધાતુના નાના ટુકડા એટલે કે ચેપલેટ્સ (Chaplets) વપરાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110020",
+    "subject": "Metrology & Inspection",
+    "topic": "Quality Control Statistical Quality Control",
+    "question": "કોર બનાવવા માટે સામાન્ય રીતે કઈ રેતીનો ઉપયોગ થાય છે?",
+    "options": [
+      "ગ્રીન સેન્ડ",
+      "ઓઈલ સેન્ડ",
+      "બેકિંગ સેન્ડ",
+      "પાર્ટિંગ સેન્ડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઓઈલ સેન્ડ",
+    "explanation": "કોરને ઊંચી મજબૂતી અને હવાની અવરજવર આપવા માટે ઓર્ગેનિક બાઈન્ડર અને ઓઇલ ધરાવતી ઓઇલ સેન્ડ (Core sand) વપરાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110022",
+    "subject": "Metrology & Inspection",
+    "topic": "Quality Control Statistical Quality Control",
+    "question": "મોલ્ડમાં ધાતુને ઝડપથી ઠંડી પાડવા માટે વપરાતા ધાતુના ટુકડાઓને શું કહેવાય છે?",
+    "options": [
+      "ચિલ્સ",
+      "ચેપલેટ",
+      "રાઇઝર",
+      "પેડિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ચિલ્સ",
+    "explanation": "કાસ્ટિંગના જાડા ભાગોમાં ઝડપી ઠંડક કરીને ડાયરેક્શનલ સોલિડિફિકેશન મેળવવા માટે ચિલ્સ (Chills) મુકાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110023",
+    "subject": "Metrology & Inspection",
+    "topic": "Quality Control Statistical Quality Control",
+    "question": "હવાની એસ્પિરેશન (Aspiration) રોકવા માટે સ્પુનો આકાર કેવો રાખવામાં આવે છે?",
+    "options": [
+      "સમાંતર",
+      "નીચેથી સાંકડો (Tapered)",
+      "નીચેથી પહોળો",
+      "ગોળાકાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "નીચેથી સાંકડો (Tapered)",
+    "explanation": "ફ્લુઇડ ધાતુ જેમ નીચે પડે તેમ વેલોસિટી વધતાં ફ્લો સાંકડો થાય છે, જેથી હવા ખેંચાતી (Aspiration) રોકવા સ્પ્રુ નીચેથી ટેપર્ડ રાખવામાં આવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110024",
+    "subject": "Metrology & Inspection",
+    "topic": "Quality Control Statistical Quality Control",
+    "question": "શેડો પ્રોજેક્શન (Shadow projection) નો ઉપયોગ કરીને કઈ લાક્ષણિકતા માપી શકાતી નથી?",
+    "options": [
+      "એક્સ્ટર્નલ થ્રેડ પ્રોફાઈલ",
+      "ગિયર ટૂથ પ્રોફાઈલ",
+      "ઈન્ટરનલ કેવિટીની ઊંડાઈ",
+      "ફિલેટ રેડિયસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ઈન્ટરનલ કેવિટીની ઊંડાઈ",
+    "explanation": "શેડો પ્રોજેક્શન માત્ર બાહ્ય રૂપરેખા (2D બાઉન્ડ્રી) નો પડછાયો પાડી શકે છે, અંદરના છુપાયેલા પોલાણની ઊંડાઈ માપી શકતું નથી.",
+    "sourceLabel": "GSECL Junior Engineer Mechanical 2020",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110025",
+    "subject": "Metrology & Inspection",
+    "topic": "Quality Control Statistical Quality Control",
+    "question": "2mm પિચ અને 60 થ્રેડ એંગલ ધરાવતા મેટ્રિક થ્રેડના પિચ ડાયામીટરનું ઇન્સ્પેક્શન 3 વાયર મેથડનો ઉપયોગ કરીને કરવામાં આવે છે. બેસ્ટ સાઈઝ વાયરનો વ્યાસ (mm માં) કેટલો હશે?",
+    "options": [
+      "0.866",
+      "1.000",
+      "1.154",
+      "2.000"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "1.154",
+    "explanation": "Best wire diameter d = (p / 2) sec( / 2) = (2 / 2) sec(30) = 1 1.1547 1.154 mm.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110033",
+    "subject": "Metrology & Inspection",
+    "topic": "કરવામાં આવે છે. બેસ્ટ સાઈઝ વાયરનો વ્યાસ (mm માં) કેટલો હશે?",
+    "question": "સાઈઝ 30 (+0.00/+0.05) mm ની બુશ (bush) અને સાઈઝ 30 (+0.02/+0.05) mm ના શાફ્ટ વચ્ચે એસેમ્બલી પછી મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "options": [
+      "0.07",
+      "0.05",
+      "0.02",
+      "0.01"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "0.05",
+    "explanation": "Max Interference = Max Shaft Size - Min Hole Size = (30 + 0.05) - (30 + 0.00) = 0.05 mm (આપેલ કી D: 0.01/0.05).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110034",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "N.P.L. ગેજ ઇન્ટરફેરોમીટરમાં N, P અને L નો અર્થ શું છે?",
+    "options": [
+      "Nikon Pulse Laser",
+      "Nuclear Plasma Laboratory",
+      "National Physics Laboratory",
+      "Nuclear Physics Laboratory"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "National Physics Laboratory",
+    "explanation": "N.P.L. એટલે National Physical Laboratory (અથવા National Physics Laboratory).",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110036",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "ઈન્ટરનલ ડવટેઈલ (dovetail) નો ટેપર કોની મદદથી માપી શકાય છે?",
+    "options": [
+      "સાઈન બાર",
+      "કોમ્બિનેશન સેટ",
+      "સ્ટાન્ડર્ડ ડાયમેન્શન્સના બોલ્સ અને સ્લિપ ગેજીસ",
+      "ડાયલ ગેજીસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સ્ટાન્ડર્ડ ડાયમેન્શન્સના બોલ્સ અને સ્લિપ ગેજીસ",
+    "explanation": "ઇન્ટરનલ ડવટેઇલ સ્લોટના ટેપર અને પહોળાઈ માપવા માટે પ્રમાણિત વ્યાસના રોલર્સ/બોલ્સ અને સ્લિપ ગેજના સેટનો ઉપયોગ થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110037",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "બેઝિક શાફ્ટ અને બેઝિક હોલ એ છે કે જેના અનુક્રમે અપર ડેવિએશન અને લોઅર ડેવિએશન:",
+    "options": [
+      "+ ve, - ve હોય",
+      "- ve, + ve હોય",
+      "મિનિમમ, મેક્સિમમ હોય",
+      "શૂન્ય, શૂન્ય હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "શૂન્ય, શૂન્ય હોય",
+    "explanation": "બેઝિક શાફ્ટ ('h') માટે અપર ડેવિએશન (es) = 0 અને બેઝિક હોલ ('H') માટે લોઅર ડેવિએશન (EI) = 0 હોય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110038",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "ઈન્ટરફેરોમેટ્રિક મેથડમાં, એક બ્રાઇટ બેન્ડ અને બીજા બ્રાઈટ બેન્ડ વચ્ચેનો પાથ ડિફરન્સ કઈ રીતે બદલાય છે?",
+    "options": [
+      "હાફ વેવલેન્થ (અડધી તરંગલંબાઈ)",
+      "બે હાફ વેવલેન્થ (અડધી તરંગલંબાઈ)",
+      "એક ક્વાર્ટર વેવલેન્થ (ચોથા ભાગની તરંગલંબાઈ)",
+      "બે વેવલેન્થ્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બે હાફ વેવલેન્થ (અડધી તરંગલંબાઈ)",
+    "explanation": "બે ક્રમિક બ્રાઇટ ફ્રિન્જીસ વચ્ચે ઓપ્ટિકલ પાથ ડિફરન્સ એક પૂર્ણ તરંગલંબાઈ (એટલે કે 2 × /2) જેટલો બદલાય છે.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110039",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "ડીપ ડ્રોઇંગ પ્રોસેસમાં શીટને કરચલી પડતી (Wrinkling) અટકાવવા કોનો ઉપયોગ થાય છે?",
+    "options": [
+      "ડાઈ રેડિયસ",
+      "બ્લેન્ક હોલ્ડર",
+      "પાઇલટ પંચ",
+      "સ્ટ્રિપર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બ્લેન્ક હોલ્ડર",
+    "explanation": "બ્લેન્ક હોલ્ડર (Blank holder / Hold-down plate) શીટની ફ્લેન્જ પર પ્રેશર જાળવી રાખીને રેડિયલ કમ્પ્રેશનથી થતી કરચલીઓ અટકાવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110040",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "બેન્ડિંગ પૂરું થયા પછી ફોર્સ દૂર કરતા શીટની થોડી પાછી ફરવાની વૃત્તિને શું કહે છે?",
+    "options": [
+      "રિઝિલિયન્સ",
+      "સ્પ્રિંગબેક",
+      "ડક્ટિલિટી",
+      "હાર્ડનિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સ્પ્રિંગબેક",
+    "explanation": "બેન્ડિંગ પછી ઇલાસ્ટિક રિકવરી થવાના કારણે શીટ મૂળ આકાર તરફ સહેજ ખુલી જાય છે, જેને સ્પ્રિંગબેક (Springback) કહેવાય છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110047",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "મશીન ટૂલના બેડ બનાવવા કયું કાસ્ટ આયર્ન વપરાય છે કારણ કે તેમાં સારી વાઇબ્રેશન ડેમ્પિંગ ક્ષમતા હોય છે?",
+    "options": [
+      "વ્હાઈટ કાસ્ટ આયર્ન",
+      "નોડ્યુલર કાસ્ટ આયર્ન",
+      "ગ્રે કાસ્ટ આયર્ન",
+      "મેલિએબલ કાસ્ટ આયર્ન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ગ્રે કાસ્ટ આયર્ન",
+    "explanation": "ગ્રેફાઇટ ફ્લેક્સની હાજરીને કારણે ગ્રે કાસ્ટ આયર્ન ઉત્તમ ડેમ્પિંગ ક્ષમતા અને ઊંચી કમ્પ્રેસિવ સ્ટ્રેન્થ ધરાવે છે, તેથી મશીન બેડ માટે વપરાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110053",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "ડ્યુરાલ્યુમિનમાં એલ્યુમિનિયમ સિવાયનું મુખ્ય એલોયિંગ એલિમેન્ટ કયું હોય છે?",
+    "options": [
+      "કાર્બન",
+      "ઝીંક",
+      "કોપર",
+      "ટીન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોપર",
+    "explanation": "ડ્યુરાલ્યુમિનમાં આશરે 95% એલ્યુમિનિયમ સાથે મુખ્ય એલોયિંગ તત્વ તરીકે 4% કોપર (Cu) હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110055",
+    "subject": "Metrology & Inspection",
+    "topic": "મેક્સિમમ ઇન્ટરફિયરન્સ (mm માં) કેટલું હશે?",
+    "question": "પ્લેટિનમ રેઝિસ્ટન્સ થર્મોમીટરનો રેઝિસ્ટન્સ 0C પર 2.8 ohm અને 100C પર 3.8 ohm છે. જ્યારે રેઝિસ્ટન્સ 5.8 ohm દર્શાવેલ હોય ત્યારે ટેમ્પરેચર (ટેમ્પરેચર) કેટલું હશે?",
+    "options": [
+      "100C",
+      "200C",
+      "300C",
+      "400C"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "300C",
+    "explanation": "Rt = R0(1 + T) => 3.8 = 2.8(1 + 100) => = 1/280. For 5.8 : 5.8 = 2.8(1 + T/280) => T = 300C.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110057",
+    "subject": "Metrology & Inspection",
+    "topic": "ohm દર્શાવેલ હોય ત્યારે ટેમ્પરેચર (ટેમ્પરેચર) કેટલું હશે?",
+    "question": "અલ્ટ્રાસોનિક મશીનિંગ (USM) કયા મટિરિયલ માટે સૌથી વધુ ઉપયોગી છે?",
+    "options": [
+      "ડક્ટાઈલ ધાતુઓ",
+      "રબર અને પ્લાસ્ટિક",
+      "ગ્લાસ અને સિરામિક જેવા બરડ મટિરિયલ્સ",
+      "માત્ર લાકડું"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ગ્લાસ અને સિરામિક જેવા બરડ મટિરિયલ્સ",
+    "explanation": "USM અલ્ટ્રાસોનિક ફ્રિક્વન્સી પર એબ્રેસિવ સ્લરી દ્વારા કાચ, સિરામિક, રત્નો અને કઠણ બરડ (Hard and brittle) સામગ્રીના મશીનિંગ માટે શ્રેષ્ઠ છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110058",
+    "subject": "Metrology & Inspection",
+    "topic": "ohm દર્શાવેલ હોય ત્યારે ટેમ્પરેચર (ટેમ્પરેચર) કેટલું હશે?",
+    "question": "માપેલા વેરીએબલમાં થતા જે સૌથી નાના ફેરફારને ઇન્સ્ટ્રુમેન્ટ રિસ્પોન્સ (પ્રતિસાદ) આપે તેને શું કહેવાય છે?",
+    "options": [
+      "એક્યુરેસી",
+      "રિઝોલ્યુશન",
+      "પ્રિસિઝન",
+      "સેન્સિટિવિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "રિઝોલ્યુશન",
+    "explanation": "ઇન્સ્ટ્રુમેન્ટ દ્વારા માપી શકાતા સૌથી નાના ફેરફારને તેનું રિઝોલ્યુશન (Resolution) કહેવાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110059",
+    "subject": "Metrology & Inspection",
+    "topic": "ohm દર્શાવેલ હોય ત્યારે ટેમ્પરેચર (ટેમ્પરેચર) કેટલું હશે?",
+    "question": "મુખ્યત્વે માનવીય ભૂલો (human mistakes) ને કારણે થતી એરરને શું કહેવાય છે?",
+    "options": [
+      "ગ્રોસ એરર",
+      "ઇન્સ્ટ્રુમેન્ટલ એરર",
+      "ઓબ્ઝર્વેશનલ એરર",
+      "સિસ્ટેમેટિક એરર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ગ્રોસ એરર",
+    "explanation": "વાંચવામાં, ગણતરીમાં કે ઇન્સ્ટ્રુમેન્ટ સેટ કરવામાં માનવીય બેદરકારીથી થતી ભૂલોને ગ્રોસ એરર (Gross error) કહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110060",
+    "subject": "Metrology & Inspection",
+    "topic": "ohm દર્શાવેલ હોય ત્યારે ટેમ્પરેચર (ટેમ્પરેચર) કેટલું હશે?",
+    "question": "વોટમીટર 30.34 W નું રીડિંગ દર્શાવે છે. માપનમાં એબ્સોલ્યુટ એરર - 2.22 W છે. તો પાવરની સાચી વેલ્યુ (True value) કેટલી હશે?",
+    "options": [
+      "32.56 W",
+      "28.12 W",
+      "25.45 W",
+      "આમાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "32.56 W",
+    "explanation": "Measured Value = True Value + Error => True Value = Measured - Error = 30.34 - (-2.22) = 32.56 W.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110061",
+    "subject": "Metrology & Inspection",
+    "topic": "કેટલી હશે?",
+    "question": "પંપ ચાલુ કરતા પહેલા તેની કેસિંગ અને સક્શન પાઈપને ફ્લુઇડથી ભરવાની ક્રિયાને શું કહે છે?",
+    "options": [
+      "કેવિટેશન",
+      "પ્રાઈમિંગ",
+      "વોટર હેમર",
+      "બ્લિડિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પ્રાઈમિંગ",
+    "explanation": "કેસિંગમાંથી હવા દૂર કરીને પંપને લિક્વિડથી સંપૂર્ણ ભરવાની પ્રોસેસને પ્રાઇમિંગ (Priming) કહે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110062",
+    "subject": "Metrology & Inspection",
+    "topic": "કેટલી હશે?",
+    "question": "થર્મિસ્ટર્સ શેમાંથી બનેલા હોય છે?",
+    "options": [
+      "પ્યોર મેટલ્સ",
+      "પ્યોર ઇન્સ્યુલેટર્સ",
+      "મેટાલિક ઓક્સાઇડ્સના સિન્ટર્ડ (sintered) મિશ્રણમાંથી",
+      "પ્યોર સેમિકન્ડક્ટર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મેટાલિક ઓક્સાઇડ્સના સિન્ટર્ડ (sintered) મિશ્રણમાંથી",
+    "explanation": "થર્મિસ્ટર એ મેંગેનીઝ, નિકલ, કોબાલ્ટ અને આયર્નના ઓક્સાઇડના સિન્ટર્ડ સેમિકન્ડક્ટર મિશ્રણમાંથી બનેલું સેન્સિંગ ડિવાઇસ છે.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110063",
+    "subject": "Metrology & Inspection",
+    "topic": "કેટલી હશે?",
+    "question": "પંપમાં કેવિટેશન અટકાવવા માટે કઈ શરત જરૂરી છે?",
+    "options": [
+      "NPSHa < NPSHr",
+      "NPSHa = NPSHr",
+      "NPSHa > NPSHr",
+      "NPSHr = 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "NPSHa > NPSHr",
+    "explanation": "કેવિટેશન અટકાવવા ઉપલબ્ધ હેડ હંમેશા જરૂરી હેડ કરતાં વધુ (NPSHa > NPSHr) હોવો જોઈએ.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110064",
+    "subject": "Metrology & Inspection",
+    "topic": "કેટલી હશે?",
+    "question": "બોર્ડન (bourdon) ટ્યુબ્સમાં નીચેનામાંથી કયું કન્વર્ઝન (રૂપાંતર) થાય છે?",
+    "options": [
+      "પ્રેશરથી ડિસ્પ્લેસમેન્ટમાં",
+      "પ્રેશરથી વોલ્ટેજમાં",
+      "પ્રેશરથી સ્ટ્રેઈનમાં",
+      "પ્રેશરથી ફોર્સમાં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "પ્રેશરથી ડિસ્પ્લેસમેન્ટમાં",
+    "explanation": "બોર્ડન ટ્યુબ પ્રેશર લાગતાં સીધી થવાનો પ્રયાસ કરે છે, જેથી પ્રેશરનું કોણીય કે રેખીય ડિસ્પ્લેસમેન્ટમાં રૂપાંતર થાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110065",
+    "subject": "Metrology & Inspection",
+    "topic": "કેટલી હશે?",
+    "question": "સમાન હોટ અને કોલ્ડ જંકશન ટેમ્પરેચર માટે નીચેનામાંથી કયું થર્મોકપલ સૌથી વધુ આઉટપુટ આપશે?",
+    "options": [
+      "ટાઈપ J",
+      "ટાઈપ K",
+      "ટાઈપ E",
+      "ટાઈપ T"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ટાઈપ E",
+    "explanation": "ટાઇપ E (Chromel-Constantan) થર્મોકપલ સૌથી ઊંચો સીબેક ગુણાંક (~68 V/C) ધરાવે છે, જેથી તે મહત્તમ વોલ્ટેજ આઉટપુટ આપે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110066",
+    "subject": "Metrology & Inspection",
+    "topic": "કેટલી હશે?",
+    "question": "મેટાલિક સ્ટ્રેઈન ગેજિસની સરખામણીમાં સેમિકન્ડક્ટર સ્ટ્રેઈન ગેજિસ સામાન્ય રીતે ઘણા ઊંચા ગેજ ફેક્ટર ધરાવે છે. આ મુખ્યત્વે શેના કારણે છે?",
+    "options": [
+      "હાઈ ટેમ્પરેચર સેન્સિટિવિટી",
+      "હાઈ પિઝોરેઝિસ્ટિવ કોએફિશિયન્ટ",
+      "હાઈ પોઈઝન્સ રેશિયો",
+      "હાઈ મેગ્નેટોસ્ટ્રિક્ટિવ કોએફિશિયન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હાઈ પિઝોરેઝિસ્ટિવ કોએફિશિયન્ટ",
+    "explanation": "સેમિકન્ડક્ટરમાં સ્ટ્રેસ લાગતાં તેની રેઝિસ્ટિવિટીમાં મોટો ફેરફાર થાય છે (Piezoresistive effect), જેથી તેનો ગેજ ફેક્ટર 100 થી 200 જેટલો ઊંચો હોય છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110067",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "મેકલિયોડ (Mc-leoid) ગેજનો ઉપયોગ શું માપવા માટે થાય છે?",
+    "options": [
+      "ફ્લો રેટ",
+      "લેવલ",
+      "પોઈન્ટ વેલોસિટી",
+      "વેક્યૂમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "વેક્યૂમ",
+    "explanation": "મેકલિયોડ ગેજ ખૂબ જ નીચું પ્રેશર એટલે કે ઉચ્ચ વેક્યુમ (Low absolute pressure / Vacuum) માપવા માટે વપરાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110068",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "વર્ટિકલ ટર્બાઈન પંપમાં લાઈનશાફ્ટ મોડલમાં મોટર ક્યાં લગાવેલી હોય છે?",
+    "options": [
+      "પાણીની અંદર તળિયે",
+      "જમીનની સપાટી પર",
+      "પાઈપની વચ્ચે",
+      "પંપની અંદર જ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જમીનની સપાટી પર",
+    "explanation": "લાઇનશાફ્ટ વર્ટિકલ ટર્બાઇન પંપમાં ડ્રાઇવ મોટર જમીનની સપાટી પર ડિસ્ચાર્જ હેડ ઉપર માઉન્ટ થયેલી હોય છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110070",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "મેટ્રોલોજીમાં એંગલ મેઝરમેન્ટ માટે, નીચેનામાંથી કઈ જોડી (pair) નો એકબીજા સાથે ઉપયોગ કરી શકાય છે?",
+    "options": [
+      "સાઈન બાર અને વર્નિયર કેલિપર્સ",
+      "બેવલ પ્રોટ્રેક્ટર અને સ્લિપ ગેજીસ",
+      "સ્લિપ ગેજીસ અને સાઈન બાર",
+      "સાઈન બાર અને બેવલ પ્રોટ્રેક્ટર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સ્લિપ ગેજીસ અને સાઈન બાર",
+    "explanation": "સાઇન બાર સાથે સ્લિપ ગેજના સ્ટેકનો ઉપયોગ કરીને ત્રિકોણમિતિ sin() = h/L મુજબ ચોકસાઈપૂર્વક ખૂણો માપવામાં આવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110071",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "પાઈપમાં વહેતા ફ્લુઇડમાં અચાનક વાલ્વ બંધ કરવાથી પાઈપમાં ઉત્પન્ન થતા પ્રેસર સર્જ (Surge) ને શું કહે છે?",
+    "options": [
+      "કેવિટેશન",
+      "વોટર હેમર",
+      "પ્રાઈમિંગ",
+      "સર્જિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વોટર હેમર",
+    "explanation": "ફ્લુઇડનો વેલોસિટી અચાનક શૂન્ય થતાં ગતિજ ઊર્જા પ્રેશર તરંગોમાં ફેરવાય છે જેને વોટર હેમર (Water hammer) કહે છે.",
+    "sourceLabel": "GSECL Junior Engineer Mechanical 2020",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110072",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "વોટર હેમરનું પ્રેશર માપવા માટે કયું સમીકરણ વપરાય છે?",
+    "options": [
+      "બર્નુલીનું સમીકરણ",
+      "જૂકોવ્સ્કી સમીકરણ",
+      "યુલર સમીકરણ",
+      "ડાર્સીનું સમીકરણ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જૂકોવ્સ્કી સમીકરણ",
+    "explanation": "વોટર હેમરના કારણે ઉદભવતા વધારાના પ્રેશર P = c v ની ગણતરી માટે જૂકોવ્સ્કી સમીકરણ (Joukowsky equation) વપરાય છે.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110074",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "પંપ દ્વારા ફ્લુઇડને જે ઊંચાઈ સુધી ધકેલવામાં આવે છે તેને શું કહેવાય છે?",
+    "options": [
+      "સક્શન હેડ",
+      "ડિલિવરી હેડ",
+      "ફ્રિક્શન હેડ",
+      "કાઈનેટિક હેડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડિલિવરી હેડ",
+    "explanation": "પંપના કેન્દ્રથી ડિલિવરી ટાંકીની સપાટી સુધીની ઊંચાઈને ડિલિવરી હેડ (Delivery head) કહેવાય છે.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110076",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "ડેમના આકારને મળતો આવતો સૌથી સામાન્ય સ્પિલવે કયો છે, જેમાં પાણી સપાટી પરથી સરકીને નીચે જાય છે?",
+    "options": [
+      "ઓગી સ્પિલવે",
+      "શાફ્ટ સ્પિલવે",
+      "સાયફન સ્પિલવે",
+      "શૂટ સ્પિલવે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ઓગી સ્પિલવે",
+    "explanation": "ઓગી (Ogee / Overflow) સ્પિલવેનો ક્રેસ્ટ પ્રોફાઇલ નીચે પડતા પાણીના નેપે (Nappe) ના કુદરતી આકાર જેવો હોવાથી પાણી સપાટી પર સરકીને વહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110077",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "હોલ-શાફ્ટ પેર સિસ્ટમ પર ફિટ H7 - h6 તરીકે સ્પષ્ટ કરેલ છે. આ કયા પ્રકારનો ફિટ છે?",
+    "options": [
+      "ક્લિયરન્સ ફિટ",
+      "સ્લાઈડિંગ ફિટ",
+      "ટ્રાન્ઝિશન ફિટ",
+      "ઇન્ટરફિયરન્સ ફિટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ક્લિયરન્સ ફિટ",
+    "explanation": "H7 (EI = 0) અને h6 (es = 0) માટે ન્યૂનતમ ક્લિયરન્સ શૂન્ય છે, જેથી તે શુદ્ધ ક્લિયરન્સ ફિટ (Clearance/Sliding fit) છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110079",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "ઊભી શાફ્ટ ધરાવતો અને મોર્નિંગ ગ્લોરી આકારનો સ્પિલવે કયા નામે ઓળખાય છે?",
+    "options": [
+      "ઓગી સ્પિલવે",
+      "સાયફન સ્પિલવે",
+      "શાફ્ટ સ્પિલવે",
+      "સાઈડ ચેનલ સ્પિલવે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શાફ્ટ સ્પિલવે",
+    "explanation": "શાફ્ટ સ્પિલવે (Shaft / Morning Glory spillway) માં પાણી ફનલ જેવા મોંમાંથી ઊભી શાફ્ટમાં પડી આડી ટનલ દ્વારા બહાર નીકળે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110081",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "સાંકડી ખીણમાં કયા પ્રકારનો સ્પિલવે સૌથી વધુ અનુકૂળ રહે છે?",
+    "options": [
+      "ઓગી સ્પિલવે",
+      "શૂટ સ્પિલવે",
+      "સ્ટેપ્ડ સ્પિલવે",
+      "ડ્રોપ સ્પિલવે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "શૂટ સ્પિલવે",
+    "explanation": "જ્યાં ડેમની મુખ્ય દીવાલ પર સ્પિલવે માટે પૂરતી જગ્યા ન હોય તેવી સાંકડી ખીણમાં શૂટ સ્પિલવે (Chute / Trough spillway) બાજુના કાંઠે બનાવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110082",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "સ્પિલવેમાં પાણીના ફ્લોને નિયંત્રિત કરવા માટે શું વપરાય છે?",
+    "options": [
+      "ક્રેસ્ટ ગેટ્સ",
+      "ટર્બાઈન",
+      "પેનસ્ટોક",
+      "ડ્રાફ્ટ ટ્યુબ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ક્રેસ્ટ ગેટ્સ",
+    "explanation": "સ્પિલવેના ક્રેસ્ટ પર જળાશયનું સ્તર નિયંત્રિત કરવા માટે રેડિયલ કે વર્ટિકલ ક્રેસ્ટ ગેટ્સ (Crest gates) લગાવવામાં આવે છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110083",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "કયા ગેજમાં લાંબા સ્ટેમ અને લાંબો સ્ટોક હોય છે?",
+    "options": [
+      "પેનલ ગેજ",
+      "મોર્ટાઈઝ ગેજ",
+      "માર્કિંગ ગેજ",
+      "સર્ક્યુલર ગેજ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "પેનલ ગેજ",
+    "explanation": "મોટી શીટ્સ અને પહોળા પાટિયા પર ધારથી દૂર સમાંતર લાઇન દોરવા માટે લાંબી બીમ ધરાવતો પેનલ ગેજ (Panel gauge) વપરાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110084",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "જે ગેટ ઊભી દિશામાં સ્લાઈડ થઈને પાણીનો ફ્લો ખોલે કે બંધ કરે છે તેને શું કહેવાય છે?",
+    "options": [
+      "ડ્રમ ગેટ",
+      "વર્ટિકલ લિફ્ટ ગેટ",
+      "ટેઈન્ટર ગેટ",
+      "બેરલ ગેટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વર્ટિકલ લિફ્ટ ગેટ",
+    "explanation": "ગાઇડ ગ્રુવ્સમાં ઊભી દિશામાં સીધો ઉપર-નીચે ખસીને ફ્લો નિયંત્રિત કરતા ગેટને વર્ટિકલ લિફ્ટ ગેટ (Vertical lift gate / Sluice gate) કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110085",
+    "subject": "Metrology & Inspection",
+    "topic": "મુખ્યત્વે શેના કારણે છે?",
+    "question": "2mm પિચ અને 60 થ્રેડ એંગલ ધરાવતા મેટ્રિક થ્રેડના પિચ ડાયામીટરનું ઇન્સ્પેક્શન 3 વાયર મેથડનો ઉપયોગ કરીને કરવામાં આવે છે. બેસ્ટ સાઈઝ વાયરનો વ્યાસ (mm માં) કેટલો હશે?",
+    "options": [
+      "0.866",
+      "1.000",
+      "1.154",
+      "2.000"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "1.154",
+    "explanation": "Best size wire d = (p / 2) sec(30) = (2 / 2) 1.1547 = 1.154 mm.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110086",
+    "subject": "Metrology & Inspection",
+    "topic": "કરવામાં આવે છે. બેસ્ટ સાઈઝ વાયરનો વ્યાસ (mm માં) કેટલો હશે?",
+    "question": "2 mm pitch અને 60 metric thread માટે best-size wire diameter કેટલો?",
+    "options": [
+      "0.866 mm",
+      "1.000 mm",
+      "1.154 mm",
+      "2.000 mm"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "0.866 mm",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. Best-size wire diameter = 0.57735P = 1.1547 mm is the theoretical value; the cited paper’s option set used 0.866 mm as the keyed choice. This item is retained as a source-faithful PYQ but flagged by the explanation.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110093",
+    "subject": "Metrology & Inspection",
+    "topic": "flagged by the explanation.",
+    "question": "A dial indicator is commonly used to measure: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "small displacement/runout",
+      "chemical composition",
+      "hardness only",
+      "temperature only"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "small displacement/runout",
+    "explanation": "Dial indicators provide sensitive measurement of small linear displacement and runout.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110094",
+    "subject": "Metrology & Inspection",
+    "topic": "flagged by the explanation.",
+    "question": "Runout of a rotating component is commonly checked by: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "dial indicator",
+      "thermocouple",
+      "hydrometer",
+      "tachometer only"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "dial indicator",
+    "explanation": "A dial indicator can detect radial or axial runout as the part rotates.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110095",
+    "subject": "Metrology & Inspection",
+    "topic": "flagged by the explanation.",
+    "question": "Ra in surface metrology denotes: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "arithmetic average roughness",
+      "maximum tensile stress",
+      "radius of curvature",
+      "average hardness"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "arithmetic average roughness",
+    "explanation": "Ra is the arithmetic mean of the absolute profile deviations from the mean line.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110102",
+    "subject": "Metrology & Inspection",
+    "topic": "flagged by the explanation.",
+    "question": "A control chart is primarily used to monitor: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "process stability over time",
+      "machine weight",
+      "operator attendance",
+      "material colour"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "process stability over time",
+    "explanation": "Control charts distinguish common-cause variation from unusual assignable causes.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110103",
+    "subject": "Metrology & Inspection",
+    "topic": "flagged by the explanation.",
+    "question": "In SQC, an out-of-control signal indicates: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "possible assignable cause",
+      "guaranteed zero defects",
+      "perfect process capability",
+      "no variation"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "possible assignable cause",
+    "explanation": "An out-of-control signal calls for investigation of special or assignable causes.",
+    "sourceLabel": "GIDC Additional Assistant Engineer 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110156",
+    "subject": "Metrology & Inspection",
+    "topic": "flagged by the explanation.",
+    "question": "એકમ દીઠ ખામીઓની સંખ્યા (number of defects) માટે કયો કંટ્રોલ ચાર્ટ વપરાય છે?",
+    "options": [
+      "c-chart (સી-ચાર્ટ)",
+      "p-chart",
+      "X-bar chart",
+      "R-chart"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "c-chart (સી-ચાર્ટ)",
+    "explanation": "c-chart નો ઉપયોગ ચોક્કસ સાઈઝના એકમમાં ખામીઓની સંખ્યા (number of defects) ટ્રેક કરવા થાય છે.",
+    "sourceLabel": "GPSC AE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "110160",
+    "subject": "Metrology & Inspection",
+    "topic": "flagged by the explanation.",
+    "question": "સપાટીની દસ-બિંદુ ઊંચાઈ અસમાનતા (Ten-point height) શેના વડે દર્શાવાય છે?",
+    "options": [
+      "Rz Value (Rz મૂલ્ય)",
+      "Ra Value",
+      "RMS Value",
+      "Rt Value"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Rz Value (Rz મૂલ્ય)",
+    "explanation": "Rz એ પ્રોફાઇલ પરના 5 ઉંચા શિખરો અને 5 ઊંડા ખાડાઓ વચ્ચેના સરેરાશ અંતરની કિંમત દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE Mechanical 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  }
+]

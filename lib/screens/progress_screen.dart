@@ -3,8 +3,12 @@ import 'package:flutter/services.dart';
 import '../models/exam_history.dart';
 import '../models/exam_result.dart';
 import '../data/subjects.dart';
+import '../data/nontechnical_subjects.dart';
+import '../data/subject_json_map.dart';
 import '../services/local_storage_service.dart';
 import '../services/question_service.dart';
+import '../services/analytics_service.dart';
+import '../services/answer_checker.dart';
 import 'result_screen.dart';
 import 'package:fl_chart/fl_chart.dart';
 
@@ -17,8 +21,9 @@ class ProgressScreen extends StatefulWidget {
 
 class _ProgressScreenState extends State<ProgressScreen> {
   List<ExamHistory> _history = [];
-  Map<String, int> _topicMistakes = {};
   bool _isLoading = true;
+  String _selectedSubjectFilter = 'All Subjects';
+  String _selectedSortBy = 'Lowest Net %';
 
   @override
   void initState() {
@@ -28,53 +33,53 @@ class _ProgressScreenState extends State<ProgressScreen> {
 
   Future<void> _loadData() async {
     final history = await LocalStorageService.loadExamHistory();
-    final mistakes = await LocalStorageService.loadTopicMistakes();
-    
+
     if (mounted) {
       setState(() {
         _history = history;
-        _topicMistakes = mistakes;
         _isLoading = false;
       });
     }
   }
 
-  double get _avgScore {
-    if (_history.isEmpty) return 0;
-    return _history.map((e) => e.percentage).reduce((a, b) => a + b) / _history.length;
+  List<ExamHistory> get _validHistory =>
+      _history.where((e) => !e.isPracticeRetry).toList();
+
+  double get _avgNetPercentage {
+    final valid = _validHistory;
+    if (valid.isEmpty) return 0.0;
+    final totalPct = valid.map((e) => e.percentage).reduce((a, b) => a + b);
+    return totalPct / valid.length;
   }
 
-  double get _bestScore {
-    if (_history.isEmpty) return 0;
-    return _history.map((e) => e.percentage).reduce((a, b) => a > b ? a : b);
+  double get _bestNetPercentage {
+    final valid = _validHistory;
+    if (valid.isEmpty) return 0.0;
+    return valid.map((e) => e.percentage).reduce((a, b) => a > b ? a : b);
   }
 
-  double get _avgAccuracy {
-    if (_history.isEmpty) return 0;
-    return _history.map((e) => e.accuracy).reduce((a, b) => a + b) / _history.length;
-  }
-
-  int get _totalSolved {
-    return _history.fold(0, (sum, e) => sum + e.correct + e.wrong);
-  }
-
-  List<MapEntry<String, int>> get _weakTopics {
-    final sorted = _topicMistakes.entries.toList()
-      ..sort((a, b) => b.value.compareTo(a.value));
-    return sorted.take(5).toList();
-  }
-
-  Map<String, double> get _subjectAverages {
-    final Map<String, List<double>> subjectScores = {};
+  double get _overallAccuracy {
+    int totalCorrect = 0;
+    int totalAttempted = 0;
     for (var h in _history) {
-      subjectScores.putIfAbsent(h.subject, () => []).add(h.percentage);
+      if (h.isPracticeRetry) continue;
+      totalCorrect += h.correct;
+      totalAttempted += (h.correct + h.wrong);
     }
+    return totalAttempted > 0 ? (totalCorrect / totalAttempted) * 100.0 : 0.0;
+  }
 
-    final Map<String, double> avgs = {};
-    subjectScores.forEach((subject, scores) {
-      avgs[subject] = scores.reduce((a, b) => a + b) / scores.length;
-    });
-    return avgs;
+  int get _totalQuestionsSolved {
+    final Set<String> processedIds = {};
+    int total = 0;
+    for (var h in _history) {
+      if (h.isPracticeRetry) continue;
+      final key = h.id.isNotEmpty ? h.id : '${h.subject}_${h.date}_${h.score}_${h.totalQuestions}';
+      if (processedIds.contains(key)) continue;
+      processedIds.add(key);
+      total += (h.correct + h.wrong);
+    }
+    return total;
   }
 
   Future<void> _clearAllProgress() async {
@@ -123,9 +128,9 @@ class _ProgressScreenState extends State<ProgressScreen> {
                   const SizedBox(height: 24),
                   _buildPerformanceChart(),
                   const SizedBox(height: 24),
-                  _buildWeakTopics(),
+                  _buildWeakTopicsSection(),
                   const SizedBox(height: 24),
-                  _buildSubjectPerformance(),
+                  _buildSubjectPerformanceSection(),
                   const SizedBox(height: 24),
                   _buildRecentHistory(),
                   const SizedBox(height: 32),
@@ -140,6 +145,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
   Widget _buildOverallStats() {
     return Card(
       elevation: 4,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       child: Padding(
         padding: const EdgeInsets.all(20),
         child: Column(
@@ -149,14 +155,17 @@ class _ProgressScreenState extends State<ProgressScreen> {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                _buildStatItem('${_history.length}', 'Tests'),
-                _buildStatItem('${_bestScore.toStringAsFixed(0)}%', 'Best'),
-                _buildStatItem('${_avgScore.toStringAsFixed(0)}%', 'Avg'),
-                _buildStatItem('${_avgAccuracy.toStringAsFixed(0)}%', 'Accuracy'),
+                Expanded(child: _buildStatItem('${_validHistory.length}', 'Total Tests')),
+                Expanded(child: _buildStatItem('${_bestNetPercentage.toStringAsFixed(2)}%', 'Best Net %')),
+                Expanded(child: _buildStatItem('${_avgNetPercentage.toStringAsFixed(2)}%', 'Avg Net %')),
+                Expanded(child: _buildStatItem('${_overallAccuracy.toStringAsFixed(2)}%', 'Accuracy')),
               ],
             ),
             const SizedBox(height: 20),
-            Text('Total Questions Solved: $_totalSolved', style: const TextStyle(color: Colors.grey)),
+            Text(
+              'Total Questions Solved: $_totalQuestionsSolved (Attempted)',
+              style: TextStyle(color: Colors.grey.shade700, fontWeight: FontWeight.w500, fontSize: 13),
+            ),
           ],
         ),
       ),
@@ -164,13 +173,15 @@ class _ProgressScreenState extends State<ProgressScreen> {
   }
 
   Widget _buildPerformanceChart() {
-    if (_history.isEmpty) return const SizedBox.shrink();
+    final validHistory = _validHistory;
+    if (validHistory.isEmpty) return const SizedBox.shrink();
 
-    // Take last 10 tests and reverse to show chronologically
-    final recentHistory = _history.take(10).toList().reversed.toList();
+    // Take last 10 tests and reverse to display in chronological order
+    final recentHistory = validHistory.take(10).toList().reversed.toList();
 
     return Card(
       elevation: 4,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
@@ -180,36 +191,50 @@ class _ProgressScreenState extends State<ProgressScreen> {
               '📈 Score Trend (Last 10 Tests)',
               style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
             ),
+            const SizedBox(height: 4),
+            const Text(
+              'માર્ક્સ નેગેટિવ ડિડક્શન પછીની નેટ ટકાવારી (Net %)',
+              style: TextStyle(fontSize: 11.5, color: Colors.grey),
+            ),
             const SizedBox(height: 20),
             SizedBox(
-              height: 180,
+              height: 200,
               child: LineChart(
                 LineChartData(
-                  gridData: const FlGridData(show: false),
-                  titlesData: const FlTitlesData(
-                    leftTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-                    topTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-                    rightTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-                    bottomTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
+                  gridData: const FlGridData(show: true, drawVerticalLine: false),
+                  titlesData: FlTitlesData(
+                    leftTitles: AxisTitles(
+                      sideTitles: SideTitles(
+                        showTitles: true,
+                        reservedSize: 32,
+                        getTitlesWidget: (val, meta) => Text(
+                          '${val.toInt()}%',
+                          style: const TextStyle(fontSize: 9, color: Colors.grey),
+                        ),
+                      ),
+                    ),
+                    topTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
+                    rightTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
+                    bottomTitles: const AxisTitles(sideTitles: SideTitles(showTitles: false)),
                   ),
                   borderData: FlBorderData(show: false),
                   minX: 0,
-                  maxX: (recentHistory.length - 1).toDouble(),
+                  maxX: (recentHistory.length - 1).toDouble().clamp(0, 9),
                   minY: 0,
                   maxY: 100,
                   lineBarsData: [
                     LineChartBarData(
                       spots: recentHistory.asMap().entries.map((e) {
-                        return FlSpot(e.key.toDouble(), e.value.percentage);
+                        return FlSpot(e.key.toDouble(), e.value.percentage.clamp(0.0, 100.0));
                       }).toList(),
                       isCurved: true,
-                      color: Colors.blue,
-                      barWidth: 4,
+                      color: Colors.blue.shade700,
+                      barWidth: 3.5,
                       isStrokeCapRound: true,
                       dotData: const FlDotData(show: true),
                       belowBarData: BarAreaData(
                         show: true,
-                        color: Colors.blue.withValues(alpha: 0.2),
+                        color: Colors.blue.withValues(alpha: 0.15),
                       ),
                     ),
                   ],
@@ -225,53 +250,255 @@ class _ProgressScreenState extends State<ProgressScreen> {
   Widget _buildStatItem(String value, String label) {
     return Column(
       children: [
-        Text(value, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: Colors.blue)),
-        Text(label, style: const TextStyle(fontSize: 12, color: Colors.grey)),
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(value, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.blue)),
+        ),
+        const SizedBox(height: 4),
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(label, style: const TextStyle(fontSize: 11.5, color: Colors.grey)),
+        ),
       ],
     );
   }
 
-  Widget _buildWeakTopics() {
-    final weak = _weakTopics;
-    if (weak.isEmpty) return const SizedBox.shrink();
+  Widget _buildWeakTopicsSection() {
+    final allTopicAccuracies = AnalyticsService.calculateTopicAccuracies(_history);
+
+    // Filter by subject if selected
+    List<TopicAccuracy> filtered = allTopicAccuracies;
+    if (_selectedSubjectFilter != 'All Subjects') {
+      final selectedNorm = SubjectJsonMap.normalizeSubjectName(_selectedSubjectFilter);
+      filtered = filtered.where((t) => SubjectJsonMap.normalizeSubjectName(t.subject) == selectedNorm).toList();
+    }
+
+    // Filter genuine weak topics with sufficient data (>= 5 attempts and Net % < 60%)
+    List<TopicAccuracy> weakTopics = filtered.where((t) => !t.insufficientData && t.isWeak).toList();
+
+    // Sort according to selection
+    if (_selectedSortBy == 'Lowest Net %') {
+      weakTopics.sort((a, b) => a.netPercentage.compareTo(b.netPercentage));
+    } else if (_selectedSortBy == 'Lowest Accuracy') {
+      weakTopics.sort((a, b) => a.accuracyPercentage.compareTo(b.accuracyPercentage));
+    } else if (_selectedSortBy == 'Most Attempts') {
+      weakTopics.sort((a, b) => b.totalAttempts.compareTo(a.totalAttempts));
+    }
+
+    final allSubjectsList = [...technicalSubjects, ...nonTechnicalSubjects];
+    final subjectOptions = ['All Subjects', ...allSubjectsList.map((s) => s.name)];
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text('⚠ Weak Topics', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: Colors.redAccent)),
-        const SizedBox(height: 10),
-        ...weak.map((e) => Card(
-          margin: const EdgeInsets.only(bottom: 8),
-          child: ListTile(
-            leading: const Icon(Icons.warning_amber_rounded, color: Colors.orange),
-            title: Text(e.key),
-            trailing: Text('${e.value} mistakes', style: const TextStyle(color: Colors.red, fontWeight: FontWeight.bold)),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            const Expanded(
+              child: Text(
+                '⚠️ Weak Topic Analytics',
+                style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold, color: Colors.redAccent),
+              ),
+            ),
+            PopupMenuButton<String>(
+              initialValue: _selectedSortBy,
+              onSelected: (val) => setState(() => _selectedSortBy = val),
+              icon: const Icon(Icons.sort_rounded, size: 20),
+              itemBuilder: (context) => const [
+                PopupMenuItem(value: 'Lowest Net %', child: Text('Sort: Lowest Net %')),
+                PopupMenuItem(value: 'Lowest Accuracy', child: Text('Sort: Lowest Accuracy')),
+                PopupMenuItem(value: 'Most Attempts', child: Text('Sort: Most Attempts')),
+              ],
+            ),
+          ],
+        ),
+        const SizedBox(height: 8),
+
+        // Subject Filter Bar
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            children: subjectOptions.map((subj) {
+              final isSelected = _selectedSubjectFilter == subj;
+              return Padding(
+                padding: const EdgeInsets.only(right: 6),
+                child: FilterChip(
+                  selected: isSelected,
+                  label: Text(subj, style: TextStyle(fontSize: 11.5, color: isSelected ? Colors.white : Colors.black87)),
+                  selectedColor: Colors.red.shade600,
+                  onSelected: (val) {
+                    setState(() {
+                      _selectedSubjectFilter = subj;
+                    });
+                  },
+                ),
+              );
+            }).toList(),
           ),
-        )),
+        ),
+        const SizedBox(height: 12),
+
+        if (weakTopics.isEmpty)
+          Card(
+            color: Colors.amber.shade50.withValues(alpha: 0.6),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                children: [
+                  const Icon(Icons.info_outline, color: Colors.orange, size: 28),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      _history.isEmpty
+                          ? 'હજી સુધી કોઈ ટેસ્ટ આપેલ નથી. Weak Topics વિશ્લેષણ માટે ટેસ્ટ સોલ્વ કરો.'
+                          : 'Not enough attempt data for this filter. પૂરતો ડેટા નથી — ચોક્કસ Weak Topics વિશ્લેષણ જોવા માટે ઓછામાં ઓછા 5 પ્રશ્નો ઉકેલો.',
+                      style: const TextStyle(fontSize: 13, height: 1.4, color: Colors.black87),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          )
+        else
+          ...weakTopics.take(6).map((t) => Card(
+                margin: const EdgeInsets.only(bottom: 8),
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                child: Padding(
+                  padding: const EdgeInsets.all(12),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          const Icon(Icons.warning_amber_rounded, color: Colors.red, size: 20),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              '${t.subject} - ${t.subTopic}',
+                              style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13.5),
+                            ),
+                          ),
+                          Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                            decoration: BoxDecoration(
+                              color: Colors.red.shade100,
+                              borderRadius: BorderRadius.circular(8),
+                            ),
+                            child: Text(
+                              'Net: ${t.netPercentage.toStringAsFixed(2)}%',
+                              style: TextStyle(color: Colors.red.shade900, fontWeight: FontWeight.bold, fontSize: 12),
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 8),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          Text('પ્રયાસ: ${t.totalAttempts}', style: const TextStyle(fontSize: 12, color: Colors.grey)),
+                          Text('✅ સાચા: ${t.correctCount}', style: const TextStyle(fontSize: 12, color: Colors.green)),
+                          Text('❌ ખોટા: ${t.wrongCount}', style: const TextStyle(fontSize: 12, color: Colors.red)),
+                          Text('Acc: ${t.accuracyPercentage.toStringAsFixed(1)}%', style: const TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Colors.indigo)),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              )),
       ],
     );
   }
 
-  Widget _buildSubjectPerformance() {
-    final subjectAvgs = _subjectAverages;
+  Widget _buildSubjectPerformanceSection() {
+    // Subject net performance calculation across completed tests
+    final Map<String, _SubjectCounter> subjectCounters = {};
+
+    for (final h in _history) {
+      if (h.isPracticeRetry) continue;
+      if (h.questions.isNotEmpty) {
+        for (int i = 0; i < h.questions.length; i++) {
+          final q = h.questions[i];
+          final sel = i < h.selectedAnswers.length ? h.selectedAnswers[i] : null;
+          final msqSel = i < h.selectedMSQAnswers.length ? h.selectedMSQAnswers[i] : <int>[];
+
+          final isNotAnswered = q.isMSQ ? msqSel.isEmpty : sel == null;
+          if (isNotAnswered) continue;
+
+          String rawSubj = q.subject.trim();
+          if (rawSubj.isEmpty || rawSubj == 'Mock Test' || rawSubj == 'Full Mock Test' || rawSubj.startsWith('Part-B')) {
+            rawSubj = h.subject.trim();
+          }
+
+          final normSubj = SubjectJsonMap.normalizeSubjectName(rawSubj);
+          if (normSubj.isEmpty || normSubj == 'Mock Test' || normSubj == 'Full Mock Test' || normSubj.startsWith('Part-B')) {
+            continue;
+          }
+
+          subjectCounters.putIfAbsent(normSubj, () => _SubjectCounter(subject: normSubj));
+
+          final isCorrect = AnswerChecker.isCorrect(
+            isMSQ: q.isMSQ,
+            selectedAnswer: sel,
+            selectedAnswers: msqSel,
+            correctAnswer: q.correctAnswer,
+            correctAnswers: q.correctAnswers,
+          );
+
+          subjectCounters[normSubj]!.attempted++;
+          if (isCorrect) {
+            subjectCounters[normSubj]!.correct++;
+          } else {
+            subjectCounters[normSubj]!.wrong++;
+          }
+        }
+      } else {
+        String rawSubj = h.subject.trim();
+        final normSubj = SubjectJsonMap.normalizeSubjectName(rawSubj);
+        if (normSubj.isEmpty || normSubj == 'Mock Test' || normSubj == 'Full Mock Test' || normSubj.startsWith('Part-B')) {
+          continue;
+        }
+
+        subjectCounters.putIfAbsent(normSubj, () => _SubjectCounter(subject: normSubj));
+        subjectCounters[normSubj]!.attempted += (h.correct + h.wrong);
+        subjectCounters[normSubj]!.correct += h.correct;
+        subjectCounters[normSubj]!.wrong += h.wrong;
+      }
+    }
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text('વિષય મુજબ પરફોર્મન્સ', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+        const Text('વિષય મુજબ પરફોર્મન્સ (Subject Net Performance)', style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
         const SizedBox(height: 12),
-        ...technicalSubjects.map((s) {
-          final avg = subjectAvgs[s.name] ?? 0;
-          Color barColor = Colors.red;
-          if (avg >= 80) {
-            barColor = Colors.teal;
-          } else if (avg >= 70) {
-            barColor = Colors.blue;
-          } else if (avg >= 50) {
-            barColor = Colors.orange;
+        ...[...technicalSubjects, ...nonTechnicalSubjects].map((s) {
+          final counter = subjectCounters[s.name];
+          final int attempted = counter?.attempted ?? 0;
+          final int correct = counter?.correct ?? 0;
+          final int wrong = counter?.wrong ?? 0;
+
+          final double posMarks = correct * 1.0;
+          final double negMarks = wrong * 0.25;
+          final double netMarks = posMarks - negMarks;
+          final double maxAttemptedMarks = attempted * 1.0;
+
+          final bool hasData = attempted > 0;
+          final double netPct = maxAttemptedMarks > 0 ? (netMarks / maxAttemptedMarks) * 100.0 : 0.0;
+
+          Color barColor = Colors.grey;
+          if (hasData) {
+            if (netPct >= 75) {
+              barColor = Colors.teal;
+            } else if (netPct >= 60) {
+              barColor = Colors.blue;
+            } else {
+              barColor = Colors.red;
+            }
           }
 
           return Card(
             margin: const EdgeInsets.only(bottom: 10),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
             child: Padding(
               padding: const EdgeInsets.all(14),
               child: Column(
@@ -288,19 +515,40 @@ class _ProgressScreenState extends State<ProgressScreen> {
                         ),
                       ),
                       const SizedBox(width: 8),
-                      Text('${avg.toStringAsFixed(0)}%', style: TextStyle(fontWeight: FontWeight.bold, color: barColor)),
+                      Text(
+                        hasData ? 'Net: ${netPct.toStringAsFixed(2)}%' : 'Insufficient Data',
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 13,
+                          color: hasData ? barColor : Colors.grey,
+                        ),
+                      ),
                     ],
                   ),
-                  const SizedBox(height: 8),
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(6),
-                    child: LinearProgressIndicator(
-                      value: avg / 100,
-                      minHeight: 8,
-                      backgroundColor: Colors.grey.shade200,
-                      valueColor: AlwaysStoppedAnimation<Color>(barColor),
+                  const SizedBox(height: 6),
+                  if (hasData) ...[
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Text('પ્રયાસ: $attempted', style: const TextStyle(fontSize: 11, color: Colors.grey)),
+                        Text('✅ સાચા: $correct', style: const TextStyle(fontSize: 11, color: Colors.green)),
+                        Text('❌ ખોટા: $wrong', style: const TextStyle(fontSize: 11, color: Colors.red)),
+                        Text('Net Marks: ${netMarks.toStringAsFixed(2)}', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: Colors.indigo)),
+                      ],
                     ),
-                  ),
+                    const SizedBox(height: 8),
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(6),
+                      child: LinearProgressIndicator(
+                        value: (netPct / 100.0).clamp(0.0, 1.0),
+                        minHeight: 8,
+                        backgroundColor: Colors.grey.shade200,
+                        valueColor: AlwaysStoppedAnimation<Color>(barColor),
+                      ),
+                    ),
+                  ] else ...[
+                    const Text('આ વિષય માટે પૂરતો ટેસ્ટ અટેમ્પ્ટ ડેટા મળ્યો નથી.', style: TextStyle(fontSize: 11, color: Colors.grey)),
+                  ],
                 ],
               ),
             ),
@@ -321,6 +569,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
         const SizedBox(height: 10),
         ...recent.map((h) => Card(
           margin: const EdgeInsets.only(bottom: 8),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
           child: ListTile(
             dense: true,
             onTap: () async {
@@ -360,13 +609,19 @@ class _ProgressScreenState extends State<ProgressScreen> {
               }
             },
             title: Text(h.subject, style: const TextStyle(fontWeight: FontWeight.bold)),
-            subtitle: Text(h.subTopic),
+            subtitle: Text('${h.subTopic} • ${h.date.contains('T') ? h.date.split('T')[0] : h.date}'),
             trailing: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [
-                Text('${h.percentage.toStringAsFixed(1)}%', style: const TextStyle(fontWeight: FontWeight.bold, color: Colors.blue)),
-                Text(h.date.contains('T') ? h.date.split('T')[0] : h.date, style: const TextStyle(fontSize: 10, color: Colors.grey)),
+                Text(
+                  'Net: ${h.percentage.toStringAsFixed(2)}%',
+                  style: const TextStyle(fontWeight: FontWeight.bold, color: Colors.blue),
+                ),
+                Text(
+                  '${h.score.toStringAsFixed(2)} / ${h.totalQuestions}',
+                  style: const TextStyle(fontSize: 10, color: Colors.grey),
+                ),
               ],
             ),
           ),
@@ -479,4 +734,13 @@ class _ProgressScreenState extends State<ProgressScreen> {
       ),
     );
   }
+}
+
+class _SubjectCounter {
+  final String subject;
+  int attempted = 0;
+  int correct = 0;
+  int wrong = 0;
+
+  _SubjectCounter({required this.subject});
 }

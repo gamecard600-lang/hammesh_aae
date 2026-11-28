@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import '../../models/formula.dart';
 import '../../services/study_material_loader.dart';
 import '../../services/formula_pdf_service.dart';
+import '../../widgets/math_text.dart';
 import 'formula_flashcard_screen.dart';
 
 class FormulaSheetScreen extends StatefulWidget {
@@ -79,7 +80,7 @@ class _FormulaSheetScreenState extends State<FormulaSheetScreen> {
                               mainAxisAlignment: MainAxisAlignment.spaceBetween,
                               children: [
                                 Expanded(
-                                  child: Text(
+                                  child: MathText(
                                     f.title,
                                     style: const TextStyle(
                                       fontWeight: FontWeight.bold,
@@ -117,14 +118,15 @@ class _FormulaSheetScreenState extends State<FormulaSheetScreen> {
                                       borderRadius: BorderRadius.circular(10),
                                       border: Border.all(color: Theme.of(context).dividerColor),
                                     ),
-                                    child: Text(
-                                      f.formula,
-                                      style: const TextStyle(
-                                        fontSize: 18,
-                                        fontWeight: FontWeight.bold,
-                                        fontFamily: 'monospace',
+                                    child: Center(
+                                      child: MathText(
+                                        f.formula,
+                                        style: const TextStyle(
+                                          fontSize: 18,
+                                          fontWeight: FontWeight.bold,
+                                        ),
+                                        textAlign: TextAlign.center,
                                       ),
-                                      textAlign: TextAlign.center,
                                     ),
                                   ),
                                 ),
@@ -146,7 +148,7 @@ class _FormulaSheetScreenState extends State<FormulaSheetScreen> {
                               ],
                             ),
                             const SizedBox(height: 12),
-                            Text(
+                            MathText(
                               f.description,
                               style: TextStyle(
                                 color: Colors.grey.shade700,

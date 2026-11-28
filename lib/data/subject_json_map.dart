@@ -14,5 +14,32 @@ class SubjectJsonMap {
     'Computer Integrated Manufacturing': 'computer_integrated_manufacturing.json',
     'Operations Research': 'operations_research.json',
     'Current Trends & Recent Advancements': 'current_trends_recent_advancements.json',
+    'ભારતીય બંધારણ': 'indian_constitution.json',
+    'Constitution of India': 'indian_constitution.json',
+    'સામાન્ય વર્તમાન પ્રવાહો': 'current_affairs.json',
+    'Current Affairs': 'current_affairs.json',
   };
+
+  static String normalizeSubjectName(String rawSubject) {
+    final trimmed = rawSubject.trim();
+    if (trimmed.isEmpty) return trimmed;
+    final lower = trimmed.toLowerCase();
+
+    if (lower == 'current affairs' || lower == 'સામાન્ય વર્તમાન પ્રવાહો') {
+      return 'સામાન્ય વર્તમાન પ્રવાહો';
+    }
+    if (lower == 'indian constitution' || lower == 'constitution of india' || lower == 'ભારતીય બંધારણ') {
+      return 'ભારતીય બંધારણ';
+    }
+
+    for (final key in files.keys) {
+      if (key.toLowerCase() == lower) {
+        if (files[key] == 'current_affairs.json') return 'સામાન્ય વર્તમાન પ્રવાહો';
+        if (files[key] == 'indian_constitution.json') return 'ભારતીય બંધારણ';
+        return key;
+      }
+    }
+
+    return trimmed;
+  }
 }

@@ -44,22 +44,26 @@ class AiDashboardView extends StatelessWidget {
                 child: const Icon(Icons.smart_toy, color: Colors.lightBlueAccent, size: 24),
               ),
               const SizedBox(width: 12),
-              const Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    '🤖 AAE AI Study Assistant',
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontWeight: FontWeight.bold,
-                      fontSize: 16,
+              const Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      '🤖 AAE AI Study Assistant',
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontWeight: FontWeight.bold,
+                        fontSize: 16,
+                      ),
+                      overflow: TextOverflow.ellipsis,
                     ),
-                  ),
-                  Text(
-                    'Smart Context-Aware Exam Companion',
-                    style: TextStyle(color: Colors.white60, fontSize: 11),
-                  ),
-                ],
+                    Text(
+                      'Smart Context-Aware Exam Companion',
+                      style: TextStyle(color: Colors.white60, fontSize: 11),
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ],
+                ),
               ),
             ],
           ),

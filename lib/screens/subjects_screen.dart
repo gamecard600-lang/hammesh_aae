@@ -2,9 +2,12 @@ import 'package:flutter/material.dart';
 import '../models/subject.dart';
 import '../models/practice_mode.dart';
 import '../data/subjects.dart';
+import '../data/nontechnical_subjects.dart';
 import '../services/question_service.dart';
+import '../services/youtube_service.dart';
 import 'topic_screen.dart';
 import 'question_practice_screen.dart';
+import 'current_affairs/current_affairs_dashboard_screen.dart';
 import 'study_material/study_material_topic_list_screen.dart';
 
 class SubjectsScreen extends StatefulWidget {
@@ -36,9 +39,8 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
         isLoading = false;
       });
     } else {
-      // Handle other categories or empty list
       setState(() {
-        subjects = [];
+        subjects = nonTechnicalSubjects;
         isLoading = false;
       });
     }
@@ -110,6 +112,11 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   IconButton(
+                    icon: const Icon(Icons.play_circle_fill, color: Colors.red),
+                    tooltip: 'Full Subject YouTube Playlist (Hindi)',
+                    onPressed: () => YouTubeService.launchSubjectPlaylist(subject.name),
+                  ),
+                  IconButton(
                     icon: const Icon(Icons.menu_book, color: Colors.purple),
                     tooltip: 'Study Material',
                     onPressed: () {
@@ -135,14 +142,25 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                 ],
               ),
               onTap: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (context) => TopicScreen(
-                      subject: subject,
+                if (subject.name == 'Current Affairs' || subject.name == 'સામાન્ય વર્તમાન પ્રવાહો') {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => CurrentAffairsDashboardScreen(
+                        subject: subject,
+                      ),
                     ),
-                  ),
-                );
+                  );
+                } else {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => TopicScreen(
+                        subject: subject,
+                      ),
+                    ),
+                  );
+                }
               },
             ),
           );

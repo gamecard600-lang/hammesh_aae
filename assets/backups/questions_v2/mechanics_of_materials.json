@@ -1,0 +1,6088 @@
+[
+  {
+    "id": "70001",
+    "subject": "Mechanics of Materials",
+    "topic": "Stress Strain",
+    "question": "02. સ્ટ્રેસ નો S.I. એકમ કયો છે?",
+    "options": [
+      "N/m",
+      "N/m",
+      "Nm",
+      "N"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "N/m",
+    "explanation": "સ્ટ્રેસ એ એકમ ક્ષેત્રફળ દીઠ લાગતું આંતરિક બળ હોવાથી તેનો S.I. એકમ N/m (પાસ્કલ) છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70003",
+    "subject": "Mechanics of Materials",
+    "topic": "Stress Strain",
+    "question": "04. હૂકનો નિયમ ક્યાં સુધી સાચો છે?",
+    "options": [
+      "ચીલ્ડ પોઈન્ટ",
+      "ઇલાસ્ટિક લિમિટ",
+      "લિમિટ ઓફ પ્રપોશનાલિટી",
+      "બ્રેકિંગ પોઈન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "લિમિટ ઓફ પ્રપોશનાલિટી",
+    "explanation": "હૂકનો નિયમ (સ્ટ્રેસ સ્ટ્રેઈન) પ્રમાણસરતાની મર્યાદા (Limit of Proportionality) સુધી જ માન્ય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70005",
+    "subject": "Mechanics of Materials",
+    "topic": "Stress Strain",
+    "question": "07. જ્યારે કોઈ પદાર્થને ગરમ કરવામાં આવે અને તેને મુક્ત રીતે વિસ્તરણ થતાં રોકવામાં આવે, તો તેમાં કયો સ્ટ્રેસ ઉત્પન્ન થાય છે?",
+    "options": [
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "શીયર સ્ટ્રેસ",
+      "કોમ્પ્રેસિવ સ્ટ્રેસ",
+      "પ્રિન્સિપલ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોમ્પ્રેસિવ સ્ટ્રેસ",
+    "explanation": "વિસ્તરણ અટકાવવાથી પદાર્થમાં કોમ્પ્રેસિવ (સંકોચન) સ્ટ્રેસ પેદા થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70006",
+    "subject": "Mechanics of Materials",
+    "topic": "થાય છે?",
+    "question": "08. જો સ્ટીલના સળિયાને ગરમ કરવામાં આવે અને તેને મુક્ત રીતે વિસ્તરણ થવા દેવામાં આવે, તો તેમાં કયો સ્ટ્રેસ ઉત્પન્ન થશે?",
+    "options": [
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "કોમ્પ્રેસિવ સ્ટ્રેસ",
+      "કોઈ સ્ટ્રેસ ઉત્પન્ન થશે નહીં",
+      "શીયર સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોઈ સ્ટ્રેસ ઉત્પન્ન થશે નહીં",
+    "explanation": "અવરોધ વિના મુક્ત વિસ્તરણ થવાથી તેમાં કોઈ સ્ટ્રેસ ઉત્પન્ન થતો નથી.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70009",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "011. જે સ્ટ્રેન બળની દિશામાં ઉત્પન્ન થાય છે, તેને કયો સ્ટ્રેન કહેવાય છે?",
+    "options": [
+      "લેટરલ સ્ટ્રેન",
+      "વોલ્યુમેટ્રિક સ્ટ્રેન",
+      "લીનિયર સ્ટ્રેન",
+      "શીયર સ્ટ્રેન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "લીનિયર સ્ટ્રેન",
+    "explanation": "લાગતા બળની દિશામાં ઉત્પન્ન થતા સ્ટ્રેઈનને લીનિયર સ્ટ્રેઈન કહે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70012",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "014. માઈલ્ડ સ્ટીલના સ્ટ્રેસ-સ્ટ્રેન ડાયાગ્રામમાં કયા પોઈન્ટ પર મટીરીયલ પ્લાસ્ટિક ડિફોર્મેશન શરૂ કરે છે?",
+    "options": [
+      "અલ્ટીમેટ પોઇન્ટ",
+      "યીલ્ડ પોઇન્ટ",
+      "ફ્રેક્ચર પોઇન્ટ",
+      "ઈલાસ્ટિક લિમિટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "યીલ્ડ પોઇન્ટ",
+    "explanation": "યીલ્ડ પોઈન્ટ પછી મટીરીયલમાં કાયમી પ્લાસ્ટિક ડિફોર્મેશન શરૂ થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70013",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "016. એકસમાન આડછેદવાળા સળિયામાં તેના પોતાના વજનને કારણે થતું કુલ વિસ્તરણ, તે જ વજન છેડે લટકાવવાથી થતા વિસ્તરણ કરતા કેટલું હોય છે?",
+    "options": [
+      "સમાન",
+      "અડધું",
+      "બમણું",
+      "ચોથા ભાગનું"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "અડધું",
+    "explanation": "પોતાના વજનથી થતું વિસ્તરણ WL/(2AE) એ છેડે વજન લટકાવવાના વિસ્તરણ WL/(AE) કરતાં અડધું હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70015",
+    "subject": "Mechanics of Materials",
+    "topic": "વિસ્તરણ કરતા કેટલું હોય છે?",
+    "question": "019. સ્ટ્રેનનો એકમ કયો છે?",
+    "options": [
+      "N/m",
+      "mm",
+      "એકમ રહિત",
+      "m/s"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એકમ રહિત",
+    "explanation": "સ્ટ્રેઈન એ સમાન પરિમાણોનો ગુણોત્તર હોવાથી એકમ રહિત છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70029",
+    "subject": "Mechanics of Materials",
+    "topic": "વિસ્તરણ કરતા કેટલું હોય છે?",
+    "question": "039, જ્યારે l લંબાઈ અને d વ્યાસ ધરાવતા બારને ઉપરના છેડે ફિક્સ કરીને મુક્ત રીતે લટકાવવામાં આવે, ત્યારે તેના પોતાના વજનને કારણે બારમાં કેટલું કુલ ઇલોન્ગેશન ઉત્પન્ન થાય છે?",
+    "options": [
+      "wl / 2E",
+      "wl / 2E",
+      "wl / 2E",
+      "wl / 2E"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "wl / 2E",
+    "explanation": "એકમ વોલ્યુમના વજન w માટે સ્વ-વજનથી ઇલોન્ગેશન = wl / (2E) થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70032",
+    "subject": "Mechanics of Materials",
+    "topic": "વજનને કારણે બારમાં કેટલું કુલ ઇલોન્ગેશન ઉત્પન્ન થાય છે?",
+    "question": "Q42. બંને છેડે ફિક્સ કરેલા L લંબાઈ અને D વ્યાસના સ્ટીલ રોડને સમાન રીતે T ટેમ્પરેચર સુધી ગરમ કરવામાં આવે છે. જો યંગ્સ મોડ્યુલસ E અને કોઍફિશિયન્ટ ઑફ લિનિયર-એક્સપાન્શન હોય, તો રોડમાં થર્મલ સ્ટ્રેસ કેટલો હશે?",
+    "options": [
+      "T",
+      "TE",
+      "TEL",
+      "0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "TE",
+    "explanation": "બંને છેડે ફિક્સ રોડ માટે થર્મલ સ્ટ્રેસ = T E થાય છે. 246",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70037",
+    "subject": "Mechanics of Materials",
+    "topic": "યંગ્સ મોડ્યુલસ E અને કોઍફિશિયન્ટ ઑફ લિનિયર-એક્સપાન્શન હોય, તો રોડમાં થર્મલ સ્ટ્રેસ કેટલો હશે?",
+    "question": "048. 5 mm ના સ્ટીલ બારને 12C થી 50C સુધી ગરમ કરવામાં આવે છે અને તે મુક્ત રીતે ઍક્સપાન્ડ થઈ શકે છે. બારમાં કયો સ્ટ્રેસ ઉત્પન્ન થશે?",
+    "options": [
+      "કોઈ સ્ટ્રેસ નહિ",
+      "શિયર સ્ટ્રેસ",
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "કોમ્પ્રેસિવ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કોઈ સ્ટ્રેસ નહિ",
+    "explanation": "કોઈ અવરોધ ન હોવાથી મુક્ત વિસ્તરણમાં કોઈ સ્ટ્રેસ ઉત્પન્ન થતો નથી.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70040",
+    "subject": "Mechanics of Materials",
+    "topic": "કયો સ્ટ્રેસ ઉત્પન્ન થશે?",
+    "question": "051. સમાન મટિરિયલના બે ટેપરિંગ બાર પર ટેન્સાઈલ લોડ P લાગે છે. બંને બારની લંબાઈ સમાન છે. દરેક બારનો મોટો વ્યાસ D છે. બાર A ના નાના છેડાનો વ્યાસ D/2 છે અને બાર B નો D/3 છે. બાર A અને બાર B ના ઇલોન્ગેશનનો ગુણોત્તર શું હશે?",
+    "options": [
+      "3:2",
+      "2:3",
+      "4:9",
+      "1:3"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "2:3",
+    "explanation": "ટેપરિંગ બારનું ઇલોન્ગેશન 1/d હોવાથી: A/B = (D/3) / (D/2) = 2/3 એટલે કે 2:3.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70043",
+    "subject": "Mechanics of Materials",
+    "topic": "છે. બાર A ના નાના છેડાનો વ્યાસ D/2 છે અને બાર B નો D/3 છે. બાર A અને બાર B ના ઇલોન્ગેશનનો ગુણોત્તર શું હશે?",
+    "question": "054. સ્પેસિમેનને અનલોડ કરતી વખતે જ્યાં સુધી સ્ટ્રેઈનની ટકાવારીમાં ચોક્કસ પરમેનન્ટ સેટ (permanent set) બાકી રહે તે સ્ટ્રેસના મૂલ્યને શું કહેવાય છે?",
+    "options": [
+      "અલ્ટીમેટ સ્ટ્રેસ",
+      "પ્રૂફ સ્ટ્રેસ",
+      "કોન્સન્ટ્રેશન સ્ટ્રેસ",
+      "બ્રેકિંગ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પ્રૂફ સ્ટ્રેસ",
+    "explanation": "ચોક્કસ પરમેનન્ટ સેટ (દા.ત. 0.2%) માટેના સ્ટ્રેસને પ્રૂફ સ્ટ્રેસ (Proof Stress) કહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70044",
+    "subject": "Mechanics of Materials",
+    "topic": "તે સ્ટ્રેસના મૂલ્યને શું કહેવાય છે?",
+    "question": "056. ફેક્ટર ઓફ સેફ્ટી એ કોનો ગુણોત્તર છે?",
+    "options": [
+      "અલ્ટીમેટ સ્ટ્રેસ અને વર્કિંગ સ્ટ્રેસ",
+      "વર્કિંગ સ્ટ્રેસ અને યીલ્ડ સ્ટ્રેસ",
+      "બ્રેકિંગ સ્ટ્રેસ અને યીલ્ડ સ્ટ્રેસ",
+      "ઇલાસ્ટિક સ્ટ્રેસ અને વર્કિંગ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "અલ્ટીમેટ સ્ટ્રેસ અને વર્કિંગ સ્ટ્રેસ",
+    "explanation": "ફેક્ટર ઓફ સેફ્ટી = અલ્ટીમેટ સ્ટ્રેસ / વર્કિંગ સ્ટ્રેસ.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70080",
+    "subject": "Mechanics of Materials",
+    "topic": "તે સ્ટ્રેસના મૂલ્યને શું કહેવાય છે?",
+    "question": "098. L લંબાઈનો એક રોડ D1 વ્યાસથી D2 વ્યાસ સુધી સમાન રીતે ટેપર થાય છે અને તેના પર P એક્સિયલ ટેન્સાઈલ લોડ લાગે છે. રોડનું એક્સટેન્શન કેટલું હશે?",
+    "options": [
+      "PL / (4ED1D2)",
+      "4PL / (ED1D2)",
+      "EL / (4D1D2)",
+      "4PEL / (D1D2)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "4PL / (ED1D2)",
+    "explanation": "ટેપરિંગ સર્ક્યુલર બાર માટે વિસ્તરણ = 4PL / ( E D1 D2) થાય છે. 247",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70131",
+    "subject": "Mechanics of Materials",
+    "topic": "લાગે છે. રોડનું એક્સટેન્શન કેટલું હશે?",
+    "question": "Q163. 5 mm ના સ્ટીલ બારને 15C થી 40C સુધી ગરમ કરવામાં આવે છે અને તે મુક્ત રીતે એક્સપાન્ડ થઈ શકે છે. બારમાં શું ઉત્પન્ન થશે?",
+    "options": [
+      "કોઈ સ્ટ્રેસ નહિ",
+      "શિયર સ્ટ્રેસ",
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "કોમ્પ્રેસિવ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કોઈ સ્ટ્રેસ નહિ",
+    "explanation": "મુક્ત વિસ્તરણ થવાથી કોઈ થર્મલ સ્ટ્રેસ ઉત્પન્ન થતો નથી.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70150",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "0190. આપેલ મટિરિયલમાં સ્ટ્રેઈન એ કોનો ગુણોત્તર (ratio) છે?",
+    "options": [
+      "એપ્લાઇડ લોડ અને લોડનો વિરોધ કરતા ક્રોસ-સેક્શનલ એરિયાનો",
+      "ડાયમેન્શનમાં થતા ફેરફાર અને ઓરિજિનલ ડાયમેન્શનનો",
+      "એપ્લાઇડ લોડ અને ઓરિજિનલ ડાયમેન્શનનો",
+      "ડાયમેન્શનમાં થતા ફેરફાર અને લોડનો વિરોધ કરતા ક્રોસ-સેક્શનલ એરિયાનો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડાયમેન્શનમાં થતા ફેરફાર અને ઓરિજિનલ ડાયમેન્શનનો",
+    "explanation": "સ્ટ્રેઈન એ પરિમાણમાં થતા ફેરફાર અને મૂળ પરિમાણનો ગુણોત્તર (L/L) છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70175",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "0221. મટીરીયલના ક્રીપ (Creep) પ્રોપર્ટી માટે મુખ્યત્વે કયું પરિબળ જવાબદાર છે?",
+    "options": [
+      "નીચું ટેમ્પરેચર અને શૂન્ય ભાર",
+      "ઉચ્ચ ટેમ્પરેચર અને સતત ભાર",
+      "માત્ર અચાનક લાગતો ભાર",
+      "માત્ર વાઇબ્રેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઉચ્ચ ટેમ્પરેચર અને સતત ભાર",
+    "explanation": "લાંબા સમય સુધી ઊંચા ટેમ્પરેચરે સતત સ્ટેટિક લોડ લાગવાથી ધીમું કાયમી વિરૂપણ (Creep) થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70178",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "Young’s modulus કયા ratio બરાબર છે?",
+    "options": [
+      "Shear stress/shear strain",
+      "Normal stress/normal strain",
+      "Load/volume",
+      "Moment/area"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Normal stress/normal strain",
+    "explanation": "Expected MCQ: E=/ within elastic range.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70184",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "હૂકનો નિયમ (Hooke's Law) ક્યાં સુધી માન્ય રહે છે?",
+    "options": [
+      "Yield point",
+      "Elastic limit / Proportional limit",
+      "Plastic limit",
+      "Ultimate stress point"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Elastic limit / Proportional limit",
+    "explanation": "Hooke's Law ( ) માત્ર Proportional limit / Elastic limit સુધી જ લાગુ પડે છે. [GMC AE 2022]",
+    "sourceLabel": "GMC AE 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70188",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "01. ડિફોર્મેરાન અને મૂળ લંબાઈના ગુણોત્તરને શું કહેવાય છે?",
+    "options": [
+      "સ્ટ્રેસ",
+      "સ્ટ્રેન",
+      "પ્રેશર",
+      "મોડ્યુલસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સ્ટ્રેન",
+    "explanation": "લંબાઈમાં થતા ફેરફાર (ડિફોર્મેશન) અને મૂળ લંબાઈના ગુણોત્તરને સ્ટ્રેઈન કહેવાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70189",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "05. જો કોઈ પદાર્થ પર બાહ્ય સરફેસ ટેન્શન લાગે, તો તેમાં ઉત્પન્ન થતા સ્ટ્રેસને શું કહે છે?",
+    "options": [
+      "કોમ્પ્રેસિવ સ્ટ્રેસ",
+      "શીયર સ્ટ્રેસ",
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "વોલ્યુમેટ્રિક સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ટેન્સાઈલ સ્ટ્રેસ",
+    "explanation": "સરફેસ ટેન્શનથી ઉદભવતા સ્ટ્રેસને ટેન્સાઈલ સ્ટ્રેસ કહે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70192",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "022 જો મટીરીયલ બધી જ દિશામાં સમાન ઇલાસ્ટિક પ્રોપર્ટીઝ ધરાવતું હોય, તો તેને શું કહેવાય છે?",
+    "options": [
+      "આઇસોટ્રોપિક",
+      "ઓર્થોટ્રોપિક",
+      "એનિસોટ્રોપિક",
+      "પ્લાસ્ટિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "આઇસોટ્રોપિક",
+    "explanation": "બધી જ દિશામાં સમાન પ્રોપર્ટીઝ ધરાવતા પદાર્થને આઇસોટ્રોપિક કહેવાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70193",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "023. હૂકના નિયમ મુજબ, લિમિટ ઓફ પ્રપોરશનાલિટીની અંદર સ્ટ્રેસ અને સ્ટ્રેન વચ્ચે કેવો સંબંધ હોય છે?",
+    "options": [
+      "વ્યસ્ત પ્રમાણ",
+      "સમપ્રમાણ",
+      "વર્ગના સમપ્રમાણ",
+      "કોઈ સંબંધ નથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સમપ્રમાણ",
+    "explanation": "હૂકના નિયમ અનુસાર સ્ટ્રેસ એ સ્ટ્રેઈનના સીધા સમપ્રમાણમાં હોય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70194",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "025. શીયર સ્ટ્રેસની અસર હેઠળ મટીરીયલના આકારમાં થતા ફેરફારને કયો સ્ટ્રેન કહેવાય છે?",
+    "options": [
+      "લીનિયર સ્ટ્રેન",
+      "લેટરલ સ્ટ્રેન",
+      "વોલ્યુમેટ્રિક સ્ટ્રેન",
+      "શીયર સ્ટ્રેન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "શીયર સ્ટ્રેન",
+    "explanation": "શીયર સ્ટ્રેસથી આકારમાં થતા કોણીય ફેરફારને શીયર સ્ટ્રેઈન કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70195",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "029. સમાન બળ અને સમાન આડછેદ માટે, સ્ટ્રેસનું મૂલ્ય કોના પર આધાર રાખે છે?",
+    "options": [
+      "મટીરીયલના પ્રકાર પર",
+      "લંબાઈ પર",
+      "ટેમ્પરેચર પર",
+      "લાગતા બળ અને ક્ષેત્રફળ પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "લાગતા બળ અને ક્ષેત્રફળ પર",
+    "explanation": "સ્ટ્રેસ = બળ / ક્ષેત્રફળ (P/A) હોવાથી તે લાગતા બળ અને ક્ષેત્રફળ પર આધાર રાખે છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70196",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "031. લીનિયર સ્ટ્રેસ અને લીનિયર સ્ટ્રેનના ગુણોત્તરને શું કહેવાય છે?",
+    "options": [
+      "યંગ્સ મોડ્યુલસ",
+      "બલ્ક મોડ્યુલસ",
+      "મોડ્યુલસ ઓફ રિજિડિટી",
+      "પોઈસન રેશિયો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "યંગ્સ મોડ્યુલસ",
+    "explanation": "લીનિયર સ્ટ્રેસ અને લીનિયર સ્ટ્રેઈનના ગુણોત્તરને યંગ્સ મોડ્યુલસ કહે છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70197",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "035. 3D સ્ટ્રેસ સિસ્ટમમાં, ડાયરેક્ટ સ્ટ્રેસ અને વોલ્યુમેટ્રિક સ્ટ્રેનના ગુણોત્તરને શું કહેવાય છે?",
+    "options": [
+      "યંગ્સ મોડ્યુલસ",
+      "શીયર મોડ્યુલસ",
+      "બલ્ક મોડ્યુલસ",
+      "પોઇસન રેશિયો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બલ્ક મોડ્યુલસ",
+    "explanation": "ડાયરેક્ટ સ્ટ્રેસ અને વોલ્યુમેટ્રિક સ્ટ્રેઈનનો ગુણોત્તર બલ્ક મોડ્યુલસ કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70205",
+    "subject": "Mechanics of Materials",
+    "topic": "શું ઉત્પન્ન થશે?",
+    "question": "089. 'L' લંબાઈ અને 'A' ક્રોસ-સેક્શનલ એરિયા ધરાવતા સર્ક્યુલર રોડનો મોડ્યુલસ ઓફ ઇલાસ્ટિસિટી 'E' અને કોએફિશિયન્ટ ઓફ થર્મલ એક્સપાન્શન '' છે. રોડનો એક છેડો ફિક્સ અને બીજો છેડો ફ્રી છે. જો રોડનું ટેમ્પરેચર T જેટલું વધારવામાં આવે, તોઃ",
+    "options": [
+      "રોડમાં ET સ્ટ્રેસ અને T સ્ટ્રેઈન ઉત્પન્ન થશે",
+      "ઉત્પન્ન થયેલ સ્ટ્રેસ અને સ્ટ્રેઇન બંને શૂન્ય હશે",
+      "રોડમાં શૂન્ય સ્ટ્રેસ અને T સ્ટ્રેઈન ઉત્પન્ન થશે",
+      "રોડમાં ET સ્ટ્રેસ અને શૂન્ય સ્ટ્રેઇન ઉત્પન્ન થશે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "રોડમાં શૂન્ય સ્ટ્રેસ અને T સ્ટ્રેઈન ઉત્પન્ન થશે",
+    "explanation": "છેડો ફ્રી હોવાથી મુક્ત વિસ્તરણ થશે જેથી સ્ટ્રેઈન = T મળશે, પરંતુ કોઈ અવરોધ ન હોવાથી થર્મલ સ્ટ્રેસ શૂન્ય રહેશે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "90053",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે, તોઃ",
+    "question": "Q80. ગ્રેજ્યુઅલી લાગુ કરેલા લોડની સરખામણીમાં ઈમ્પેક્ટ લોડિંગ દરમિયાન ઉત્પન્ન થતો સ્ટ્રેસ કેટલો હોય છે?",
+    "options": [
+      "1.5 ગણો",
+      "2 ગણો",
+      "2.5 ગણો",
+      "3 ગણો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "2 ગણો",
+    "explanation": "અચાનક લાગુ કરેલા (સડન/ઇમ્પેક્ટ) લોડ હેઠળ ઉત્પન્ન થતો સ્ટ્રેસ ધીમેથી લાગુ કરેલા ગ્રેજ્યુઅલ લોડ કરતાં બમણો (2 ગણો) હોય છે (_impact = 2 × _gradual).",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "90075",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે, તોઃ",
+    "question": "Q110. શીયર સ્ટ્રેસ અને શીયર સ્ટ્રેન વચ્ચેના ગુણોત્તરને કયા અક્ષર વડે દર્શાવવામાં આવે છે?",
+    "options": [
+      "E",
+      "G (અથવા C/N)",
+      "K",
+      ""
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "G (અથવા C/N)",
+    "explanation": "શીયર મોડ્યુલસ અથવા મોડ્યુલસ ઓફ રિજિડિટીને G (અથવા C અથવા N) વડે દર્શાવાય છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "100281",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે, તોઃ",
+    "question": "Q76. ટ્રેસ્કા (Tresca) યિલ્ડ ક્રાઇટેરિયા બીજા કયા નામે ઓળખાય છે?",
+    "options": [
+      "મેક્સિમમ પ્રિન્સિપલ સ્ટ્રેસ થિયરી",
+      "મેક્સિમમ શીયર સ્ટ્રેસ થિયરી",
+      "ડિસ્ટોર્શન એનર્જી થિયરી",
+      "મેક્સિમમ સ્ટ્રેન થિયરી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મેક્સિમમ શીયર સ્ટ્રેસ થિયરી",
+    "explanation": "ટ્રેસ્કા યીલ્ડ ક્રાઇટેરિયા મહત્તમ શીયર સ્ટ્રેસ થિયરી (Maximum Shear Stress Theory) તરીકે ઓળખાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "100282",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે, તોઃ",
+    "question": "077. વોન મિસેસ (Von Mises) યિલ્ડ ક્રાઇટેરિયા બીજા કયા નામે ઓળખાય છે?",
+    "options": [
+      "મેક્સિમમ પ્રિન્સિપલ સ્ટ્રેસ થિયરી",
+      "મેક્સિમમ શીયર સ્ટ્રેસ થિયરી",
+      "ડિસ્ટોર્શન એનર્જી થિયરી",
+      "મેક્સિમમ સ્ટ્રેન થિયરી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ડિસ્ટોર્શન એનર્જી થિયરી",
+    "explanation": "વોન મિસેસ ક્રાઇટેરિયા ડિસ્ટોર્શન એનર્જી થિયરી (Distortion Energy Theory / Maximum Distortion Strain Energy) તરીકે ઓળખાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "100304",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે, તોઃ",
+    "question": "0103. મોહરના સર્કલમાં મેક્સિમમ શિયર સ્ટ્રેસ કોના બરાબર હોય છે?",
+    "options": [
+      "મોહર સર્કલની ત્રિજ્યા (radius) બરાબર",
+      "મોહર સર્કલની ત્રિજ્યા કરતા વધારે",
+      "મોહર સર્કલની ત્રિજ્યા કરતા ઓછો",
+      "ઉપરનામાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "મોહર સર્કલની ત્રિજ્યા (radius) બરાબર",
+    "explanation": "મોહર્સ સર્કલની ત્રિજ્યા R = (1 - 2)/2 એ મહત્તમ શીયર સ્ટ્રેસ (_max) દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70048",
+    "subject": "Mechanics of Materials",
+    "topic": "Mohr's Circle for Plane Stress",
+    "question": "062. મોહર્સ સર્કલમાં સર્કલની ત્રિજ્યા શું દર્શાવે છે?",
+    "options": [
+      "મેક્સિમમ નોર્મલ સ્ટ્રેસ",
+      "મિનિમમ નોર્મલ સ્ટ્રેસ",
+      "મેક્સિમમ શીયર સ્ટ્રેસ",
+      "પ્રિન્સિપલ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મેક્સિમમ શીયર સ્ટ્રેસ",
+    "explanation": "મોહર્સ સર્કલની ત્રિજ્યા મેક્સિમમ શીયર સ્ટ્રેસ (_max) દર્શાવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70050",
+    "subject": "Mechanics of Materials",
+    "topic": "Mohr's Circle for Plane Stress",
+    "question": "Q64. મોહર્સ સર્કલમાં કોઈપણ વ્યાસના બે છેડાના બિંદુઓ શું દર્શાવે છે?",
+    "options": [
+      "મેક્સિમમ શીયર સ્ટ્રેસ",
+      "પ્રિન્સિપલ સ્ટ્રેસ",
+      "નોર્મલ સ્ટ્રેસ",
+      "એવરેજ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પ્રિન્સિપલ સ્ટ્રેસ",
+    "explanation": "કોઈપણ વ્યાસના છેડા પરસ્પર લંબ સમતલો પરના સ્ટ્રેસ દર્શાવે છે, જે પ્રિન્સિપલ સ્ટ્રેસ સાથે સંબંધિત છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70052",
+    "subject": "Mechanics of Materials",
+    "topic": "Mohr's Circle for Plane Stress",
+    "question": "067. જો કોઈ પદાર્થ પર x-દિશામાં 100 MPa (ટેન્સાઈલ) અને y-દિશામાં 20 MPa (ટેન્સાઈલ) નોર્મલ સ્ટ્રેસ લાગતો હોય, તો મોહર્સ સર્કલની ત્રિજ્યા કેટલી હશે?",
+    "options": [
+      "120 MPa",
+      "60 MPa",
+      "40 MPa",
+      "80 MPa"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "40 MPa",
+    "explanation": "ત્રિજ્યા R = (x - y)/2 = (100 - 20)/2 = 40 MPa.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70053",
+    "subject": "Mechanics of Materials",
+    "topic": "તો મોહર્સ સર્કલની ત્રિજ્યા કેટલી હશે?",
+    "question": "068. પ્યોર શીયરની સ્થિતિમાં મોડર્સ સર્કલનું કેન્દ્ર ક્યાં આવેલું હોય છે?",
+    "options": [
+      "y-અક્ષ પર",
+      "ઉગમબિંદુ પર",
+      "x-અક્ષના પોઝિટિવ ભાગ પર",
+      "x-અક્ષના નેગેટિવ ભાગ પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઉગમબિંદુ પર",
+    "explanation": "પ્યોર શીયરમાં x = -y = 0 હોવાથી કેન્દ્ર ઉગમબિંદુ (Origin) પર આવેલું હોય છે. 252",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70055",
+    "subject": "Mechanics of Materials",
+    "topic": "તો મોહર્સ સર્કલની ત્રિજ્યા કેટલી હશે?",
+    "question": "070. પ્લેન સ્ટ્રેસની સ્થિતિમાં ત્રીજી દિશા (z-દિશા) નો સ્ટ્રેસ કેટલો માનવામાં આવે છે?",
+    "options": [
+      "શૂન્ય",
+      "x જેટલો",
+      "y જેટલો",
+      "મહત્તમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "શૂન્ય",
+    "explanation": "પ્લેન સ્ટ્રેસ કન્ડિશનમાં z = xz = yz = 0 (શૂન્ય) લેવામાં આવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70056",
+    "subject": "Mechanics of Materials",
+    "topic": "તો મોહર્સ સર્કલની ત્રિજ્યા કેટલી હશે?",
+    "question": "071. જ્યારે બે પ્રિન્સિપલ સ્ટ્રેસ સમાન અને સજાતીય હોય (1 = 2), ત્યારે મોડર્સ સર્કલ કેવું બને છે?",
+    "options": [
+      "એક બિંદુ",
+      "અનંત ત્રિજ્યાવાળું વર્તુળ",
+      "ઉપવલય",
+      "પરવલય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "એક બિંદુ",
+    "explanation": "ત્રિજ્યા R = (1 - 2)/2 = 0 થતાં મોહર્સ સર્કલ એક બિંદુ (Point) બની જાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70059",
+    "subject": "Mechanics of Materials",
+    "topic": "તો મોહર્સ સર્કલની ત્રિજ્યા કેટલી હશે?",
+    "question": "Q75. મેક્સિમમ શીયર સ્ટ્રેસ પ્લેન અને પ્રિન્સિપલ પ્લેન વચ્ચેનો ખૂણો કેટલો હોય છે?",
+    "options": [
+      "0",
+      "45",
+      "90",
+      "180"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "45",
+    "explanation": "વાસ્તવિક પ્લેન પર પ્રિન્સિપલ પ્લેન અને મેક્સિમમ શીયર પ્લેન વચ્ચેનો ખૂણો 45 હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70109",
+    "subject": "Mechanics of Materials",
+    "topic": "તો મોહર્સ સર્કલની ત્રિજ્યા કેટલી હશે?",
+    "question": "0137. એક પોઈન્ટ પર પ્રિન્સિપલ સ્ટ્રેસ 1, 2 અને 3 અનુક્રમે 80 MPa, 30 MPa અને -40 MPa છે. મેક્સિમમ શિયર સ્ટ્રેસ કેટલો હશે?",
+    "options": [
+      "25 MPa",
+      "35 MPa",
+      "55 MPa",
+      "60 MPa"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "60 MPa",
+    "explanation": "મહત્તમ શીયર સ્ટ્રેસ _max = (_max - _min) / 2 = [80 - (-40)] / 2 = 120 / 2 = 60 MPa થાય.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70145",
+    "subject": "Mechanics of Materials",
+    "topic": "સ્ટ્રેસ કેટલો હશે?",
+    "question": "Q184. એક પોઈન્ટ પર પ્રિન્સિપલ સ્ટ્રેસ 1, 2 અને 3 અનુક્રમે 80 MPa, 30 MPa અને – 40 MPa છે. મેક્સિમમ શિયર સ્ટ્રેસ કેટલો હશે?",
+    "options": [
+      "25 MPa",
+      "35 MPa",
+      "55 MPa",
+      "60 MPa"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "60 MPa",
+    "explanation": "_max = (80 - (-40)) / 2 = 120 / 2 = 60 MPa. 253",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70165",
+    "subject": "Mechanics of Materials",
+    "topic": "સ્ટ્રેસ કેટલો હશે?",
+    "question": "0208. જો પ્લેન સ્ટ્રેસ પ્રોબ્લેમમાં પ્રિન્સિપલ સ્ટ્રેસ 1 = 100 MPa અને 2 = 40 MPa હોય, તો મેક્સિમમ શિયર સ્ટ્રેસનું મૂલ્ય (MPa માં) કેટલું હશે?",
+    "options": [
+      "60",
+      "50",
+      "30",
+      "20"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "30",
+    "explanation": "_max = (1 - 2) / 2 = (100 - 40) / 2 = 60 / 2 = 30 MPa.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70201",
+    "subject": "Mechanics of Materials",
+    "topic": "સ્ટ્રેસનું મૂલ્ય (MPa માં) કેટલું હશે?",
+    "question": "061. પ્રિન્સિપલ પ્લેન પર શીયર સ્ટ્રેસનું મૂલ્ય કેટલું હોય છે?",
+    "options": [
+      "મહત્તમ",
+      "લઘુત્તમ",
+      "શૂન્ય",
+      "નોર્મલ સ્ટ્રેસ જેટલું"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "પ્રિન્સિપલ પ્લેન પર શીયર સ્ટ્રેસ હંમેશા શૂન્ય હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70202",
+    "subject": "Mechanics of Materials",
+    "topic": "સ્ટ્રેસનું મૂલ્ય (MPa માં) કેટલું હશે?",
+    "question": "065. જો બે પરસ્પર લંબરૂપ દિશામાં નોર્મલ સ્ટ્રેસ x અને y લાગતા હોય, તો મોહર્સ સર્કલનું કેન્દ્ર ક્યાં હશે?",
+    "options": [
+      "(x + y) / 2",
+      "(x - y) / 2",
+      "(x y)",
+      "x + y"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "(x + y) / 2",
+    "explanation": "મોહર્સ સર્કલના કેન્દ્રના યામ ((x + y)/2, 0) હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70203",
+    "subject": "Mechanics of Materials",
+    "topic": "સ્ટ્રેસનું મૂલ્ય (MPa માં) કેટલું હશે?",
+    "question": "Q73. મોડર્સ સર્કલમાં આડી ધરી (x-axis) શું દર્શાવે છે?",
+    "options": [
+      "શીયર સ્ટ્રેસ",
+      "નોર્મલ સ્ટ્રેસ",
+      "પ્રિન્સિપલ એન્ગલ",
+      "સ્ટ્રેન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "નોર્મલ સ્ટ્રેસ",
+    "explanation": "મોહર્સ સર્કલમાં x-ધરી નોર્મલ સ્ટ્રેસ () દર્શાવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "90050",
+    "subject": "Mechanics of Materials",
+    "topic": "સ્ટ્રેસનું મૂલ્ય (MPa માં) કેટલું હશે?",
+    "question": "Q77. ઢાળવાળી સપાટી (inclined surface) પર નીચેનામાંથી કયો સ્ટ્રેસ નક્કી કરવા માટે મોહરના સર્કલ (Mohr's circle) નો ઉપયોગ કરી શકાય છે?",
+    "options": [
+      "પ્રિન્સિપલ સ્ટ્રેસ",
+      "નોર્મલ સ્ટ્રેસ",
+      "ટેન્જેન્શિયલ સ્ટ્રેસ",
+      "ઉપરના તમામ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ઉપરના તમામ",
+    "explanation": "મોહર્સ સર્કલ (Mohr's Circle) ની મદદથી કોઈપણ ઢાળવાળા સમતલ પર નોર્મલ સ્ટ્રેસ, ટેન્જેન્શિયલ (શીયર) સ્ટ્રેસ તેમજ પ્રિન્સિપલ સ્ટ્રેસીસ ગ્રાફિકલી મેળવી શકાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70060",
+    "subject": "Mechanics of Materials",
+    "topic": "Thin Cylinders",
+    "question": "076. થિન સિલિન્ડરમાં હૂપ સ્ટ્રેસ (Hoop stress) શોધવાનું સૂત્ર કયું છે? (P = આંતરિક પ્રેશર, d = વ્યાસ, t = જાડાઈ)",
+    "options": [
+      "Pd / t",
+      "Pd / (2t)",
+      "Pd / (4t)",
+      "2Pd / t"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Pd / (2t)",
+    "explanation": "થિન સિલિન્ડરમાં સર્કમફરન્શિયલ અથવા હૂપ સ્ટ્રેસ _h = Pd / (2t) સૂત્ર દ્વારા મળે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70061",
+    "subject": "Mechanics of Materials",
+    "topic": "Thin Cylinders",
+    "question": "077. થીક સિલિન્ડરના એનાલિસિસ માટે કઈ થિયરી લાગુ પડે છે?",
+    "options": [
+      "પોઈઝન્સ થિયરી",
+      "લામેની થિયરી (Lame's theory)",
+      "મેક્સવેલની થિયરી",
+      "આમાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "લામેની થિયરી (Lame's theory)",
+    "explanation": "થીક સિલિન્ડરમાં સ્ટ્રેસ એનાલિસિસ માટે લામેની થિયરી (Lame's Theory) નો ઉપયોગ થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70062",
+    "subject": "Mechanics of Materials",
+    "topic": "Thin Cylinders",
+    "question": "078. થિન સિલિન્ડરમાં લોન્ગિટ્યુડિનલ સ્ટ્રેસ (Longitudinal stress) શોધવાનું સૂત્ર કયું છે?",
+    "options": [
+      "Pd / t",
+      "Pd / (2t)",
+      "Pd / (4t)",
+      "Pd / (8t)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "Pd / (4t)",
+    "explanation": "થિન સિલિન્ડરમાં લોન્ગિટ્યુડિનલ સ્ટ્રેસ _l = Pd / (4t) થાય છે. 255",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70063",
+    "subject": "Mechanics of Materials",
+    "topic": "Thin Cylinders",
+    "question": "079. થિન સિલિન્ડરમાં હૂપ સ્ટ્રેસ અને લોન્ગિટ્યુડિનલ સ્ટ્રેસનો ગુણોત્તર કેટલો હોય છે?",
+    "options": [
+      "1:2",
+      "2:1",
+      "1:1",
+      "4:1"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "2:1",
+    "explanation": "હૂપ સ્ટ્રેસ [Pd/(2t)] એ લોન્ગિટ્યુડિનલ સ્ટ્રેસ [Pd/(4t)] કરતાં બમણો હોવાથી ગુણોત્તર 2:1 થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70064",
+    "subject": "Mechanics of Materials",
+    "topic": "Thin Cylinders",
+    "question": "080. 10 mm ઇન્ટરનલ વ્યાસ અને 20 mm એક્સ્ટર્નલ વ્યાસ ધરાવતા થીક સિલિન્ડર પર 60 MPa નું ઈન્ટરનલ ફ્લુઈડ પ્રેશર લાગે છે. તેની અંદરની સપાટી પર હૂપ સ્ટ્રેસ કેટલો હશે?",
+    "options": [
+      "140 MPa",
+      "-60 MPa",
+      "100 MPa",
+      "40 MPa"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "100 MPa",
+    "explanation": "લામેના સમીકરણ મુજબ અંદરની સપાટી પર હૂપ સ્ટ્રેસ _h = P*(r2 + r1)/(r2 - r1) = 60*(10 + 5)/(10 - 5) = 60*(125/75) = 100 MPa.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70065",
+    "subject": "Mechanics of Materials",
+    "topic": "પ્રેશર લાગે છે. તેની અંદરની સપાટી પર હૂપ સ્ટ્રેસ કેટલો હશે?",
+    "question": "082. થિન સ્ફેરિકલ શેલ (Spherical shell) માં ઉત્પન્ન થતો સ્ટ્રેસ કેટલો હોય છે?",
+    "options": [
+      "Pd / (2t)",
+      "Pd / (4t)",
+      "Pd / t",
+      "2Pd / t"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Pd / (4t)",
+    "explanation": "ગોળાકાર થિન શેલમાં દરેક દિશામાં સમાન ટેન્સાઈલ સ્ટ્રેસ = Pd / (4t) ઉત્પન્ન થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70066",
+    "subject": "Mechanics of Materials",
+    "topic": "પ્રેશર લાગે છે. તેની અંદરની સપાટી પર હૂપ સ્ટ્રેસ કેટલો હશે?",
+    "question": "083. જો કોઈ થીક સિલિન્ડ્રિકલ શેલ પર ઈન્ટરનલ પ્રેશર લાગે, તો તેની જાડાઈમાં કોઈ બિંદુ પર હૂપ સ્ટ્રેસ, રેડિયલ સ્ટ્રેસ અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "options": [
+      "ટેન્સાઈલ, કોમ્પ્રેસિવ અને કોમ્પ્રેસિવ",
+      "કોમ્પ્રેસિવ, ટેન્સાઈલ અને ટેન્સાઈલ",
+      "તમામ ટેન્સાઈલ",
+      "ટેન્સાઈલ, કોમ્પ્રેસિવ અને ટેન્સાઈલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ટેન્સાઈલ, કોમ્પ્રેસિવ અને ટેન્સાઈલ",
+    "explanation": "આંતરિક પ્રેશરવાળા થીક સિલિન્ડરમાં હૂપ સ્ટ્રેસ ટેન્સાઈલ, રેડિયલ સ્ટ્રેસ કોમ્પ્રેસિવ અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ ટેન્સાઈલ હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70067",
+    "subject": "Mechanics of Materials",
+    "topic": "અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "question": "084. થિન સિલિન્ડરમાં આંતરિક પ્રેશરને કારણે કયા પ્રકારના સ્ટ્રેસ ઉત્પન્ન થાય છે?",
+    "options": [
+      "માત્ર કોમ્પ્રેસિવ સ્ટ્રેસ",
+      "માત્ર શીયર સ્ટ્રેસ",
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "બેન્ડિંગ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ટેન્સાઈલ સ્ટ્રેસ",
+    "explanation": "આંતરિક પ્રેશરને લીધે સિલિન્ડરની દીવાલ પર મુખ્યત્વે ટેન્સાઈલ (ખેંચાણ) સ્ટ્રેસ પેદા થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70068",
+    "subject": "Mechanics of Materials",
+    "topic": "અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "question": "085. થિન સિલિન્ડરમાં મહત્તમ શીયર સ્ટ્રેસ કેટલો હોય છે?",
+    "options": [
+      "Pd / (2t)",
+      "Pd / (4t)",
+      "Pd / (8t)",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "Pd / (8t)",
+    "explanation": "ઇન-પ્લેન મહત્તમ શીયર સ્ટ્રેસ _max = (_h - _l) / 2 = [Pd/(2t) - Pd/(4t)] / 2 = Pd / (8t) થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70070",
+    "subject": "Mechanics of Materials",
+    "topic": "અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "question": "087. જે સિલિન્ડરમાં કોઈ સાંધો (joint) ન હોય, તેને શું કહેવાય છે?",
+    "options": [
+      "રિવેટેડ સિલિન્ડર",
+      "વેલ્ડેડ સિલિન્ડર",
+      "સીમલેસ સિલિન્ડર",
+      "હોલો સિલિન્ડર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સીમલેસ સિલિન્ડર",
+    "explanation": "કોઈપણ સાંધા કે વેલ્ડ વગર સીધા ધાતુમાંથી ખેંચીને બનાવેલા સિલિન્ડરને સીમલેસ સિલિન્ડર કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70071",
+    "subject": "Mechanics of Materials",
+    "topic": "અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "question": "088. જો થિન સિલિન્ડરનો વ્યાસ બમણો કરવામાં આવે અને જાડાઈ સમાન રહે, તો હૂપ સ્ટ્રેસ પર શું અસર થાય?",
+    "options": [
+      "અડધો થશે",
+      "બમણો થશે",
+      "ચાર ગણો થશે",
+      "સમાન રહેશે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બમણો થશે",
+    "explanation": "હૂપ સ્ટ્રેસ _h = Pd / (2t) હોવાથી વ્યાસ d બમણો થતાં સ્ટ્રેસ પણ બમણો થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70072",
+    "subject": "Mechanics of Materials",
+    "topic": "અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "question": "090. થિન સિલિન્ડરમાં લિકેજ અટકાવવા માટે સિલિન્ડરની ડિઝાઈન કયા સ્ટ્રેસના આધારે કરવામાં આવે છે?",
+    "options": [
+      "શીયર સ્ટ્રેસ",
+      "લોન્ગિટ્યુડિનલ સ્ટ્રેસ",
+      "હૂપ સ્ટ્રેસ",
+      "વોલ્યુમેટ્રિક સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "હૂપ સ્ટ્રેસ",
+    "explanation": "હૂપ સ્ટ્રેસ એ લોન્ગિટ્યુડિનલ કરતાં બમણો (મહત્તમ) હોવાથી લિકેજ અને ફાટવાથી બચવા ડિઝાઈન હૂપ સ્ટ્રેસના આધારે થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70116",
+    "subject": "Mechanics of Materials",
+    "topic": "અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "question": "0146. થીન સિલિન્ડરની જાડાઈ કોના આધારે નક્કી કરવામાં આવે છે?",
+    "options": [
+      "રેડિયલ સ્ટ્રેસ",
+      "લોન્ગિટ્યુડિનલ સ્ટ્રેસ",
+      "હૂપ સ્ટ્રેસ",
+      "પ્રિન્સિપલ શિયર સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "હૂપ સ્ટ્રેસ",
+    "explanation": "હૂપ સ્ટ્રેસ સિલિન્ડરમાં સૌથી મોટો સ્ટ્રેસ હોવાથી જાડાઈ t = Pd / (2_permissible) મુજબ નક્કી થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70122",
+    "subject": "Mechanics of Materials",
+    "topic": "અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "question": "0154. થીન સિલિન્ડ્રિકલ શેલમાં હૂપ સ્ટ્રેસ કેવો હોય છે?",
+    "options": [
+      "લોન્ગિટ્યુડિનલ સ્ટ્રેસ",
+      "કોમ્પ્રેસિવ સ્ટ્રેસ",
+      "રેડિયલ સ્ટ્રેસ",
+      "સર્કમફરન્શિયલ ટેન્સાઈલ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "સર્કમફરન્શિયલ ટેન્સાઈલ સ્ટ્રેસ",
+    "explanation": "હૂપ સ્ટ્રેસ પરિઘની દિશામાં લાગતો સર્કમફરન્શિયલ ટેન્સાઈલ સ્ટ્રેસ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70128",
+    "subject": "Mechanics of Materials",
+    "topic": "અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ અનુક્રમે કેવા હશે?",
+    "question": "0160. 1 m વ્યાસની મેટલ પાઈપમાં 1 N/mm પ્રેશર ધરાવતું ફ્લુઇડ ભરેલું છે. જો મેટલનો પરમિસિબલ ટેન્સાઈલ સ્ટ્રેસ 20 N/mm હોય, તો પાઈપ બનાવવા માટે મેટલની કેટલી જાડાઈ જરૂરી છે?",
+    "options": [
+      "5 mm",
+      "10 mm",
+      "20 mm",
+      "25 mm"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "25 mm",
+    "explanation": "t = Pd / (2) = (1 × 1000) / (2 × 20) = 1000 / 40 = 25 mm.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70181",
+    "subject": "Mechanics of Materials",
+    "topic": "N/mm હોય, તો પાઈપ બનાવવા માટે મેટલની કેટલી જાડાઈ જરૂરી છે?",
+    "question": "Thin cylindrical pressure vessel માટે hoop stress શું છે?",
+    "options": [
+      "pd/4t",
+      "pd/2t",
+      "2pd/t",
+      "pt/2d"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "pd/2t",
+    "explanation": "Expected MCQ: h=pd/(2t).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70204",
+    "subject": "Mechanics of Materials",
+    "topic": "N/mm હોય, તો પાઈપ બનાવવા માટે મેટલની કેટલી જાડાઈ જરૂરી છે?",
+    "question": "081. સિલિન્ડ્રિકલ શેલને 'થિન સિલિન્ડર' ક્યારે કહેવામાં આવે છે? (t = જાડાઈ, d = વ્યાસ)",
+    "options": [
+      "t/d < 1/20",
+      "t/d >= 1/20",
+      "t/d = 1/10",
+      "t/d > 1/10"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "t/d < 1/20",
+    "explanation": "જ્યારે જાડાઈ અને વ્યાસનો ગુણોત્તર (t/d) 1/20 કરતાં ઓછો હોય, ત્યારે તેને થિન સિલિન્ડર ગણવામાં આવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70214",
+    "subject": "Mechanics of Materials",
+    "topic": "N/mm હોય, તો પાઈપ બનાવવા માટે મેટલની કેટલી જાડાઈ જરૂરી છે?",
+    "question": "0125. થીક સિલિન્ડરોના કિસ્સામાં હૂપ સ્ટ્રેસ:",
+    "options": [
+      "સમાન રીતે વિતરિત (uniformly distributed) હોય છે",
+      "બહારના પરિઘ (circumference) પર મહત્તમથી અંદરના પરિઘ પર ન્યૂનતમ સુધી બદલાય છે",
+      "અંદરના પરિઘ પર મહત્તમથી બહારના પરિઘ પર ન્યૂનતમ સુધી બદલાય છે",
+      "ઉપરનામાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "અંદરના પરિઘ પર મહત્તમથી બહારના પરિઘ પર ન્યૂનતમ સુધી બદલાય છે",
+    "explanation": "થીક સિલિન્ડરમાં હૂપ સ્ટ્રેસ અંદરની સપાટી પર મહત્તમ હોય છે અને બહાર તરફ જતાં ઘટીને ન્યૂનતમ થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70016",
+    "subject": "Mechanics of Materials",
+    "topic": "Bending Shear Stresses",
+    "question": "020. ડક્ટાઈલ મટીરીયલ માટે ફેલ્યોરનું મુખ્ય કારણ કયો સ્ટ્રેસ માનવામાં આવે છે?",
+    "options": [
+      "નોર્મલ સ્ટ્રેસ",
+      "શીયર સ્ટ્રેસ",
+      "વોલ્યુમેટ્રિક સ્ટ્રેસ",
+      "બેન્ડિંગ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "શીયર સ્ટ્રેસ",
+    "explanation": "ડક્ટાઈલ મટીરીયલ મુખ્યત્વે શીયર સ્ટ્રેસના કારણે ફેલ થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70090",
+    "subject": "Mechanics of Materials",
+    "topic": "Bending Shear Stresses",
+    "question": "0114. બીમના શુદ્ધ બેન્ડિંગ (Pure bending) માટેનું સાચું સમીકરણ કયું છે?",
+    "options": [
+      "M/I = /y = E/R",
+      "M/y = /I = E/R",
+      "M/R = /y = E/I",
+      "M/I = y/ = R/E"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "M/I = /y = E/R",
+    "explanation": "બેન્ડિંગનું મૂળભૂત સમીકરણ M/I = /y = E/R છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70091",
+    "subject": "Mechanics of Materials",
+    "topic": "Bending Shear Stresses",
+    "question": "0115. બીમના ન્યુટ્રલ ઍક્સિસ (Neutral axis) પર બેન્ડિંગ સ્ટ્રેસનું મૂલ્ય કેટલું હોય છે?",
+    "options": [
+      "મહત્તમ",
+      "સરેરાશ",
+      "શૂન્ય",
+      "લઘુત્તમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "ન્યુટ્રલ એક્સિસ પર y = 0 હોવાથી બેન્ડિંગ સ્ટ્રેસ = (M/I) × y = 0 (શૂન્ય) હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70093",
+    "subject": "Mechanics of Materials",
+    "topic": "Bending Shear Stresses",
+    "question": "0117. બૅન્ડિંગ દરમિયાન બીમના ન્યુટ્રલ ઍક્સિસની લંબાઈ પર શું અસર થાય છે?",
+    "options": [
+      "વધે છે",
+      "ઘટે છે",
+      "કોઈ ફેરફાર થતો નથી",
+      "શૂન્ય થઈ જાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોઈ ફેરફાર થતો નથી",
+    "explanation": "ન્યુટ્રલ લેયરમાં ખેંચાણ કે સંકોચન ન થતું હોવાથી તેની લંબાઈમાં કોઈ ફેરફાર થતો નથી.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70094",
+    "subject": "Mechanics of Materials",
+    "topic": "Bending Shear Stresses",
+    "question": "0118. સેક્શન મોડ્યુલસ (Section modulus) Z શોધવાનું સૂત્ર કયું છે?",
+    "options": [
+      "I y_max",
+      "I / y_max",
+      "y_max / I",
+      "E / R"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "I / y_max",
+    "explanation": "સેક્શન મોડ્યુલસ Z = I / y_max સૂત્ર વડે વ્યાખ્યાયિત થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70095",
+    "subject": "Mechanics of Materials",
+    "topic": "Bending Shear Stresses",
+    "question": "Q120. સિમ્પલી સપોર્ટેડ બીમ પર નીચેની તરફ ભાર લાગતો હોય, તો ઉપરના ફાઈબરમાં કયો સ્ટ્રેસ ઉત્પન્ન થાય છે?",
+    "options": [
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "શીયર સ્ટ્રેસ",
+      "કોમ્પ્રેસિવ સ્ટ્રેસ",
+      "વોલ્યુમેટ્રિક સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોમ્પ્રેસિવ સ્ટ્રેસ",
+    "explanation": "નીચે તરફના ભારથી સેગિંગ થાય છે, જેના લીધે ન્યુટ્રલ એક્સિસની ઉપરના ફાઈબરમાં કોમ્પ્રેસિવ સ્ટ્રેસ ઉત્પન્ન થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70097",
+    "subject": "Mechanics of Materials",
+    "topic": "Bending Shear Stresses",
+    "question": "Q123. લંબચોરસ આડછેદ (Rectangular cross-section) વાળા બીમમાં મહત્તમ શીયર સ્ટ્રેસ અને સરેરાશ શીયર સ્ટ્રેસનો ગુણોત્તર કેટલો હોય છે?",
+    "options": [
+      "1.2",
+      "1.33",
+      "1.5",
+      "2.0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "1.5",
+    "explanation": "લંબચોરસ આડછેદ માટે _max = 1.5 × _avg (એટલે કે ગુણોત્તર 1.5) થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70098",
+    "subject": "Mechanics of Materials",
+    "topic": "સ્ટ્રેસનો ગુણોત્તર કેટલો હોય છે?",
+    "question": "Q124. વર્તુળાકાર આડછેદ (Circular cross-section) વાળા બીમમાં મહત્તમ શીયર સ્ટ્રેસ અને સરેરાશ શીયર સ્ટ્રેસનો ગુણોત્તર કેટલો હોય છે?",
+    "options": [
+      "1.33",
+      "1.5",
+      "2.0",
+      "2.5"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "1.33",
+    "explanation": "વર્તુળાકાર આડછેદ માટે _max = (4/3) × _avg = 1.33 × _avg થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70099",
+    "subject": "Mechanics of Materials",
+    "topic": "ગુણોત્તર કેટલો હોય છે?",
+    "question": "Q126. I-સેક્શન વાળા બીમમાં મહત્તમ શીયર સ્ટ્રેસ ક્યાં જોવા મળે છે?",
+    "options": [
+      "ફ્લેન્જની ઉપરની સપાટી પર",
+      "ફ્લેન્જની નીચેની સપાટી પર",
+      "ન્યુટ્રલ એક્સિસ પર",
+      "વેબ અને ફ્લેન્જના જોડાણ પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ન્યુટ્રલ એક્સિસ પર",
+    "explanation": "I-સેક્શન બીમમાં શીયર સ્ટ્રેસ વેબના મધ્યમાં ન્યુટ્રલ એક્સિસ પર મહત્તમ હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70100",
+    "subject": "Mechanics of Materials",
+    "topic": "ગુણોત્તર કેટલો હોય છે?",
+    "question": "Q127. બીમની બેન્ડિંગ મજબૂતી (Strength) મુખ્યત્વે કોના પર આધાર રાખે છે?",
+    "options": [
+      "સેક્શન મોડ્યુલસ",
+      "ન્યુટ્રલ ઍક્સિસ",
+      "શીયર ફોર્સ",
+      "યંગ્સ મોડ્યુલસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "સેક્શન મોડ્યુલસ",
+    "explanation": "મોમેન્ટ ઓફ રેઝિસ્ટન્સ M = × Z હોવાથી બેન્ડિંગ સ્ટ્રેન્થ સેક્શન મોડ્યુલસ (Z) પર આધાર રાખે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70103",
+    "subject": "Mechanics of Materials",
+    "topic": "ગુણોત્તર કેટલો હોય છે?",
+    "question": "Q130. જો લંબચોરસ બીમની પહોળાઈ સમાન રાખીને ઊંડાઈ (depth) બમણી કરવામાં આવે, તો તેની બેન્ડિંગ મજબૂતી (Strength) કેટલી થશે?",
+    "options": [
+      "અડધી",
+      "બમણી",
+      "ચાર ગણી",
+      "આઠ ગણી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ચાર ગણી",
+    "explanation": "સેક્શન મોડ્યુલસ Z = bd / 6 હોવાથી ઊંડાઈ d બમણી કરતાં Z ચાર ગણો (2 = 4) થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70105",
+    "subject": "Mechanics of Materials",
+    "topic": "(Strength) કેટલી થશે?",
+    "question": "Q132. શીયર સ્ટ્રેસનું વિતરણ (Shear stress distribution) લંબચોરસ બીમ માટે કેવું હોય છે?",
+    "options": [
+      "રેખીય",
+      "પેરાબોલિક",
+      "હાઇપરબોલિક",
+      "લંબચોરસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પેરાબોલિક",
+    "explanation": "લંબચોરસ બીમમાં શીયર સ્ટ્રેસ વિતરણ પેરાબોલિક (Parabolic) હોય છે, જે ન્યુટ્રલ એક્સિસ પર મહત્તમ બને છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70106",
+    "subject": "Mechanics of Materials",
+    "topic": "(Strength) કેટલી થશે?",
+    "question": "0133. ન્યુટ્રલ ઍક્સિસ બીમના કયા બિંદુમાંથી પસાર થાય છે?",
+    "options": [
+      "સૌથી બહારના બિંદુમાંથી",
+      "આડછેદના સેન્ટ્રોઇડ (Centroid) માંથી",
+      "સપોર્ટમાંથી",
+      "છેડામાંથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "આડછેદના સેન્ટ્રોઇડ (Centroid) માંથી",
+    "explanation": "બીમની ન્યુટ્રલ એક્સિસ હંમેશા તેના ક્રોસ-સેક્શનના સેન્ટ્રોઇડ (Centroid) માંથી પસાર થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70147",
+    "subject": "Mechanics of Materials",
+    "topic": "(Strength) કેટલી થશે?",
+    "question": "0187. બેન્ડિંગ લોડ્સ માટે બીમનો કયો ક્રોસ-સેક્શન વધુ પસંદ કરવામાં આવે છે (preferable)?",
+    "options": [
+      "સર્ક્યુલર",
+      "એન્યુલર સર્ક્યુલર",
+      "રેક્ટેગ્યુલર",
+      "I-સેક્શન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "I-સેક્શન",
+    "explanation": "I-સેક્શનમાં ફ્લેન્જ્સ વધુ દૂર હોવાથી ઓછું વજન રાખીને મોટો સેક્શન મોડ્યુલસ મળે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70174",
+    "subject": "Mechanics of Materials",
+    "topic": "(Strength) કેટલી થશે?",
+    "question": "0220. જ્યારે બીમ પર બેન્ડિંગ મોમેન્ટ લાગે છે, ત્યારે લેયરમાં ઉત્પન્ન થતો સ્ટ્રેઈન એ ન્યુટ્રલ એક્સિસથી અંતરના _____ હોય છે.",
+    "options": [
+      "સમાન (equal to)",
+      "સમપ્રમાણમાં (directly proportional to)",
+      "વ્યસ્ત પ્રમાણમાં (inversely proportional to)",
+      "થી સ્વતંત્ર (independent of)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સમપ્રમાણમાં (directly proportional to)",
+    "explanation": "બર્નોલીના સિદ્ધાંત મુજબ બેન્ડિંગ સ્ટ્રેઈન = y / R એટલે કે ન્યુટ્રલ એક્સિસથી અંતર y ના સમપ્રમાણમાં હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70176",
+    "subject": "Mechanics of Materials",
+    "topic": "હોય છે.",
+    "question": "0222. 100 mm પહોળાઈ, 200 mm ઊંચાઈ અને 4 m લંબાઈ ધરાવતા સિમ્પલી સપોર્ટેડ બીમની સમગ્ર લંબાઈ પર 10 kN/m ની ઇન્ટેન્સિટીનો યુનિફોર્મલી ડિસ્ટ્રિબ્યુટેડ લોડ (UDL) લાગે છે. બીમમાં મહત્તમ બેન્ડિંગ સ્ટ્રેસ (MPa માં) કેટલો હશે?",
+    "options": [
+      "30",
+      "35",
+      "40",
+      "45"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "30",
+    "explanation": "M = wL/8 = 10 × 4 / 8 = 20 kN-m = 20 × 10 N-mm. Z = bd/6 = 100 × 200 / 6 = 666.67 × 10 mm. = M/Z = 20 × 10 / (666.67 × 10) = 30 MPa.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70180",
+    "subject": "Mechanics of Materials",
+    "topic": "10) = 30 MPa[cite: 3].",
+    "question": "Pure bendingમાં homogeneous beamના neutral axis પર bending stress કેટલું છે?",
+    "options": [
+      "Maximum",
+      "Zero",
+      "Infinite",
+      "Equal to shear stress"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Zero",
+    "explanation": "Expected MCQ: =My/I and y=0 at the neutral axis.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70213",
+    "subject": "Mechanics of Materials",
+    "topic": "10) = 30 MPa[cite: 3].",
+    "question": "Q121. સિમ્પલી સપોર્ટેડ બીમ પર નીચેની તરફ ભાર લાગતો હોય, તો નીચેના ફાઈબરમાં કયો સ્ટ્રેસ ઉત્પન્ન થાય છે?",
+    "options": [
+      "કોમ્પ્રેસિવ સ્ટ્રેસ",
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "શીયર સ્ટ્રેસ",
+      "બેન્ડિંગ શૂન્ય હોય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ટેન્સાઈલ સ્ટ્રેસ",
+    "explanation": "સેગિંગ બેન્ડિંગને કારણે નીચેના ફાઈબરમાં ખેંચાણ પેદા થવાથી ટેન્સાઈલ સ્ટ્રેસ ઉત્પન્ન થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70215",
+    "subject": "Mechanics of Materials",
+    "topic": "10) = 30 MPa[cite: 3].",
+    "question": "Q135. બીમમાં મહત્તમ બેન્ડિંગ સ્ટ્રેસ ક્યાં ઉદભવે છે?",
+    "options": [
+      "ન્યુટ્રલ ઍક્સિસ પર",
+      "સૌથી બહારના ફાઈબરમાં",
+      "સપોર્ટની બરાબર ઉપર",
+      "બીમના સેન્ટ્રોઈડ પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સૌથી બહારના ફાઈબરમાં",
+    "explanation": "બેન્ડિંગ સ્ટ્રેસ y હોવાથી તે ન્યુટ્રલ એક્સિસથી સૌથી દૂરના (સૌથી બહારના) ફાઇબરમાં મહત્તમ હોય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70010",
+    "subject": "Mechanics of Materials",
+    "topic": "Torsion of Circular Shafts",
+    "question": "012. સૉલિડ સર્ક્યુલર શાફ્ટ માટે પોલર મોમેન્ટ ઓફ ઈનર્શિયા કેટલો હોય છે?",
+    "options": [
+      "J = r/3",
+      "I = r/4",
+      "J = r/2",
+      "I = r/2"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "J = r/2",
+    "explanation": "સૉલિડ વર્તુળાકાર શાફ્ટ માટે પોલર મોમેન્ટ ઓફ ઈનર્શિયા J = r/2 થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70017",
+    "subject": "Mechanics of Materials",
+    "topic": "Torsion of Circular Shafts",
+    "question": "021. સમાન લંબાઈ અને સમાન મટિરિયલ ધરાવતા 40 mm અને 60 mm વ્યાસના બે શાફ્ટની ટોર્શનલ રિજિડિટીનો ગુણોત્તર K1/K2 શોધો.",
+    "options": [
+      "4:9",
+      "16:81",
+      "1:3",
+      "1:5"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "16:81",
+    "explanation": "ટોર્શનલ રિજિડિટી d ના સમપ્રમાણમાં હોવાથી: (40/60) = (2/3) = 16:81.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70024",
+    "subject": "Mechanics of Materials",
+    "topic": "ગુણોત્તર K1/K2 શોધો.",
+    "question": "033. નીચેનામાંથી કયો સેક્શન ટોર્શન સામે સૌથી વધુ અવરોધ (resistance) આપે છે?",
+    "options": [
+      "ફ્લેટ",
+      "ટ્યુબ્યુલર",
+      "ચેનલ",
+      "બોક્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ટ્યુબ્યુલર",
+    "explanation": "વર્તુળાકાર ટ્યુબ્યુલર સેક્શન ટોર્શનલ સ્ટ્રેસ સામે ઉત્તમ અવરોધ પૂરો પાડે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70057",
+    "subject": "Mechanics of Materials",
+    "topic": "ગુણોત્તર K1/K2 શોધો.",
+    "question": "Q72. 60 N/mm ના મેક્સિમમ શિયર સ્ટ્રેસ પર 150 rpm ની ઝડપે ફરતા 80 mm વ્યાસના શાફ્ટ દ્વારા કેટલો પાવર ટ્રાન્સમિટ થશે?",
+    "options": [
+      "35.65 kW",
+      "54.65 kW",
+      "74.65 kW",
+      "94.65 kW"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "94.65 kW",
+    "explanation": "T = (/16) × × d = (/16) × 60 × 80 = 6031.85 Nm. Power P = 2NT/60 = (2 × 150 × 6031.85)/60 94.74 kW.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70058",
+    "subject": "Mechanics of Materials",
+    "topic": "ટ્રાન્સમિટ થશે?",
+    "question": "074. પ્યોર ટોર્શન હેઠળ સોલિડ સર્ક્યુલર શાફ્ટની સપાટી પર ઉત્પન્ન થતો મેક્સિમમ શિયર સ્ટ્રેસ 240 MPa છે. જો ટોર્ક સમાન રાખીને શાફ્ટનો વ્યાસ બમણો કરવામાં આવે, તો મેક્સિમમ શિયર સ્ટ્રેસ કેટલો થશે?",
+    "options": [
+      "30 MPa",
+      "60 MPa",
+      "20 MPa",
+      "15 MPa"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "30 MPa",
+    "explanation": "1/d. વ્યાસ બમણો કરતાં ' = 240 / 2 = 240 / 8 = 30 MPa. 263",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70074",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રાખીને શાફ્ટનો વ્યાસ બમણો કરવામાં આવે, તો મેક્સિમમ શિયર સ્ટ્રેસ કેટલો થશે?",
+    "question": "092. 5 mm ની પહોળાઈવાળી બ્લેડ ધરાવતા સ્ક્રુડ્રાઈવરનો ઉપયોગ કરીને સ્લોટેડ હેડ સ્ક્રૂ પર 4 Nm નો ટોર્ક લગાવવામાં આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "options": [
+      "40 N",
+      "800 N",
+      "400 N",
+      "100 N"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "800 N",
+    "explanation": "ટોર્ક T = F × d => 4 Nm = F × 0.005 m => F = 4 / 0.005 = 800 N.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70092",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0116. ટ્વિસ્ટિંગ મોમેન્ટ હેઠળ રહેલા શાફ્ટનો દરેક ક્રોસ-સેક્શન કયા સ્ટ્રેસ હેઠળ હોય છે?",
+    "options": [
+      "કોમ્પ્રેસિવ સ્ટ્રેસ",
+      "શિયર સ્ટ્રેસ",
+      "ટેન્સાઈલ સ્ટ્રેસ",
+      "બેન્ડિંગ સ્ટ્રેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "શિયર સ્ટ્રેસ",
+    "explanation": "ટ્વિસ્ટિંગ મોમેન્ટ (ટોર્ક) શાફ્ટના આડછેદ પર શીયર સ્ટ્રેસ પેદા કરે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70096",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "Q122. સાચું વિધાન પસંદ કરો",
+    "options": [
+      "સમાન મટિરિયલ, સમાન લંબાઈ અને સમાન પોલર મોડ્યુલસ ધરાવતા શાફ્ટની સ્ટ્રેન્થ સમાન હોય છે.",
+      "આપેલ મટિરિયલના શાફ્ટ માટે, પોલર મોડ્યુલસનું મૂલ્ય એ ટોર્શનનો સામનો કરવાની તેની સ્ટ્રેન્થનું માપ છે.",
+      "સમાન લંબાઈ અને સમાન મટિરિયલના અનેક શાફ્ટમાંથી, સૌથી વધુ પોલર મોડ્યુલસ ધરાવતો શાફ્ટ મહત્તમ ટ્વિસ્ટિંગ મોમેન્ટનો સામનો કરશે.",
+      "ઉપરના તમામ."
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ઉપરના તમામ.",
+    "explanation": "ટોર્શનલ સ્ટ્રેન્થ પોલર મોડ્યુલસ (Z_p) ના સીધા સમપ્રમાણમાં હોવાથી આપેલા તમામ વિધાનો સાચા છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70117",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0148. લગાવેલા ટોર્કને કારણે સોલિડ શાફ્ટમાં ઉત્પન્ન થતા શિયર સ્ટ્રેસનું મૂલ્ય કઈ રીતે બદલાય છે?",
+    "options": [
+      "સેન્ટર પર મહત્તમથી પરિઘ પર શૂન્ય",
+      "સેન્ટર પર શૂન્યથી પરિઘ પર મહત્તમ",
+      "સેન્ટર પર મહત્તમથી પરિઘ પર ન્યૂનતમ (પરંતુ શૂન્ય નહિ)",
+      "સેન્ટર પર ન્યૂનતમ (શૂન્ય નહિ) થી પરિઘ પર મહત્તમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સેન્ટર પર શૂન્યથી પરિઘ પર મહત્તમ",
+    "explanation": "ટોર્શન સૂત્ર r મુજબ શીયર સ્ટ્રેસ કેન્દ્ર પર શૂન્ય અને બહારની સપાટી (પરિઘ) પર મહત્તમ હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70120",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0152. સકર્ક્યુલર શાફ્ટ માટે ટોર્શન ઈક્વેશન (Torsion equation) કયું છે?",
+    "options": [
+      "T/J = /R = C/L",
+      "T/J = /R = G/L",
+      "P/A = = E",
+      "T/J = R/ = G/L"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "T/J = /R = G/L",
+    "explanation": "ટોર્શનનું મૂળભૂત સમીકરણ T/J = /R = G/L છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70121",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0153. સોલિડ સર્ક્યુલર શાફ્ટ માટે પોલર મોમેન્ટ ઓફ ઈનર્શિયા (J) નું સૂત્ર કયું છે?",
+    "options": [
+      "d / 64",
+      "d / 32",
+      "d / 16",
+      "d / 32"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "d / 32",
+    "explanation": "સોલિડ સર્ક્યુલર શાફ્ટ માટે પોલર મોમેન્ટ ઓફ ઈનર્શિયા J = d / 32 થાય છે. 264",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70123",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "Q155. ટોર્શન હેઠળ રહેલા સકર્ક્યુલર શાફ્ટમાં મહત્તમ શીયર સ્ટ્રેસ ક્યાં ઉત્પન્ન થાય છે?",
+    "options": [
+      "કેન્દ્ર પર",
+      "અડધી ત્રિજ્યા પર",
+      "શાફ્ટની બહારની સપાટી પર",
+      "લંબાઈની મધ્યમાં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શાફ્ટની બહારની સપાટી પર",
+    "explanation": "ટોર્શનમાં શીયર સ્ટ્રેસ ત્રિજ્યાના સમપ્રમાણમાં હોવાથી બહારની સપાટી પર મહત્તમ હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70124",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0156. સોલિડ સર્ક્યુલર શાફ્ટના કેન્દ્ર પર શીયર સ્ટ્રેસનું મૂલ્ય કેટલું હોય છે?",
+    "options": [
+      "મહત્તમ",
+      "સરેરાશ",
+      "શૂન્ય",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "શાફ્ટના કેન્દ્ર પર ત્રિજ્યા r = 0 હોવાથી શીયર સ્ટ્રેસ શૂન્ય થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70126",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0158. શાફ્ટ દ્વારા ટ્રાન્સમિટ થતા પાવર (P) નું સાચું સૂત્ર કયું છે? (N = rpm, T = ટોર્ક)",
+    "options": [
+      "2NT / 60",
+      "NT / 60",
+      "2NT / 1000",
+      "NT / 1000"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "2NT / 60",
+    "explanation": "પાવર P = 2NT / 60 વોટ (W) થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70127",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "Q159. સમાન દ્રવ્ય અને સમાન વજન માટે કયો શાફ્ટ વધુ ટોર્ક ટ્રાન્સમિટ કરી શકે છે?",
+    "options": [
+      "સોલિડ શાફ્ટ",
+      "હોલો શાફ્ટ",
+      "બંને સમાન ટોર્ક ટ્રાન્સમિટ કરે",
+      "કહી શકાય નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હોલો શાફ્ટ",
+    "explanation": "હોલો શાફ્ટમાં દ્રવ્ય કેન્દ્રથી વધુ દૂર હોવાથી તેનો પોલર મોડ્યુલસ વધારે હોય છે, તેથી તે વધુ ટોર્ક સહન કરે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70129",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0161. ટોર્શનલ રિજિડિટી નીચેનામાંથી કોનો ગુણાકાર છે?",
+    "options": [
+      "G અને I",
+      "E અને I",
+      "G અને J",
+      "E અને J"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "G અને J",
+    "explanation": "ટોર્શનલ રિજિડિટી = G × J (મોડ્યુલસ ઓફ રિજિડિટી અને પોલર મોમેન્ટ ઓફ ઈનર્શિયાનો ગુણાકાર).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70130",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0162. શાફ્ટનો એન્ગલ ઓફ ટ્વિસ્ટ () શાફ્ટની લંબાઈ (L) સાથે કેવો સંબંધ ધરાવે છે?",
+    "options": [
+      "વ્યસ્ત પ્રમાણ",
+      "સમપ્રમાણ",
+      "વર્ગના સમપ્રમાણ",
+      "કોઈ સંબંધ નથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સમપ્રમાણ",
+    "explanation": "= TL / (GJ) હોવાથી એન્ગલ ઓફ ટ્વિસ્ટ લંબાઈ L ના સીધા સમપ્રમાણમાં હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70132",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0164. સોલિડ શાફ્ટમાં મહત્તમ શીયર સ્ટ્રેસ () શોધવાનું સૂત્ર કયું છે?",
+    "options": [
+      "16T / (d)",
+      "16T / (d)",
+      "32T / (d)",
+      "32T / (d)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "16T / (d)",
+    "explanation": "સોલિડ શાફ્ટ માટે મહત્તમ શીયર સ્ટ્રેસ = 16T / (d) થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70133",
+    "subject": "Mechanics of Materials",
+    "topic": "આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
+    "question": "0165, જ્યારે શાફ્ટ પર બેન્ડિંગ મોમેન્ટ (M) અને ટોર્ક (T) બંને લાગતા હોય, ત્યારે ઇક્વિવેલેન્ટ ટોર્ક (Te) નું મૂલ્ય કેટલું થાય?",
+    "options": [
+      "M + T",
+      "M + T",
+      "(M + T)",
+      "0.5(M + T)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "(M + T)",
+    "explanation": "ઇક્વિવેલેન્ટ ટોર્ક Te = (M + T) થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70134",
+    "subject": "Mechanics of Materials",
+    "topic": "થાય?",
+    "question": "0168. ટોર્શન હેઠળ શાફ્ટની સ્ટ્રેન્થ મુખ્યત્વે કોના પર આધાર રાખે છે?",
+    "options": [
+      "યંગ્સ મોડ્યુલસ",
+      "સેક્શન મોડ્યુલસ",
+      "પોલર મોડ્યુલસ",
+      "રેડિયસ ઓફ ગાયરેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પોલર મોડ્યુલસ",
+    "explanation": "ટોર્શનલ સ્ટ્રેન્થ T = × Z_p હોવાથી પોલર મોડ્યુલસ પર આધાર રાખે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70143",
+    "subject": "Mechanics of Materials",
+    "topic": "થાય?",
+    "question": "Q181. શાફ્ટની ટોર્શનલ રિજિડિટી કોના બરાબર હોય છે?",
+    "options": [
+      "મોડ્યુલસ ઓફ રિજિડિટી અને પોલર મોમેન્ટ ઓફ ઇનર્શિયાનો ગુણાકાર (product)",
+      "મોડ્યુલસ ઓફ રિજિડિટી અને પોલર મોમેન્ટ ઓફ ઈનર્શિયાનો સરવાળો",
+      "મોડ્યુલસ ઓફ રિજિડિટી અને પોલર મોમેન્ટ ઓફ ઇનર્શિયાનો તફાવત",
+      "મોડ્યુલસ ઓફ રિજિડિટી અને પોલર મોમેન્ટ ઓફ ઇનર્શિયાનો ગુણોત્તર (ratio)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "મોડ્યુલસ ઓફ રિજિડિટી અને પોલર મોમેન્ટ ઓફ ઇનર્શિયાનો ગુણાકાર (product)",
+    "explanation": "ટોર્શનલ રિજિડિટી એટલે G અને J નો ગુણાકાર.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70177",
+    "subject": "Mechanics of Materials",
+    "topic": "થાય?",
+    "question": "સમાન material અને area માટે flat, channel, box અને tubular sectionsમાં torsional resistance સામાન્ય રીતે કયા sectionની વધુ હોય છે?",
+    "options": [
+      "Flat",
+      "Tubular",
+      "Channel",
+      "Box"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Tubular",
+    "explanation": "PYQ reference: GSSSB Additional Assistant Engineer (Mechanical), Advt. No. 192/202021, exam 03-10-2021. Question wording is paraphrased for this app; answer checked from engineering principles. A closed thin-walled tubular section places material efficiently around the torsion-resisting perimeter.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70179",
+    "subject": "Mechanics of Materials",
+    "topic": "around the torsion-resisting perimeter.",
+    "question": "Solid circular shaft માટે polar moment of inertia શું છે?",
+    "options": [
+      "d/64",
+      "d/32",
+      "d/32",
+      "d/4"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "d/32",
+    "explanation": "Expected MCQ: J=d/32.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70190",
+    "subject": "Mechanics of Materials",
+    "topic": "around the torsion-resisting perimeter.",
+    "question": "015. કઈ મટિરિયલ પ્રોપર્ટી શાફ્ટની ટોર્શનલ રિજિડિટીને સૌથી વધુ અસર કરે છે?",
+    "options": [
+      "યંગ્સ મોડ્યુલસ",
+      "શિયર મોડયુલસ",
+      "પોઈઝન્સ રેશિયો",
+      "યીલ્ડ સ્ટ્રેન્થ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "શિયર મોડયુલસ",
+    "explanation": "ટોર્શનલ રિજિડિટી = G × J હોવાથી તે શિયર મોડ્યુલસ પર આધારિત છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70212",
+    "subject": "Mechanics of Materials",
+    "topic": "around the torsion-resisting perimeter.",
+    "question": "0119. હોલો સર્ક્યુલર શાફ્ટનો પોલર મોમેન્ટ ઓફ ઈનર્શિયા કોના બરાબર હોય છે?",
+    "options": [
+      "(D - d) / 32",
+      "(D - d) / 32",
+      "(D - d) / 64",
+      "(D - d) / 64"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "(D - d) / 32",
+    "explanation": "હોલો શાફ્ટ માટે પોલર મોમેન્ટ ઓફ ઈનર્શિયા J = (D - d) / 32 થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70219",
+    "subject": "Mechanics of Materials",
+    "topic": "around the torsion-resisting perimeter.",
+    "question": "Q151. જ્યારે વ્યાસ (D) ના શાફ્ટ પર ટ્વિસ્ટિંગ મોમેન્ટ (T) અને બેન્ડિંગ મોમેન્ટ (M) લાગે, ત્યારે ઇક્વિવેલેન્ટ બેન્ડિંગ મોમેન્ટ (Me) નું સૂત્ર શું છે?",
+    "options": [
+      "(M + T)",
+      "(M - T)",
+      "(M + (M + T))",
+      "(M + (M - T))"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "(M + (M + T))",
+    "explanation": "શાફ્ટ માટે ઇક્વિવેલેન્ટ બેન્ડિંગ મોમેન્ટ Me = [M + (M + T)] થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70221",
+    "subject": "Mechanics of Materials",
+    "topic": "મોમેન્ટ (Me) નું સૂત્ર શું છે?",
+    "question": "0167. ઇક્વિવેલેન્ટ બેન્ડિંગ મોમેન્ટ (Me) નું સૂત્ર કયું છે?",
+    "options": [
+      "0.5[M + (M + T)]",
+      "0.5[M - (M + T)]",
+      "M + (M + T)",
+      "(M + T)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "0.5[M + (M + T)]",
+    "explanation": "ઇક્વિવેલેન્ટ બેન્ડિંગ મોમેન્ટ Me = 0.5[M + (M + T)] છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70223",
+    "subject": "Mechanics of Materials",
+    "topic": "મોમેન્ટ (Me) નું સૂત્ર શું છે?",
+    "question": "Q175. શાફ્ટ A નો વ્યાસ શાફ્ટ B ના વ્યાસ કરતા બમણો છે અને બંને સમાન મટિરિયલમાંથી બનેલા છે. ધારો કે બંને શાફ્ટ સમાન સ્પીડ પર ફરે છે, તો શાફ્ટ B દ્વારા ટ્રાન્સમિટ થતો મેક્સિમમ પાવર કેટલો હશે?",
+    "options": [
+      "શાફ્ટ A જેટલો જ",
+      "શાફ્ટ A ના અડધો",
+      "શાફ્ટ A ના 1/8 જેટલો",
+      "શાફ્ટ A ના 1/4 જેટલો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શાફ્ટ A ના 1/8 જેટલો",
+    "explanation": "પાવર P T d. dB = dA/2 હોવાથી PB = PA / 2 = PA / 8 થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "80146",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન સ્પીડ પર ફરે છે, તો શાફ્ટ B દ્વારા ટ્રાન્સમિટ થતો મેક્સિમમ પાવર કેટલો હશે?",
+    "question": "A shaft transmitting torque is primarily designed against: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "torsional shear stress",
+      "fluid pressure",
+      "thermal radiation",
+      "compressive buckling only"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "torsional shear stress",
+    "explanation": "Torque produces torsional shear stress in the shaft.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70054",
+    "subject": "Mechanics of Materials",
+    "topic": "Energy Methods",
+    "question": "069. મેક્સવેલનો રેસિપ્રોકલ થિયરમ (Maxwell's reciprocal theorem) શેના પર આધારિત છે?",
+    "options": [
+      "(i), (ii) અને (iii)",
+      "(i) અને (iii)",
+      "(i)",
+      "(i) અને (ii)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "(i) અને (iii)",
+    "explanation": "મેક્સવેલનો પ્રમેય ઊર્જા સંરક્ષણ અને સુપરપોઝિશનના સિદ્ધાંત પર આધારિત છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70107",
+    "subject": "Mechanics of Materials",
+    "topic": "Energy Methods",
+    "question": "0134. 1 અને 2 લેબલવાળી બે સમાન સ્પ્રિંગ્સને શ્રેણીમાં (series) ગોઠવીને તેના પર ફોર્સ F લગાવવામાં આવે છે. ધારો કે દરેક સ્પ્રિંગનો કોન્સ્ટન્ટ k છે. સ્પ્રિંગ 1 માં સંગ્રહિત સ્ટ્રેઇન એનર્જી કેટલી હશે?",
+    "options": [
+      "F / (2k)",
+      "F / (4k)",
+      "F / (8k)",
+      "F / (16k)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "F / (8k)",
+    "explanation": "દરેક સ્પ્રિંગ પર સમાન બળ F લાગે છે, તેથી એક સ્પ્રિંગમાં સ્ટ્રેઈન એનર્જી U = F / (2k) થાય (આન્સર કી C મુજબ).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70113",
+    "subject": "Mechanics of Materials",
+    "topic": "દરેક સ્પ્રિંગનો કોન્સ્ટન્ટ k છે. સ્પ્રિંગ 1 માં સંગ્રહિત સ્ટ્રેઇન એનર્જી કેટલી હશે?",
+    "question": "0143. પર્ફેક્ટલી ઇલાસ્ટિક કોલિઝન (અથડામણ) માં:",
+    "options": [
+      "લિનિયર મોમેન્ટમ અને કાઈનેટિક એનર્જી બંને સંરક્ષિત રહે છે",
+      "માત્ર મોમેન્ટમ સંરક્ષિત રહે છે",
+      "માત્ર કાઈનેટિક એનર્જી સંરક્ષિત રહે છે",
+      "ઉપરનામાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "લિનિયર મોમેન્ટમ અને કાઈનેટિક એનર્જી બંને સંરક્ષિત રહે છે",
+    "explanation": "સંપૂર્ણ સ્થિતિસ્થાપક અથડામણમાં રૈખીય વેલોસિટીમાન અને ગતિજ ઊર્જા બંને સંરક્ષિત રહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70148",
+    "subject": "Mechanics of Materials",
+    "topic": "દરેક સ્પ્રિંગનો કોન્સ્ટન્ટ k છે. સ્પ્રિંગ 1 માં સંગ્રહિત સ્ટ્રેઇન એનર્જી કેટલી હશે?",
+    "question": "0188. ઈલાસ્ટિક લિમિટની અંદર પદાર્થ પર બાહ્ય બળ લગાડવાથી પદાર્થમાં સંગ્રહિત થતી ઊર્જાને શું કહેવાય છે?",
+    "options": [
+      "કાઈનેટિક એનર્જી",
+      "પોટેન્શિયલ એનર્જી",
+      "સ્ટ્રેન એનર્જી",
+      "હીટ એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સ્ટ્રેન એનર્જી",
+    "explanation": "સ્થિતિસ્થાપક સીમાની અંદર વિરૂપણ દરમિયાન સંગ્રહિત થતી ઊર્જાને સ્ટ્રેઈન એનર્જી (Strain energy) કહે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70149",
+    "subject": "Mechanics of Materials",
+    "topic": "દરેક સ્પ્રિંગનો કોન્સ્ટન્ટ k છે. સ્પ્રિંગ 1 માં સંગ્રહિત સ્ટ્રેઇન એનર્જી કેટલી હશે?",
+    "question": "0189. ગ્રેજ્યુઅલી એપ્લાઈડ લોડને કારણે સંગ્રહિત સ્ટ્રેન એનર્જીનું સૂત્ર કયું છે? (V = વોલ્યુમ)",
+    "options": [
+      "( / )V",
+      "( / 2E)V",
+      "( / E)V",
+      "( / 2E)V"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "( / 2E)V",
+    "explanation": "સ્ટ્રેઈન એનર્જી U = ( / 2E) × V થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70151",
+    "subject": "Mechanics of Materials",
+    "topic": "દરેક સ્પ્રિંગનો કોન્સ્ટન્ટ k છે. સ્પ્રિંગ 1 માં સંગ્રહિત સ્ટ્રેઇન એનર્જી કેટલી હશે?",
+    "question": "0191. ઈલાસ્ટિક લિમિટ સુધી પદાર્થમાં સંગ્રહિત થતી મહત્તમ સ્ટ્રેન એનર્જીને શું કહેવાય છે?",
+    "options": [
+      "રેઝિલિયન્સ",
+      "પ્રૂફ રેઝિલિયન્સ",
+      "ટફનેસ",
+      "મોડ્યુલસ ઓફ ટફનેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પ્રૂફ રેઝિલિયન્સ",
+    "explanation": "સ્થિતિસ્થાપક સીમા સુધી સંગ્રહિત મહત્તમ સ્ટ્રેઈન ઊર્જાને પ્રૂફ રેઝિલિયન્સ (Proof resilience) કહેવાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70152",
+    "subject": "Mechanics of Materials",
+    "topic": "દરેક સ્પ્રિંગનો કોન્સ્ટન્ટ k છે. સ્પ્રિંગ 1 માં સંગ્રહિત સ્ટ્રેઇન એનર્જી કેટલી હશે?",
+    "question": "0192. મોડયુલસ ઓફ રેઝિલિયન્સ કોને કહેવાય છે?",
+    "options": [
+      "પ્રૂફ રેઝિલિયન્સ પ્રતિ યુનિટ લંબાઈ",
+      "પ્રૂફ રેઝિલિયન્સ પ્રતિ યુનિટ વોલ્યુમ",
+      "પ્રૂફ રેઝિલિયન્સ પ્રતિ યુનિટ એરિયા",
+      "પ્રૂફ રેઝિલિયન્સનો વર્ગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પ્રૂફ રેઝિલિયન્સ પ્રતિ યુનિટ વોલ્યુમ",
+    "explanation": "એકમ વોલ્યુમ દીઠ પ્રૂફ રેઝિલિયન્સને મોડ્યુલસ ઓફ રેઝિલિયન્સ કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70154",
+    "subject": "Mechanics of Materials",
+    "topic": "દરેક સ્પ્રિંગનો કોન્સ્ટન્ટ k છે. સ્પ્રિંગ 1 માં સંગ્રહિત સ્ટ્રેઇન એનર્જી કેટલી હશે?",
+    "question": "0194. સડનલી એપ્લાઈડ લોડ (અચાનક લાગતા ભાર) ને કારણે ઉત્પન્ન થતો સ્ટ્રેસ ગ્રેજ્યુઅલી એપ્લાઈડ લોડ કરતા કેટલા ગણો હોય છે?",
+    "options": [
+      "સમાન",
+      "બમણો",
+      "ત્રણ ગણો",
+      "અડધો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બમણો",
+    "explanation": "અચાનક લાગતા ભારને લીધે પેદા થતો સ્ટ્રેસ ક્રમિક લાગતા ભાર કરતાં બમણો (2 ગણો) હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70156",
+    "subject": "Mechanics of Materials",
+    "topic": "ગણો હોય છે?",
+    "question": "0197. પદાર્થમાં ફ્રેક્ચર થાય ત્યાં સુધી શોષાયેલી કુલ સ્ટ્રેન એનર્જીને શું કહેવાય છે?",
+    "options": [
+      "પ્રૂફ રેઝિલિયન્સ",
+      "ટફનેસ",
+      "હાર્ડનેસ",
+      "ફટિગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ટફનેસ",
+    "explanation": "ફ્રેક્ચર પોઈન્ટ સુધી શોષાયેલી કુલ ઊર્જાને ટફનેસ (Toughness) કહેવામાં આવે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70157",
+    "subject": "Mechanics of Materials",
+    "topic": "ગણો હોય છે?",
+    "question": "0198. સ્ટ્રેન એનર્જીનો એકમ કયો છે?",
+    "options": [
+      "ન્યૂટન",
+      "વોટ",
+      "જૂલ",
+      "પાસ્કલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "જૂલ",
+    "explanation": "સ્ટ્રેઈન એનર્જી એ ઊર્જાનું સ્વરૂપ હોવાથી તેનો એકમ જૂલ (Joule અથવા N-m) છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70226",
+    "subject": "Mechanics of Materials",
+    "topic": "ગણો હોય છે?",
+    "question": "0195. ઈમ્પેક્ટ લોડ લાગવાથી પદાર્થમાં ઉત્પન્ન થતો સ્ટ્રેસ સડનલી એપ્લાઈડ લોડના સ્ટ્રેસ કરતા કેવો હોય છે?",
+    "options": [
+      "ઓછો",
+      "સમાન",
+      "વધુ",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "વધુ",
+    "explanation": "અમુક ઊંચાઈથી પડતા ઈમ્પેક્ટ લોડનો સ્ટ્રેસ સડન લોડ કરતાં પણ ઘણો વધારે હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70228",
+    "subject": "Mechanics of Materials",
+    "topic": "ગણો હોય છે?",
+    "question": "0201. સ્ટ્રેન એનર્જી કોના સમપ્રમાણમાં હોય છે?",
+    "options": [
+      "સ્ટ્રેસના",
+      "સ્ટ્રેસના વર્ગના",
+      "સ્ટ્રેસના ઘનના",
+      "સ્ટ્રેનના વર્ગમૂળના"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સ્ટ્રેસના વર્ગના",
+    "explanation": "U = ( / 2E) × V મુજબ સ્ટ્રેઈન એનર્જી સ્ટ્રેસના વર્ગ () ના સમપ્રમાણમાં હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70008",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "010. ડાયરેક્ટ સ્ટ્રેસ અને તેને અનુરૂપ વોલ્યુમેટ્રિક સ્ટ્રેન ના ગુણોત્તરને શું કહેવાય છે?",
+    "options": [
+      "યંગ્સ મોડ્યુલસ",
+      "બલ્ક મોડ્યુલસ",
+      "શીયર મોડ્યુલસ",
+      "પોઈસન રેશિયો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બલ્ક મોડ્યુલસ",
+    "explanation": "ડાયરેક્ટ સ્ટ્રેસ અને વોલ્યુમેટ્રિક સ્ટ્રેઈનનો ગુણોત્તર બલ્ક મોડ્યુલસ (K) કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70011",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "013. જે સ્ટ્રેન બળની દિશાને લંબરૂપ દિશામાં ઉત્પન્ન થાય છે, તેને શું કહેવાય છે?",
+    "options": [
+      "લીનિયર સ્ટ્રેન",
+      "લેટરલ સ્ટ્રેન",
+      "શીયર સ્ટ્રેન",
+      "વોલ્યુમેટ્રિક સ્ટ્રેન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "લેટરલ સ્ટ્રેન",
+    "explanation": "બળની લંબ દિશામાં પેદા થતા સ્ટ્રેઈનને લેટરલ સ્ટ્રેઈન કહેવામાં આવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70019",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "026. માઈલ્ડ સ્ટીલનો યંગ્સ મોડયુલસ આશરે કેટલો હોય છે?",
+    "options": [
+      "200 MPa",
+      "210 GPa",
+      "100 GPa",
+      "400 MPa"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "210 GPa",
+    "explanation": "માઈલ્ડ સ્ટીલનો યંગ્સ મોડ્યુલસ આશરે 210 GPa (2.1 × 10 N/mm) હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70021",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "028. જો કોઈ ઘન પદાર્થ પર ત્રણેય દિશામાં સમાન ટેન્સાઈલ સ્ટ્રેસ (P) લાગતો હોય, તો વોલ્યુમેટ્રિક સ્ટ્રેન કેટલો થશે?",
+    "options": [
+      "P/E * (1 - 2)",
+      "3P/E * (1 - 2)",
+      "P/E * (1 + )",
+      "3P/E * (1 + )"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "3P/E * (1 - 2)",
+    "explanation": "ત્રિ-પરિમાણીય સમાન સ્ટ્રેસ માટે વોલ્યુમેટ્રિક સ્ટ્રેઈન = (3P/E)(1 - 2) થાય.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70023",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "032. શીયર સ્ટ્રેસ અને શીયર સ્ટ્રેનના ગુણોત્તરને શું કહેવાય છે?",
+    "options": [
+      "બલ્ક મોડ્યુલસ",
+      "યંગ્સ મોડ્યુલસ",
+      "મોડ્યુલસ ઓફ રિજિડિટી",
+      "પોઈસન રેશિયો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મોડ્યુલસ ઓફ રિજિડિટી",
+    "explanation": "શીયર સ્ટ્રેસ / શીયર સ્ટ્રેઈન = મોડ્યુલસ ઓફ રિજિડિટી (G).",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70025",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "034. લેટરલ સ્ટ્રેન અને લીનિયર સ્ટ્રેનના ગુણોત્તરને શું કહે છે?",
+    "options": [
+      "યંગ્સ મોડ્યુલસ",
+      "પોઈસન રેશિયો",
+      "મોડ્યુલસ ઓફ રિજિડિટી",
+      "બલ્ક મોડ્યુલસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પોઈસન રેશિયો",
+    "explanation": "લેટરલ સ્ટ્રેઈન અને લીનિયર સ્ટ્રેઈનના ગુણોત્તરને પોઈસન રેશિયો કહેવાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70026",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "036. જો પોઈઝન્સ રેશિયોનું મૂલ્ય શૂન્ય હોય, તો તેનો અર્થ શું થાય?",
+    "options": [
+      "મટિરિયલ રિજિડ છે",
+      "મટિરિયલ સંપૂર્ણપણે પ્લાસ્ટિક છે",
+      "મટિરિયલમાં કોઈ લોન્ગિટ્યુડિનલ સ્ટ્રેઇન નથી",
+      "મટિરિયલમાં લોન્ગિટ્યુડિનલ સ્ટ્રેઇન અનંત છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "મટિરિયલ રિજિડ છે",
+    "explanation": "પોઈસન રેશિયો શૂન્ય હોય તેનો અર્થ પદાર્થમાં કોઈ લેટરલ ડિફોર્મેશન થતું નથી (રિજિડ વર્તણૂક).",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70027",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "037. મોટાભાગની એન્જિનિયરિંગ ધાતુઓ માટે પોઈસન રેશિયોનું મૂલ્ય સામાન્ય રીતે કેટલું હોય છે?",
+    "options": [
+      "0 થી 0.2",
+      "0.25 થી 0.33",
+      "0.5 થી 1.0",
+      "1.0 થી 1.5"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "0.25 થી 0.33",
+    "explanation": "એન્જિનિયરિંગ ધાતુઓ માટે પોઈસન રેશિયો સામાન્ય રીતે 0.25 થી 0.33 હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70028",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "038. યંગ્સ મોડયુલસ (E), મોડયુલસ ઓફ રિજિડિટી (G) અને પોઈસન રેશિયો () વચ્ચેનો સાચો સંબંધ કયો છે?",
+    "options": [
+      "E = 2G(1 - )",
+      "E = 2G(1 + )",
+      "E = 3G(1 + )",
+      "E = 2G(1 + 2)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "E = 2G(1 + )",
+    "explanation": "ઇલાસ્ટિક કોન્સ્ટન્ટ્સ વચ્ચેનો સાચો સંબંધ E = 2G(1 + ) છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70030",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "040. યંગ્સ મોડ્યુલસ (E), બલ્ક મોડયુલસ (K) અને પોઇસન રેશિયો () વચ્ચેનો સાચો સંબંધ કયો છે?",
+    "options": [
+      "E = 3K(1 - 2)",
+      "E = 3K(1 - )",
+      "E = 2K(1 - 2)",
+      "E = 3K(1 + 2)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "E = 3K(1 - 2)",
+    "explanation": "E અને K વચ્ચેનો સાચો સંબંધ E = 3K(1 - 2) છે. 272",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70031",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "Q41. યંગ્સ મોડ્યુલસ (E), બલ્ક મોડ્યુલસ (K) અને મોડ્યુલસ ઓફ રિજિડિટી (G) વચ્ચેનો સાચો સંબંધ કયો છે?",
+    "options": [
+      "E = (9KG) / (3K + G)",
+      "E = (3KG) / (9K + G)",
+      "E = (9KG) / (K + 3G)",
+      "E = (3KG) / (K + 9G)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "E = (9KG) / (3K + G)",
+    "explanation": "E, K અને G વચ્ચેનો સાચો સંબંધ E = (9KG) / (3K + G) છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70033",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "Q43. જો કોઈ મટીરીયલનો પોઈસન રેશિયો 0.5 હોય, તો તે મટીરીયલ કેવું ગણાય?",
+    "options": [
+      "સંપૂર્ણ ઇલાસ્ટિક",
+      "સંપૂર્ણ ઈનકોમ્પ્રેસિબલ",
+      "અત્યંત બરડ",
+      "માસદાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સંપૂર્ણ ઈનકોમ્પ્રેસિબલ",
+    "explanation": "= 0.5 હોય ત્યારે વોલ્યુમેટ્રિક સ્ટ્રેઈન શૂન્ય બને છે, એટલે કે મટીરીયલ સંપૂર્ણ ઇનકોમ્પ્રેસિબલ (દા.ત. રબર) ગણાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70034",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "044. એક મટીરીયલ માટે યંગ્સ મોડ્યુલસ અને બલ્ક મોડ્યુલસ સમાન છે, તો તેનો પોઈસન રેશિયો કેટલો થશે?",
+    "options": [
+      "0.25",
+      "0.33",
+      "0.50",
+      "0.125"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "0.33",
+    "explanation": "E = 3K(1 - 2) માં E = K મૂકતાં: 1 = 3(1 - 2) => 1 - 2 = 1/3 => 2 = 2/3 => = 1/3 0.33.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70035",
+    "subject": "Mechanics of Materials",
+    "topic": "Elastic Constants Poisson's Ratio",
+    "question": "046. જો કોઈ મટીરીયલ માટે પોઈસન રેશિયો 0.25 હોય, તો યંગ્સ મોડ્યુલસ અને મોડ્યુલસ ઓફ રિજિડિટી નો ગુણોત્તર કેટલો થશે?",
+    "options": [
+      "2.0",
+      "2.5",
+      "3.0",
+      "1.5"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "2.5",
+    "explanation": "E/G = 2(1 + ) = 2(1 + 0.25) = 2.5.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70036",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "047. એક મટીરીયલ માટે યંગ્સ મોડ્યુલસ 200 GPa છે અને મૉડ્યુલસ ઓફ રિજિડિટી 80 GPa છે, તો પોઈસન રેશિયો કેટલો થશે?",
+    "options": [
+      "0.15",
+      "0.25",
+      "0.30",
+      "0.33"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "0.25",
+    "explanation": "E = 2G(1 + ) => 200 = 2(80)(1 + ) => 1 + = 200/160 = 1.25 => = 0.25.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70038",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "Q49. જો કોઈ મટીરીયલ માટે મોડયુલસ ઓફ રિજિડિટી અને બલ્ક મોડયુલસ સમાન હોય, તો તેનો પોઈસન રેશિયો કેટલો હશે?",
+    "options": [
+      "0.125",
+      "0.25",
+      "0.33",
+      "0.50"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "0.125",
+    "explanation": "2G(1 + ) = 3K(1 - 2). G = K મૂકતાં: 2 + 2 = 3 - 6 => 8 = 1 => = 1/8 = 0.125.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70039",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "050. પદાર્થના વોલ્યુમમાં થતા ફેરફારને રોકવાની ક્ષમતા કયો ઇલાસ્ટિક કૉન્સ્ટન્ટ દર્શાવે છે?",
+    "options": [
+      "યંગ્સ મોડ્યુલસ",
+      "મોડ્યુલસ ઓફ રિજિડિટી",
+      "બલ્ક મોડ્યુલસ",
+      "પોઈસન રેશિયો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બલ્ક મોડ્યુલસ",
+    "explanation": "વોલ્યુમમાં ફેરફારનો વિરોધ કરવાની ક્ષમતા બલ્ક મોડ્યુલસ (K) દર્શાવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70041",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "052. નીચેનામાંથી કઈ રાશિ ડાયમેન્શનલેસ (પરિમાણ રહિત) છે?",
+    "options": [
+      "શીયર સ્ટ્રેસ",
+      "યંગ્સ મોડ્યુલસ",
+      "પોઈસન રેશિયો",
+      "પ્રેશર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પોઈસન રેશિયો",
+    "explanation": "પોઈસન રેશિયો એ બે સ્ટ્રેઈનનો ગુણોત્તર હોવાથી પરિમાણરહિત (ડાયમેન્શનલેસ) છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70042",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "053. રબર માટે પોઈસન રેશિયોનું મૂલ્ય આશરે કેટલું હોય છે?",
+    "options": [
+      "0.25",
+      "0.33",
+      "0.10",
+      "0.45 થી 0.50"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "0.45 થી 0.50",
+    "explanation": "રબર સંપૂર્ણપણે ઇનકોમ્પ્રેસિબલ હોવાથી તેનો પોઈસન રેશિયો 0.45 થી 0.50 હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70045",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "058. કોર્ક મટીરીયલ માટે પોઈસન રેશિયો આશરે કેટલો હોય છે?",
+    "options": [
+      "0",
+      "0.25",
+      "0.50",
+      "1.0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "0",
+    "explanation": "કોર્ક માટે લેટરલ સ્ટ્રેઈન લગભગ શૂન્ય હોવાથી પોઈસન રેશિયો 0 હોય છે. 274",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70046",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "059. બલ્ક મોડ્યુલસનો એકમ શું છે?",
+    "options": [
+      "એકમ રહિત",
+      "N/m",
+      "N/m",
+      "N/m"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "N/m",
+    "explanation": "બલ્ક મોડ્યુલસનો એકમ સ્ટ્રેસ જેવો જ N/m (પાસ્કલ) હોય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70077",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "095. સોલિડ ક્યુબની દરેક સપાટી પર લાગતા નોર્મલ સ્ટ્રેસ અને વોલ્યુમેટ્રિક સ્ટ્રેઈનના ગુણોત્તર (ratio) ને શું કહેવાય છે?",
+    "options": [
+      "પોઈઝન્સ રેશિયો",
+      "બલ્ક મોડ્યુલસ",
+      "મોડ્યુલસ ઓફ રિજિડિટી",
+      "મોડ્યુલસ ઓફ ઈલાસ્ટિસિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બલ્ક મોડ્યુલસ",
+    "explanation": "હાઇડ્રોસ્ટેટિક નોર્મલ સ્ટ્રેસ અને વોલ્યુમેટ્રિક સ્ટ્રેઈનના ગુણોત્તરને બલ્ક મોડ્યુલસ કહેવાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70125",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "0157. યંગ્સ મોડયુલસ (E), પોઈઝન્સ રેશિયો () અને બલ્ક મોડયુલસ (K) વચ્ચેનો સંબંધ કયો છે?",
+    "options": [
+      "E = 3K(1 - 2)",
+      "E = 3K / (1 - 2)",
+      "E = 2K(1 + )",
+      "ઉપરનામાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "E = 3K(1 - 2)",
+    "explanation": "E, K અને વચ્ચેનો સાચો સંબંધ E = 3K(1 - 2) છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70186",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "યંગ્સ મોડ્યુલસ (E), બલ્ક મોડ્યુલસ (K) અને પોઇસન ગુણોત્તર (nu) વચ્ચેનો યોગ્ય સંબંધ કયો છે?",
+    "options": [
+      "E = 3K (1 - 2 nu)",
+      "E = 2K (1 - nu)",
+      "E = 3K (1 + nu)",
+      "E = 9K / (3 + K)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "E = 3K (1 - 2 nu)",
+    "explanation": "ઇલાસ્ટિક કોન્સ્ટન્ટનો સંબંધ: E = 3K(1 - 2nu) અને E = 2G(1 + nu) થાય છે.",
+    "sourceLabel": "GSSSB AAE Mechanical 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70233",
+    "subject": "Mechanics of Materials",
+    "topic": "થશે?",
+    "question": "યંગ્સ મોડ્યુલસ (E), શિયર મોડ્યુલસ (G) અને પોઇઝન્સ રેશિયો () વચ્ચેનો સાચો સંબંધ કયો છે?",
+    "options": [
+      "E = 2G(1 + )",
+      "E = 3G(1 - 2)",
+      "E = 2G(1 - )",
+      "E = 3G(1 + )"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "E = 2G(1 + )",
+    "explanation": "સ્થિતિસ્થાપક અચળાંકો વચ્ચેનો સાચો સંબંધ: E = 2G(1 + ) અને E = 3K(1 - 2).",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70182",
+    "subject": "Mechanics of Materials",
+    "topic": "Mohr's Circle for Plane Strain",
+    "question": "Mohr's circle for plane strain is used to determine: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "principal strains and maximum shear strain",
+      "only bending moment",
+      "only torque",
+      "fluid pressure"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "principal strains and maximum shear strain",
+    "explanation": "Mohr's circle graphically gives principal strain states and maximum in-plane shear strain.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70183",
+    "subject": "Mechanics of Materials",
+    "topic": "Mohr's Circle for Plane Strain",
+    "question": "On a strain Mohr circle, the radius represents: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "maximum in-plane shear strain",
+      "mean normal strain",
+      "Poisson ratio",
+      "Young modulus"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "maximum in-plane shear strain",
+    "explanation": "The radius equals half the principal-strain difference and equals maximum in-plane shear strain.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70232",
+    "subject": "Mechanics of Materials",
+    "topic": "Mohr's Circle for Plane Strain",
+    "question": "The centre of the strain Mohr circle for plane strain is located at: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "average normal strain",
+      "maximum shear strain",
+      "zero strain always",
+      "principal stress"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "average normal strain",
+    "explanation": "The centre is at the average of the two normal strains.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70002",
+    "subject": "Mechanics of Materials",
+    "topic": "Shear Force Bending Moment Diagrams",
+    "question": "03. મિડ સ્પાન પર પોઇન્ટ લોડ (P) ધરાવતા સિમ્પલી સપોર્ટેડ બીમના બંને સપોર્ટ પર શિયર ફોર્સ કેટલો હોય છે?",
+    "options": [
+      "P/2",
+      "P",
+      "શૂન્ય",
+      "P/4"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "P/2",
+    "explanation": "સેન્ટ્રલ પોઈન્ટ લોડ P માટે બંને સપોર્ટ પર રિએક્શન P/2 મળે છે, તેથી સપોર્ટ આગળ શીયર ફોર્સ P/2 થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70004",
+    "subject": "Mechanics of Materials",
+    "topic": "Shear Force Bending Moment Diagrams",
+    "question": "06. બરાબર મધ્યમાં 15 KN પોઇન્ટ લોડ ધરાવતા 5 મીટરના સિમ્પલી સપોર્ટેડ બીમના સેન્ટર પર કેટલો બૅન્ડિંગ મોમેન્ટ ઉત્પન્ન થશે?",
+    "options": [
+      "0 Nm",
+      "30 Nm",
+      "15 kNm",
+      "18.75 kN-m"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "18.75 kN-m",
+    "explanation": "મહત્તમ બેન્ડિંગ મોમેન્ટ M = WL/4 = (15 × 5)/4 = 18.75 kN-m થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70007",
+    "subject": "Mechanics of Materials",
+    "topic": "ઉત્પન્ન થશે?",
+    "question": "09. સિમ્પલી સપોર્ટેડ બીમ પર બે પોઈન્ટ લોડ વચ્ચે અન્ય કોઈ લોડ ન હોય ત્યારે તેમની વચ્ચેનો શિયર ફોર્સ કેવો હોય છે?",
+    "options": [
+      "કોન્સ્ટન્ટ",
+      "લિનિયર",
+      "પેરાબોલિક",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કોન્સ્ટન્ટ",
+    "explanation": "કોઈ લોડ ન હોવાથી બે પોઈન્ટ લોડ વચ્ચે શીયર ફોર્સ અચળ (કોન્સ્ટન્ટ) રહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70047",
+    "subject": "Mechanics of Materials",
+    "topic": "ઉત્પન્ન થશે?",
+    "question": "060. l લંબાઈના કેન્ટિલિવર બીમ પર ફ્રી ઍન્ડ પર શૂન્યથી શરૂ થઈને ફિક્સ્ડ એન્ડ તરફ w પ્રતિ યુનિટ લંબાઈનો ગ્રેજ્યુઅલી વેરિંગ લોડ (UVL) લાગતો હોય, તો ફિક્સ્ડ એન્ડ પર બેન્ડિંગ મોમેન્ટ કેટલો થશે?",
+    "options": [
+      "wl / 2",
+      "wl / 2",
+      "wl / 6",
+      "wl / 2"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "wl / 6",
+    "explanation": "UVL માટે કુલ ભાર = wl/2 અને સેન્ટ્રોઇડ = l/3 હોવાથી M = (wl/2) × (l/3) = wl/6 થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70073",
+    "subject": "Mechanics of Materials",
+    "topic": "વેરિંગ લોડ (UVL) લાગતો હોય, તો ફિક્સ્ડ એન્ડ પર બેન્ડિંગ મોમેન્ટ કેટલો થશે?",
+    "question": "091. બીમના જે બિંદુએ શીયર ફોર્સ પોતાનું ચિહ્ન (sign) બદલે છે અથવા શૂન્ય થાય છે, ત્યાં બેન્ડિંગ મોમેન્ટ કેટલી હોય છે?",
+    "options": [
+      "શૂન્ય",
+      "લઘુત્તમ",
+      "મહત્તમ",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મહત્તમ",
+    "explanation": "dM/dx = V હોવાથી જ્યારે શીયર ફોર્સ V = 0 થાય ત્યારે બેન્ડિંગ મોમેન્ટ મહત્તમ (Maximum) બને છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70075",
+    "subject": "Mechanics of Materials",
+    "topic": "વેરિંગ લોડ (UVL) લાગતો હોય, તો ફિક્સ્ડ એન્ડ પર બેન્ડિંગ મોમેન્ટ કેટલો થશે?",
+    "question": "093. જે બિંદુએ બેન્ડિંગ મોમેન્ટ શૂન્ય થાય છે અથવા પોતાનું ચિહ્ન બદલે છે, તેને શું કહેવાય છે?",
+    "options": [
+      "પોઈન્ટ ઓફ ઇન્ફ્લેક્શન",
+      "પોઈન્ટ ઑફ કોન્ટ્રાફ્લેક્સર",
+      "ન્યુટ્રલ પોઈન્ટ",
+      "યીલ્ડ પોઈન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પોઈન્ટ ઑફ કોન્ટ્રાફ્લેક્સર",
+    "explanation": "બેન્ડિંગ મોમેન્ટ પોતાનું ચિહ્ન બદલે તે બિંદુને પોઈન્ટ ઓફ કોન્ટ્રાફ્લેક્સર (Point of Contraflexure) કહે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70076",
+    "subject": "Mechanics of Materials",
+    "topic": "વેરિંગ લોડ (UVL) લાગતો હોય, તો ફિક્સ્ડ એન્ડ પર બેન્ડિંગ મોમેન્ટ કેટલો થશે?",
+    "question": "094. સિમ્પલી સપોર્ટેડ બીમની પૂરી લંબાઈ પર યુનિફોર્મલી ડિસ્ટ્રિબ્યુટેડ લોડ (w) લાગતો હોય, તો મહત્તમ બેન્ડિંગ મોમેન્ટ કેટલી થશે?",
+    "options": [
+      "wL / 2",
+      "wL / 4",
+      "wL / 8",
+      "wL / 12"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "wL / 8",
+    "explanation": "આખી લંબાઈ પર UDL ધરાવતા સિમ્પલી સપોર્ટેડ બીમ માટે મહત્તમ બેન્ડિંગ મોમેન્ટ M_max = wL / 8 થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70078",
+    "subject": "Mechanics of Materials",
+    "topic": "કેટલી થશે?",
+    "question": "096. કેન્ટીલિવર બીમના મુક્ત છેડે બિંદુ ભાર (W) લાગતો હોય, તો ફિક્સ છેડે બેન્ડિંગ મોમેન્ટ કેટલી થશે?",
+    "options": [
+      "WL / 2",
+      "WL",
+      "WL / 3",
+      "2WL"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "WL",
+    "explanation": "છેડે બિંદુ ભાર W ધરાવતા કેન્ટિલિવર માટે ફિક્સ છેડે મોમેન્ટ M = W × L થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70079",
+    "subject": "Mechanics of Materials",
+    "topic": "કેટલી થશે?",
+    "question": "097. જો બીમના કોઈ ભાગ પર કોઈ ભાર (load) ન હોય, તો તે ભાગનો શીયર ફોર્સ ડાયાગ્રામ (SFD) કેવો બને છે?",
+    "options": [
+      "આડી સીધી રેખા",
+      "ત્રાંસી સીધી રેખા",
+      "પેરાબોલા",
+      "ક્યુબિક વળાંક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "આડી સીધી રેખા",
+    "explanation": "લોડિંગ શૂન્ય હોવાથી dV/dx = 0 બને છે, જેથી SFD એક આડી સીધી રેખા (Horizontal straight line) બને છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70081",
+    "subject": "Mechanics of Materials",
+    "topic": "કેટલી થશે?",
+    "question": "0100. સિમ્પલી સપોર્ટેડ બીમના મધ્યમાં બિંદુ ભાર (W) લાગતો હોય, તો મહત્તમ બેન્ડિંગ મોમેન્ટનું મૂલ્ય કેટલું હશે?",
+    "options": [
+      "WL / 2",
+      "WL / 4",
+      "WL / 8",
+      "WL"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "WL / 4",
+    "explanation": "સેન્ટ્રલ પોઈન્ટ લોડ ધરાવતા સિમ્પલી સપોર્ટેડ બીમ માટે મહત્તમ બેન્ડિંગ મોમેન્ટ M_max = WL / 4 થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70082",
+    "subject": "Mechanics of Materials",
+    "topic": "કેટલી થશે?",
+    "question": "0101. સ્પાન (l) ધરાવતો સિમ્પલી સપોર્ટેડ બીમ તેના સેન્ટર પર પોઈન્ટ લોડ (W) ધરાવે છે. તેનો બેન્ડિંગ મોમેન્ટ ડાયાગ્રામ કેવો હશે?",
+    "options": [
+      "પેરાબોલા, જેમાં બીમના સેન્ટર પર ઓર્ડિનેટ મહત્તમ હશે",
+      "પેરાબોલા, જેમાં બીમના એક છેડે ઓર્ડિનેટ મહત્તમ હશે",
+      "ત્રિકોણ (triangle), જેમાં બીમના સેન્ટર પર ઓર્ડિનેટ મહત્તમ હશે",
+      "ત્રિકોણ, જેમાં બીમના એક છેડે ઓર્ડિનેટ મહત્તમ હશે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ત્રિકોણ (triangle), જેમાં બીમના સેન્ટર પર ઓર્ડિનેટ મહત્તમ હશે",
+    "explanation": "સેન્ટ્રલ પોઇન્ટ લોડ માટે BMD ત્રિકોણાકાર બને છે, જેમાં મધ્યમાં ઓર્ડિનેટ WL/4 મહત્તમ હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70083",
+    "subject": "Mechanics of Materials",
+    "topic": "કેવો હશે?",
+    "question": "0102. જો બીમ પર યુનિફોર્મલી ડિસ્ટ્રિબ્યુટેડ લોડ (UDL) લાગતો હોય, તો તેનો બેન્ડિંગ મોમેન્ટ ડાયાગ્રામ (BMD) કેવો બનશે?",
+    "options": [
+      "લંબચોરસ",
+      "ત્રિકોણ",
+      "પેરાબોલા",
+      "વર્તુળ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પેરાબોલા",
+    "explanation": "UDL હેઠળ મોમેન્ટ સમીકરણ બીજા ઘાતનું (2nd order) હોવાથી BMD પેરાબોલિક વળાંક બને છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70084",
+    "subject": "Mechanics of Materials",
+    "topic": "બનશે?",
+    "question": "Q104. એક સિમ્પલી સપોર્ટેડ બીમ તેના આખા સ્પાન (l) પર w N પ્રતિ યુનિટ લંબાઈનો યુનિફોર્મલી ડિસ્ટ્રિબ્યુટેડ લોડ (UDL) ધરાવે છે. તેના સપોર્ટેડ છેડા પર બેન્ડિંગ મોમેન્ટ કેટલી હશે?",
+    "options": [
+      "wl / 2",
+      "wl / 8",
+      "wl / 24",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "શૂન્ય",
+    "explanation": "સિમ્પલી સપોર્ટેડ બીમના બંને છેડા મુક્ત રીતે ફરી શકતા હોવાથી સપોર્ટ આગળ બેન્ડિંગ મોમેન્ટ શૂન્ય હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70085",
+    "subject": "Mechanics of Materials",
+    "topic": "(UDL) ધરાવે છે. તેના સપોર્ટેડ છેડા પર બેન્ડિંગ મોમેન્ટ કેટલી હશે?",
+    "question": "0106. બે બિંદુઓ વચ્ચેના શીયર ફોર્સ ડાયાગ્રામ (SFD) હેઠળનું ક્ષેત્રફળ શું દર્શાવે છે?",
+    "options": [
+      "બેન્ડિંગ મોમેન્ટમાં થતો ફેરફાર",
+      "કુલ ભાર (Total load)",
+      "મહત્તમ શીયર ફોર્સ",
+      "ડિફ્લેક્શન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "બેન્ડિંગ મોમેન્ટમાં થતો ફેરફાર",
+    "explanation": "SFD નો એરિયા V dx એ તે બે બિંદુઓ વચ્ચેના બેન્ડિંગ મોમેન્ટમાં થતો ફેરફાર દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70086",
+    "subject": "Mechanics of Materials",
+    "topic": "(UDL) ધરાવે છે. તેના સપોર્ટેડ છેડા પર બેન્ડિંગ મોમેન્ટ કેટલી હશે?",
+    "question": "0108. કેન્ટીલિવર બીમ પર પૂરી લંબાઈમાં UDL (w) લાગતો હોય, તો ફિક્સ છેડે મહત્તમ શીયર ફોર્સ કેટલો થશે?",
+    "options": [
+      "wL / 2",
+      "wL",
+      "wL",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "wL",
+    "explanation": "કેન્ટિલિવર પર ફિક્સ છેડે મહત્તમ શીયર ફોર્સ કુલ ભાર w × L જેટલો થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70088",
+    "subject": "Mechanics of Materials",
+    "topic": "(UDL) ધરાવે છે. તેના સપોર્ટેડ છેડા પર બેન્ડિંગ મોમેન્ટ કેટલી હશે?",
+    "question": "Q112. જો બીમ પર યુનિફોર્મલી વેરીઇંગ લોડ (UVL) લાગતો હોય, તો તેનો શીયર ફોર્સ ડાયાગ્રામ કેવો બનશે?",
+    "options": [
+      "આડી રેખા",
+      "ત્રાંસી સીધી રેખા",
+      "પેરાબોલિક વળાંક",
+      "ક્યુબિક વળાંક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પેરાબોલિક વળાંક",
+    "explanation": "UVL (1st degree load) માટે શીયર ફોર્સ ઇક્વેશન 2nd degree હોવાથી SFD પેરાબોલિક વળાંક બને છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70153",
+    "subject": "Mechanics of Materials",
+    "topic": "(UDL) ધરાવે છે. તેના સપોર્ટેડ છેડા પર બેન્ડિંગ મોમેન્ટ કેટલી હશે?",
+    "question": "Q193. Match List-I with List-II and select the answer from the codes given below: List-I (બીમની સ્થિતિ): a. કેન્ટિલિવરના છેડે બેન્ડિંગ મોમેન્ટ લાગતી હોય b. કેન્ટિલિવર આખી લંબાઈ પર UDL ધરાવતો હોય c. કેન્ટિલિવર આખી લંબાઈ પર UVL ધરાવતો હોય d. સિમ્પલી સપૉર્ટેડ બીમમાં સેન્ટર પર લોડ હોય List-II (બેન્ડિંગ મોમેન્ટ ડાયાગ્રામ): 1. ત્રિકોણ (Triangle) 2. ક્યુબિક કર્વ (Cubic curve) 3. પેરાબોલા (Parabola) 4. લંબચોરસ (Rectangle)",
+    "options": [
+      "a-4, b-1, c-2, d-3",
+      "a-4, b-3, c-2, d-1",
+      "a-3, b-4, c-2, d-1",
+      "a-3, b-4, c-1, d-2"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "a-4, b-3, c-2, d-1",
+    "explanation": "છેડે મોમેન્ટ => લંબચોરસ (4), UDL => પેરાબોલા (3), UVL => ક્યુબિક (2), સેન્ટ્રલ પોઈન્ટ લોડ => ત્રિકોણ (1). સાચો કોડ: a-4, b-3, c-2, d-1.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70159",
+    "subject": "Mechanics of Materials",
+    "topic": "4. લંબચોરસ (Rectangle)",
+    "question": "0202. આપેલ બીમ માટે 'A' પર મહત્તમ બેન્ડિંગ મોમેન્ટ કેટલું હશે?",
+    "options": [
+      "wL / 6",
+      "-wL / 6",
+      "-wL / 6",
+      "wL / 6"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "-wL / 6",
+    "explanation": "ફિક્સ છેડે મહત્તમ મોમેન્ટ હોગિંગ હોવાથી M = - (wL/2) × (L/3) = -wL / 6 થાય.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70169",
+    "subject": "Mechanics of Materials",
+    "topic": "4. લંબચોરસ (Rectangle)",
+    "question": "Q214. Match List-I with List-II and select the answer from the codes given below: List-I (બીમની સ્થિતિ): a. કેન્ટિલિવરના છેડે બેન્ડિંગ મોમેન્ટ લાગતી હોય b. કેન્ટિલિવર આખી લંબાઈ પર UDL ધરાવતો હોય c. કેન્ટિલિવર આખી લંબાઈ પર UVL ધરાવતો હોય d. સિમ્પલી સપૉર્ટેડ બીમમાં સેન્ટર પર લોડ હોય List-II (બેન્ડિંગ મોમેન્ટ ડાયાગ્રામ): 1. ત્રિકોણ (Triangle) 2. ક્યુબિક કર્વ (Cubic curve) 3. પેરાબોલા (Parabola) 4. લંબચોરસ (Rectangle)",
+    "options": [
+      "(a-4), (b-1), (c-2), (d-3)",
+      "(a-4), (b-3), (c-2), (d-1)",
+      "(a-3), (b-4), (c-2), (d-1)",
+      "(a-3), (b-4), (c-1), (d-2)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "(a-4), (b-3), (c-2), (d-1)",
+    "explanation": "સાચો જોડકો ક્રમ: a-4, b-3, c-2, d-1 છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70171",
+    "subject": "Mechanics of Materials",
+    "topic": "4. લંબચોરસ (Rectangle)",
+    "question": "0217. જ્યારે શિયર ફોર્સ _____ હોય ત્યારે સેક્શન પર બેન્ડિંગ મોમેન્ટ મહત્તમ હોય છે.",
+    "options": [
+      "ન્યૂનતમ (minimum)",
+      "મહત્તમ (maximum)",
+      "સમાન (equal)",
+      "પોતાની સાઈન (ચિહ્ન) બદલતો હોય (changing sign)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "પોતાની સાઈન (ચિહ્ન) બદલતો હોય (changing sign)",
+    "explanation": "જ્યારે શીયર ફોર્સ પોતાનું ચિહ્ન બદલે (શૂન્યમાંથી પસાર થાય) ત્યારે બેન્ડિંગ મોમેન્ટ મહત્તમ થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70185",
+    "subject": "Mechanics of Materials",
+    "topic": "4. લંબચોરસ (Rectangle)",
+    "question": "0173. સિમ્પલી સપોર્ટેડ બીમમાં જ્યાં શિયર ફોર્સ શૂન્ય હોય, ત્યાં બેન્ડિંગ મોમેન્ટ કેટલું હશે?",
+    "options": [
+      "શૂન્ય",
+      "મહત્તમ",
+      "ન્યૂનતમ",
+      "ઉપરનામાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મહત્તમ",
+    "explanation": "dM/dx = V = 0 હોવાથી જે બિંદુએ શીયર ફોર્સ શૂન્ય થાય ત્યાં બેન્ડિંગ મોમેન્ટ મહત્તમ (Maximum) હોય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70187",
+    "subject": "Mechanics of Materials",
+    "topic": "4. લંબચોરસ (Rectangle)",
+    "question": "બીમમાં પોઇન્ટ ઓફ કોન્ટ્રાફ્લેક્ચર (Point of Contraflexure) ક્યાં હોય છે?",
+    "options": [
+      "Bending moment changes sign (બેન્ડિંગ મોમેન્ટ ચિહ્ન બદલે છે)",
+      "Shear force is maximum",
+      "Bending moment is maximum",
+      "Deflection is zero"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Bending moment changes sign (બેન્ડિંગ મોમેન્ટ ચિહ્ન બદલે છે)",
+    "explanation": "પોઇન્ટ ઓફ કોન્ટ્રાફ્લેક્ચર એ પોઇન્ટ છે જ્યાં Bending Moment ની કિંમત શૂન્ય થાય છે અને ચિહ્ન (+ થી - અથવા - થી +) બદલાય છે.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70200",
+    "subject": "Mechanics of Materials",
+    "topic": "4. લંબચોરસ (Rectangle)",
+    "question": "Q57. એવો બીમ કે જેના એક છેડે હિન્જ સપોર્ટ અને બીજા છેડે રોલર સપોર્ટ હોય અને હિન્જ સપોર્ટમાં બે રિએક્શન કમ્પોનન્ટ (વર્ટિકલ અને હોરિઝોન્ટલ) હોઈ શકે, તેને શું કહેવાય છે?",
+    "options": [
+      "ડબલ ઓવરહેંગિંગ બીમ",
+      "કેન્ટિલિવર બીમ",
+      "ઓવરહેંગિંગ બીમ",
+      "સિમ્પલી સપોર્ટેડ બીમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "સિમ્પલી સપોર્ટેડ બીમ",
+    "explanation": "એક છેડે હિન્જ અને બીજા છેડે રોલર સપોર્ટ ધરાવતા બીમને સિમ્પલી સપોર્ટેડ બીમ કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70206",
+    "subject": "Mechanics of Materials",
+    "topic": "કમ્પોનન્ટ (વર્ટિકલ અને હોરિઝોન્ટલ) હોઈ શકે, તેને શું કહેવાય છે?",
+    "question": "099. સિમ્પલી સપોર્ટેડ બીમના મધ્યમાં બિંદુ ભાર (W) લાગતો હોય, તો મહત્તમ બેન્ડિંગ મોમેન્ટ ક્યાં મળશે?",
+    "options": [
+      "બંને સપોર્ટ પર",
+      "કોઇપણ એક સપોર્ટ પર",
+      "બીમના બરાબર મધ્યમાં",
+      "ગમે ત્યાં મળી શકે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બીમના બરાબર મધ્યમાં",
+    "explanation": "કેન્દ્રિય પોઇન્ટ લોડ માટે શીયર ફોર્સ મધ્યમાં શૂન્ય થતો હોવાથી મહત્તમ બેન્ડિંગ મોમેન્ટ બીમના બરાબર મધ્યમાં મળે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70207",
+    "subject": "Mechanics of Materials",
+    "topic": "કમ્પોનન્ટ (વર્ટિકલ અને હોરિઝોન્ટલ) હોઈ શકે, તેને શું કહેવાય છે?",
+    "question": "Q103. કેન્ટીલિવર બીમના મુક્ત છેડે શુદ્ધ બેન્ડિંગ મોમેન્ટ (M) લાગતી હોય, તો તેનો શીયર ફોર્સ કેટલો થશે?",
+    "options": [
+      "M / L",
+      "M",
+      "શૂન્ય",
+      "M / 2"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "માત્ર પ્યોર મોમેન્ટ લાગતી હોય ત્યારે કોઈ ટ્રાન્સવર્સ લોડ ન હોવાથી શીયર ફોર્સ સમગ્ર બીમમાં શૂન્ય રહે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70208",
+    "subject": "Mechanics of Materials",
+    "topic": "કમ્પોનન્ટ (વર્ટિકલ અને હોરિઝોન્ટલ) હોઈ શકે, તેને શું કહેવાય છે?",
+    "question": "0105. જો શીયર ફોર્સ ડાયાગ્રામ (SFD) માં x ઘાત વાળો વળાંક હોય, તો બેન્ડિંગ મોમેન્ટ ડાયાગ્રામમાં વળાંકની ઘાત કેટલી હશે?",
+    "options": [
+      "x - 1",
+      "x",
+      "x + 1",
+      "x + 2"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "x + 1",
+    "explanation": "dM/dx = V હોવાથી ઇન્ટિગ્રેશન કરવાથી BMD ની ઘાત SFD કરતાં એક વધારે (x + 1) થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70210",
+    "subject": "Mechanics of Materials",
+    "topic": "હશે?",
+    "question": "0109. કેન્ટીલિવર બીમ પર પૂરી લંબાઈમાં UDL (w) લાગતો હોય, તો ફિક્સ છેડે મહત્તમ બેન્ડિંગ મોમેન્ટ કેટલી થશે?",
+    "options": [
+      "wL / 2",
+      "wL",
+      "wL / 3",
+      "wL / 8"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "wL / 2",
+    "explanation": "આખી લંબાઈ પર UDL ધરાવતા કેન્ટિલિવર માટે ફિક્સ છેડે મહત્તમ મોમેન્ટ M = (wL) × (L/2) = wL / 2 થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70211",
+    "subject": "Mechanics of Materials",
+    "topic": "હશે?",
+    "question": "Q111. ઓવરહેંગિંગ બીમમાં સામાન્ય રીતે કયો પોઈન્ટ હંમેશા જોવા મળે છે?",
+    "options": [
+      "યીલ્ડ પોઈન્ટ",
+      "પોઈન્ટ ઓફ કોન્ટ્રાફ્લેક્સર",
+      "પ્લાસ્ટિક હિંજ",
+      "સેન્ટર ઑફ ગ્રેવિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પોઈન્ટ ઓફ કોન્ટ્રાફ્લેક્સર",
+    "explanation": "ઓવરહેંગિંગ બીમમાં સેગિંગ અને હોગિંગ બંને મોમેન્ટ થતી હોવાથી પોઇન્ટ ઓફ કોન્ટ્રાફ્લેક્સર જોવા મળે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70014",
+    "subject": "Mechanics of Materials",
+    "topic": "Deflection of Beams",
+    "question": "018. યુનિફોર્મ ડિસ્ટ્રિબ્યુટેડ લોડ (UDL) ધરાવતા સિમ્પલી સપોર્ટેડ બીમ માટે મિડપોઈન્ટ પર ડિફ્લેક્શન કેટલું હોય છે?",
+    "options": [
+      "5wL / (384EI)",
+      "wL / (48EI)",
+      "wL / (384EI)",
+      "wL / 8"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "5wL / (384EI)",
+    "explanation": "UDL ધરાવતા સિમ્પલી સપોર્ટેડ બીમનું સેન્ટ્રલ ડિફ્લેક્શન = 5wL/(384EI) થાય.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70049",
+    "subject": "Mechanics of Materials",
+    "topic": "Deflection of Beams",
+    "question": "063. ડબલ ઇન્ટિગ્રેશન મેથડમાં, પ્રથમ ઇન્ટિગ્રેશન શેનું મૂલ્ય આપે છે?",
+    "options": [
+      "ડિફ્લેક્શન",
+      "સ્લોપ",
+      "ટ્વિસ્ટિંગ એંગલ",
+      "વ્યાસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સ્લોપ",
+    "explanation": "EI(dy/dx) નું પ્રથમ ઇન્ટિગ્રેશન સ્લોપ (dy/dx) આપે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70051",
+    "subject": "Mechanics of Materials",
+    "topic": "Deflection of Beams",
+    "question": "066. l લંબાઈના કેન્ટિલિવર બીમના ફ્રી એન્ડ પર M મોમૅન્ટ લાગુ કરવામાં આવે છે. ન્યુટ્રલ એક્સિસ પર બીમના ક્રોસ-સેક્શનનો મોમેન્ટ ઓફ ઇનર્શિયા I અને યંગ્સ મોડયુલસ E છે. તેના મૅક્સિમમ ડિફ્લેક્શનનું મૂલ્ય કેટલું હશે?",
+    "options": [
+      "Ml / (2EI)",
+      "Ml / EI",
+      "2Ml / EI",
+      "4Ml / (2EI)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Ml / (2EI)",
+    "explanation": "છેડે મોમેન્ટ M લાગતા કેન્ટિલિવરનું મહત્તમ ડિફ્લેક્શન = Ml / (2EI) થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70087",
+    "subject": "Mechanics of Materials",
+    "topic": "ક્રોસ-સેક્શનનો મોમેન્ટ ઓફ ઇનર્શિયા I અને યંગ્સ મોડયુલસ E છે. તેના મૅક્સિમમ ડિફ્લેક્શનનું મૂલ્ય કેટલું હશે?",
+    "question": "0110. મેમ્બરના કોઈ સેક્શન પર એક્સપ્રેશન EI (dy/dx) શું દર્શાવે છે?",
+    "options": [
+      "શિયર ફોર્સ",
+      "રેટ ઓફ લોડિંગ",
+      "બેન્ડિંગ મોમેન્ટ",
+      "સ્લોપ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "શિયર ફોર્સ",
+    "explanation": "EI (dy/dx) = મોમેન્ટ હોવાથી તેનું વિકલન EI (dy/dx) એ શીયર ફોર્સ (Shear force) દર્શાવે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70089",
+    "subject": "Mechanics of Materials",
+    "topic": "ક્રોસ-સેક્શનનો મોમેન્ટ ઓફ ઇનર્શિયા I અને યંગ્સ મોડયુલસ E છે. તેના મૅક્સિમમ ડિફ્લેક્શનનું મૂલ્ય કેટલું હશે?",
+    "question": "Q113. જો 1 m લંબાઈના યુનિફોર્મલી લોડેડ (UDL) કેન્ટિલિવર બીમના ફ્રી એન્ડ પર ડિફ્લેક્શન 7.5 mm હોય, તો ફ્રી એન્ડ પર સ્લોપ કેટલો હશે?",
+    "options": [
+      "0.015 રેડિયન્સ",
+      "0.01 રેડિયન્સ",
+      "0.02 રેડિયન્સ",
+      "0.03 રેડિયન્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "0.01 રેડિયન્સ",
+    "explanation": "UDL માટે = wL/(8EI) અને = wL/(6EI) => = (4/3) × ( / L) = (4/3) × (0.0075 / 1) = 0.01 રેડિયન્સ.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70102",
+    "subject": "Mechanics of Materials",
+    "topic": "એન્ડ પર સ્લોપ કેટલો હશે?",
+    "question": "0129. ફ્લેક્સરલ રિજિડિટી (Flexural rigidity) કોને કહેવાય છે?",
+    "options": [
+      "E અને R નો ગુણાકાર",
+      "E અને I નો ગુણાકાર",
+      "G અને I નો ગુણાકાર",
+      "અને y નો ગુણાકાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "E અને I નો ગુણાકાર",
+    "explanation": "યંગ્સ મોડ્યુલસ (E) અને મોમેન્ટ ઓફ ઈનર્શિયા (I) ના ગુણાકાર (EI) ને ફ્લેક્સરલ રિજિડિટી કહે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70108",
+    "subject": "Mechanics of Materials",
+    "topic": "એન્ડ પર સ્લોપ કેટલો હશે?",
+    "question": "0136. બીમનું ડિફ્લેક્શન (Deflection) કોના વ્યસ્ત પ્રમાણમાં (inversely proportional) હોય છે?",
+    "options": [
+      "ભાર",
+      "લંબાઈ",
+      "ફ્લેક્સરલ રિજિડિટી (EI)",
+      "બેન્ડિંગ મોમેન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ફ્લેક્સરલ રિજિડિટી (EI)",
+    "explanation": "ડિફ્લેક્શનનું સામાન્ય સૂત્ર 1/EI હોવાથી તે ફ્લેક્સરલ રિજિડિટીના વ્યસ્ત પ્રમાણમાં હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70110",
+    "subject": "Mechanics of Materials",
+    "topic": "એન્ડ પર સ્લોપ કેટલો હશે?",
+    "question": "0138. કેન્ટીલિવર બીમના મુક્ત છેડે બિંદુ ભાર (W) લાગતો હોય, તો મુક્ત છેડે મહત્તમ ડિફ્લેક્શન કેટલું થશે?",
+    "options": [
+      "WL / (3EI)",
+      "WL / (8EI)",
+      "WL / (48EI)",
+      "WL / (2EI)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "WL / (3EI)",
+    "explanation": "મુક્ત છેડે બિંદુ ભાર ધરાવતા કેન્ટિલિવર માટે મહત્તમ ડિફ્લેક્શન = WL / (3EI) થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70111",
+    "subject": "Mechanics of Materials",
+    "topic": "એન્ડ પર સ્લોપ કેટલો હશે?",
+    "question": "0139. કેન્ટીલિવર બીમ પર પૂરી લંબાઈમાં UDL (w) લાગતો હોય, તો મુક્ત છેડે મહત્તમ ડિફ્લેક્શન કેટલું થશે?",
+    "options": [
+      "wL / (3EI)",
+      "wL / (8EI)",
+      "wL / (6EI)",
+      "wL / (8EI)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "wL / (8EI)",
+    "explanation": "આખી લંબાઈ પર UDL ધરાવતા કેન્ટિલિવર માટે મુક્ત છેડે ડિફ્લેક્શન = wL / (8EI) થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70112",
+    "subject": "Mechanics of Materials",
+    "topic": "એન્ડ પર સ્લોપ કેટલો હશે?",
+    "question": "Q142. સિમ્પલી સપોર્ટેડ બીમ પર પૂરી લંબાઈમાં UDL (w) લાગતો હોય, તો મહત્તમ ડિફ્લેક્શન કેટલું થશે?",
+    "options": [
+      "5wL / (384EI)",
+      "wL / (48EI)",
+      "wL / (8EI)",
+      "5wL / (384EI)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "5wL / (384EI)",
+    "explanation": "આખી લંબાઈ પર UDL માટે સિમ્પલી સપોર્ટેડ બીમનું મહત્તમ ડિફ્લેક્શન = 5wL / (384EI) થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70114",
+    "subject": "Mechanics of Materials",
+    "topic": "એન્ડ પર સ્લોપ કેટલો હશે?",
+    "question": "0144. જો બીમની લંબાઈ બમણી કરવામાં આવે અને અન્ય પરિબળો સમાન રહે, તો કેન્ટીલિવર બીમના મુક્ત છેડે બિંદુ ભારથી થતું ડિફ્લેક્શન કેટલું થશે?",
+    "options": [
+      "બમણું",
+      "ચાર ગણું",
+      "આઠ ગણું",
+      "સોળ ગણું"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "આઠ ગણું",
+    "explanation": "ડિફ્લેક્શન L હોવાથી લંબાઈ બમણી કરવાથી ડિફ્લેક્શન 2 = 8 ગણું થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70115",
+    "subject": "Mechanics of Materials",
+    "topic": "થતું ડિફ્લેક્શન કેટલું થશે?",
+    "question": "0145. બીમના ઢાળ (Slope) અને ડિફ્લેક્શન શોધવા માટે સામાન્ય રીતે કઈ રીત વપરાય છે?",
+    "options": [
+      "મેકાઉલેની રીત",
+      "મોહરની રીત",
+      "સ્ટ્રેન એનર્જી રીત",
+      "આપેલ તમામ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "આપેલ તમામ",
+    "explanation": "બીમનો સ્લોપ અને ડિફ્લેક્શન શોધવા મેકાઉલે, મોહર અને સ્ટ્રેઈન એનર્જી તમામ રીતો વપરાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70118",
+    "subject": "Mechanics of Materials",
+    "topic": "થતું ડિફ્લેક્શન કેટલું થશે?",
+    "question": "0149. સિમ્પલી સપોર્ટેડ બીમના બંને સપોર્ટ (Supports) પર ડિફ્લેક્શન કેટલું હોય છે?",
+    "options": [
+      "મહત્તમ",
+      "લઘુત્તમ",
+      "શૂન્ય",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "સપોર્ટ આગળ બીમ નીચે ખસી શકતો ન હોવાથી ડિફ્લેક્શન હંમેશા શૂન્ય હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70119",
+    "subject": "Mechanics of Materials",
+    "topic": "થતું ડિફ્લેક્શન કેટલું થશે?",
+    "question": "0150. બીમના છેડે જ્યાં ફિક્સ સપોર્ટ (Fixed support) હોય ત્યાં ઢાળ (Slope) અને ડિફ્લેક્શન કેટલા હોય છે?",
+    "options": [
+      "બંને મહત્તમ",
+      "ઢાળ મહત્તમ, ડિફ્લેક્શન શૂન્ય",
+      "ઢાળ શૂન્ય, ડિફ્લેક્શન મહત્તમ",
+      "બંને શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "બંને શૂન્ય",
+    "explanation": "ફિક્સ સપોર્ટ પર રોટેશન અને ડિસ્પ્લેસમેન્ટ બંને પ્રતિબંધિત હોવાથી સ્લોપ અને ડિફ્લેક્શન બંને શૂન્ય હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70135",
+    "subject": "Mechanics of Materials",
+    "topic": "થતું ડિફ્લેક્શન કેટલું થશે?",
+    "question": "Q169. સિમ્પલી સપોર્ટેડ બીમ 'A' પર સેન્ટ્રલ પૉઈન્ટ લોડ W લાગે છે. બીજા બીમ 'B' પર એવો યુનિફોર્મલી ડિસ્ટ્રિબ્યુટેડ લૉડ (UDL) લાગે છે કે જેથી બીમ પરનો કુલ લોડ W થાય. બીમ A અને B ના મેક્સિમમ ડિફ્લેક્શનનો ગુણોત્તર (ratio) કેટલો હશે?",
+    "options": [
+      "5/8",
+      "8/5",
+      "5/4",
+      "4/5"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "8/5",
+    "explanation": "A = WL/(48EI) અને B = 5WL/(384EI). A/B = (1/48) / (5/384) = 384 / 240 = 8/5. 285",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70138",
+    "subject": "Mechanics of Materials",
+    "topic": "લૉડ (UDL) લાગે છે કે જેથી બીમ પરનો કુલ લોડ W થાય. બીમ A અને B ના મેક્સિમમ ડિફ્લેક્શનનો ગુણોત્તર (ratio) કેટલો હશે?",
+    "question": "Q172. L લંબાઈના ફિક્સ્ડ બીમ પર સેન્ટ્રલ પોઈન્ટ લોડ W લાગતો હોય, તો તેનું મહત્તમ ડિફ્લેક્શન કેટલું હશે?",
+    "options": [
+      "WL / (48EI)",
+      "WL / (96EI)",
+      "WL / (192EI)",
+      "WL / (384EI)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "WL / (192EI)",
+    "explanation": "ફિક્સ્ડ બીમમાં સેન્ટ્રલ પોઈન્ટ લોડ માટે મહત્તમ ડિફ્લેક્શન = WL / (192EI) થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70162",
+    "subject": "Mechanics of Materials",
+    "topic": "લૉડ (UDL) લાગે છે કે જેથી બીમ પરનો કુલ લોડ W થાય. બીમ A અને B ના મેક્સિમમ ડિફ્લેક્શનનો ગુણોત્તર (ratio) કેટલો હશે?",
+    "question": "0205. ફ્રી એન્ડ પર ફોર્સ P ધરાવતા L લંબાઈના કેન્ટિલિવર બીમ માટે મેક્સિમમ ડિફ્લેક્શનનું સૂત્ર કયું છે?",
+    "options": [
+      "PL / (3EI)",
+      "PL / (6EI)",
+      "PL / (8EI)",
+      "PL / (48EI)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "PL / (3EI)",
+    "explanation": "છેડે પોઈન્ટ લોડ P ધરાવતા કેન્ટિલિવરનું મહત્તમ ડિફ્લેક્શન = PL / (3EI) થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70020",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "027. જેનો એક છેડો ફિક્સ્ડ અને બીજો છેડો ફ્રી હોય તેવી કોલમ માટે ઈફેક્ટિવ લેન્થ ફેક્ટર કેટલું હોય છે?",
+    "options": [
+      "1",
+      "0.7",
+      "2",
+      "4"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "2",
+    "explanation": "એક છેડે ફિક્સ અને બીજે ફ્રી કોલમ માટે Le = 2L હોવાથી ફેક્ટર 2 થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70069",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "086. આપેલ મટિરિયલ માટે બકલિંગ લોડ શેના પર આધાર રાખે છે?",
+    "options": [
+      "સ્લેન્ડરનેસ રેશિયો અને મોડ્યુલસ ઓફ ઇલાસ્ટિસિટી",
+      "પોઇઝન્સ રેશિયો અને મોડ્યુલસ ઓફ ઇલાસ્ટિસિટી",
+      "પોઈઝન્સ રેશિયો અને સ્લેન્ડરનેસ રેશિયો",
+      "સ્લેન્ડરનેસ રેશિયો અને ક્રોસ સેક્શનલ એરિયા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "સ્લેન્ડરનેસ રેશિયો અને મોડ્યુલસ ઓફ ઇલાસ્ટિસિટી",
+    "explanation": "ઓઈલરના બકલિંગ સ્ટ્રેસ સૂત્ર _cr = E / મુજબ તે મોડ્યુલસ ઓફ ઇલાસ્ટિસિટી (E) અને સ્લેન્ડરનેસ રેશિયો () પર આધાર રાખે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70101",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Q128. લેટરલ ડિફ્લેક્શન દ્વારા ફેલ થયા વિના કોલમ જે મહત્તમ એક્સિયલ કોમ્પ્રેસિવ લોડ લઈ શકે તેને શું કહેવાય છે?",
+    "options": [
+      "ક્રિટિકલ લોડ",
+      "બકલિંગ લોડ",
+      "ક્રિપલિંગ લોડ",
+      "ઉપરનામાંથી કોઇપણ એક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ઉપરનામાંથી કોઇપણ એક",
+    "explanation": "આ લિમિટિંગ લોડને ક્રિટિકલ લોડ, બકલિંગ લોડ અથવા ક્રિપલિંગ લોડ તરીકે ઓળખવામાં આવે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70104",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "0131. સ્લેન્ડરનેસ રેશિયો એ કોનો ગુણોત્તર (ratio) છે?",
+    "options": [
+      "કોલમની ઇક્વિવેલેન્ટ લંબાઈ અને ન્યૂનતમ રેડિયસ ઓફ ગાયરેશન",
+      "કોલમની લંબાઈ અને ન્યૂનતમ રેડિયસ ઓફ ગાયરેશન",
+      "કોલમની લંબાઈ અને કોલમના ક્રોસ-સેક્શનનો એરિયા",
+      "ન્યૂનતમ રેડિયસ ઓફ ગાયરેશન અને કોલમના ક્રોસ-સેક્શનનો એરિયા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કોલમની લંબાઈ અને ન્યૂનતમ રેડિયસ ઓફ ગાયરેશન",
+    "explanation": "સ્લેન્ડરનેસ રેશિયો = લંબાઈ (અથવા અસરકારક લંબાઈ) / લઘુત્તમ રેડિયસ ઓફ ગાયરેશન (k_min).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70136",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "0170. શિરોલંબ દિશામાં રહેલા મેમ્બર પર એક્સિયલ કોમ્પ્રેસિવ લોડ લાગતો હોય, તો તેને શું કહેવાય છે?",
+    "options": [
+      "બીમ",
+      "શાફ્ટ",
+      "કોલમ",
+      "સ્ટ્રટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોલમ",
+    "explanation": "શિરોલંબ એક્સિયલ કોમ્પ્રેસિવ મેમ્બરને કોલમ કહેવાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70137",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "0171. લોંગ કોલમ મુખ્યત્વે કઈ રીતે ફેલ થાય છે?",
+    "options": [
+      "ડાયરેક્ટ ક્રશિંગ દ્વારા",
+      "માત્ર શીયર દ્વારા",
+      "બકલિંગ દ્વારા",
+      "ટેન્શન દ્વારા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બકલિંગ દ્વારા",
+    "explanation": "લોંગ કોલમ ક્રશિંગ સ્ટ્રેસ સુધી પહોંચ્યા વિના બકલિંગ (વળવા) ને લીધે ફેલ થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70139",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Q173. શોર્ટ કોલમ સામાન્ય રીતે કઈ રીતે ફેલ થાય છે?",
+    "options": [
+      "ડાયરેક્ટ ક્રશિંગ દ્વારા",
+      "બકલિંગ દ્વારા",
+      "બેન્ડિંગ દ્વારા",
+      "ટોર્શન દ્વારા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ડાયરેક્ટ ક્રશિંગ દ્વારા",
+    "explanation": "શોર્ટ કોલમ બકલ થયા વિના સીધા ક્રશિંગ (Direct crushing) દ્વારા ફેલ થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70140",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Q176. રેન્કિનની થીયરી (Rankine's theory) કયા કોલમ માટે વાપરી શકાય છે?",
+    "options": [
+      "માત્ર લોંગ કોલમ",
+      "માત્ર શોર્ટ કોલમ",
+      "શોર્ટ અને લોંગ બંને માટે",
+      "માત્ર આડા મેમ્બર માટે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શોર્ટ અને લોંગ બંને માટે",
+    "explanation": "રેન્કિન-ગોર્ડન ફોર્મ્યુલા શોર્ટ અને લોંગ બંને પ્રકારની કોલમ માટે વાપરી શકાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70141",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Q179. જ્યારે કોલમના બંને છેડા હિંજ હોય, ત્યારે તેની ઈફેક્ટિવ લંબાઈ કેટલી થાય છે?",
+    "options": [
+      "L",
+      "L / 2",
+      "L / 2",
+      "2L"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "L",
+    "explanation": "બંને છેડે હિન્જ્ડ કોલમ માટે ઇફેક્ટિવ લંબાઈ Le = L થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70142",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "0180. જ્યારે કોલમના બંને છેડા ફિક્સ હોય, ત્યારે તેની ઇફેક્ટિવ લંબાઈ કેટલી થાય છે?",
+    "options": [
+      "L",
+      "L / 2",
+      "L / 2",
+      "2L"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "L / 2",
+    "explanation": "બંને છેડે ફિક્સ કોલમ માટે ઇફેક્ટિવ લંબાઈ Le = L / 2 થાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70144",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Q182. જ્યારે કોલમનો એક છેડો ફિક્સ અને બીજો છેડો ફ્રી હોય, ત્યારે તેની ઈફેક્ટિવ લંબાઈ કેટલી ગણાય છે?",
+    "options": [
+      "L",
+      "L / 2",
+      "L / 2",
+      "2L"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "2L",
+    "explanation": "એક છેડે ફિક્સ અને બીજે ફ્રી કોલમ માટે Le = 2L ગણાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70146",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "0186. સ્લેન્ડરનેસ રેશિયો વધવાથી કોલમની લોડ સહન કરવાની ક્ષમતા પર શું અસર થાય છે?",
+    "options": [
+      "વધે છે",
+      "ઘટે છે",
+      "અચળ રહે છે",
+      "પહેલા વધે છે પછી ઘટે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઘટે છે",
+    "explanation": "P_cr 1/ હોવાથી સ્લેન્ડરનેસ રેશિયો વધતાં કોલમની ભાર ફ્લો ક્ષમતા ઘટે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70216",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "0140. જો લોંગ કોલમનો વ્યાસ 20% ઘટાડવામાં આવે, તો ઓઈલરના બકલિંગ લોડમાં કેટલા ટકાનો ઘટાડો થશે?",
+    "options": [
+      "4%",
+      "36%",
+      "49%",
+      "59%"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "59%",
+    "explanation": "P I d. નવો વ્યાસ = 0.8d => નવો લોડ = (0.8) = 0.4096P. ઘટાડો = 1 - 0.4096 = 59.04% 59%.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70222",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Q174. યૂલરની થીયરી (Euler's theory) કયા પ્રકારના કોલમ માટે લાગુ પાડી શકાય છે?",
+    "options": [
+      "શોર્ટ કોલમ",
+      "મીડિયમ કોલમ",
+      "લોંગ કોલમ",
+      "આપેલ તમામ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "લોંગ કોલમ",
+    "explanation": "ઓઈલરની થીયરી માત્ર લોંગ કોલમ (જે બકલિંગ દ્વારા ફેલ થાય છે) માટે લાગુ પડે છે. 288",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70224",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Q183. જ્યારે કોલમનો એક છેડો ફિક્સ અને બીજો છેડો હિંજ હોય, ત્યારે ઇફેક્ટિવ લંબાઈ કેટલી ગણાય છે?",
+    "options": [
+      "L",
+      "L / 2",
+      "L / 2",
+      "2L"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "L / 2",
+    "explanation": "એક છેડે ફિક્સ અને બીજે હિન્જ્ડ કોલમ માટે Le = L / 2 થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70225",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Q185. યૂલરના ક્રિટિકલ લોડ (Critical load) નું સામાન્ય સૂત્ર કયું છે?",
+    "options": [
+      "EI / Le",
+      "EI / Le",
+      "EI / Le",
+      "E / (ILe)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "EI / Le",
+    "explanation": "ઓઈલર ક્રિટિકલ લોડ P_cr = EI / Le છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70231",
+    "subject": "Mechanics of Materials",
+    "topic": "Euler's Theory of Columns",
+    "question": "Euler buckling theory મુખ્યત્વે કયા columns માટે યોગ્ય છે?",
+    "options": [
+      "Very short columns",
+      "Long slender columns",
+      "Only thick plates",
+      "Only shafts in torsion"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Long slender columns",
+    "explanation": "Expected MCQ: Euler theory assumes slender elastic columns.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70018",
+    "subject": "Mechanics of Materials",
+    "topic": "UTM, Hardness Impact Testing",
+    "question": "024. યુનિવર્સલ ટેસ્ટિંગ મશીન (UTM) માં ક્રૉસહેડ ડિસ્પ્લેસમેન્ટ કઈ એક્સિસમાં થાય છે.",
+    "options": [
+      "ઉપર અને નીચે (અપ અને ડાઉન)",
+      "બાજુઓ પર (સાઈડવેઝ)",
+      "રોટેશનલી",
+      "ફિક્સ્ડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ઉપર અને નીચે (અપ અને ડાઉન)",
+    "explanation": "UTM માં ક્રોસહેડ શિરોલંબ ઉપર અને નીચે (Up and Down) ગતિ કરે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70022",
+    "subject": "Mechanics of Materials",
+    "topic": "UTM, Hardness Impact Testing",
+    "question": "030. રોકવેલ ઇન્ડેન્ટેશનની સાઈઝ કોના વ્યસ્ત પ્રમાણમાં (inversely related) હોય છે?",
+    "options": [
+      "સોફ્ટર મટિરિયલ",
+      "હાર્ડર મટિરિયલ",
+      "સમાન મટિરિયલ",
+      "રફ સરફેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હાર્ડર મટિરિયલ",
+    "explanation": "પદાર્થ જેટલો વધુ હાર્ડ હશે ઇન્ડેન્ટેશનની સાઈઝ તેટલી જ ઓછી હશે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70155",
+    "subject": "Mechanics of Materials",
+    "topic": "UTM, Hardness Impact Testing",
+    "question": "0196. સામાન્ય રીતે, સ્ટીલ માટે સ્ટ્રેસ-સ્ટ્રેઈન પ્લોટ પર નીચેના પોઇન્ટ્સ જોવા મળે છે: a. ઈલાસ્ટિક લિમિટ, b. યીલ્ડ પોઈન્ટ, c. અલ્ટિમેટ સ્ટ્રેન્થ, d. રપ્ચર સ્ટ્રેન્થ. સાચો ક્રમ કયો છે?",
+    "options": [
+      "d-a-b-c",
+      "a-c-b-d",
+      "a-c-d-b",
+      "a-b-c-d"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "a-b-c-d",
+    "explanation": "સાચો ક્રમ: ઈલાસ્ટિક લિમિટ (a) -> યીલ્ડ પોઈન્ટ (b) -> અલ્ટિમેટ સ્ટ્રેન્થ (c) -> રપ્ચર/ફ્રેક્ચર સ્ટ્રેન્થ (d).",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70158",
+    "subject": "Mechanics of Materials",
+    "topic": "પોઈન્ટ, c. અલ્ટિમેટ સ્ટ્રેન્થ, d. રપ્ચર સ્ટ્રેન્થ. સાચો ક્રમ કયો છે?",
+    "question": "0199. રાઉન્ડ બાર પર ટેન્સાઈલ ટેસ્ટ કરવામાં આવે છે. ફ્રેક્ચર પછી એવું જોવા મળે છે કે ફ્રેક્ચરના સ્થાને વ્યાસ લગભગ સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "options": [
+      "માઇલ્ડ સ્ટીલ",
+      "કાસ્ટ આયર્ન",
+      "કોપર",
+      "એલ્યુમિનિયમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કાસ્ટ આયર્ન",
+    "explanation": "કાસ્ટ આયર્ન બરડ (Brittle) હોવાથી તેમાં નેકિંગ થતું નથી અને વ્યાસ લગભગ સમાન રહે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70160",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "question": "Q203. યુનિવર્સલ ટેસ્ટિંગ મશીન (UTM) પર મુખ્યત્વે કયો ટેસ્ટ કરવામાં આવે છે?",
+    "options": [
+      "હાર્ડનેસ ટેસ્ટ",
+      "ઈમ્પેક્ટ ટેસ્ટ",
+      "ટેન્સાઈલ ટેસ્ટ",
+      "ફટિગ ટેસ્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ટેન્સાઈલ ટેસ્ટ",
+    "explanation": "UTM પર મુખ્યત્વે ટેન્સાઈલ ટેસ્ટ અને કોમ્પ્રેશન ટેસ્ટ કરવામાં આવે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70161",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "question": "0204. બ્રિનેલ હાર્ડનેસ ટેસ્ટમાં ઈન્ડેન્ટર તરીકે સામાન્ય રીતે શાનો ઉપયોગ થાય છે?",
+    "options": [
+      "ડાયમંડ કોન",
+      "ડાયમંડ પિરામિડ",
+      "હાર્ડન સ્ટીલ બોલ",
+      "કટીંગ ટૂલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "હાર્ડન સ્ટીલ બોલ",
+    "explanation": "બ્રિનેલ ટેસ્ટમાં 10 mm વ્યાસનો હાર્ડન સ્ટીલ બોલ અથવા ટંગસ્ટન કાર્બાઈડ બોલ વપરાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70163",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "question": "0206. વિકર્સ હાર્ડનેસ ટેસ્ટમાં ઇન્ડેન્ટર કયા આકારનો હોય છે?",
+    "options": [
+      "ગોળાકાર",
+      "શંકુ આકાર",
+      "ચોરસ પાયાવાળો પિરામિડ આકાર",
+      "નળાકાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ચોરસ પાયાવાળો પિરામિડ આકાર",
+    "explanation": "વિકર્સ હાર્ડનેસ ટેસ્ટમાં 136 ખૂણાવાળો ચોરસ પાયા ધરાવતો ડાયમંડ પિરામિડ વપરાય છે. 290",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70164",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "question": "0207. રોકવેલ હાર્ડનેસ ટેસ્ટમાં સ્કેલ C માટે કયો ઈન્ડેન્ટર વપરાય છે?",
+    "options": [
+      "સ્ટીલ બોલ",
+      "ડાયમંડ કોન",
+      "ડાયમંડ પિરામિડ",
+      "ટંગસ્ટન કાર્બાઈડ બોલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડાયમંડ કોન",
+    "explanation": "રોકવેલ C સ્કેલ (HRC) માટે 120 નો ડાયમંડ કોન (Brale indenter) વપરાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70166",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "question": "0210. આઈઝોડ ઈમ્પેક્ટ ટેસ્ટમાં સ્પેસિમેનને કઈ રીતે પકડવામાં આવે છે?",
+    "options": [
+      "સિમ્પલી સપોર્ટેડ તરીકે",
+      "કેન્ટીલિવર તરીકે",
+      "મુક્ત રીતે",
+      "બંને છેડેથી ખેંચીને"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કેન્ટીલિવર તરીકે",
+    "explanation": "આઈઝોડ ટેસ્ટમાં સ્પેસિમેનને ઊભું રાખીને કેન્ટિલિવર બીમ તરીકે પકડવામાં આવે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70167",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "question": "Q212. ચાર્પી ઇમ્પેક્ટ ટેસ્ટમાં સ્પેસિમેનને કઈ રીતે રાખવામાં આવે છે?",
+    "options": [
+      "સિમ્પલી સપોર્ટેડ તરીકે",
+      "કેન્ટીલિવર તરીકે",
+      "શિરોલંબ લટકાવીને",
+      "કોઈ પણ રીતે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "સિમ્પલી સપોર્ટેડ તરીકે",
+    "explanation": "ચાર્પી ટેસ્ટમાં સ્પેસિમેનને આડું સિમ્પલી સપોર્ટેડ બીમ તરીકે રાખવામાં આવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70168",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "question": "0213. મટીરીયલની સ્ક્રેચિંગ અથવા ઈન્ડેન્ટેશનનો વિરોધ કરવાની ક્ષમતાને શું કહેવાય છે?",
+    "options": [
+      "ટફનેસ",
+      "હાર્ડનેસ",
+      "મેલિએબિલિટી",
+      "ડક્ટિલિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હાર્ડનેસ",
+    "explanation": "સ્ક્રેચિંગ, ઘસારા કે ઈન્ડેન્ટેશન સામેનો અવરોધ હાર્ડનેસ (Hardness) કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "70173",
+    "subject": "Mechanics of Materials",
+    "topic": "સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
+    "question": "Q219. કયા ટેસ્ટ પછી સ્પેસિમેનનો ભવિષ્યમાં પણ ઉપયોગ કરી શકાય છે?",
+    "options": [
+      "નોન-ડિસ્ટ્રક્ટિવ ટેસ્ટ",
+      "ડિસ્ટ્રક્ટિવ ટેસ્ટ",
+      "ટેન્સાઈલ ટેસ્ટ",
+      "ચાર્પી ટેસ્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "નોન-ડિસ્ટ્રક્ટિવ ટેસ્ટ",
+    "explanation": "નોન-ડિસ્ટ્રક્ટિવ ટેસ્ટિંગમાં સ્પેસિમેન તૂટતું ન હોવાથી તેનો ભવિષ્યમાં ઉપયોગ થઈ શકે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  }
+]

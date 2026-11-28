@@ -9,21 +9,21 @@ import 'screens/progress_screen.dart';
 import 'screens/question_practice_screen.dart';
 import 'screens/result_screen.dart';
 import 'screens/study_material/study_material_subjects_screen.dart';
-import 'screens/engineering_calculator_screen.dart';
 import 'models/exam_history.dart';
 import 'models/exam_result.dart';
 import 'models/study_progress.dart';
 import 'services/local_storage_service.dart';
-import 'services/question_service.dart';
 import 'services/competition_service.dart';
 import 'services/apk_share_service.dart';
-import 'services/daily_task_service.dart';
-import 'services/chat_notification_service.dart';
 import 'services/auto_update_service.dart';
-import 'screens/competition/competition_leaderboard_screen.dart';
-import 'screens/chat/chat_screen.dart';
+import 'services/data_migration_service.dart';
+import 'screens/pyq_list_screen.dart';
+import 'screens/ai_assistant/ai_study_plan_screen.dart';
+import 'services/test_series_service.dart';
+import 'models/practice_mode.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
   runApp(const GsssbAaeApp());
 }
 
@@ -44,6 +44,7 @@ class _GsssbAaeAppState extends State<GsssbAaeApp> {
   }
 
   Future<void> _loadThemeMode() async {
+    await DataMigrationService.ensureDataPreservedAndMigrated();
     final mode = await LocalStorageService.loadThemeMode();
     if (mounted) {
       setState(() {
@@ -67,15 +68,17 @@ class _GsssbAaeAppState extends State<GsssbAaeApp> {
         colorScheme: ColorScheme.fromSeed(
           seedColor: const Color(0xFF0F172A),
           primary: const Color(0xFF0F172A),
-          secondary: const Color(0xFF2563EB),
+          secondary: const Color(0xFF4F46E5),
+          tertiary: const Color(0xFF0EA5E9),
           surfaceContainerHighest: const Color(0xFFF1F5F9),
         ),
         useMaterial3: true,
         scaffoldBackgroundColor: const Color(0xFFF8FAFC),
         cardTheme: CardThemeData(
-          elevation: 0,
+          elevation: 2,
+          shadowColor: Colors.black.withValues(alpha: 0.06),
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(20),
             side: BorderSide(color: Colors.grey.shade200),
           ),
           color: Colors.white,
@@ -86,17 +89,19 @@ class _GsssbAaeAppState extends State<GsssbAaeApp> {
           seedColor: const Color(0xFF38BDF8),
           brightness: Brightness.dark,
           primary: const Color(0xFF38BDF8),
+          secondary: const Color(0xFF818CF8),
           surface: const Color(0xFF0F172A),
         ),
         useMaterial3: true,
-        scaffoldBackgroundColor: const Color(0xFF020617),
+        scaffoldBackgroundColor: const Color(0xFF0B0F19),
         cardTheme: CardThemeData(
-          elevation: 0,
+          elevation: 2,
+          shadowColor: Colors.black.withValues(alpha: 0.3),
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(16),
-            side: BorderSide(color: Colors.white.withValues(alpha: 0.1)),
+            borderRadius: BorderRadius.circular(20),
+            side: BorderSide(color: Colors.white.withValues(alpha: 0.08)),
           ),
-          color: const Color(0xFF0F172A),
+          color: const Color(0xFF1E293B),
         ),
       ),
       themeMode: _themeMode,
@@ -122,7 +127,6 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) {
-        ChatNotificationService.startNotificationListener(context);
         AutoUpdateService.checkForUpdates();
       }
     });
@@ -130,7 +134,6 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
 
   @override
   void dispose() {
-    ChatNotificationService.stopNotificationListener();
     super.dispose();
   }
 
@@ -141,8 +144,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
         setState(() => _currentIndex = index);
       }),
       const StudyMaterialSubjectsScreen(category: 'Technical'),
-      const ChatScreen(),
-      const CompetitionLeaderboardScreen(),
+      const StudyMaterialSubjectsScreen(category: 'Non-Technical'),
       SettingsScreen(
         onDataChanged: () => setState(() {}),
         onThemeChanged: widget.onThemeChanged,
@@ -163,33 +165,29 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
         body: pages[_currentIndex],
         bottomNavigationBar: NavigationBar(
           selectedIndex: _currentIndex,
+          indicatorColor: const Color(0xFFDCEBFF),
           onDestinationSelected: (int index) {
             setState(() => _currentIndex = index);
           },
           destinations: const [
             NavigationDestination(
               icon: Icon(Icons.home_outlined),
-              selectedIcon: Icon(Icons.home, color: Colors.blue),
+              selectedIcon: Icon(Icons.home_outlined),
               label: 'Home',
             ),
             NavigationDestination(
-              icon: Icon(Icons.menu_book_outlined),
-              selectedIcon: Icon(Icons.menu_book, color: Colors.blue),
+              icon: Icon(Icons.menu_book_rounded),
+              selectedIcon: Icon(Icons.menu_book_rounded),
               label: 'Study',
             ),
             NavigationDestination(
-              icon: Icon(Icons.chat_bubble_outline),
-              selectedIcon: Icon(Icons.chat_bubble, color: Colors.blue),
-              label: 'Chat',
+              icon: Icon(Icons.library_books_outlined),
+              selectedIcon: Icon(Icons.library_books),
+              label: 'Non-Technical',
             ),
             NavigationDestination(
-              icon: Icon(Icons.emoji_events_outlined),
-              selectedIcon: Icon(Icons.emoji_events, color: Colors.blue),
-              label: 'Leaderboard',
-            ),
-            NavigationDestination(
-              icon: Icon(Icons.more_horiz_outlined),
-              selectedIcon: Icon(Icons.more_horiz, color: Colors.blue),
+              icon: Icon(Icons.more_horiz_rounded),
+              selectedIcon: Icon(Icons.more_horiz_rounded),
               label: 'More',
             ),
           ],
@@ -245,12 +243,15 @@ class _HomePageState extends State<HomePage> {
       double totalScore = 0;
       int solved = 0;
       int correct = 0;
+      int validExamCount = 0;
 
       if (history.isNotEmpty) {
         for (final h in history) {
+          if (h.isPracticeRetry) continue;
           totalScore += h.percentage;
-          solved += h.totalQuestions;
+          solved += (h.correct + h.wrong);
           correct += h.correct;
+          validExamCount++;
         }
       }
 
@@ -263,8 +264,8 @@ class _HomePageState extends State<HomePage> {
         _bookmarkCount = bookmarks.length;
         _mistakeCount = mistakes.length;
         _completedTopics = progress.where((p) => p.completed).length;
-        _recentTests = history.take(3).toList();
-        _avgScore = history.isEmpty ? 0 : totalScore / history.length;
+        _recentTests = history.where((e) => !e.isPracticeRetry).take(3).toList();
+        _avgScore = validExamCount == 0 ? 0 : totalScore / validExamCount;
         _totalSolved = solved;
         _totalCorrect = correct;
         _accuracy = solved > 0 ? (correct / solved) * 100 : 0;
@@ -354,13 +355,17 @@ class _HomePageState extends State<HomePage> {
           children: [
             _buildExamCountdownBanner(),
             const SizedBox(height: 16),
-            _buildDailyQuestionChallengeCard(),
+            _build15DayRevisionPlanBannerCard(),
             const SizedBox(height: 16),
             _buildProgressCard(overallProgress),
             const SizedBox(height: 20),
             _buildQuickAccessSection(),
             const SizedBox(height: 20),
+            _buildTestSeriesBannerCard(),
+            const SizedBox(height: 20),
             _buildTechnicalCard(),
+            const SizedBox(height: 16),
+            _buildNonTechnicalCard(),
             if (_recentTests.isNotEmpty) ...[
               const SizedBox(height: 20),
               _buildRecentActivity(),
@@ -380,22 +385,60 @@ class _HomePageState extends State<HomePage> {
     if (daysRemaining <= 0) return const SizedBox.shrink();
 
     return Container(
-      padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 16),
+      padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 16),
       decoration: BoxDecoration(
-        color: Colors.amber.shade50,
-        borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: Colors.amber.shade300),
+        gradient: LinearGradient(
+          colors: [Colors.amber.shade900, Colors.orange.shade800],
+          begin: Alignment.centerLeft,
+          end: Alignment.centerRight,
+        ),
+        borderRadius: BorderRadius.circular(16),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.orange.withValues(alpha: 0.25),
+            blurRadius: 10,
+            offset: const Offset(0, 4),
+          ),
+        ],
       ),
       child: Row(
         children: [
-          Icon(Icons.timer, color: Colors.amber.shade900, size: 20),
-          const SizedBox(width: 8),
+          Container(
+            padding: const EdgeInsets.all(8),
+            decoration: const BoxDecoration(
+              color: Colors.white24,
+              shape: BoxShape.circle,
+            ),
+            child: const Icon(Icons.timer_outlined, color: Colors.white, size: 20),
+          ),
+          const SizedBox(width: 12),
           Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Text(
+                  '🎯 GSSSB AAE EXAM TARGET 2026',
+                  style: TextStyle(color: Colors.white70, fontSize: 10, fontWeight: FontWeight.bold, letterSpacing: 0.5),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  '$daysRemaining Days Left! (07.12.2026)',
+                  style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 14),
+                  overflow: TextOverflow.ellipsis,
+                  maxLines: 1,
+                ),
+              ],
+            ),
+          ),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(20),
+            ),
             child: Text(
-              'GSSSB AAE Exam: $daysRemaining Days Left! (07.12.2026)',
-              style: TextStyle(color: Colors.amber.shade900, fontWeight: FontWeight.bold, fontSize: 13),
-              overflow: TextOverflow.ellipsis,
-              maxLines: 1,
+              'Official',
+              style: TextStyle(color: Colors.orange.shade900, fontSize: 10.5, fontWeight: FontWeight.bold),
             ),
           ),
         ],
@@ -403,138 +446,77 @@ class _HomePageState extends State<HomePage> {
     );
   }
 
-  Future<void> _openDailyChallenge() async {
-    final session = await DailyTaskService.getTodaySession();
-    final questions = await QuestionService.getQuestionsByIds(session.questionIds);
-    if (!mounted) return;
-    if (questions.isNotEmpty) {
-      await DailyTaskService.incrementStreak();
-      if (!mounted) return;
-      Navigator.push(
-        context,
-        MaterialPageRoute(
-          builder: (_) => QuestionPracticeScreen(
-            questions: questions,
-            subject: 'Daily Challenge',
-            subTopic: 'Question of the Day',
-          ),
-        ),
-      ).then((_) => _loadData());
-    }
-  }
-
-  Widget _buildDailyQuestionChallengeCard() {
+  Widget _build15DayRevisionPlanBannerCard() {
     return Card(
-      elevation: 2,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-      child: Container(
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(16),
-          gradient: LinearGradient(
-            colors: [Colors.orange.shade800, Colors.amber.shade700],
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
+      elevation: 4,
+      shadowColor: Colors.indigo.withValues(alpha: 0.2),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(20),
+        onTap: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const AiStudyPlanScreen()),
+          ).then((_) => _loadData());
+        },
+        child: Container(
+          padding: const EdgeInsets.all(18),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(20),
+            gradient: const LinearGradient(
+              colors: [Color(0xFF0F172A), Color(0xFF1E1B4B), Color(0xFF312E81)],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+            ),
           ),
-        ),
-        padding: const EdgeInsets.all(16),
-        child: LayoutBuilder(
-          builder: (context, constraints) {
-            if (constraints.maxWidth < 340) {
-              return Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Row(
-                    children: [
-                      Container(
-                        padding: const EdgeInsets.all(10),
-                        decoration: const BoxDecoration(
-                          color: Colors.white24,
-                          shape: BoxShape.circle,
-                        ),
-                        child: const Icon(Icons.local_fire_department, color: Colors.white, size: 28),
-                      ),
-                      const SizedBox(width: 12),
-                      const Expanded(
-                        child: Text(
-                          '🎯 Daily Challenge & Streak',
-                          style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 15),
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 8),
-                  Text(
-                    '🔥 Keep your study streak active! Solve today\'s challenge.',
-                    style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontSize: 11.5),
-                  ),
-                  const SizedBox(height: 10),
-                  SizedBox(
-                    width: double.infinity,
-                    child: ElevatedButton(
-                      onPressed: _openDailyChallenge,
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: Colors.white,
-                        foregroundColor: Colors.orange.shade900,
-                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-                      ),
-                      child: const Text('Solve Now', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 12)),
-                    ),
-                  ),
-                ],
-              );
-            }
-            return Row(
-              children: [
-                Container(
-                  padding: const EdgeInsets.all(10),
-                  decoration: const BoxDecoration(
-                    color: Colors.white24,
-                    shape: BoxShape.circle,
-                  ),
-                  child: const Icon(Icons.local_fire_department, color: Colors.white, size: 28),
+          child: Row(
+            children: [
+              Container(
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: 0.12),
+                  borderRadius: BorderRadius.circular(16),
+                  border: Border.all(color: Colors.amber.withValues(alpha: 0.4), width: 1.5),
                 ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      const Text(
-                        '🎯 Daily Challenge & Streak',
-                        style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 15),
-                      ),
-                      const SizedBox(height: 2),
-                      Text(
-                        '🔥 Keep your study streak active! Solve today\'s challenge.',
-                        style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontSize: 11.5),
-                      ),
-                    ],
-                  ),
+                child: const Icon(Icons.calendar_month_rounded, color: Colors.amberAccent, size: 28),
+              ),
+              const SizedBox(width: 14),
+              const Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('📅 GSSSB AAE 15-Day Combined Plan', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 15)),
+                    SizedBox(height: 4),
+                    Text('દૈનિક 9 કલાક અભ્યાસ | Technical (6h) + Non-Tech (3h) | 165 Topics', style: TextStyle(color: Colors.white70, fontSize: 11.5, height: 1.3)),
+                  ],
                 ),
-                const SizedBox(width: 8),
-                ElevatedButton(
-                  onPressed: _openDailyChallenge,
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.orange.shade900,
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-                  ),
-                  child: const Text('Solve Now', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 12)),
+              ),
+              const SizedBox(width: 8),
+              Container(
+                padding: const EdgeInsets.all(6),
+                decoration: const BoxDecoration(
+                  color: Colors.white12,
+                  shape: BoxShape.circle,
                 ),
-              ],
-            );
-          },
+                child: const Icon(Icons.arrow_forward_ios_rounded, color: Colors.white, size: 14),
+              ),
+            ],
+          ),
         ),
       ),
     );
   }
 
+
+
   Widget _buildProgressCard(double overallProgress) {
     final percentageInt = (overallProgress * 100).toInt();
 
     return Card(
+      elevation: 3,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       child: InkWell(
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
         onTap: () {
           Navigator.push(
             context,
@@ -542,66 +524,93 @@ class _HomePageState extends State<HomePage> {
           ).then((_) => _loadData());
         },
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-          child: Row(
+          padding: const EdgeInsets.all(18),
+          child: Column(
             children: [
-              SizedBox(
-                width: 52,
-                height: 52,
-                child: Stack(
-                  alignment: Alignment.center,
-                  children: [
-                    SizedBox(
-                      width: 52,
-                      height: 52,
-                      child: CircularProgressIndicator(
-                        value: overallProgress,
-                        strokeWidth: 5,
-                        backgroundColor: Colors.blue.shade50,
-                        valueColor: const AlwaysStoppedAnimation<Color>(Color(0xFF2563EB)),
-                      ),
-                    ),
-                    Text(
-                      '$percentageInt%',
-                      style: const TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Color(0xFF2563EB)),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 16),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              Row(
+                children: [
+                  SizedBox(
+                    width: 58,
+                    height: 58,
+                    child: Stack(
+                      alignment: Alignment.center,
                       children: [
-                        const Text('Your Progress', style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold)),
-                        Text('Dashboard ›', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: Colors.blue.shade700)),
+                        SizedBox(
+                          width: 58,
+                          height: 58,
+                          child: CircularProgressIndicator(
+                            value: overallProgress,
+                            strokeWidth: 6,
+                            backgroundColor: Colors.indigo.shade50,
+                            valueColor: const AlwaysStoppedAnimation<Color>(Color(0xFF4F46E5)),
+                          ),
+                        ),
+                        Text(
+                          '$percentageInt%',
+                          style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: Color(0xFF4F46E5)),
+                        ),
                       ],
                     ),
-                    const SizedBox(height: 6),
-                    SingleChildScrollView(
-                      scrollDirection: Axis.horizontal,
-                      child: Row(
-                        children: [
-                          Text('Solved: $_totalSolved', style: const TextStyle(fontSize: 11, color: Colors.grey)),
-                          const SizedBox(width: 10),
-                          Text('Correct: $_totalCorrect', style: const TextStyle(fontSize: 11, color: Colors.grey)),
-                          const SizedBox(width: 10),
-                          Text('Accuracy: ${_accuracy.toStringAsFixed(0)}%', style: const TextStyle(fontSize: 11, color: Colors.grey)),
-                          const SizedBox(width: 10),
-                          Text('Avg: ${_avgScore.toStringAsFixed(0)}%', style: const TextStyle(fontSize: 11, color: Colors.grey)),
-                        ],
-                      ),
+                  ),
+                  const SizedBox(width: 16),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            const Text('Syllabus Completion', style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold)),
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                              decoration: BoxDecoration(
+                                color: Colors.indigo.shade50,
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                              child: Text('Dashboard ›', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: Colors.indigo.shade800)),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 4),
+                        Text('$_completedTopics of $_totalTopics Subtopics Completed', style: TextStyle(fontSize: 12, color: Colors.grey.shade600)),
+                      ],
                     ),
-                  ],
-                ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 14),
+              Divider(height: 1, color: Colors.grey.shade200),
+              const SizedBox(height: 12),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceAround,
+                children: [
+                  _buildStatPill('Solved', '$_totalSolved', Icons.check_circle_outline, Colors.blue),
+                  _buildStatPill('Correct', '$_totalCorrect', Icons.thumb_up_alt_outlined, Colors.green),
+                  _buildStatPill('Accuracy', '${_accuracy.toStringAsFixed(0)}%', Icons.insights_rounded, Colors.purple),
+                  _buildStatPill('Avg Score', '${_avgScore.toStringAsFixed(0)}%', Icons.stars_rounded, Colors.amber.shade900),
+                ],
               ),
             ],
           ),
         ),
       ),
+    );
+  }
+
+  Widget _buildStatPill(String label, String value, IconData icon, Color color) {
+    return Column(
+      children: [
+        Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(icon, size: 14, color: color),
+            const SizedBox(width: 4),
+            Text(value, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
+          ],
+        ),
+        const SizedBox(height: 2),
+        Text(label, style: const TextStyle(fontSize: 10.5, color: Colors.grey, fontWeight: FontWeight.w500)),
+      ],
     );
   }
 
@@ -620,20 +629,6 @@ class _HomePageState extends State<HomePage> {
             children: [
               SizedBox(
                 width: 72,
-                child: _buildQuickIconItem('MCQ Practice', Icons.assignment_outlined, Colors.blue, () {
-                  Navigator.push(context, MaterialPageRoute(builder: (_) => const SubjectsScreen(category: 'Technical'))).then((_) => _loadData());
-                }),
-              ),
-              const SizedBox(width: 6),
-              SizedBox(
-                width: 72,
-                child: _buildQuickIconItem('Study Notes', Icons.menu_book_outlined, Colors.teal, () {
-                  Navigator.push(context, MaterialPageRoute(builder: (_) => const StudyMaterialSubjectsScreen())).then((_) => _loadData());
-                }),
-              ),
-              const SizedBox(width: 6),
-              SizedBox(
-                width: 72,
                 child: _buildQuickIconItem('Mock Test', Icons.timer_outlined, Colors.orange, () {
                   Navigator.push(context, MaterialPageRoute(builder: (_) => const MockTestSetupScreen())).then((_) => _loadData());
                 }),
@@ -641,7 +636,14 @@ class _HomePageState extends State<HomePage> {
               const SizedBox(width: 6),
               SizedBox(
                 width: 72,
-                child: _buildQuickIconItem('Bookmarks', Icons.star_outlined, Colors.indigo, () {
+                child: _buildQuickIconItem('PYQ Papers', Icons.history_edu, Colors.indigo, () {
+                  Navigator.push(context, MaterialPageRoute(builder: (_) => const PyqListScreen())).then((_) => _loadData());
+                }),
+              ),
+              const SizedBox(width: 6),
+              SizedBox(
+                width: 72,
+                child: _buildQuickIconItem('Bookmarks', Icons.star_outlined, Colors.amber.shade800, () {
                   Navigator.push(context, MaterialPageRoute(builder: (_) => const BookmarksScreen())).then((_) => _loadData());
                 }, badge: _bookmarkCount > 0 ? '$_bookmarkCount' : null),
               ),
@@ -651,13 +653,6 @@ class _HomePageState extends State<HomePage> {
                 child: _buildQuickIconItem('Mistakes', Icons.error_outline, Colors.red, () {
                   Navigator.push(context, MaterialPageRoute(builder: (_) => const MistakesScreen())).then((_) => _loadData());
                 }, badge: _mistakeCount > 0 ? '$_mistakeCount' : null),
-              ),
-              const SizedBox(width: 6),
-              SizedBox(
-                width: 72,
-                child: _buildQuickIconItem('Calculator', Icons.calculate_outlined, Colors.purple, () {
-                  Navigator.push(context, MaterialPageRoute(builder: (_) => const EngineeringCalculatorScreen()));
-                }),
               ),
             ],
           ),
@@ -706,7 +701,7 @@ class _HomePageState extends State<HomePage> {
             const SizedBox(height: 6),
             Text(
               label,
-              style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.bold),
+              style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w600),
               textAlign: TextAlign.center,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
@@ -717,44 +712,218 @@ class _HomePageState extends State<HomePage> {
     );
   }
 
+  Widget _buildTestSeriesBannerCard() {
+    return Card(
+      elevation: 3,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: Colors.indigo.shade200),
+      ),
+      child: Container(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(16),
+          gradient: LinearGradient(
+            colors: [Colors.indigo.shade900, Colors.blue.shade900],
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+          ),
+        ),
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: const [
+                Icon(Icons.assignment_turned_in, color: Colors.amberAccent, size: 24),
+                SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    '🎯 GSSSB AAE Test Series 2026',
+                    style: TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
+            const Text(
+              'સત્તાવાર 419/2026-27 વેટજ મુજબ 60 માર્ક્સનું Part-B Mock અને Old PYQ Papers આપો.',
+              style: TextStyle(color: Colors.white70, fontSize: 12, height: 1.3),
+            ),
+            const SizedBox(height: 14),
+            Row(
+              children: [
+                Expanded(
+                  child: ElevatedButton.icon(
+                    onPressed: () async {
+                      showDialog(
+                        context: context,
+                        barrierDismissible: false,
+                        builder: (_) => const Center(child: CircularProgressIndicator()),
+                      );
+                      final mockQuestions = await TestSeriesService.generate60MarkPartBMockTest();
+                      if (!mounted) return;
+                      Navigator.pop(context);
+
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => QuestionPracticeScreen(
+                            questions: mockQuestions,
+                            subject: 'Part-B 60-Mark Full Mock Test',
+                            subTopic: 'GSSSB Advt 419/2026-27 Official Blueprint',
+                            config: const PracticeConfig(
+                              mode: PracticeMode.mockTest,
+                              timerEnabled: true,
+                              negativeMarking: true,
+                              instantResult: false,
+                              durationMinutes: 60,
+                            ),
+                          ),
+                        ),
+                      ).then((_) => _loadData());
+                    },
+                    icon: const Icon(Icons.play_arrow_rounded, size: 18),
+                    label: const Text('60-Mark Full Mock', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold)),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Colors.amber.shade700,
+                      foregroundColor: Colors.white,
+                      padding: const EdgeInsets.symmetric(vertical: 10),
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: OutlinedButton.icon(
+                    onPressed: () {
+                      Navigator.push(context, MaterialPageRoute(builder: (_) => const PyqListScreen())).then((_) => _loadData());
+                    },
+                    icon: const Icon(Icons.history_edu, size: 18, color: Colors.white),
+                    label: const Text('PYQ Papers', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Colors.white)),
+                    style: OutlinedButton.styleFrom(
+                      side: const BorderSide(color: Colors.white),
+                      padding: const EdgeInsets.symmetric(vertical: 10),
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
   Widget _buildTechnicalCard() {
     return Card(
-      child: InkWell(
+      elevation: 0,
+      shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16),
-        onTap: () {
-          Navigator.push(
-            context,
-            MaterialPageRoute(
-              builder: (_) => const SubjectsScreen(category: 'Technical'),
-            ),
-          ).then((_) => _loadData());
-        },
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Row(
-            children: [
-              Container(
-                padding: const EdgeInsets.all(10),
-                decoration: BoxDecoration(
-                  color: Colors.blue.shade50,
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: const Icon(Icons.engineering, color: Colors.blue, size: 28),
-              ),
-              const SizedBox(width: 14),
-              const Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text('Technical Subjects (14 Subjects)', style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold)),
-                    SizedBox(height: 2),
-                    Text('165 Verified Technical Topics', style: TextStyle(fontSize: 12, color: Colors.grey)),
-                  ],
-                ),
-              ),
-              const Icon(Icons.arrow_forward_ios, size: 16),
-            ],
+        side: BorderSide(color: Colors.blue.shade100),
+      ),
+      child: Container(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(16),
+          gradient: LinearGradient(
+            colors: [Colors.blue.shade50, Colors.indigo.shade50],
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
           ),
+        ),
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Expanded(
+                  child: Row(
+                    children: [
+                      Icon(Icons.engineering_outlined, color: Colors.blue.shade800),
+                      const SizedBox(width: 8),
+                      const Expanded(
+                        child: Text(
+                          'Technical Subject Modules',
+                          style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                TextButton(
+                  onPressed: () {
+                    Navigator.push(context, MaterialPageRoute(builder: (_) => const SubjectsScreen(category: 'Technical'))).then((_) => _loadData());
+                  },
+                  child: const Text('View All ›', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold)),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            const Text(
+              'Thermodynamics, Fluid Mechanics, SOM, TOM, Manufacturing & Automobile Engineering.',
+              style: TextStyle(fontSize: 12, color: Colors.black87, height: 1.4),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildNonTechnicalCard() {
+    return Card(
+      elevation: 0,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: Colors.teal.shade100),
+      ),
+      child: Container(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(16),
+          gradient: LinearGradient(
+            colors: [Colors.teal.shade50, Colors.green.shade50],
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+          ),
+        ),
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Expanded(
+                  child: Row(
+                    children: [
+                      Icon(Icons.account_balance_outlined, color: Colors.teal.shade800),
+                      const SizedBox(width: 8),
+                      const Expanded(
+                        child: Text(
+                          'Non-Technical Subject Modules',
+                          style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                TextButton(
+                  onPressed: () {
+                    Navigator.push(context, MaterialPageRoute(builder: (_) => const StudyMaterialSubjectsScreen(category: 'Non-Technical'))).then((_) => _loadData());
+                  },
+                  child: const Text('View All ›', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold)),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            const Text(
+              'ભારતીય બંધારણ (Constitution of India) - GSSSB Part-A Non-Tech Preparation.',
+              style: TextStyle(fontSize: 12, color: Colors.black87, height: 1.4),
+            ),
+          ],
         ),
       ),
     );
@@ -764,63 +933,71 @@ class _HomePageState extends State<HomePage> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Text(
-          'Recent Activity',
-          style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            const Expanded(
+              child: Text(
+                'Recent Test Performance',
+                style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+            TextButton(
+              onPressed: () {
+                Navigator.push(context, MaterialPageRoute(builder: (_) => const ProgressScreen())).then((_) => _loadData());
+              },
+              child: const Text('All Tests ›', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold)),
+            ),
+          ],
         ),
-        const SizedBox(height: 10),
+        const SizedBox(height: 8),
         ..._recentTests.map((test) => Card(
-          margin: const EdgeInsets.only(bottom: 8),
-          child: ListTile(
-            dense: true,
-            onTap: () async {
-              final result = test.toExamResult();
-              if (result.questions.isNotEmpty) {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                    builder: (context) => ResultScreen(result: result),
-                  ),
-                );
-              } else {
-                final questions = await QuestionService.loadQuestionsBySubject(test.subject);
-                final fallbackResult = ExamResult(
-                  subject: test.subject,
-                  subTopic: test.subTopic,
-                  totalQuestions: test.totalQuestions,
-                  correct: test.correct,
-                  wrong: test.wrong,
-                  skipped: test.skipped,
-                  score: test.score,
-                  percentage: test.percentage,
-                  accuracy: test.accuracy,
-                  questions: questions.take(test.totalQuestions).toList(),
-                  selectedAnswers: List.filled(test.totalQuestions, null),
-                  selectedMSQAnswers: List.generate(test.totalQuestions, (_) => []),
-                  date: test.date,
-                );
-                if (mounted) {
+              margin: const EdgeInsets.only(bottom: 8),
+              child: ListTile(
+                dense: true,
+                title: Text(test.subject, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+                subtitle: Text('${test.totalQuestions} Questions • ${test.date.toString().split(' ')[0]}', style: const TextStyle(fontSize: 11)),
+                trailing: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  children: [
+                    Text(
+                      '${test.percentage.toStringAsFixed(1)}%',
+                      style: TextStyle(
+                        fontSize: 14,
+                        fontWeight: FontWeight.bold,
+                        color: test.percentage >= 60 ? Colors.green.shade700 : Colors.orange.shade800,
+                      ),
+                    ),
+                    Text('${test.score.toStringAsFixed(1)} / ${test.totalQuestions}', style: const TextStyle(fontSize: 10, color: Colors.grey)),
+                  ],
+                ),
+                onTap: () {
+                  final mockResult = ExamResult(
+                    subject: test.subject,
+                    subTopic: 'Exam Review',
+                    totalQuestions: test.totalQuestions,
+                    correct: test.correct,
+                    wrong: test.wrong,
+                    skipped: test.totalQuestions - test.correct - test.wrong,
+                    score: test.score,
+                    percentage: test.percentage,
+                    accuracy: test.percentage,
+                    questions: const [],
+                    selectedAnswers: const [],
+                    selectedMSQAnswers: const [],
+                    date: test.date,
+                  );
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => ResultScreen(result: fallbackResult),
+                      builder: (_) => ResultScreen(result: mockResult),
                     ),
                   );
-                }
-              }
-            },
-            leading: Icon(
-              test.percentage >= 70 ? Icons.check_circle : Icons.info,
-              color: test.percentage >= 70 ? Colors.green : Colors.orange,
-            ),
-            title: Text(test.subject),
-            subtitle: Text(test.subTopic),
-            trailing: Text(
-              '${test.percentage.toStringAsFixed(0)}%',
-              style: const TextStyle(fontWeight: FontWeight.bold),
-            ),
-          ),
-        )),
+                },
+              )),
+        ),
       ],
     );
   }

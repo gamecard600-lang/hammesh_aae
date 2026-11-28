@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../models/formula.dart';
+import '../../widgets/math_text.dart';
 
 class FormulaFlashcardScreen extends StatefulWidget {
   final List<Formula> formulas;
@@ -68,64 +69,67 @@ class _FormulaFlashcardScreenState extends State<FormulaFlashcardScreen> {
                           end: Alignment.bottomRight,
                         ),
                       ),
-                      padding: const EdgeInsets.all(32),
-                      child: Column(
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        children: [
-                          Text(
-                            f.subject,
-                            style: TextStyle(
-                              color: Theme.of(context).colorScheme.primary,
-                              fontWeight: FontWeight.bold,
-                              letterSpacing: 1.2,
-                            ),
-                          ),
-                          const SizedBox(height: 16),
-                          Text(
-                            f.title,
-                            textAlign: TextAlign.center,
-                            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
-                          ),
-                          const Spacer(),
-                          Container(
-                            padding: const EdgeInsets.all(24),
-                            decoration: BoxDecoration(
-                              color: Colors.white.withValues(alpha: 0.1),
-                              borderRadius: BorderRadius.circular(16),
-                              border: Border.all(color: Theme.of(context).dividerColor),
-                            ),
-                            child: Text(
-                              f.formula,
-                              textAlign: TextAlign.center,
-                              style: const TextStyle(
-                                fontSize: 28,
+                      padding: const EdgeInsets.all(24),
+                      child: SingleChildScrollView(
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Text(
+                              f.subject,
+                              style: TextStyle(
+                                color: Theme.of(context).colorScheme.primary,
                                 fontWeight: FontWeight.bold,
-                                fontFamily: 'monospace',
+                                letterSpacing: 1.2,
                               ),
                             ),
-                          ),
-                          const Spacer(),
-                          Text(
-                            f.description,
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                              fontSize: 16,
-                              color: Theme.of(context).textTheme.bodyMedium?.color?.withValues(alpha: 0.8),
+                            const SizedBox(height: 16),
+                            MathText(
+                              f.title,
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
                             ),
-                          ),
-                          const SizedBox(height: 32),
-                          Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              const Icon(Icons.swipe, color: Colors.grey, size: 20),
-                              const SizedBox(width: 8),
-                              Text(
-                                'Swipe to next',
-                                style: TextStyle(color: Colors.grey.shade500),
+                            const SizedBox(height: 24),
+                            Container(
+                              padding: const EdgeInsets.all(20),
+                              decoration: BoxDecoration(
+                                color: Colors.white.withValues(alpha: 0.1),
+                                borderRadius: BorderRadius.circular(16),
+                                border: Border.all(color: Theme.of(context).dividerColor),
                               ),
-                            ],
-                          ),
-                        ],
+                              child: Center(
+                                child: MathText(
+                                  f.formula,
+                                  textAlign: TextAlign.center,
+                                  style: const TextStyle(
+                                    fontSize: 24,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
+                              ),
+                            ),
+                            const SizedBox(height: 24),
+                            MathText(
+                              f.description,
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                fontSize: 15,
+                                color: Theme.of(context).textTheme.bodyMedium?.color?.withValues(alpha: 0.8),
+                              ),
+                            ),
+                            const SizedBox(height: 24),
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              children: [
+                                const Icon(Icons.swipe, color: Colors.grey, size: 20),
+                                const SizedBox(width: 8),
+                                Text(
+                                  'Swipe to next',
+                                  style: TextStyle(color: Colors.grey.shade500),
+                                ),
+                              ],
+                            ),
+                          ],
+                        ),
                       ),
                     ),
                   ),

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../data/nontechnical_subjects.dart';
 import '../../models/study_material.dart';
 import '../../models/question.dart';
 import '../../models/practice_mode.dart';
@@ -8,10 +9,11 @@ import '../../services/question_filter.dart';
 import '../../services/local_storage_service.dart';
 import '../../models/study_bookmark.dart';
 import '../../models/ai_context.dart';
+import '../../services/youtube_service.dart';
 import '../ai_assistant/ai_chat_dialog.dart';
 import '../question_practice_screen.dart';
 import '../suggestion_report_screen.dart';
-import 'animated_topic_visual_widget.dart';
+import '../../widgets/math_text.dart';
 import 'concept_story_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:pdf/pdf.dart';
@@ -212,13 +214,6 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
               pw.Text(currentMaterial.concept),
             ],
 
-            if (currentMaterial.detailedTheory.isNotEmpty) ...[
-              pw.SizedBox(height: 16),
-              pw.Text('Detailed Theory', style: pw.TextStyle(fontSize: 18, fontWeight: pw.FontWeight.bold)),
-              pw.SizedBox(height: 8),
-              pw.Text(currentMaterial.detailedTheory),
-            ],
-
             if (currentMaterial.keyPoints.isNotEmpty) ...[
               pw.SizedBox(height: 16),
               pw.Text('Key Points', style: pw.TextStyle(fontSize: 18, fontWeight: pw.FontWeight.bold)),
@@ -258,6 +253,12 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
     _loadData();
   }
 
+  bool get isNonTechnical {
+    return nonTechnicalSubjects.any(
+      (s) => s.name.trim().toLowerCase() == currentMaterial.subject.trim().toLowerCase(),
+    );
+  }
+
   double _fontSize = 14.5;
   String _readingTheme = 'Default'; // Default, Sepia, Dark
   bool _isPlayingAudio = false;
@@ -271,7 +272,7 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
   Color get _textColor {
     if (_readingTheme == 'Dark') return Colors.white;
     if (_readingTheme == 'Sepia') return const Color(0xFF3B2F2F);
-    return Colors.black87;
+    return Theme.of(context).colorScheme.onSurface;
   }
 
   @override
@@ -362,11 +363,14 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
                 mainAxisAlignment:
                     MainAxisAlignment.spaceBetween,
                 children: [
-                  Text(
-                    'Topic ${currentIndex + 1} of $totalTopics',
-                    style: TextStyle(
-                      color: Colors.grey.shade600,
-                      fontSize: 12,
+                  Expanded(
+                    child: Text(
+                      'Topic ${currentIndex + 1} of $totalTopics',
+                      style: TextStyle(
+                        color: Colors.grey.shade600,
+                        fontSize: 12,
+                      ),
+                      overflow: TextOverflow.ellipsis,
                     ),
                   ),
                   if (isCompleted)
@@ -407,17 +411,50 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
             _buildAiBar(),
             const SizedBox(height: 8),
 
+            _buildVideoSection(material),
             _buildDiagramSection(material),
 
             _buildConceptExplanationSection(material),
-            _buildVisualLearningSection(material),
             _buildTopicDetailsSection(material),
             _buildExamImportantPointsSection(material),
             _buildConfusionPointsSection(material),
             _buildPersonalNotesSection(),
 
-            const SizedBox(height: 24),
+            const SizedBox(height: 16),
+          ],
+        ),
+      ),
+      bottomNavigationBar: _buildBottomActionBar(
+        material,
+        hasNavigation,
+        currentIndex,
+        totalTopics,
+      ),
+    );
+  }
 
+  Widget _buildBottomActionBar(
+    StudyMaterial material,
+    bool hasNavigation,
+    int currentIndex,
+    int totalTopics,
+  ) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      decoration: BoxDecoration(
+        color: _backgroundColor,
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withValues(alpha: 0.08),
+            blurRadius: 8,
+            offset: const Offset(0, -2),
+          ),
+        ],
+      ),
+      child: SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
             if (hasNavigation) ...[
               Row(
                 children: [
@@ -425,8 +462,7 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
                     child: OutlinedButton.icon(
                       onPressed: currentIndex > 0
                           ? () => _navigateToMaterial(
-                                widget.subjectMaterials[
-                                    currentIndex - 1],
+                                widget.subjectMaterials[currentIndex - 1],
                               )
                           : null,
                       icon: const Icon(Icons.arrow_back),
@@ -436,74 +472,56 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
                   const SizedBox(width: 16),
                   Expanded(
                     child: OutlinedButton.icon(
-                      onPressed:
-                          currentIndex < totalTopics - 1
-                              ? () => _navigateToMaterial(
-                                    widget.subjectMaterials[
-                                        currentIndex + 1],
-                                  )
-                              : null,
+                      onPressed: currentIndex < totalTopics - 1
+                          ? () => _navigateToMaterial(
+                                widget.subjectMaterials[currentIndex + 1],
+                              )
+                          : null,
                       icon: const Icon(Icons.arrow_forward),
                       label: const Text('Next'),
                     ),
                   ),
                 ],
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 10),
             ],
-
             SizedBox(
               width: double.infinity,
               child: ElevatedButton.icon(
-                onPressed:
-                    isCompleted ? null : _toggleCompletion,
+                onPressed: isCompleted ? null : _toggleCompletion,
                 icon: Icon(
                   isCompleted
                       ? Icons.check_circle
                       : Icons.check_circle_outline,
                 ),
                 label: Text(
-                  isCompleted
-                      ? 'Completed'
-                      : 'Mark as Completed',
+                  isCompleted ? 'Completed' : 'Mark as Completed',
                 ),
                 style: ElevatedButton.styleFrom(
-                  backgroundColor:
-                      isCompleted
-                          ? Colors.green.shade50
-                          : null,
-                  foregroundColor:
-                      isCompleted
-                          ? Colors.green
-                          : null,
+                  backgroundColor: isCompleted ? Colors.green.shade50 : null,
+                  foregroundColor: isCompleted ? Colors.green : null,
                 ),
               ),
             ),
-
-            const SizedBox(height: 12),
-
+            const SizedBox(height: 10),
             SizedBox(
               width: double.infinity,
               child: ElevatedButton.icon(
-                onPressed:
-                    (isLoadingQuestions ||
-                            relatedQuestions.isEmpty)
-                        ? null
-                        : () {
-                            Navigator.push(
-                              context,
-                              MaterialPageRoute(
-                                builder: (_) =>
-                                    QuestionPracticeScreen(
-                                  questions: relatedQuestions,
-                                  subject: material.subject,
-                                  subTopic: material.topic,
-                                  config:
-                                      PracticeConfig.practice,
-                                ),
-                              ),
-                            );
-                          },
+                onPressed: (isLoadingQuestions || relatedQuestions.isEmpty)
+                    ? null
+                    : () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) => QuestionPracticeScreen(
+                              questions: relatedQuestions,
+                              subject: material.subject,
+                              subTopic: material.topic,
+                              config: PracticeConfig.practice,
+                            ),
+                          ),
+                        );
+                      },
                 icon: isLoadingQuestions
                     ? const SizedBox(
                         width: 20,
@@ -520,7 +538,10 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
                       : relatedQuestions.isEmpty
                           ? 'No MCQs Available for this Topic'
                           : '📝 Practice MCQs (${relatedQuestions.length} Questions)',
-                  style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
+                  style: const TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 15,
+                  ),
                 ),
                 style: ElevatedButton.styleFrom(
                   padding: const EdgeInsets.symmetric(vertical: 14),
@@ -533,8 +554,6 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
                 ),
               ),
             ),
-
-            const SizedBox(height: 32),
           ],
         ),
       ),
@@ -543,52 +562,62 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
 
   Widget _buildReadingComfortControls() {
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
       decoration: BoxDecoration(
         color: _readingTheme == 'Dark'
-            ? Colors.grey.shade900
+            ? const Color(0xFF1E293B)
             : _readingTheme == 'Sepia'
-                ? const Color(0xFFF3E5AB)
-                : Colors.grey.shade100,
-        borderRadius: BorderRadius.circular(12),
+                ? const Color(0xFFF7E9CE)
+                : Colors.white,
+        borderRadius: BorderRadius.circular(16),
         border: Border.all(
-          color: _readingTheme == 'Dark' ? Colors.grey.shade800 : Colors.grey.shade300,
+          color: _readingTheme == 'Dark' ? Colors.white12 : Colors.grey.shade200,
         ),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withValues(alpha: 0.03),
+            blurRadius: 6,
+            offset: const Offset(0, 2),
+          ),
+        ],
       ),
       child: SingleChildScrollView(
         scrollDirection: Axis.horizontal,
         child: Row(
           children: [
-            Icon(Icons.text_fields, size: 18, color: _textColor),
-            const SizedBox(width: 4),
+            Icon(Icons.format_size_rounded, size: 18, color: _textColor),
+            const SizedBox(width: 6),
             IconButton(
-              icon: Icon(Icons.remove, size: 16, color: _textColor),
+              icon: Icon(Icons.remove_circle_outline, size: 18, color: _textColor),
               padding: EdgeInsets.zero,
               constraints: const BoxConstraints(),
               onPressed: () {
                 if (_fontSize > 12) setState(() => _fontSize -= 1.5);
               },
             ),
-            const SizedBox(width: 4),
+            const SizedBox(width: 6),
             Text('${_fontSize.toInt()}pt', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: _textColor)),
-            const SizedBox(width: 4),
+            const SizedBox(width: 6),
             IconButton(
-              icon: Icon(Icons.add, size: 16, color: _textColor),
+              icon: Icon(Icons.add_circle_outline, size: 18, color: _textColor),
               padding: EdgeInsets.zero,
               constraints: const BoxConstraints(),
               onPressed: () {
                 if (_fontSize < 24) setState(() => _fontSize += 1.5);
               },
             ),
-            const SizedBox(width: 12),
+            const SizedBox(width: 14),
             Row(
               children: ['Default', 'Sepia', 'Dark'].map((mode) {
                 final selected = _readingTheme == mode;
                 return Padding(
-                  padding: const EdgeInsets.only(left: 4),
+                  padding: const EdgeInsets.only(left: 6),
                   child: ChoiceChip(
-                    label: Text(mode, style: const TextStyle(fontSize: 11)),
+                    label: Text(mode, style: TextStyle(fontSize: 11.5, fontWeight: selected ? FontWeight.bold : FontWeight.normal)),
                     selected: selected,
+                    selectedColor: const Color(0xFF4F46E5),
+                    labelStyle: TextStyle(color: selected ? Colors.white : _textColor),
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     onSelected: (_) => setState(() => _readingTheme = mode),
                   ),
                 );
@@ -635,9 +664,11 @@ Formulas: ${currentMaterial.formulas.join(', ')}
             children: [
               Icon(Icons.smart_toy, color: isDark ? Colors.blueAccent : Colors.blue, size: 20),
               const SizedBox(width: 8),
-              Text(
-                '🤖 AI Study Assistant',
-                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14, color: isDark ? Colors.blueAccent : Colors.blue),
+              Expanded(
+                child: Text(
+                  '🤖 AI Study Assistant',
+                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14, color: isDark ? Colors.blueAccent : Colors.blue),
+                ),
               ),
             ],
           ),
@@ -762,9 +793,11 @@ Formulas: ${currentMaterial.formulas.join(', ')}
               children: [
                 Icon(Icons.lightbulb, color: Colors.blue.shade800, size: 22),
                 const SizedBox(width: 8),
-                Text(
-                  '1. Concept Explanation',
-                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: _fontSize + 1.5, color: Colors.blue.shade900),
+                Expanded(
+                  child: Text(
+                    '1. Concept Explanation',
+                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: _fontSize + 1.5, color: Colors.blue.shade900),
+                  ),
                 ),
               ],
             ),
@@ -789,7 +822,13 @@ Formulas: ${currentMaterial.formulas.join(', ')}
   }
 
   Widget _buildTopicDetailsSection(StudyMaterial material) {
+    if (!isNonTechnical) return const SizedBox.shrink();
+
     final String detailedText = material.detailedTheory.trim();
+
+    if (detailedText.isEmpty && material.definitions.isEmpty && material.solvedExamples.isEmpty) {
+      return const SizedBox.shrink();
+    }
 
     return Card(
       margin: const EdgeInsets.only(bottom: 16),
@@ -808,7 +847,7 @@ Formulas: ${currentMaterial.formulas.join(', ')}
                       const SizedBox(width: 8),
                       Expanded(
                         child: Text(
-                          '2. Detailed Theory',
+                          'અભ્યાસ મટીરીયલ (Study Material)',
                           style: TextStyle(fontWeight: FontWeight.bold, fontSize: _fontSize + 1.5),
                           overflow: TextOverflow.ellipsis,
                         ),
@@ -820,7 +859,7 @@ Formulas: ${currentMaterial.formulas.join(', ')}
                   onPressed: () {
                     AiChatDialog.show(
                       context,
-                      contextData: _getAiContext(sectionTitle: 'Detailed Theory', sectionContent: detailedText),
+                      contextData: _getAiContext(sectionTitle: 'Study Material', sectionContent: detailedText),
                       initialAction: AiQuickAction.explain,
                     );
                   },
@@ -831,9 +870,7 @@ Formulas: ${currentMaterial.formulas.join(', ')}
             ),
             const SizedBox(height: 14),
             if (detailedText.isNotEmpty)
-              _buildFormattedText(detailedText)
-            else
-              const Text('Detailed theory available in subtopics.', style: TextStyle(color: Colors.grey)),
+              _buildFormattedText(detailedText),
             if (material.definitions.isNotEmpty) ...[
               const SizedBox(height: 14),
               Text('Definitions:', style: TextStyle(fontWeight: FontWeight.bold, fontSize: _fontSize, color: Colors.blue)),
@@ -858,49 +895,414 @@ Formulas: ${currentMaterial.formulas.join(', ')}
     );
   }
 
+  List<InlineSpan> _parseRichInlineText(String text, TextStyle baseStyle) {
+    final List<InlineSpan> spans = [];
+    final RegExp exp = RegExp(r'\*\*(.*?)\*\*');
+    int lastMatchEnd = 0;
+
+    for (final Match match in exp.allMatches(text)) {
+      if (match.start > lastMatchEnd) {
+        spans.add(TextSpan(
+          text: text.substring(lastMatchEnd, match.start),
+          style: baseStyle,
+        ));
+      }
+      final String boldText = match.group(1) ?? '';
+      spans.add(TextSpan(
+        text: boldText,
+        style: baseStyle.copyWith(
+          fontWeight: FontWeight.bold,
+        ),
+      ));
+      lastMatchEnd = match.end;
+    }
+
+    if (lastMatchEnd < text.length) {
+      spans.add(TextSpan(
+        text: text.substring(lastMatchEnd),
+        style: baseStyle,
+      ));
+    }
+
+    return spans;
+  }
+
+  Widget _buildMarkdownTable(List<String> tableLines) {
+    final rows = <List<String>>[];
+    for (var line in tableLines) {
+      final trimmed = line.trim();
+      if (trimmed.isEmpty) continue;
+      if (RegExp(r'^\|[\s:\-|\+]+\|\s*$').hasMatch(trimmed)) continue;
+
+      final cells = trimmed
+          .split('|')
+          .map((c) => c.trim())
+          .toList();
+
+      if (cells.isNotEmpty && cells.first.isEmpty) cells.removeAt(0);
+      if (cells.isNotEmpty && cells.last.isEmpty) cells.removeLast();
+
+      if (cells.isNotEmpty) {
+        rows.add(cells);
+      }
+    }
+
+    if (rows.isEmpty) return const SizedBox.shrink();
+
+    final headerRow = rows.first;
+    final dataRows = rows.skip(1).toList();
+
+    final isDark = _readingTheme == 'Dark';
+    final isSepia = _readingTheme == 'Sepia';
+
+    final headerBg = isDark
+        ? const Color(0xFF1E293B)
+        : isSepia
+            ? const Color(0xFF8C6D46)
+            : Colors.indigo.shade700;
+    final headerTextColor = Colors.white;
+
+    final borderColor = isDark
+        ? Colors.white24
+        : isSepia
+            ? const Color(0xFFD4C4A8)
+            : Colors.grey.shade300;
+
+    return Container(
+      margin: const EdgeInsets.symmetric(vertical: 12),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(color: borderColor),
+      ),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(9),
+        child: Table(
+          border: TableBorder.all(color: borderColor, width: 0.8),
+          defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+          children: [
+            TableRow(
+              decoration: BoxDecoration(color: headerBg),
+              children: headerRow.map((cellText) {
+                return Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 10),
+                  child: SelectableText.rich(
+                    TextSpan(
+                      children: _parseRichInlineText(
+                        cellText,
+                        TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: _fontSize - 0.5,
+                          color: headerTextColor,
+                        ),
+                      ),
+                    ),
+                  ),
+                );
+              }).toList(),
+            ),
+            ...dataRows.asMap().entries.map((entry) {
+              final idx = entry.key;
+              final row = entry.value;
+              final rowBg = isDark
+                  ? (idx.isEven ? const Color(0xFF0F172A) : const Color(0xFF1E293B))
+                  : isSepia
+                      ? (idx.isEven ? const Color(0xFFFBF0D9) : const Color(0xFFF3E5C8))
+                      : (idx.isEven ? Colors.white : Colors.indigo.shade50.withValues(alpha: 0.35));
+
+              return TableRow(
+                decoration: BoxDecoration(color: rowBg),
+                children: List.generate(headerRow.length, (colIdx) {
+                  final cellContent = colIdx < row.length ? row[colIdx] : '';
+                  return Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                    child: SelectableText.rich(
+                      TextSpan(
+                        children: _parseRichInlineText(
+                          cellContent,
+                          TextStyle(
+                            fontSize: _fontSize - 1,
+                            height: 1.45,
+                            color: _textColor,
+                          ),
+                        ),
+                      ),
+                    ),
+                  );
+                }),
+              );
+            }),
+          ],
+        ),
+      ),
+    );
+  }
+
   Widget _buildFormattedText(String text) {
     if (text.trim().isEmpty) return const SizedBox.shrink();
 
-    final lines = text.split('\n');
+    final rawLines = text.split('\n');
     final widgets = <Widget>[];
 
-    for (var i = 0; i < lines.length; i++) {
-      final line = lines[i].trim();
+    var i = 0;
+    while (i < rawLines.length) {
+      final line = rawLines[i].trim();
+
       if (line.isEmpty) {
         widgets.add(const SizedBox(height: 6));
+        i++;
         continue;
       }
 
-      if (line.startsWith('- ') || line.startsWith('• ')) {
-        final content = line.substring(2).trim();
+      // Check if this line is part of a markdown table
+      if (line.startsWith('|') && line.endsWith('|') && line.length > 2) {
+        final tableLines = <String>[];
+        while (i < rawLines.length &&
+            rawLines[i].trim().startsWith('|') &&
+            rawLines[i].trim().endsWith('|') &&
+            rawLines[i].trim().length > 2) {
+          tableLines.add(rawLines[i]);
+          i++;
+        }
+        widgets.add(_buildMarkdownTable(tableLines));
+        continue;
+      }
+
+      // Headings: ## or #
+      if (line.startsWith('## ') || line.startsWith('# ')) {
+        final title = line.replaceFirst(RegExp(r'^#+\s*'), '').trim();
         widgets.add(
           Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: Row(
+            padding: const EdgeInsets.only(top: 18, bottom: 8),
+            child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('• ', style: TextStyle(fontWeight: FontWeight.bold, fontSize: _fontSize, height: 1.5, color: _textColor)),
+                SelectableText.rich(
+                  TextSpan(
+                    children: _parseRichInlineText(
+                      title,
+                      TextStyle(
+                        fontWeight: FontWeight.bold,
+                        fontSize: _fontSize + 3.5,
+                        color: _readingTheme == 'Dark'
+                            ? Colors.blueAccent
+                            : _readingTheme == 'Sepia'
+                                ? const Color(0xFF6B4226)
+                                : Colors.indigo.shade800,
+                        height: 1.3,
+                      ),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Divider(
+                  color: (_readingTheme == 'Dark'
+                          ? Colors.blueAccent
+                          : Colors.indigo.shade200)
+                      .withValues(alpha: 0.5),
+                  thickness: 1.5,
+                ),
+              ],
+            ),
+          ),
+        );
+        i++;
+        continue;
+      }
+
+      // Subheadings: ###
+      if (line.startsWith('### ')) {
+        final title = line.substring(4).trim();
+        final isQuickRev = title.contains('⚡') || title.contains('ઝડપી પુનરાવર્તન');
+        widgets.add(
+          Container(
+            margin: const EdgeInsets.only(top: 14, bottom: 8),
+            padding: isQuickRev ? const EdgeInsets.all(10) : EdgeInsets.zero,
+            decoration: isQuickRev
+                ? BoxDecoration(
+                    color: Colors.amber.shade50.withValues(alpha: 0.6),
+                    borderRadius: BorderRadius.circular(8),
+                    border: Border.all(color: Colors.amber.shade300),
+                  )
+                : null,
+            child: Row(
+              children: [
+                if (isQuickRev) ...[
+                  const Icon(Icons.bolt, color: Colors.amber, size: 20),
+                  const SizedBox(width: 6),
+                ],
                 Expanded(
-                  child: Text(
-                    content,
-                    style: TextStyle(fontSize: _fontSize, height: 1.55, color: _textColor),
+                  child: SelectableText.rich(
+                    TextSpan(
+                      children: _parseRichInlineText(
+                        title,
+                        TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: _fontSize + 1.5,
+                          color: isQuickRev
+                              ? Colors.amber.shade900
+                              : (_readingTheme == 'Dark'
+                                  ? Colors.lightBlueAccent
+                                  : Colors.blue.shade900),
+                        ),
+                      ),
+                    ),
                   ),
                 ),
               ],
             ),
           ),
         );
-      } else {
+        i++;
+        continue;
+      }
+
+      // Bullet points: * or - or •
+      if (line.startsWith('* ') || line.startsWith('- ') || line.startsWith('• ')) {
+        final content = line.substring(2).trim();
         widgets.add(
           Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: Text(
-              line,
-              style: TextStyle(fontSize: _fontSize, height: 1.55, color: _textColor),
+            padding: const EdgeInsets.only(bottom: 6, left: 4),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Container(
+                  margin: const EdgeInsets.only(top: 7, right: 8),
+                  width: 6,
+                  height: 6,
+                  decoration: BoxDecoration(
+                    color: _readingTheme == 'Dark'
+                        ? Colors.blueAccent
+                        : Colors.indigo.shade600,
+                    shape: BoxShape.circle,
+                  ),
+                ),
+                Expanded(
+                  child: SelectableText.rich(
+                    TextSpan(
+                      children: _parseRichInlineText(
+                        content,
+                        TextStyle(
+                          fontSize: _fontSize,
+                          height: 1.5,
+                          color: _textColor,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
             ),
           ),
         );
+        i++;
+        continue;
       }
+
+      // Indented bullet points: "  * " or "  - "
+      if (line.startsWith('  * ') || line.startsWith('  - ')) {
+        final content = line.substring(4).trim();
+        widgets.add(
+          Padding(
+            padding: const EdgeInsets.only(bottom: 5, left: 20),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Container(
+                  margin: const EdgeInsets.only(top: 7, right: 6),
+                  width: 4,
+                  height: 4,
+                  decoration: BoxDecoration(
+                    color: _readingTheme == 'Dark'
+                        ? Colors.white70
+                        : Colors.grey.shade700,
+                    shape: BoxShape.circle,
+                  ),
+                ),
+                Expanded(
+                  child: SelectableText.rich(
+                    TextSpan(
+                      children: _parseRichInlineText(
+                        content,
+                        TextStyle(
+                          fontSize: _fontSize - 0.5,
+                          height: 1.45,
+                          color: _textColor,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        );
+        i++;
+        continue;
+      }
+
+      // Numbered lists: e.g. "1. ", "2. ", "10. "
+      final numMatch = RegExp(r'^(\d+)\.\s+(.*)$').firstMatch(line);
+      if (numMatch != null) {
+        final numStr = numMatch.group(1)!;
+        final content = numMatch.group(2)!;
+        widgets.add(
+          Padding(
+            padding: const EdgeInsets.only(bottom: 6, left: 2),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  '$numStr. ',
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: _fontSize,
+                    height: 1.5,
+                    color: _readingTheme == 'Dark'
+                        ? Colors.blueAccent
+                        : Colors.indigo.shade700,
+                  ),
+                ),
+                Expanded(
+                  child: SelectableText.rich(
+                    TextSpan(
+                      children: _parseRichInlineText(
+                        content,
+                        TextStyle(
+                          fontSize: _fontSize,
+                          height: 1.5,
+                          color: _textColor,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        );
+        i++;
+        continue;
+      }
+
+      // Standard paragraph line
+      widgets.add(
+        Padding(
+          padding: const EdgeInsets.only(bottom: 6),
+          child: SelectableText.rich(
+            TextSpan(
+              children: _parseRichInlineText(
+                line,
+                TextStyle(
+                  fontSize: _fontSize,
+                  height: 1.55,
+                  color: _textColor,
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+      i++;
     }
 
     return Column(
@@ -913,7 +1315,7 @@ Formulas: ${currentMaterial.formulas.join(', ')}
     final text = definition.trim();
     return Padding(
       padding: const EdgeInsets.only(bottom: 4),
-      child: Text('• $text', style: TextStyle(fontSize: _fontSize - 0.5, height: 1.45, fontWeight: FontWeight.w500, color: _textColor)),
+      child: MathText('• $text', style: TextStyle(fontSize: _fontSize - 0.5, height: 1.45, fontWeight: FontWeight.w500, color: _textColor)),
     );
   }
 
@@ -1052,10 +1454,6 @@ Formulas: ${currentMaterial.formulas.join(', ')}
     );
   }
 
-  Widget _buildVisualLearningSection(StudyMaterial material) {
-    return AnimatedTopicVisualWidget(material: material);
-  }
-
   Widget _buildExamPointItem(String point) {
     final text = point.trim();
     if (text.isEmpty) return const SizedBox.shrink();
@@ -1142,6 +1540,10 @@ Formulas: ${currentMaterial.formulas.join(', ')}
       ...material.quickRevision,
     ];
 
+    if (allPoints.isEmpty && material.formulas.isEmpty) {
+      return const SizedBox.shrink();
+    }
+
     return Card(
       margin: const EdgeInsets.only(bottom: 16),
       child: Padding(
@@ -1195,7 +1597,7 @@ Formulas: ${currentMaterial.formulas.join(', ')}
                       child: Row(
                         children: [
                           const Text('📐 ', style: TextStyle(fontSize: 12)),
-                          Expanded(child: Text(f, style: TextStyle(fontWeight: FontWeight.bold, fontSize: _fontSize - 0.5, color: _textColor))),
+                          Expanded(child: MathText(f, style: TextStyle(fontWeight: FontWeight.bold, fontSize: _fontSize - 0.5, color: _textColor))),
                         ],
                       ),
                     ),
@@ -1203,9 +1605,7 @@ Formulas: ${currentMaterial.formulas.join(', ')}
               const SizedBox(height: 12),
             ],
             if (allPoints.isNotEmpty)
-              ...allPoints.map((p) => _buildExamPointItem(p))
-            else
-              const Text('Review formulas and key concepts before solving MCQs.', style: TextStyle(color: Colors.grey)),
+              ...allPoints.map((p) => _buildExamPointItem(p)),
           ],
         ),
       ),
@@ -1213,6 +1613,10 @@ Formulas: ${currentMaterial.formulas.join(', ')}
   }
 
   Widget _buildConfusionPointsSection(StudyMaterial material) {
+    if (material.commonMistakes.isEmpty) {
+      return const SizedBox.shrink();
+    }
+
     return Card(
       margin: const EdgeInsets.only(bottom: 16),
       child: Padding(
@@ -1230,7 +1634,7 @@ Formulas: ${currentMaterial.formulas.join(', ')}
                       const SizedBox(width: 8),
                       Expanded(
                         child: Text(
-                          '3. Confusion Points & Traps',
+                          '2. Confusion Points & Traps',
                           style: TextStyle(fontWeight: FontWeight.bold, fontSize: _fontSize + 1.5),
                           overflow: TextOverflow.ellipsis,
                         ),
@@ -1262,9 +1666,7 @@ Formulas: ${currentMaterial.formulas.join(', ')}
                         Expanded(child: Text(m, style: TextStyle(fontSize: _fontSize - 0.5, height: 1.45, color: _textColor))),
                       ],
                     ),
-                  ))
-            else
-              const Text('Avoid common unit conversion and sign convention errors during the exam.', style: TextStyle(color: Colors.grey)),
+                  )),
           ],
         ),
       ),
@@ -1272,6 +1674,10 @@ Formulas: ${currentMaterial.formulas.join(', ')}
   }
 
   Widget _buildPersonalNotesSection() {
+    if (isNonTechnical) {
+      return const SizedBox.shrink();
+    }
+
     return Card(
       margin: const EdgeInsets.only(bottom: 16),
       child: Padding(
@@ -1282,11 +1688,13 @@ Formulas: ${currentMaterial.formulas.join(', ')}
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Text(
-                  '📌 My Personal Notes',
-                  style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        fontWeight: FontWeight.bold,
-                      ),
+                Expanded(
+                  child: Text(
+                    '📌 My Personal Notes',
+                    style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                          fontWeight: FontWeight.bold,
+                        ),
+                  ),
                 ),
                 TextButton.icon(
                   onPressed: _savePersonalNote,
@@ -1307,6 +1715,162 @@ Formulas: ${currentMaterial.formulas.join(', ')}
           ],
         ),
       ),
+    );
+  }
+
+  Widget _buildVideoSection(StudyMaterial material) {
+    if (isNonTechnical) {
+      return const SizedBox.shrink();
+    }
+
+    return FutureBuilder<List<YouTubeVideoInfo>>(
+      future: YouTubeService.getTopicVideos(material.subject, material.topic),
+      builder: (context, snapshot) {
+        if (!snapshot.hasData || snapshot.data!.isEmpty) {
+          return const SizedBox.shrink();
+        }
+        final videos = snapshot.data!;
+        final primaryVideo = videos.first;
+
+        return Card(
+          color: const Color(0xFFFFF5F5),
+          margin: const EdgeInsets.only(top: 8, bottom: 12),
+          elevation: 2,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(14),
+            side: BorderSide(color: Colors.red.shade300, width: 1.2),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    const Icon(Icons.play_circle_fill, color: Colors.red, size: 28),
+                    const SizedBox(width: 8),
+                    const Expanded(
+                      child: Text(
+                        'Best Topic Video Lecture (Hindi)',
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 14,
+                          color: Colors.redAccent,
+                        ),
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ),
+                    const SizedBox(width: 6),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                      decoration: BoxDecoration(
+                        color: Colors.red.shade700,
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: const Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(Icons.ondemand_video, color: Colors.white, size: 12),
+                          SizedBox(width: 4),
+                          Text(
+                            'Best Video',
+                            style: TextStyle(color: Colors.white, fontSize: 10, fontWeight: FontWeight.bold),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  primaryVideo.title,
+                  style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13, color: Colors.black87),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  'ચેનલ: ${primaryVideo.channel} • ભાષા: ${primaryVideo.language}',
+                  style: TextStyle(fontSize: 11, color: Colors.grey.shade700),
+                ),
+                const SizedBox(height: 10),
+                SizedBox(
+                  width: double.infinity,
+                  child: ElevatedButton.icon(
+                    onPressed: () async {
+                      final launched = await YouTubeService.launchTopicVideo(primaryVideo.url);
+                      if (!launched && context.mounted) {
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          const SnackBar(content: Text('યુટ્યુબ વિડીયો લિંક ઓપન કરવામાં સમસ્યા આવી.')),
+                        );
+                      }
+                    },
+                    icon: const Icon(Icons.play_arrow, size: 20),
+                    label: const Text(
+                      'Play Video (યુટ્યુબ માં જુઓ)',
+                      style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
+                    ),
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: const Color(0xFFFF0000),
+                      foregroundColor: Colors.white,
+                      padding: const EdgeInsets.symmetric(vertical: 10),
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                    ),
+                  ),
+                ),
+                if (videos.length > 1) ...[
+                  const SizedBox(height: 8),
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child: TextButton.icon(
+                      onPressed: () {
+                        showModalBottomSheet(
+                          context: context,
+                          shape: const RoundedRectangleBorder(
+                            borderRadius: BorderRadius.vertical(top: Radius.circular(16)),
+                          ),
+                          builder: (ctx) => Padding(
+                            padding: const EdgeInsets.all(16),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                const Text(
+                                  'ઉપલબ્ધ શ્રષ્ઠ YouTube વિડીયો લેક્ચર્સ:',
+                                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                                ),
+                                const SizedBox(height: 12),
+                                ...videos.map((v) => ListTile(
+                                  leading: const Icon(
+                                    Icons.play_circle_outline,
+                                    color: Colors.red,
+                                  ),
+                                  title: Text(v.title, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
+                                  subtitle: Text('${v.channel} • ${v.language}'),
+                                  trailing: const Icon(Icons.open_in_new, size: 16),
+                                  onTap: () {
+                                    Navigator.pop(ctx);
+                                    YouTubeService.launchTopicVideo(v.url);
+                                  },
+                                )),
+                              ],
+                            ),
+                          ),
+                        );
+                      },
+                      icon: const Icon(Icons.video_library, size: 16, color: Colors.redAccent),
+                      label: Text(
+                        'અન્ય વિડીયો જુઓ (${videos.length - 1} વધુ)',
+                        style: const TextStyle(fontSize: 12, color: Colors.redAccent),
+                      ),
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        );
+      },
     );
   }
 }

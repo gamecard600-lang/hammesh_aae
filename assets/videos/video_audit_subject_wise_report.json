@@ -1,0 +1,128 @@
+{
+  "Subject_1": {
+    "subject_id": 1,
+    "subject_name": "Thermodynamics",
+    "total_topics": 10,
+    "passed": 10,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_2": {
+    "subject_id": 2,
+    "subject_name": "Fluid Mechanics",
+    "total_topics": 13,
+    "passed": 13,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_3": {
+    "subject_id": 3,
+    "subject_name": "Power Engineering",
+    "total_topics": 8,
+    "passed": 8,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_4": {
+    "subject_id": 4,
+    "subject_name": "I.C. Engines",
+    "total_topics": 13,
+    "passed": 13,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_5": {
+    "subject_id": 5,
+    "subject_name": "Refrigeration & Air Conditioning",
+    "total_topics": 8,
+    "passed": 8,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_6": {
+    "subject_id": 6,
+    "subject_name": "Engineering Mechanics",
+    "total_topics": 8,
+    "passed": 8,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_7": {
+    "subject_id": 7,
+    "subject_name": "Mechanics of Materials",
+    "total_topics": 12,
+    "passed": 12,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_8": {
+    "subject_id": 8,
+    "subject_name": "Kinematics & Theory of Machines",
+    "total_topics": 13,
+    "passed": 13,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_9": {
+    "subject_id": 9,
+    "subject_name": "Engineering Materials",
+    "total_topics": 13,
+    "passed": 13,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_10": {
+    "subject_id": 10,
+    "subject_name": "Manufacturing Processes",
+    "total_topics": 16,
+    "passed": 16,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_11": {
+    "subject_id": 11,
+    "subject_name": "Metrology & Inspection",
+    "total_topics": 13,
+    "passed": 13,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_12": {
+    "subject_id": 12,
+    "subject_name": "Computer Integrated Manufacturing",
+    "total_topics": 12,
+    "passed": 12,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_13": {
+    "subject_id": 13,
+    "subject_name": "Operations Research",
+    "total_topics": 13,
+    "passed": 13,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  },
+  "Subject_14": {
+    "subject_id": 14,
+    "subject_name": "Current Trends & Recent Advancements",
+    "total_topics": 13,
+    "passed": 13,
+    "minor_issues": 0,
+    "needs_review": 0,
+    "failed": 0
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "topic_id": "thermo_01",
+    "title": "Thermodynamics: First Law",
+    "formula": "Q = \\Delta U + W",
+    "audio_path": "assets/audio/thermo_01.mp3"
+  },
+  {
+    "topic_id": "fluid_01",
+    "title": "Fluid Mechanics: Continuity Equation",
+    "formula": "A_1 V_1 = A_2 V_2",
+    "audio_path": "assets/audio/fluid_01.mp3"
+  }
+]

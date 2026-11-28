@@ -8,7 +8,7 @@ nt=json.loads((root/'assets/questions/nontechnical_syllabus.json').read_text(enc
 errors=[]
 for f in glob.glob(str(root/'assets/questions/*.json')):
     name=os.path.basename(f)
-    if name in ('subjects.json','pyq_sources.json','nontechnical_syllabus.json'): continue
+    if name in ('subjects.json','pyq_sources.json','nontechnical_syllabus.json','pyq_papers.json','topic_id_mapping.json'): continue
     data=json.loads(Path(f).read_text(encoding='utf-8'))
     if not isinstance(data,list) or not data: continue
     subject=data[0].get('subject','')

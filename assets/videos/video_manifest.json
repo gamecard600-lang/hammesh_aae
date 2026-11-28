@@ -1,0 +1,13 @@
+{
+  "thermo_01": {
+    "topic_id": "thermo_01",
+    "subject_id": 1,
+    "subject": "Thermodynamics",
+    "title": "Thermodynamic Systems & Control Volume",
+    "status": "Completed",
+    "video_path": "assets/videos/video_t_thermo_01_concept.mp4",
+    "duration_sec": 543.675976,
+    "file_size_mb": 42.03477954864502,
+    "verified": true
+  }
+}

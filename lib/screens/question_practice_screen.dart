@@ -1,17 +1,23 @@
 import 'dart:async';
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../models/question.dart';
 import '../models/question_status.dart';
 import '../models/exam_result.dart';
 import '../models/practice_mode.dart';
+import '../models/test_session.dart';
 import '../services/answer_checker.dart';
 import '../services/bookmark_service.dart';
 import '../services/mistake_service.dart';
 import '../services/local_storage_service.dart';
+import '../services/question_service.dart';
+import '../services/score_calculator.dart';
 import '../models/mistake.dart';
 import '../models/exam_history.dart';
 import '../services/competition_service.dart';
 import '../models/ai_context.dart';
+import '../widgets/question_explanation_widget.dart';
+import '../widgets/math_text.dart';
 import 'ai_assistant/ai_chat_dialog.dart';
 import 'result_screen.dart';
 import 'suggestion_report_screen.dart';
@@ -21,6 +27,8 @@ class QuestionPracticeScreen extends StatefulWidget {
   final String subject;
   final String? subTopic;
   final PracticeConfig config;
+  final TestSession? restoredSession;
+  final bool isPracticeRetry;
 
   const QuestionPracticeScreen({
     super.key,
@@ -28,6 +36,8 @@ class QuestionPracticeScreen extends StatefulWidget {
     required this.subject,
     this.subTopic,
     this.config = PracticeConfig.practice,
+    this.restoredSession,
+    this.isPracticeRetry = false,
   });
 
   @override
@@ -35,6 +45,7 @@ class QuestionPracticeScreen extends StatefulWidget {
 }
 
 class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
+  final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
   late List<Question> activeQuestions;
   int currentIndex = 0;
 
@@ -42,6 +53,7 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
   final List<List<int>> selectedMSQAnswers = [];
   final List<int> questionTimeSpentSeconds = [];
   late DateTime _questionStartTime;
+  late DateTime _testStartTime;
   late List<QuestionStatus> statuses;
   final Set<int> bookmarkedIds = {};
   final Map<String, int> topicMistakesMap = {};
@@ -64,46 +76,60 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
   void initState() {
     super.initState();
     _questionStartTime = DateTime.now();
-    
-    // Handle Question Limit
-    activeQuestions = List.from(widget.questions);
-    if (widget.config.questionLimit != null && activeQuestions.length > widget.config.questionLimit!) {
-      activeQuestions.shuffle();
-      activeQuestions = activeQuestions.take(widget.config.questionLimit!).toList();
+    _testStartTime = DateTime.now();
+
+    if (widget.restoredSession != null) {
+      final session = widget.restoredSession!;
+      activeQuestions = List.from(session.questions);
+      currentIndex = session.currentIndex;
+      selectedAnswers.addAll(session.selectedAnswers);
+      selectedMSQAnswers.addAll(session.selectedMSQAnswers);
+      statuses = List.from(session.statuses);
+      questionTimeSpentSeconds.addAll(session.questionTimeSpentSeconds);
+      remainingSeconds = session.remainingSeconds;
+    } else {
+      activeQuestions = List.from(widget.questions);
+      if (widget.config.questionLimit != null && activeQuestions.length > widget.config.questionLimit!) {
+        activeQuestions.shuffle();
+        activeQuestions = activeQuestions.take(widget.config.questionLimit!).toList();
+      }
+
+      selectedAnswers.addAll(List<int?>.filled(activeQuestions.length, null));
+      questionTimeSpentSeconds.addAll(List<int>.filled(activeQuestions.length, 0));
+      selectedMSQAnswers.addAll(List.generate(activeQuestions.length, (_) => <int>[]));
+      statuses = List.generate(activeQuestions.length, (_) => QuestionStatus.unanswered);
+
+      if (widget.config.timerEnabled) {
+        remainingSeconds = (widget.config.durationMinutes != null)
+            ? widget.config.durationMinutes! * 60
+            : (activeQuestions.length * 60);
+      }
     }
-
-    // Initialize answers
-    selectedAnswers.addAll(
-      List<int?>.filled(activeQuestions.length, null),
-    );
-
-    questionTimeSpentSeconds.addAll(
-      List<int>.filled(activeQuestions.length, 0),
-    );
-
-    selectedMSQAnswers.addAll(
-      List.generate(
-        activeQuestions.length,
-        (_) => <int>[],
-      ),
-    );
-
-    statuses = List.generate(
-      activeQuestions.length,
-      (_) => QuestionStatus.unanswered,
-    );
 
     _loadSavedData();
-    
+
     if (widget.config.timerEnabled) {
-      // Use config duration or default to 1 min per question
-      if (widget.config.durationMinutes != null) {
-        remainingSeconds = widget.config.durationMinutes! * 60;
-      } else {
-        remainingSeconds = (activeQuestions.length * 60);
-      }
       _startTimer();
     }
+  }
+
+  Future<void> _autoSaveSession() async {
+    final session = TestSession(
+      id: widget.restoredSession?.id ?? DateTime.now().millisecondsSinceEpoch.toString(),
+      sessionType: widget.config.mode == PracticeMode.mockTest ? 'mockTest' : 'practice',
+      subject: widget.subject,
+      subTopic: widget.subTopic,
+      config: widget.config,
+      questions: activeQuestions,
+      currentIndex: currentIndex,
+      selectedAnswers: selectedAnswers,
+      selectedMSQAnswers: selectedMSQAnswers,
+      statuses: statuses,
+      questionTimeSpentSeconds: questionTimeSpentSeconds,
+      remainingSeconds: remainingSeconds,
+      lastUpdated: DateTime.now().toIso8601String(),
+    );
+    await LocalStorageService.saveTestSession(session);
   }
 
   Future<void> _loadSavedData() async {
@@ -128,6 +154,78 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
     });
   }
 
+  Future<void> _confirmDeleteCurrentQuestion() async {
+    if (activeQuestions.isEmpty) return;
+    final question = currentQuestion;
+    final confirm = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Row(
+          children: [
+            Icon(Icons.delete_forever, color: Colors.red),
+            SizedBox(width: 8),
+            Text('પ્રશ્ન ડીલીટ કરો (Delete MCQ)'),
+          ],
+        ),
+        content: Text(
+          'શું તમે આ પ્રશ્નને (ID: ${question.id}) કાયમી ધોરણે ડીલીટ કરવા માંગો છો?\n\n'
+          'ડીલીટ કર્યા પછી આ પ્રશ્ન તમને ફરી ક્યારેય ટેસ્ટ કે વિષય પ્રેક્ટિસમાં દેખાશે નહીં.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, false),
+            child: const Text('રદ કરો (Cancel)'),
+          ),
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Colors.red,
+              foregroundColor: Colors.white,
+            ),
+            onPressed: () => Navigator.pop(ctx, true),
+            child: const Text('ડીલીટ કરો (Delete)'),
+          ),
+        ],
+      ),
+    );
+
+    if (confirm == true) {
+      await QuestionService.deleteQuestion(question);
+      if (!mounted) return;
+
+      setState(() {
+        activeQuestions.removeAt(currentIndex);
+        selectedAnswers.removeAt(currentIndex);
+        selectedMSQAnswers.removeAt(currentIndex);
+        questionTimeSpentSeconds.removeAt(currentIndex);
+        statuses.removeAt(currentIndex);
+
+        if (activeQuestions.isEmpty) {
+          ScaffoldMessenger.of(context).showSnackBar(
+            const SnackBar(
+              content: Text('બધા પ્રશ્નો ડીલીટ થઈ ગયા છે!'),
+              backgroundColor: Colors.orange,
+            ),
+          );
+          Navigator.pop(context);
+          return;
+        }
+
+        if (currentIndex >= activeQuestions.length) {
+          currentIndex = activeQuestions.length - 1;
+        }
+        _questionStartTime = DateTime.now();
+      });
+
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text('પ્રશ્ન (ID: ${question.id}) સફળતાપૂર્વક ડીલીટ કરાયો.'),
+          backgroundColor: Colors.red,
+          duration: const Duration(seconds: 2),
+        ),
+      );
+    }
+  }
+
   void _startTimer() {
     _timer = Timer.periodic(
       const Duration(seconds: 1),
@@ -139,6 +237,9 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
           setState(() {
             remainingSeconds--;
           });
+          if (remainingSeconds % 15 == 0) {
+            _autoSaveSession();
+          }
           if (remainingSeconds == 300) {
             ScaffoldMessenger.of(context).showSnackBar(
               const SnackBar(
@@ -174,7 +275,7 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
   }
 
   void selectAnswer(int index) {
-    if (showInstantAnswer && widget.config.instantResult) return; // Locked when instant feedback is active
+    if (showInstantAnswer && widget.config.instantResult) return;
 
     setState(() {
       final question = currentQuestion;
@@ -188,27 +289,27 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
         selectedAnswers[currentIndex] = index;
       }
 
-      // Update status
-      bool hasAnswer = question.isMSQ 
-          ? selectedMSQAnswers[currentIndex].isNotEmpty 
+      bool hasAnswer = question.isMSQ
+          ? selectedMSQAnswers[currentIndex].isNotEmpty
           : selectedAnswers[currentIndex] != null;
 
       if (statuses[currentIndex] == QuestionStatus.markedForReview ||
           statuses[currentIndex] == QuestionStatus.answeredAndMarked) {
-        statuses[currentIndex] = hasAnswer 
-            ? QuestionStatus.answeredAndMarked 
+        statuses[currentIndex] = hasAnswer
+            ? QuestionStatus.answeredAndMarked
             : QuestionStatus.markedForReview;
       } else {
-        statuses[currentIndex] = hasAnswer 
-            ? QuestionStatus.answered 
+        statuses[currentIndex] = hasAnswer
+            ? QuestionStatus.answered
             : QuestionStatus.unanswered;
       }
 
-      // Trigger instant feedback for single-choice questions immediately upon selection
       if (widget.config.instantResult && !question.isMSQ) {
         _checkCurrentAnswerInstant();
       }
     });
+
+    _autoSaveSession();
   }
 
   void checkAnswer() {
@@ -228,7 +329,10 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
       correctAnswers: question.correctAnswers,
     );
 
-    if (!isCorrect) {
+    if (isCorrect) {
+      statuses[currentIndex] = QuestionStatus.correct;
+    } else {
+      statuses[currentIndex] = QuestionStatus.incorrect;
       _recordMistake(
         question,
         userWrongAnswer: selectedAnswers[currentIndex],
@@ -270,8 +374,8 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
   void toggleMarkForReview() {
     setState(() {
       final question = currentQuestion;
-      bool hasAnswer = question.isMSQ 
-          ? selectedMSQAnswers[currentIndex].isNotEmpty 
+      bool hasAnswer = question.isMSQ
+          ? selectedMSQAnswers[currentIndex].isNotEmpty
           : selectedAnswers[currentIndex] != null;
 
       if (statuses[currentIndex] == QuestionStatus.markedForReview) {
@@ -282,6 +386,7 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
         statuses[currentIndex] = hasAnswer ? QuestionStatus.answeredAndMarked : QuestionStatus.markedForReview;
       }
     });
+    _autoSaveSession();
   }
 
   void _updateQuestionIndex(int newIndex) {
@@ -295,6 +400,7 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
 
       showInstantAnswer = widget.config.instantResult && isAnswered;
     });
+    _autoSaveSession();
   }
 
   void nextQuestion() {
@@ -330,9 +436,9 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
     int count = 0;
     for (int i = 0; i < activeQuestions.length; i++) {
       final question = activeQuestions[i];
-      
-      bool isAnswered = question.isMSQ 
-          ? selectedMSQAnswers[i].isNotEmpty 
+
+      bool isAnswered = question.isMSQ
+          ? selectedMSQAnswers[i].isNotEmpty
           : selectedAnswers[i] != null;
 
       if (isAnswered && !AnswerChecker.isCorrect(
@@ -352,17 +458,70 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
     int count = 0;
     for (int i = 0; i < activeQuestions.length; i++) {
       final question = activeQuestions[i];
-      bool isAnswered = question.isMSQ 
-          ? selectedMSQAnswers[i].isNotEmpty 
+      bool isAnswered = question.isMSQ
+          ? selectedMSQAnswers[i].isNotEmpty
           : selectedAnswers[i] != null;
       if (!isAnswered) count++;
     }
     return count;
   }
 
-  double get score {
-    if (!widget.config.negativeMarking) return correctCount.toDouble();
-    return correctCount - (wrongCount * 0.25);
+  ScoreResult get calculatedResult {
+    return ScoreCalculator.calculate(
+      totalQuestions: activeQuestions.length,
+      correct: correctCount,
+      wrong: wrongCount,
+      unattempted: unansweredCount,
+      applyNegativeMarking: widget.config.negativeMarking,
+    );
+  }
+
+  double get score => calculatedResult.finalScore;
+
+  Future<bool> _handleExitAttempt() async {
+    final result = await showDialog<String>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('ટેસ્ટમાંથી બહાર નીકળો?'),
+        content: const Text(
+          'તમે શું કરવા માંગો છો?\n\n'
+          '• Pause & Save: પછીથી અહીંથી જ ચાલુ રાખો.\n'
+          '• Discard & Cancel: ટેસ્ટ કેન્સલ થશે અને સ્કોર ગણાશે નહીં.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, 'continue'),
+            child: const Text('ચાલુ રાખો'),
+          ),
+          ElevatedButton(
+            onPressed: () async {
+              await _autoSaveSession();
+              if (dialogContext.mounted) {
+                Navigator.pop(dialogContext, 'pause');
+              }
+            },
+            child: const Text('Pause & Save'),
+          ),
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(backgroundColor: Colors.red, foregroundColor: Colors.white),
+            onPressed: () async {
+              await LocalStorageService.clearTestSession(
+                widget.config.mode == PracticeMode.mockTest ? 'mockTest' : 'practice',
+              );
+              if (dialogContext.mounted) {
+                Navigator.pop(dialogContext, 'cancel');
+              }
+            },
+            child: const Text('Discard / Cancel'),
+          ),
+        ],
+      ),
+    );
+
+    if (result == 'pause' || result == 'cancel') {
+      return true;
+    }
+    return false;
   }
 
   void submitExam({bool autoSubmit = false}) async {
@@ -380,13 +539,12 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
       );
     }
 
-    // Process Mistakes for all attempted wrong questions
     for (int i = 0; i < activeQuestions.length; i++) {
       final question = activeQuestions[i];
-      bool isAnswered = question.isMSQ 
-          ? selectedMSQAnswers[i].isNotEmpty 
+      bool isAnswered = question.isMSQ
+          ? selectedMSQAnswers[i].isNotEmpty
           : selectedAnswers[i] != null;
-      
+
       if (isAnswered) {
         final isCorrect = AnswerChecker.isCorrect(
           isMSQ: question.isMSQ,
@@ -406,14 +564,29 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
       }
     }
 
-    final finalCorrect = correctCount;
-    final finalWrong = wrongCount;
-    final finalSkipped = unansweredCount;
-    final finalScore = score;
-    final finalPercentage = (finalScore / activeQuestions.length) * 100;
-    
-    final attempted = finalCorrect + finalWrong;
-    final finalAccuracy = attempted == 0 ? 0.0 : (finalCorrect / attempted) * 100;
+    final scoreRes = calculatedResult;
+    final finalCorrect = scoreRes.correct;
+    final finalWrong = scoreRes.wrong;
+    final finalSkipped = scoreRes.unattempted;
+    final finalScore = scoreRes.finalScore;
+    final finalPercentage = scoreRes.netPercentage;
+    final finalAccuracy = scoreRes.accuracy;
+
+    _recordCurrentQuestionTime();
+
+    final totalElapsed = DateTime.now().difference(_testStartTime).inSeconds;
+    final sumSpent = questionTimeSpentSeconds.fold(0, (s, e) => s + e);
+    if (sumSpent < math.max(1, totalElapsed)) {
+      final actualTime = math.max(1, totalElapsed);
+      if (activeQuestions.isNotEmpty) {
+        final perQ = math.max(1, actualTime ~/ activeQuestions.length);
+        for (int i = 0; i < questionTimeSpentSeconds.length; i++) {
+          if (questionTimeSpentSeconds[i] == 0) {
+            questionTimeSpentSeconds[i] = perQ;
+          }
+        }
+      }
+    }
 
     final examHistory = ExamHistory(
       id: DateTime.now().millisecondsSinceEpoch.toString(),
@@ -427,15 +600,17 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
       score: finalScore,
       percentage: finalPercentage,
       accuracy: finalAccuracy,
+      isPracticeRetry: widget.isPracticeRetry,
       questions: activeQuestions,
       selectedAnswers: List.from(selectedAnswers),
       selectedMSQAnswers: selectedMSQAnswers.map((l) => List<int>.from(l)).toList(),
       questionTimeSpent: List.from(questionTimeSpentSeconds),
     );
 
-    _recordCurrentQuestionTime();
-
     await LocalStorageService.addExamToHistory(examHistory);
+    await LocalStorageService.clearTestSession(
+      widget.config.mode == PracticeMode.mockTest ? 'mockTest' : 'practice',
+    );
 
     final examResult = ExamResult(
       subject: widget.subject,
@@ -453,7 +628,6 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
       questionTimeSpent: questionTimeSpentSeconds,
     );
 
-    // Sync competition result if participating in a Study Competition
     try {
       await CompetitionService.recordTestResult(examResult);
     } catch (e) {
@@ -480,348 +654,323 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
     }
 
     final question = currentQuestion;
-    bool isAnswered = question.isMSQ 
-        ? selectedMSQAnswers[currentIndex].isNotEmpty 
+    bool isAnswered = question.isMSQ
+        ? selectedMSQAnswers[currentIndex].isNotEmpty
         : selectedAnswers[currentIndex] != null;
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(widget.subject),
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.report_problem_outlined, color: Colors.orange),
-            tooltip: 'Report MCQ (રિપોર્ટ કરો)',
-            onPressed: () => _openReportQuestionScreen(currentQuestion),
-          ),
-          if (widget.config.timerEnabled)
-            Center(
-              child: Padding(
-                padding: const EdgeInsets.only(right: 16),
-                child: Row(
-                  children: [
-                    const Icon(Icons.timer_outlined, size: 18, color: Colors.redAccent),
-                    const SizedBox(width: 4),
-                    Text(
-                      formattedTime,
-                      style: const TextStyle(
-                        fontSize: 15,
-                        fontWeight: FontWeight.bold,
-                        color: Colors.redAccent,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, result) async {
+        if (didPop) return;
+        final shouldPop = await _handleExitAttempt();
+        if (shouldPop && context.mounted) {
+          Navigator.of(context).pop();
+        }
+      },
+      child: Scaffold(
+        key: _scaffoldKey,
+        appBar: AppBar(
+          title: Text(widget.subject),
+          actions: [
+            IconButton(
+              icon: const Icon(Icons.delete_outline, color: Colors.redAccent),
+              tooltip: 'પ્રશ્ન ડીલીટ કરો (Delete MCQ)',
+              onPressed: _confirmDeleteCurrentQuestion,
             ),
-        ],
-      ),
-      endDrawer: widget.config.timerEnabled ? _buildPaletteDrawer() : null,
-      body: SafeArea(
-        child: Column(
-          children: [
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-              child: Column(
-                children: [
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            IconButton(
+              icon: const Icon(Icons.grid_view_rounded, color: Colors.blueAccent),
+              tooltip: 'Question Palette Grid (પ્રશ્નો વિહંગાવલોકન)',
+              onPressed: () => _scaffoldKey.currentState?.openEndDrawer(),
+            ),
+            IconButton(
+              icon: const Icon(Icons.close_rounded, color: Colors.redAccent),
+              tooltip: 'Cancel / Pause Test',
+              onPressed: () async {
+                final shouldPop = await _handleExitAttempt();
+                if (shouldPop && context.mounted) {
+                  Navigator.of(context).pop();
+                }
+              },
+            ),
+            IconButton(
+              icon: const Icon(Icons.report_problem_outlined, color: Colors.orange),
+              tooltip: 'Report MCQ',
+              onPressed: () => _openReportQuestionScreen(currentQuestion),
+            ),
+            if (widget.config.timerEnabled)
+              Center(
+                child: Padding(
+                  padding: const EdgeInsets.only(right: 12),
+                  child: Row(
                     children: [
+                      const Icon(Icons.timer_outlined, size: 18, color: Colors.redAccent),
+                      const SizedBox(width: 4),
                       Text(
-                        'પ્રશ્ન ${currentIndex + 1} / ${activeQuestions.length}',
-                        style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
-                      ),
-                      if (question.isMSQ && widget.config.instantResult && isAnswered && !showInstantAnswer)
-                        TextButton.icon(
-                          onPressed: checkAnswer,
-                          icon: const Icon(Icons.check_circle_outline),
-                          label: const Text('જવાબ ચકાસો'),
-                        ),
-                    ],
-                  ),
-                  const SizedBox(height: 8),
-                  LinearProgressIndicator(
-                    value: (currentIndex + 1) / activeQuestions.length,
-                    backgroundColor: Colors.blue.shade50,
-                  ),
-                ],
-              ),
-            ),
-            Expanded(
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.all(16),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    if (question.isPYQ && question.examSource != null && question.examSource!.isNotEmpty)
-                      Container(
-                        margin: const EdgeInsets.only(bottom: 12),
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                        decoration: BoxDecoration(
-                          color: Colors.amber.shade100,
-                          borderRadius: BorderRadius.circular(8),
-                          border: Border.all(color: Colors.amber.shade400),
-                        ),
-                        child: Wrap(
-                          crossAxisAlignment: WrapCrossAlignment.center,
-                          spacing: 6,
-                          children: [
-                            Icon(Icons.verified, size: 15, color: Colors.amber.shade900),
-                            Text(
-                              '🏛️ ${question.examSource}',
-                              style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Colors.amber.shade900),
-                            ),
-                          ],
-                        ),
-                      ),
-                    if (question.isExpected)
-                      Container(
-                        margin: const EdgeInsets.only(bottom: 12),
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                        decoration: BoxDecoration(
-                          color: Colors.deepOrange.shade50,
-                          borderRadius: BorderRadius.circular(8),
-                          border: Border.all(color: Colors.deepOrange.shade300),
-                        ),
-                        child: Wrap(
-                          crossAxisAlignment: WrapCrossAlignment.center,
-                          spacing: 6,
-                          children: [
-                            const Icon(Icons.local_fire_department, size: 15, color: Colors.deepOrange),
-                            Text(
-                              '🔥 Expected Question (GSSSB 2026 સંભવિત પ્રશ્ન)',
-                              style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Colors.deepOrange.shade900),
-                            ),
-                          ],
-                        ),
-                      ),
-                    if (question.gujaratiQuestion.isNotEmpty) ...[
-                      Text(
-                        question.gujaratiQuestion,
+                        formattedTime,
                         style: const TextStyle(
-                          fontSize: 19,
+                          fontSize: 15,
                           fontWeight: FontWeight.bold,
-                          color: Colors.blueAccent,
+                          color: Colors.redAccent,
                         ),
                       ),
-                      const SizedBox(height: 10),
                     ],
-                    Text(
-                      question.question,
-                      style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
-                    ),
-                    const SizedBox(height: 20),
-                    ...List.generate(question.options.length, (index) {
-                      final isDark = Theme.of(context).brightness == Brightness.dark;
-                      final isSelected = question.isMSQ
-                          ? selectedMSQAnswers[currentIndex].contains(index)
-                          : selectedAnswers[currentIndex] == index;
-                      
-                      final isCorrect = question.isMSQ 
-                          ? question.correctAnswers.contains(index) 
-                          : question.correctAnswer == index;
-
-                      Color? cardColor;
-                      BorderSide borderSide = BorderSide.none;
-                      Widget? trailing;
-                      Color optionTextColor = isDark ? Colors.white : Colors.black87;
-
-                      if (showInstantAnswer) {
-                        if (isCorrect) {
-                          cardColor = isDark ? Colors.green.shade900.withValues(alpha: 0.4) : Colors.green.shade50;
-                          borderSide = BorderSide(color: isDark ? Colors.greenAccent : Colors.green.shade600, width: 1.5);
-                          optionTextColor = isDark ? Colors.greenAccent.shade100 : Colors.green.shade900;
-                          trailing = Icon(Icons.check_circle, color: isDark ? Colors.greenAccent : Colors.green.shade700);
-                        } else if (isSelected) {
-                          cardColor = isDark ? Colors.red.shade900.withValues(alpha: 0.4) : Colors.red.shade50;
-                          borderSide = BorderSide(color: isDark ? Colors.redAccent : Colors.red.shade600, width: 1.5);
-                          optionTextColor = isDark ? Colors.redAccent.shade100 : Colors.red.shade900;
-                          trailing = Icon(Icons.cancel, color: isDark ? Colors.redAccent : Colors.red.shade700);
-                        }
-                      } else if (isSelected) {
-                        cardColor = isDark ? Colors.blue.shade900.withValues(alpha: 0.4) : Colors.blue.shade50;
-                        borderSide = BorderSide(color: isDark ? Colors.blueAccent : Colors.blue.shade600, width: 1.5);
-                        optionTextColor = isDark ? Colors.blueAccent.shade100 : Colors.blue.shade900;
-                      }
-
-                      return Card(
-                        color: cardColor,
-                        margin: const EdgeInsets.only(bottom: 12),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(12),
-                          side: borderSide,
-                        ),
-                        child: ListTile(
-                          onTap: showInstantAnswer ? null : () => selectAnswer(index),
-                          leading: CircleAvatar(
-                            backgroundColor: isSelected
-                                ? (showInstantAnswer
-                                    ? (isCorrect ? Colors.green : Colors.red)
-                                    : Colors.blue)
-                                : (showInstantAnswer && isCorrect ? Colors.green : null),
-                            foregroundColor: isSelected || (showInstantAnswer && isCorrect)
-                                ? Colors.white
-                                : null,
-                            child: Text(String.fromCharCode(65 + index)),
-                          ),
-                          title: Text(
-                            question.options[index],
-                            style: TextStyle(
-                              fontSize: 15,
-                              color: optionTextColor,
-                              fontWeight: isSelected || (showInstantAnswer && isCorrect)
-                                  ? FontWeight.bold
-                                  : FontWeight.normal,
+                  ),
+                ),
+              ),
+          ],
+        ),
+        endDrawer: _buildPaletteDrawer(),
+        body: SafeArea(
+          child: Column(
+            children: [
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                child: Column(
+                  children: [
+                    SingleChildScrollView(
+                      scrollDirection: Axis.horizontal,
+                      child: Row(
+                        children: [
+                          InkWell(
+                            onTap: () => _scaffoldKey.currentState?.openEndDrawer(),
+                            borderRadius: BorderRadius.circular(8),
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                              decoration: BoxDecoration(
+                                color: Colors.blue.shade50,
+                                borderRadius: BorderRadius.circular(8),
+                                border: Border.all(color: Colors.blue.shade200),
+                              ),
+                              child: Row(
+                                children: [
+                                  const Icon(Icons.grid_view_rounded, size: 16, color: Colors.blue),
+                                  const SizedBox(width: 6),
+                                  Text(
+                                    'પ્રશ્ન ${currentIndex + 1} / ${activeQuestions.length}',
+                                    style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14, color: Colors.blue),
+                                  ),
+                                ],
+                              ),
                             ),
                           ),
-                          trailing: trailing,
-                        ),
-                      );
-                    }),
-                    
-                    if (showInstantAnswer) ...[
-                      const SizedBox(height: 8),
-                      _buildInstantFeedbackBanner(question),
-                      if (question.explanation.isNotEmpty) ...[
-                        const SizedBox(height: 16),
-                        _buildExplanationCard(question),
-                      ],
-                      const SizedBox(height: 12),
-                      _buildAiActionButtons(question),
-                    ],
+                          if (widget.config.timerEnabled && DateTime.now().difference(_questionStartTime).inSeconds > 60) ...[
+                            const SizedBox(width: 8),
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                              decoration: BoxDecoration(
+                                color: Colors.orange.shade50,
+                                borderRadius: BorderRadius.circular(8),
+                                border: Border.all(color: Colors.orange.shade300),
+                              ),
+                              child: const Row(
+                                children: [
+                                  Icon(Icons.speed_rounded, size: 14, color: Colors.orange),
+                                  SizedBox(width: 4),
+                                  Text('Speed Check (>60s)', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: Colors.orange)),
+                                ],
+                              ),
+                            ),
+                          ],
+                          if (question.isMSQ && widget.config.instantResult && isAnswered && !showInstantAnswer) ...[
+                            const SizedBox(width: 8),
+                            TextButton.icon(
+                              onPressed: checkAnswer,
+                              icon: const Icon(Icons.check_circle_outline),
+                              label: const Text('જવાબ ચકાસો'),
+                            ),
+                          ],
+                        ],
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    LinearProgressIndicator(
+                      value: (currentIndex + 1) / activeQuestions.length,
+                      backgroundColor: Colors.blue.shade50,
+                    ),
                   ],
                 ),
               ),
-            ),
-            _buildBottomBar(question),
-          ],
-        ),
-      ),
-    );
-  }
+              Expanded(
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.all(16),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      if (question.isPYQ && question.examSource != null && question.examSource!.isNotEmpty)
+                        Container(
+                          margin: const EdgeInsets.only(bottom: 12),
+                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                          decoration: BoxDecoration(
+                            color: Colors.amber.shade100,
+                            borderRadius: BorderRadius.circular(8),
+                            border: Border.all(color: Colors.amber.shade400),
+                          ),
+                          child: Wrap(
+                            crossAxisAlignment: WrapCrossAlignment.center,
+                            spacing: 6,
+                            children: [
+                              Icon(Icons.verified, size: 15, color: Colors.amber.shade900),
+                              Text(
+                                '🏛️ ${question.examSource}',
+                                style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Colors.amber.shade900),
+                              ),
+                            ],
+                          ),
+                        ),
+                      if (question.gujaratiQuestion.isNotEmpty) ...[
+                        MathText(
+                          question.gujaratiQuestion,
+                          style: const TextStyle(
+                            fontSize: 19,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.blueAccent,
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                      ],
+                      MathText(
+                        question.question,
+                        style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
+                      ),
+                      const SizedBox(height: 20),
+                      ...List.generate(question.options.length, (index) {
+                        final isDark = Theme.of(context).brightness == Brightness.dark;
+                        final isSelected = question.isMSQ
+                            ? selectedMSQAnswers[currentIndex].contains(index)
+                            : selectedAnswers[currentIndex] == index;
 
-  Widget _buildInstantFeedbackBanner(Question question) {
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-    final isCorrect = AnswerChecker.isCorrect(
-      isMSQ: question.isMSQ,
-      selectedAnswer: selectedAnswers[currentIndex],
-      selectedAnswers: selectedMSQAnswers[currentIndex],
-      correctAnswer: question.correctAnswer,
-      correctAnswers: question.correctAnswers,
-    );
+                        final isCorrect = question.isMSQ
+                            ? question.correctAnswers.contains(index)
+                            : question.correctAnswer == index;
 
-    final correctOptionLetter = question.isMSQ
-        ? question.correctAnswers.map((i) => String.fromCharCode(65 + i)).join(', ')
-        : String.fromCharCode(65 + question.correctAnswer);
+                        Color? cardColor;
+                        Border borderSide = Border.all(color: Colors.transparent);
+                        Widget? trailing;
+                        Color optionTextColor = isDark ? Colors.white : Colors.black87;
 
-    final correctOptionText = question.isMSQ
-        ? question.correctAnswers.map((i) => question.options[i]).join(', ')
-        : question.options[question.correctAnswer];
+                        if (showInstantAnswer) {
+                          if (isCorrect) {
+                            cardColor = isDark ? const Color(0xFF064E3B).withValues(alpha: 0.6) : Colors.green.shade50;
+                            borderSide = Border.all(color: isDark ? Colors.greenAccent : Colors.green.shade600, width: 1.5);
+                            optionTextColor = isDark ? Colors.greenAccent.shade100 : Colors.green.shade900;
+                            trailing = Icon(Icons.check_circle_rounded, color: isDark ? Colors.greenAccent : Colors.green.shade700);
+                          } else if (isSelected) {
+                            cardColor = isDark ? const Color(0xFF4C0519).withValues(alpha: 0.6) : Colors.red.shade50;
+                            borderSide = Border.all(color: isDark ? Colors.redAccent : Colors.red.shade600, width: 1.5);
+                            optionTextColor = isDark ? Colors.redAccent.shade100 : Colors.red.shade900;
+                            trailing = Icon(Icons.cancel_rounded, color: isDark ? Colors.redAccent : Colors.red.shade700);
+                          }
+                        } else if (isSelected) {
+                          cardColor = isDark ? const Color(0xFF1E1B4B).withValues(alpha: 0.7) : Colors.indigo.shade50;
+                          borderSide = Border.all(color: isDark ? Colors.indigoAccent : const Color(0xFF4F46E5), width: 1.8);
+                          optionTextColor = isDark ? Colors.indigoAccent.shade100 : Colors.indigo.shade900;
+                        }
 
-    if (isCorrect) {
-      return Container(
-        width: double.infinity,
-        padding: const EdgeInsets.all(12),
-        decoration: BoxDecoration(
-          color: isDark ? Colors.green.shade900.withValues(alpha: 0.4) : Colors.green.shade50,
-          borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: isDark ? Colors.greenAccent : Colors.green.shade300),
-        ),
-        child: Row(
-          children: [
-            Icon(Icons.check_circle, color: isDark ? Colors.greenAccent : Colors.green.shade700, size: 22),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Text(
-                'સાચો જવાબ! (Correct Answer)',
-                style: TextStyle(
-                  fontWeight: FontWeight.bold,
-                  color: isDark ? Colors.greenAccent : Colors.green.shade800,
-                  fontSize: 14,
-                ),
-              ),
-            ),
-          ],
-        ),
-      );
-    } else {
-      return Container(
-        width: double.infinity,
-        padding: const EdgeInsets.all(12),
-        decoration: BoxDecoration(
-          color: isDark ? Colors.red.shade900.withValues(alpha: 0.4) : Colors.red.shade50,
-          borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: isDark ? Colors.redAccent : Colors.red.shade300),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                Icon(Icons.cancel, color: isDark ? Colors.redAccent : Colors.red.shade700, size: 22),
-                const SizedBox(width: 10),
-                Text(
-                  'ખોટો જવાબ! (Wrong Answer)',
-                  style: TextStyle(
-                    fontWeight: FontWeight.bold,
-                    color: isDark ? Colors.redAccent : Colors.red.shade800,
-                    fontSize: 14,
+                        return AnimatedContainer(
+                          duration: const Duration(milliseconds: 200),
+                          curve: Curves.easeOutCubic,
+                          margin: const EdgeInsets.only(bottom: 12),
+                          decoration: BoxDecoration(
+                            color: cardColor ?? (isDark ? const Color(0xFF1E293B) : Colors.white),
+                            borderRadius: BorderRadius.circular(16),
+                            border: isSelected || (showInstantAnswer && isCorrect)
+                                ? borderSide
+                                : Border.all(color: isDark ? Colors.white.withValues(alpha: 0.08) : Colors.grey.shade200, width: 1.0),
+                            boxShadow: isSelected
+                                ? [
+                                    BoxShadow(
+                                      color: const Color(0xFF4F46E5).withValues(alpha: 0.12),
+                                      blurRadius: 10,
+                                      offset: const Offset(0, 4),
+                                    ),
+                                  ]
+                                : [
+                                    BoxShadow(
+                                      color: Colors.black.withValues(alpha: 0.02),
+                                      blurRadius: 4,
+                                      offset: const Offset(0, 2),
+                                    ),
+                                  ],
+                          ),
+                          child: Material(
+                            color: Colors.transparent,
+                            child: InkWell(
+                              borderRadius: BorderRadius.circular(16),
+                              onTap: showInstantAnswer ? null : () => selectAnswer(index),
+                              child: Padding(
+                                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+                                child: Row(
+                                  children: [
+                                    AnimatedContainer(
+                                      duration: const Duration(milliseconds: 200),
+                                      width: 36,
+                                      height: 36,
+                                      decoration: BoxDecoration(
+                                        color: isSelected
+                                            ? (showInstantAnswer
+                                                ? (isCorrect ? const Color(0xFF10B981) : const Color(0xFFF43F5E))
+                                                : const Color(0xFF4F46E5))
+                                            : (showInstantAnswer && isCorrect
+                                                ? const Color(0xFF10B981)
+                                                : (isDark ? Colors.white.withValues(alpha: 0.08) : Colors.grey.shade100)),
+                                        shape: BoxShape.circle,
+                                      ),
+                                      child: Center(
+                                        child: Text(
+                                          String.fromCharCode(65 + index),
+                                          style: TextStyle(
+                                            fontSize: 14,
+                                            fontWeight: FontWeight.bold,
+                                            color: isSelected || (showInstantAnswer && isCorrect)
+                                                ? Colors.white
+                                                : (isDark ? Colors.white70 : Colors.grey.shade800),
+                                          ),
+                                        ),
+                                      ),
+                                    ),
+                                    const SizedBox(width: 14),
+                                    Expanded(
+                                      child: MathText(
+                                        question.options[index],
+                                        style: TextStyle(
+                                          fontSize: 15,
+                                          color: optionTextColor,
+                                          fontWeight: isSelected || (showInstantAnswer && isCorrect)
+                                              ? FontWeight.bold
+                                              : FontWeight.normal,
+                                        ),
+                                      ),
+                                    ),
+                                    if (trailing != null) ...[
+                                      const SizedBox(width: 8),
+                                      trailing,
+                                    ],
+                                  ],
+                                ),
+                              ),
+                            ),
+                          ),
+                        );
+                      }),
+
+                      if (showInstantAnswer) ...[
+                        const SizedBox(height: 8),
+                        QuestionExplanationWidget(
+                          question: question,
+                          selectedAnswer: selectedAnswers[currentIndex],
+                          selectedMSQAnswers: selectedMSQAnswers[currentIndex],
+                          isAnswered: isAnswered,
+                        ),
+                        const SizedBox(height: 12),
+                        _buildAiActionButtons(question),
+                      ],
+                    ],
                   ),
                 ),
-              ],
-            ),
-            const SizedBox(height: 6),
-            Text(
-              'સાચો જવાબ: $correctOptionLetter. $correctOptionText',
-              style: TextStyle(
-                fontWeight: FontWeight.bold,
-                color: isDark ? Colors.greenAccent : Colors.green.shade800,
-                fontSize: 13,
               ),
-            ),
-          ],
-        ),
-      );
-    }
-  }
-
-  Widget _buildExplanationCard(Question question) {
-    final isDark = Theme.of(context).brightness == Brightness.dark;
-    return Card(
-      color: isDark ? const Color(0xFF1E293B) : Colors.blue.shade50.withValues(alpha: 0.4),
-      elevation: 0,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
-        side: BorderSide(color: isDark ? Colors.blueAccent.withValues(alpha: 0.5) : Colors.blue.shade200),
-      ),
-      child: Padding(
-        padding: const EdgeInsets.all(14),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                Icon(Icons.lightbulb_outline, color: isDark ? Colors.amberAccent : Colors.blue.shade800, size: 20),
-                const SizedBox(width: 8),
-                Text(
-                  'સ્પષ્ટીકરણ (Explanation):',
-                  style: TextStyle(
-                    fontWeight: FontWeight.bold,
-                    color: isDark ? Colors.amberAccent : Colors.blue.shade900,
-                    fontSize: 14,
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 8),
-            Text(
-              question.explanation,
-              style: TextStyle(
-                fontSize: 13.5,
-                height: 1.45,
-                color: isDark ? Colors.white.withValues(alpha: 0.9) : Colors.black87,
-              ),
-            ),
-          ],
+              _buildBottomBar(question),
+            ],
+          ),
         ),
       ),
     );
@@ -938,76 +1087,122 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
 
   Widget _buildBottomBar(Question question) {
     return Container(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
       decoration: BoxDecoration(
         color: Theme.of(context).cardColor,
         boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.05), blurRadius: 10, offset: const Offset(0, -5))],
       ),
-      child: Row(
-        children: [
-          IconButton(
-            onPressed: currentIndex > 0 ? previousQuestion : null,
-            icon: const Icon(Icons.arrow_back_ios),
-            tooltip: 'અગાઉનો પ્રશ્ન',
-          ),
-          const Spacer(),
-          IconButton(
-            onPressed: () => toggleBookmark(question),
-            icon: Icon(
-              bookmarkedIds.contains(question.id) ? Icons.bookmark : Icons.bookmark_border,
-              color: Colors.amber,
-            ),
-            tooltip: 'બુકમાર્ક કરો',
-          ),
-          IconButton(
-            onPressed: () => _openReportQuestionScreen(question),
-            icon: const Icon(
-              Icons.report_problem_outlined,
-              color: Colors.orange,
-            ),
-            tooltip: 'રિપોર્ટ કરો (Report Question)',
-          ),
-          if (!widget.config.instantResult)
+      child: SafeArea(
+        top: false,
+        child: Row(
+          children: [
             IconButton(
-              onPressed: toggleMarkForReview,
-              icon: Icon(
-                statuses[currentIndex] == QuestionStatus.markedForReview ||
-                        statuses[currentIndex] == QuestionStatus.answeredAndMarked
-                    ? Icons.flag
-                    : Icons.flag_outlined,
-                color: Colors.purple,
-              ),
-              tooltip: 'રિવ્યુ માટે ફ્લેગ કરો',
+              onPressed: currentIndex > 0 ? previousQuestion : null,
+              icon: const Icon(Icons.arrow_back_ios, size: 20),
+              tooltip: 'અગાઉનો પ્રશ્ન',
+              padding: EdgeInsets.zero,
+              constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
             ),
-          const Spacer(),
-          if (currentIndex == activeQuestions.length - 1)
-            ElevatedButton(
-              onPressed: submitExam,
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.green,
-                foregroundColor: Colors.white,
-                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+            Expanded(
+              child: SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    IconButton(
+                      onPressed: () => toggleBookmark(question),
+                      icon: Icon(
+                        bookmarkedIds.contains(question.id) ? Icons.bookmark : Icons.bookmark_border,
+                        color: Colors.amber,
+                        size: 22,
+                      ),
+                      tooltip: 'બુકમાર્ક કરો',
+                      padding: const EdgeInsets.symmetric(horizontal: 4),
+                      constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
+                    ),
+                    IconButton(
+                      onPressed: () => _openReportQuestionScreen(question),
+                      icon: const Icon(
+                        Icons.report_problem_outlined,
+                        color: Colors.orange,
+                        size: 22,
+                      ),
+                      tooltip: 'રિપોર્ટ કરો (Report Question)',
+                      padding: const EdgeInsets.symmetric(horizontal: 4),
+                      constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
+                    ),
+                    IconButton(
+                      onPressed: _confirmDeleteCurrentQuestion,
+                      icon: const Icon(
+                        Icons.delete_outline,
+                        color: Colors.redAccent,
+                        size: 22,
+                      ),
+                      tooltip: 'પ્રશ્ન ડીલીટ કરો (Delete MCQ)',
+                      padding: const EdgeInsets.symmetric(horizontal: 4),
+                      constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
+                    ),
+                    IconButton(
+                      onPressed: toggleMarkForReview,
+                      icon: Icon(
+                        statuses[currentIndex] == QuestionStatus.markedForReview ||
+                                statuses[currentIndex] == QuestionStatus.answeredAndMarked
+                            ? Icons.flag
+                            : Icons.flag_outlined,
+                        color: Colors.purple,
+                        size: 22,
+                      ),
+                      tooltip: 'રિવ્યુ માટે માર્ક કરો (Mark for Review)',
+                      padding: const EdgeInsets.symmetric(horizontal: 4),
+                      constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
+                    ),
+                  ],
+                ),
               ),
-              child: const Text('ટેસ્ટ પૂર્ણ કરો', style: TextStyle(fontWeight: FontWeight.bold)),
-            )
-          else
-            ElevatedButton(
-              onPressed: nextQuestion,
-              style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF2563EB),
-                foregroundColor: Colors.white,
-                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-              ),
-              child: const Text('આગળનો પ્રશ્ન', style: TextStyle(fontWeight: FontWeight.bold)),
             ),
-        ],
+            if (currentIndex == activeQuestions.length - 1)
+              ElevatedButton(
+                onPressed: submitExam,
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.green,
+                  foregroundColor: Colors.white,
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                ),
+                child: const Text('ટેસ્ટ પૂર્ણ કરો', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+              )
+            else
+              ElevatedButton(
+                onPressed: nextQuestion,
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: const Color(0xFF2563EB),
+                  foregroundColor: Colors.white,
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                ),
+                child: const Text('આગળનો પ્રશ્ન', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+              ),
+          ],
+        ),
       ),
     );
   }
 
   Widget _buildPaletteDrawer() {
+    int answeredCount = 0;
+    int reviewCount = 0;
+    int correctCount = 0;
+    int wrongCount = 0;
+    int unansweredCount = 0;
+
+    for (final s in statuses) {
+      if (s == QuestionStatus.correct) correctCount++;
+      if (s == QuestionStatus.incorrect) wrongCount++;
+      if (s == QuestionStatus.answered || s == QuestionStatus.correct) answeredCount++;
+      if (s == QuestionStatus.markedForReview || s == QuestionStatus.answeredAndMarked) reviewCount++;
+      if (s == QuestionStatus.unanswered) unansweredCount++;
+    }
+
     return Drawer(
       child: SafeArea(
         child: Column(
@@ -1016,6 +1211,21 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
               padding: EdgeInsets.all(16.0),
               child: Text('પ્રશ્નો વિહંગાવલોકન (Palette)', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
             ),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              child: Wrap(
+                spacing: 8,
+                runSpacing: 6,
+                children: [
+                  _buildLegendChip('સાચા', '$correctCount', Colors.green),
+                  _buildLegendChip('ખોટા (Wrong)', '$wrongCount', Colors.red),
+                  _buildLegendChip('રિવ્યુ (Review)', '$reviewCount', Colors.purple),
+                  _buildLegendChip('જવાબ આપેલ', '$answeredCount', Colors.blue),
+                  _buildLegendChip('બાકી', '$unansweredCount', Colors.grey),
+                ],
+              ),
+            ),
+            const SizedBox(height: 8),
             const Divider(),
             Expanded(
               child: GridView.builder(
@@ -1034,19 +1244,29 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
                   if (index == currentIndex) bgColor = Colors.blue.shade100;
 
                   switch (status) {
+                    case QuestionStatus.correct:
+                      bgColor = Colors.green.shade600;
+                      textColor = Colors.white;
+                      break;
+                    case QuestionStatus.incorrect:
+                      bgColor = Colors.red.shade600; // Red box for wrong answer
+                      textColor = Colors.white;
+                      break;
                     case QuestionStatus.answered:
-                      bgColor = Colors.green.shade400;
+                      bgColor = Colors.blue.shade600;
                       textColor = Colors.white;
                       break;
                     case QuestionStatus.markedForReview:
-                      bgColor = Colors.purple.shade400;
+                      bgColor = Colors.purple.shade500;
                       textColor = Colors.white;
                       break;
                     case QuestionStatus.answeredAndMarked:
-                      bgColor = Colors.deepPurple.shade600;
+                      bgColor = Colors.deepPurple.shade700;
                       textColor = Colors.white;
                       break;
                     case QuestionStatus.unanswered:
+                      bgColor = Colors.grey.shade200;
+                      textColor = Colors.black87;
                       break;
                   }
 
@@ -1059,7 +1279,7 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
                       decoration: BoxDecoration(
                         color: bgColor,
                         borderRadius: BorderRadius.circular(8),
-                        border: index == currentIndex ? Border.all(color: Colors.blue, width: 2) : null,
+                        border: index == currentIndex ? Border.all(color: Colors.amber, width: 3) : null,
                       ),
                       alignment: Alignment.center,
                       child: Text('${index + 1}', style: TextStyle(color: textColor, fontWeight: FontWeight.bold)),
@@ -1070,6 +1290,21 @@ class _QuestionPracticeScreenState extends State<QuestionPracticeScreen> {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _buildLegendChip(String label, String value, Color color) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.15),
+        borderRadius: BorderRadius.circular(6),
+        border: Border.all(color: color.withValues(alpha: 0.4)),
+      ),
+      child: Text(
+        '$label: $value',
+        style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: color),
       ),
     );
   }

@@ -1,0 +1,6 @@
+file 'C:/Users/hamme/AndroidStudioProjects/hammesh_aae/assets/audio/bulk_scenes/subj_8_topic_7_s1_video.mp4'
+file 'C:/Users/hamme/AndroidStudioProjects/hammesh_aae/assets/audio/bulk_scenes/subj_8_topic_7_s2_video.mp4'
+file 'C:/Users/hamme/AndroidStudioProjects/hammesh_aae/assets/audio/bulk_scenes/subj_8_topic_7_s3_video.mp4'
+file 'C:/Users/hamme/AndroidStudioProjects/hammesh_aae/assets/audio/bulk_scenes/subj_8_topic_7_s4_video.mp4'
+file 'C:/Users/hamme/AndroidStudioProjects/hammesh_aae/assets/audio/bulk_scenes/subj_8_topic_7_s5_video.mp4'
+file 'C:/Users/hamme/AndroidStudioProjects/hammesh_aae/assets/audio/bulk_scenes/subj_8_topic_7_s6_video.mp4'

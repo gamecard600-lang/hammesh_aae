@@ -1,0 +1,76 @@
+{
+  "content_version": 1,
+  "schema_version": 1,
+  "last_updated": "2026-11-27T12:00:00Z",
+  "covered_from": "2026-06-01",
+  "covered_until": "2026-11-27",
+  "total_questions": 180,
+  "files": [
+    {
+      "filename": "june_2026.json",
+      "file_version": 1,
+      "size_bytes": 63536,
+      "sha256": "fd220299c9e0bd2ae4d5a505d53dffae9a7c65105bc80cd1b5dc74e7534c5eb5",
+      "question_count": 30,
+      "month_label": "June 2026",
+      "month_gujarati": "જૂન ૨૦૨૬",
+      "covered_from": "2026-06-01",
+      "covered_until": "2026-06-30"
+    },
+    {
+      "filename": "july_2026.json",
+      "file_version": 1,
+      "size_bytes": 63119,
+      "sha256": "35a41a13be67aa59a1e62b6c6b50c52834565b5b044c80e3cc7879bf268b21ec",
+      "question_count": 30,
+      "month_label": "July 2026",
+      "month_gujarati": "જુલાઈ ૨૦૨૬",
+      "covered_from": "2026-07-01",
+      "covered_until": "2026-07-31"
+    },
+    {
+      "filename": "august_2026.json",
+      "file_version": 1,
+      "size_bytes": 61811,
+      "sha256": "a861e3aed0db701eb05a520fa679db6b952dbf95863142cfd22ba864efa01bc0",
+      "question_count": 30,
+      "month_label": "August 2026",
+      "month_gujarati": "ઓગસ્ટ ૨૦૨૬",
+      "covered_from": "2026-08-01",
+      "covered_until": "2026-08-31"
+    },
+    {
+      "filename": "september_2026.json",
+      "file_version": 1,
+      "size_bytes": 63810,
+      "sha256": "3accf235a1699e55f53ed8855916bd9cb21b7e13310d117de0073a6c439874fa",
+      "question_count": 30,
+      "month_label": "September 2026",
+      "month_gujarati": "સપ્ટેમ્બર ૨૦૨૬",
+      "covered_from": "2026-09-01",
+      "covered_until": "2026-09-30"
+    },
+    {
+      "filename": "october_2026.json",
+      "file_version": 1,
+      "size_bytes": 63552,
+      "sha256": "5449769377009c5420a35f1d42ead6b05cb847955859921788569db5df2bb375",
+      "question_count": 30,
+      "month_label": "October 2026",
+      "month_gujarati": "ઓક્ટોબર ૨૦૨૬",
+      "covered_from": "2026-10-01",
+      "covered_until": "2026-10-31"
+    },
+    {
+      "filename": "november_2026.json",
+      "file_version": 1,
+      "size_bytes": 63500,
+      "sha256": "633f5014c0dcf651468baad9c36635ed98b449f0b08df24339599df1e070a9c5",
+      "question_count": 30,
+      "month_label": "November 2026",
+      "month_gujarati": "નવેમ્બર ૨૦૨૬",
+      "covered_from": "2026-11-01",
+      "covered_until": "2026-11-27"
+    }
+  ]
+}

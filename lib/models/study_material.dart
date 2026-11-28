@@ -1,51 +1,3 @@
-class StudyVideo {
-  final String title;
-  final String url;
-  final String assetPath;
-  final String description;
-  final String videoId;
-  final int episodeNumber;
-  final int durationSeconds;
-  final List<String> learningObjectives;
-  final List<Map<String, dynamic>> recallQuestions;
-
-  const StudyVideo({
-    required this.title,
-    required this.url,
-    this.assetPath = '',
-    this.description = '',
-    this.videoId = '',
-    this.episodeNumber = 1,
-    this.durationSeconds = 0,
-    this.learningObjectives = const [],
-    this.recallQuestions = const [],
-  });
-
-  factory StudyVideo.fromJson(Map<String, dynamic> json) => StudyVideo(
-    title: json['title'] as String? ?? 'Video Explanation',
-    url: json['url'] as String? ?? '',
-    assetPath: json['assetPath'] as String? ?? json['videoPath'] as String? ?? '',
-    description: json['description'] as String? ?? '',
-    videoId: json['videoId'] as String? ?? json['id'] as String? ?? '',
-    episodeNumber: (json['episodeNumber'] as num?)?.toInt() ?? 1,
-    durationSeconds: (json['durationSeconds'] as num?)?.toInt() ?? 0,
-    learningObjectives: (json['learningObjectives'] as List?)?.map((e) => e.toString()).toList() ?? const [],
-    recallQuestions: (json['recallQuestions'] as List?)?.whereType<Map>().map((e) => Map<String, dynamic>.from(e)).toList() ?? const [],
-  );
-
-  Map<String, dynamic> toJson() => {
-    'title': title,
-    'url': url,
-    if (assetPath.isNotEmpty) 'assetPath': assetPath,
-    if (description.isNotEmpty) 'description': description,
-    if (videoId.isNotEmpty) 'videoId': videoId,
-    if (episodeNumber > 1) 'episodeNumber': episodeNumber,
-    if (durationSeconds > 0) 'durationSeconds': durationSeconds,
-    if (learningObjectives.isNotEmpty) 'learningObjectives': learningObjectives,
-    if (recallQuestions.isNotEmpty) 'recallQuestions': recallQuestions,
-  };
-}
-
 class VisualLearning {
   final bool enabled;
   final bool visualRequired;
@@ -57,9 +9,7 @@ class VisualLearning {
   final List<String> sequence;
   final List<String> diagrams; // pv, ts, ph, schematic, component
   final String rule;
-  final String? videoUrl;
   final String? imageUrl;
-  final List<StudyVideo> videos;
 
   VisualLearning({
     required this.enabled,
@@ -72,9 +22,7 @@ class VisualLearning {
     required this.sequence,
     required this.diagrams,
     required this.rule,
-    this.videoUrl,
     this.imageUrl,
-    this.videos = const [],
   });
 
   factory VisualLearning.fromJson(Map<String, dynamic>? json) {
@@ -90,9 +38,7 @@ class VisualLearning {
         sequence: [],
         diagrams: [],
         rule: '',
-        videoUrl: null,
         imageUrl: null,
-        videos: const [],
       );
     }
     List<String> safeList(dynamic list) {
@@ -115,9 +61,7 @@ class VisualLearning {
       sequence: safeList(json['sequence']),
       diagrams: safeList(json['diagrams']),
       rule: json['rule'] as String? ?? '',
-      videoUrl: json['videoUrl'] as String?,
       imageUrl: json['imageUrl'] as String?,
-      videos: json['videos'] is List ? (json['videos'] as List).whereType<Map>().map((e) => StudyVideo.fromJson(Map<String, dynamic>.from(e))).toList() : const [],
     );
   }
 
@@ -133,9 +77,7 @@ class VisualLearning {
       'sequence': sequence,
       'diagrams': diagrams,
       'rule': rule,
-      if (videoUrl != null) 'videoUrl': videoUrl,
       if (imageUrl != null) 'imageUrl': imageUrl,
-      if (videos.isNotEmpty) 'videos': videos.map((e) => e.toJson()).toList(),
     };
   }
 }

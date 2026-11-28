@@ -1,0 +1,2 @@
+file 'C:/Users/hamme/AndroidStudioProjects/hammesh_aae/assets/audio/subj1_scenes/subj_1_topic_5_s1_video.mp4'
+file 'C:/Users/hamme/AndroidStudioProjects/hammesh_aae/assets/audio/subj1_scenes/subj_1_topic_5_s2_video.mp4'

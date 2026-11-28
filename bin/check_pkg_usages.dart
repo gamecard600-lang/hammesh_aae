@@ -12,7 +12,6 @@ void main() {
     'crypto',
     'path_provider',
     'url_launcher',
-    'video_player',
   ];
 
   final libDir = Directory('lib');

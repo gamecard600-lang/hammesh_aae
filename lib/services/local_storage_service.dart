@@ -6,6 +6,7 @@ import '../models/study_progress.dart';
 import '../models/study_bookmark.dart';
 import '../models/mistake.dart';
 import '../models/test_session.dart';
+import '../data/subject_json_map.dart';
 import 'progress_service.dart';
 
 class LocalStorageService {
@@ -19,6 +20,23 @@ class LocalStorageService {
   static const String _themeModeKey = 'app_theme_mode';
   static const String _aiApiKey = 'ai_api_key';
   static const String _aiMistakeExplanationsKey = 'ai_mistake_explanations';
+  static const String _deletedQuestionsKey = 'deleted_questions_ids';
+
+  // --- Deleted Questions ---
+  static Future<void> saveDeletedQuestionId(int id) async {
+    final prefs = await SharedPreferences.getInstance();
+    final list = prefs.getStringList(_deletedQuestionsKey) ?? [];
+    if (!list.contains(id.toString())) {
+      list.add(id.toString());
+      await prefs.setStringList(_deletedQuestionsKey, list);
+    }
+  }
+
+  static Future<Set<int>> loadDeletedQuestionIds() async {
+    final prefs = await SharedPreferences.getInstance();
+    final list = prefs.getStringList(_deletedQuestionsKey) ?? [];
+    return list.map((e) => int.tryParse(e)).whereType<int>().toSet();
+  }
 
   // --- Theme Mode ---
   static Future<void> saveThemeMode(String mode) async {
@@ -101,7 +119,25 @@ class LocalStorageService {
   static Future<List<ExamHistory>> loadExamHistory() async {
     final prefs = await SharedPreferences.getInstance();
     final raw = prefs.getString(_examHistoryKey);
-    if (raw == null) return [];
+    if (raw == null || raw.isEmpty) {
+      // Fallback check: Recover from safety backup if primary key is unreadable
+      final autoBackup = prefs.getString('auto_user_data_backup') ?? prefs.getString('user_data_backup_v1');
+      if (autoBackup != null && autoBackup.isNotEmpty) {
+        try {
+          final Map<String, dynamic> decodedBackup = jsonDecode(autoBackup);
+          final rawHist = decodedBackup['exam_history_v2'] ?? decodedBackup['examHistory'];
+          if (rawHist != null) {
+            final List<dynamic> list = rawHist is String ? jsonDecode(rawHist) : rawHist;
+            final restored = list.map((item) => ExamHistory.fromJson(item)).toList();
+            if (restored.isNotEmpty) {
+              await saveExamHistory(restored);
+              return restored;
+            }
+          }
+        } catch (_) {}
+      }
+      return [];
+    }
     try {
       final decoded = jsonDecode(raw);
       if (decoded is List) {
@@ -116,7 +152,6 @@ class LocalStorageService {
   static Future<void> addExamToHistory(ExamHistory exam) async {
     final history = await loadExamHistory();
     history.insert(0, exam);
-    if (history.length > 50) history.removeRange(50, history.length);
     await saveExamHistory(history);
   }
 
@@ -149,18 +184,47 @@ class LocalStorageService {
 
     for (final h in examHistory) {
       if (h.isPracticeRetry) continue;
-      final cleanSubTopic = h.subTopic.replaceAll(RegExp(r'\(.*?\)'), '').trim();
-      if (cleanSubTopic.isEmpty || h.subject.isEmpty) continue;
 
-      final key = '${h.subject.trim().toLowerCase()}__${cleanSubTopic.toLowerCase()}';
-      if (!combined.containsKey(key) || !combined[key]!.completed) {
-        if (h.percentage >= 40 || h.correct > 0) {
-          combined[key] = StudyProgress(
-            subject: h.subject,
-            topic: cleanSubTopic,
-            completed: true,
-            progress: h.percentage.toInt().clamp(0, 100),
-          );
+      if (h.questions.isNotEmpty) {
+        for (int i = 0; i < h.questions.length; i++) {
+          final q = h.questions[i];
+          final rawSubj = q.subject.trim().isNotEmpty ? q.subject.trim() : h.subject.trim();
+          final rawSubTopic = q.subTopic.trim().isNotEmpty ? q.subTopic.trim() : h.subTopic.trim();
+          final cleanSubTopic = rawSubTopic.replaceAll(RegExp(r'\(.*?\)'), '').trim();
+
+          final normSubj = SubjectJsonMap.normalizeSubjectName(rawSubj);
+          if (cleanSubTopic.isEmpty || normSubj.isEmpty || normSubj == 'Mock Test' || normSubj == 'Full Mock Test' || normSubj.startsWith('Part-B')) continue;
+
+          final key = '${normSubj.toLowerCase()}__${cleanSubTopic.toLowerCase()}';
+          if (!combined.containsKey(key) || !combined[key]!.completed) {
+            final sel = i < h.selectedAnswers.length ? h.selectedAnswers[i] : null;
+            final msqSel = i < h.selectedMSQAnswers.length ? h.selectedMSQAnswers[i] : <int>[];
+            final isAnswered = q.isMSQ ? msqSel.isNotEmpty : sel != null;
+            if (isAnswered) {
+              combined[key] = StudyProgress(
+                subject: normSubj,
+                topic: cleanSubTopic,
+                completed: true,
+                progress: 100,
+              );
+            }
+          }
+        }
+      } else {
+        final cleanSubTopic = h.subTopic.replaceAll(RegExp(r'\(.*?\)'), '').trim();
+        final normSubj = SubjectJsonMap.normalizeSubjectName(h.subject);
+        if (cleanSubTopic.isEmpty || normSubj.isEmpty || normSubj == 'Mock Test' || normSubj == 'Full Mock Test' || normSubj.startsWith('Part-B')) continue;
+
+        final key = '${normSubj.toLowerCase()}__${cleanSubTopic.toLowerCase()}';
+        if (!combined.containsKey(key) || !combined[key]!.completed) {
+          if (h.percentage >= 40 || h.correct > 0) {
+            combined[key] = StudyProgress(
+              subject: normSubj,
+              topic: cleanSubTopic,
+              completed: true,
+              progress: h.percentage.toInt().clamp(0, 100),
+            );
+          }
         }
       }
     }

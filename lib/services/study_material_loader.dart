@@ -25,10 +25,7 @@ class StudyMaterialLoader {
         final docDir = await getApplicationDocumentsDirectory();
         final updatedFile = File('${docDir.path}/updated_content/master_study_material.json');
         if (await updatedFile.exists()) {
-          final updatedStr = await updatedFile.readAsString();
-          if (updatedStr.contains('videos') && updatedStr.contains('assetPath')) {
-            jsonString = updatedStr;
-          }
+          jsonString = await updatedFile.readAsString();
         }
       } catch (_) {}
       _cachedMasterData = jsonDecode(jsonString);

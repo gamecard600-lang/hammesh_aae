@@ -39,9 +39,13 @@ dependencies:
   http: ^1.2.0
   crypto: ^3.0.3
   path_provider: ^2.1.2
+  video_player: ^2.9.2
+  video_player_win: ^2.3.2
+  chewie: ^1.8.5
+  wakelock_plus: ^1.2.8
   url_launcher: ^6.3.2
-  video_player: ^2.10.0
   syncfusion_flutter_pdf: ^35.1.42
+  flutter_math_fork: ^0.7.4
 
 dev_dependencies:
   flutter_test:
@@ -70,10 +74,11 @@ flutter:
 
   assets:
     - assets/questions/
+    - assets/questions/current_affairs/
     - assets/study_material/
     - assets/images/diagrams/
-    - assets/videos/
-    - assets/video_learning/
+    - assets/topic_videos.json
+    - assets/syllabus_data.json
 
   # To add assets to your application, add an assets section, like this:
   # assets:

@@ -6,6 +6,9 @@ class AppConfig {
   static const int defaultContentVersion = 11;
   static const String firebaseWebApiKey = String.fromEnvironment('FIREBASE_WEB_API_KEY');
 
+  /// Configurable target cut-off percentage for GSSSB AAE (Default: 71.0%)
+  static double gsssbTargetCutoffPercentage = 71.0;
+
   // Remote version manifest endpoint for automatic background updates
   static String updateManifestUrl = 'https://raw.githubusercontent.com/gamecard600-lang/hammesh_aae/main/app/version.json';
   

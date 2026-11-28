@@ -1,0 +1,3992 @@
+[
+  {
+    "id": "60001",
+    "subject": "Engineering Mechanics",
+    "topic": "Free-Body Diagrams Equilibrium",
+    "question": "01. S.I. સિસ્ટમમાં ફોર્સનો એકમ કયો છે?",
+    "options": [
+      "જૂલ",
+      "ન્યૂટન",
+      "પાસ્કલ",
+      "વોટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ન્યૂટન",
+    "explanation": "S.I. પદ્ધતિમાં બળ (Force) નો મૂળભૂત એકમ ન્યૂટન (N અથવા kgm/s) છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60002",
+    "subject": "Engineering Mechanics",
+    "topic": "Free-Body Diagrams Equilibrium",
+    "question": "02. જ્યારે કોઈ બોડી પર લાગતા તમામ બાહ્ય ફોર્સ અને મોમેન્ટનો સદિશ સરવાળો શૂન્ય હોય, ત્યારે તે બોડી કઈ સ્થિતિમાં કહેવાય?",
+    "options": [
+      "ડાયનેમિક",
+      "ઇક્વિલિબ્રિયમ",
+      "કાઈનેમેટિક",
+      "પ્લાસ્ટિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઇક્વિલિબ્રિયમ",
+    "explanation": "જ્યારે F = 0 અને M = 0 થાય, ત્યારે બોડી સંતુલન એટલે કે ઇક્વિલિબ્રિયમ (Equilibrium) સ્થિતિમાં કહેવાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60003",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "04. બે ફોર્સ P અને Q એક જ બિંદુ પર ખૂણે લાગે છે, તો તેમના રિઝલ્ટન્ટ (R) નું સૂત્ર શું થશે?",
+    "options": [
+      "P + Q cos",
+      "(P + Q + 2PQ cos )",
+      "(P + Q - 2PQ cos )",
+      "P + Q"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "(P + Q + 2PQ cos )",
+    "explanation": "પેરેલેલોગ્રામ લૉ ઓફ ફોર્સીસ મુજબ પરિણામી બળ R = (P + Q + 2PQ cos ) થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60004",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "06. જો બે સમાન મૂલ્યના ફોર્સ P એકબીજા સાથે 90 ના કાટખૂણે લાગતા હોય, તો તેમનો રિઝલ્ટન્ટ શું હશે?",
+    "options": [
+      "P",
+      "2P",
+      "P2",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "P2",
+    "explanation": "R = (P + P + 2P cos 90) = (2P) = P2.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60005",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "08. એક જ બિંદુ પર મળતા (છેદતા) ફોર્સને શું કહેવાય છે?",
+    "options": [
+      "કોનકરન્ટ ફોર્સ",
+      "નોન-કોનકરન્ટ ફોર્સ",
+      "કોપ્લેનર ફોર્સ",
+      "પેરેલલ ફોર્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કોનકરન્ટ ફોર્સ",
+    "explanation": "જે બળોની ક્રિયારેખાઓ એક જ સામાન્ય બિંદુમાંથી પસાર થતી હોય તેને કોનકરન્ટ ફોર્સીસ (Concurrent forces) કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60007",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "012. વેરીગ્રનનો પ્રમેય કોની સાથે સંબંધિત છે?",
+    "options": [
+      "ફોર્સનું રિઝોલ્યુશન",
+      "મોમેન્ટનો સિદ્ધાંત",
+      "ફ્રિક્શનનો સિદ્ધાંત",
+      "ટ્રસનું એનાલિસિસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મોમેન્ટનો સિદ્ધાંત",
+    "explanation": "વેરીગ્રનનો પ્રમેય મોમેન્ટ સાથે સંબંધિત છે (કોઈ બિંદુ આગળ પરિણામી બળની મોમેન્ટ એ તમામ ઘટક બળોની મોમેન્ટના સરવાળા બરાબર હોય છે).",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60008",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "013. બે સમાન, વિરુદ્ધ અને સમાંતર ફોર્સ જેની એક્શન લાઈન સમાન ન હોય, તે શું બનાવે છે?",
+    "options": [
+      "રિઝલ્ટન્ટ",
+      "ઇક્વિલિબ્રિયન્ટ",
+      "કપલ",
+      "ટોર્ક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કપલ",
+    "explanation": "બે સમાન મૂલ્યના અને પરસ્પર વિરુદ્ધ દિશાના સમાંતર બળો કપલ (Couple / બળયુગ્મ) બનાવે છે જે માત્ર રોટેશનલ અસર ઉત્પન્ન કરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60010",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "015. કોઈ પણ કપલનો રિઝલ્ટન્ટ ફોર્સ કેટલો હોય છે?",
+    "options": [
+      "શૂન્ય",
+      "મહત્તમ",
+      "બંને ફોર્સના સરવાળા જેટલો",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "શૂન્ય",
+    "explanation": "કપલના બંને બળો સમાન અને પરસ્પર વિરુદ્ધ (P અને -P) હોવાથી નેટ પરિણામી ટ્રાન્સલેશનલ બળ શૂન્ય (Zero) થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60011",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "016. ફોર્સના પોલિગોન લો નો ઉપયોગ ક્યારે થાય છે?",
+    "options": [
+      "જ્યારે માત્ર બે ફોર્સ હોય",
+      "જ્યારે ત્રણ ફોર્સ હોય",
+      "જ્યારે બે કરતાં વધુ કોપ્લેનર કોનકરન્ટ ફોર્સ હોય",
+      "જ્યારે ફોર્સ પેરેલલ હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "જ્યારે બે કરતાં વધુ કોપ્લેનર કોનકરન્ટ ફોર્સ હોય",
+    "explanation": "બે કરતાં વધુ સમતલીય સંગામી બળોના પરિણામી બળ શોધવા માટે બહુકોણનો નિયમ (Polygon Law of Forces) વપરાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60012",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "018. રોલર સપોર્ટમાં કેટલા રિએક્શન ઘટકો હોય છે?",
+    "options": [
+      "એક (સપાટીને લંબ દિશામાં)",
+      "બે",
+      "ત્રણ",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "એક (સપાટીને લંબ દિશામાં)",
+    "explanation": "રોલર સપોર્ટ માત્ર સપોર્ટિંગ સપાટીને કાટખૂણે (Normal to surface) એક જ રિએક્શન બળ આપે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60014",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "020. હિંજ સપોર્ટમાં સામાન્ય રીતે કેટલા રિએક્શન મળે છે?",
+    "options": [
+      "એક",
+      "બે (હોરિઝોન્ટલ અને વર્ટિકલ)",
+      "ત્રણ",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બે (હોરિઝોન્ટલ અને વર્ટિકલ)",
+    "explanation": "2D સમતલમાં હિંજ સપોર્ટ કોઈપણ રેખીય ગતિ રોકતો હોવાથી બે પરસ્પર લંબ (Horizontal અને Vertical) રિએક્શન આપે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60015",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "021. ફિક્સ સપોર્ટ કયા પ્રકારના રિએક્શન આપે છે?",
+    "options": [
+      "માત્ર વર્ટિકલ રિએક્શન",
+      "માત્ર મોમેન્ટ",
+      "હોરિઝોન્ટલ, વર્ટિકલ અને મોમેન્ટ ત્રણેય",
+      "હોરિઝોન્ટલ અને વર્ટિકલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "હોરિઝોન્ટલ, વર્ટિકલ અને મોમેન્ટ ત્રણેય",
+    "explanation": "2D ફિક્સ સપોર્ટ તમામ ગતિ (X, Y ટ્રાન્સલેશન અને રોટેશન) રોકતો હોવાથી 2 બળો (Rx, Ry) અને 1 મોમેન્ટ (M) એમ 3 રિએક્શન્સ આપે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60016",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "022. લા-મીના પ્રમેયનું સૂત્ર (P/sin = Q/sin = R/sin ) માં ખૂણો કોની વચ્ચે હોય છે?",
+    "options": [
+      "ફોર્સ P અને Q વચ્ચે",
+      "ફોર્સ Q અને R વચ્ચે",
+      "ફોર્સ R અને P વચ્ચે",
+      "આડી ધરી અને P વચ્ચે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ફોર્સ R અને P વચ્ચે",
+    "explanation": "લામીના પ્રમેયમાં દરેક બળ બાકીના બે બળો વચ્ચેના ખૂણાના સાઈનના સમપ્રમાણમાં હોય છે, તેથી એ બળ R અને P વચ્ચેનો ખૂણો છે (અને એ Q-R વચ્ચેનો છે).",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60018",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "024. ઈક્વિલિબ્રિયન્ટ ફોર્સ એટલે શું?",
+    "options": [
+      "રિઝલ્ટન્ટ ફોર્સ જેટલો જ પણ સમાન દિશામાં",
+      "રિઝલ્ટન્ટ ફોર્સ જેટલો જ પણ વિરુદ્ધ દિશામાં",
+      "રિઝલ્ટન્ટ ફોર્સથી અડધો",
+      "હંમેશા શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "રિઝલ્ટન્ટ ફોર્સ જેટલો જ પણ વિરુદ્ધ દિશામાં",
+    "explanation": "ઈક્વિલિબ્રિયન્ટ બળ એ પરિણામી બળ (Resultant) જેટલા જ મૂલ્યનું પરંતુ બરાબર વિરુદ્ધ દિશામાં લાગતું બળ છે જે સિસ્ટમને સંતુલનમાં લાવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60019",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "025. બે સમાન ફોર્સ P અને P વચ્ચેનો ખૂણો છે, તો તેમના રિઝલ્ટન્ટનું મૂલ્ય કેટલું થશે?",
+    "options": [
+      "2 P cos(/2)",
+      "2 P sin(/2)",
+      "P cos(/2)",
+      "P sin()"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "2 P cos(/2)",
+    "explanation": "R = (P + P + 2P cos ) = (2P(1 + cos )) = (2P 2 cos(/2)) = 2P cos(/2).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60020",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "026. કોઈ સિસ્ટમમાં રહેલા બધા જ ફોર્સ એક જ સીધી રેખા પર લાગતા હોય તો તેને શું કહે છે?",
+    "options": [
+      "કોપ્લેનર ફોર્સ",
+      "કોલિનિયર ફોર્સ",
+      "પેરેલલ ફોર્સ",
+      "નોન-કોનકરન્ટ ફોર્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કોલિનિયર ફોર્સ",
+    "explanation": "જે બળોની ક્રિયારેખા એક જ સીધી રેખા પર આવેલી હોય તેને કોલિનિયર ફોર્સીસ (Collinear forces) કહે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60021",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "027. ફોર્સની ટ્રાન્સમિસિબિલિટીનો સિદ્ધાંત શું સૂચવે છે?",
+    "options": [
+      "ફોર્સને તેની લાઈન ઓફ એક્શન પર કોઈ પણ બિંદુએ શિફ્ટ કરી શકાય છે",
+      "ફોર્સની દિશા બદલી શકાય છે",
+      "ફોર્સનું મૂલ્ય બદલી શકાય છે",
+      "ફોર્સને શૂન્ય કરી શકાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ફોર્સને તેની લાઈન ઓફ એક્શન પર કોઈ પણ બિંદુએ શિફ્ટ કરી શકાય છે",
+    "explanation": "આ સિદ્ધાંત મુજબ દ્રઢ પદાર્થ પર લાગતા બળનું મૂલ્ય અને દિશા જાળવી રાખી તેની ક્રિયારેખા પરના કોઈપણ બિંદુએ મુક્તપણે ખસેડી શકાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60023",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "029. કપલના મોમેન્ટનું મૂલ્ય સમતલના કોઈ પણ બિંદુની સાપેક્ષમાં કેવું હોય છે?",
+    "options": [
+      "શૂન્ય",
+      "બિંદુના સ્થાન પર આધાર રાખે છે",
+      "સમાન અને અચળ રહે છે",
+      "સતત બદલાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સમાન અને અચળ રહે છે",
+    "explanation": "કપલની મોમેન્ટ ફ્રી વેક્ટર છે, જે સમતલના કોઈપણ બિંદુની સાપેક્ષે હંમેશા અચળ અને સમાન (M = F × d) રહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60024",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય?",
+    "question": "030. સિમ્પલી સપોર્ટેડ બીમમાં જો બંને છેડે રોલર અને હિંજ સપોર્ટ હોય, અને માત્ર વર્ટિકલ લોડ લાગતો હોય, તો હોરિઝોન્ટલ રિએક્શન કેટલું હશે?",
+    "options": [
+      "મહત્તમ",
+      "વર્ટિકલ લોડ બરાબર",
+      "શૂન્ય",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "કોઈપણ બાહ્ય આડું બળ ન હોવાથી Fx = 0 મુજબ હિંજ સપોર્ટ આગળ હોરિઝોન્ટલ રિએક્શન શૂન્ય (0) થશે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60036",
+    "subject": "Engineering Mechanics",
+    "topic": "હોરિઝોન્ટલ રિએક્શન કેટલું હશે?",
+    "question": "046. પ્રિન્સિપલ ઓફ ટ્રાન્સમિસિબિલિટી ઓફ ફોર્સિસ અનુસાર, બોડી પર લાગતા ફોર્સની અસર...",
+    "options": [
+      "તેની લાઈન ઓફ એક્શનના દરેક પોઇન્ટ પર સમાન હોય છે",
+      "તેની લાઈન ઓફ એક્શનના જુદા-જુદા પોઇન્ટ પર જુદી-જુદી હોય છે",
+      "જ્યારે તે બોડીના સેન્ટર ઓફ ગ્રેવિટી પર લાગે ત્યારે ન્યૂનતમ હોય છે",
+      "જ્યારે તે બોડીના સેન્ટર ઓફ ગ્રેવિટી પર લાગે ત્યારે મહત્તમ હોય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "તેની લાઈન ઓફ એક્શનના દરેક પોઇન્ટ પર સમાન હોય છે",
+    "explanation": "બળની ક્રિયારેખા પરના કોઈપણ બિંદુએ બળને ખસેડવાથી રિજિડ બોડી પરની બાહ્ય યાંત્રિક અસર સમાન રહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60043",
+    "subject": "Engineering Mechanics",
+    "topic": "હોરિઝોન્ટલ રિએક્શન કેટલું હશે?",
+    "question": "053. બ્રિજ અથવા રૂફ ટ્રસના બે છેડા પર ટેમ્પરેચરના ફેરફારને કારણે થતા સંકોચન કે વિસ્તરણને સમાવવા કયો સપોર્ટ અપાય છે?",
+    "options": [
+      "બંને છેડે ફિક્સ સપોર્ટ",
+      "એક છેડે હિંજ અને બીજા છેડે રોલર સપોર્ટ",
+      "બંને છેડે રોલર સપોર્ટ",
+      "બંને છેડે હિંજ સપોર્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એક છેડે હિંજ અને બીજા છેડે રોલર સપોર્ટ",
+    "explanation": "એક છેડે હિંજ સપોર્ટ સ્ટ્રક્ચરને સ્થિર રાખે છે અને બીજા છેડે રોલર સપોર્ટ ટેમ્પરેચર વિસ્તરણને મુક્ત હલનચલન આપે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60045",
+    "subject": "Engineering Mechanics",
+    "topic": "છે?",
+    "question": "055. નીચેનામાંથી સાચું લામીનું સમીકરણ (Lami's equation) કયું છે?",
+    "options": [
+      "P/sin = Q/sin = R/sin",
+      "P/cos = Q/cos = R/cos",
+      "P/sin = Q/sin = R/sin",
+      "P/cos = Q/cos = R/cos"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "P/sin = Q/sin = R/sin",
+    "explanation": "લામીના પ્રમેય મુજબ P/(sin ) = Q/(sin ) = R/(sin ) (દરેક બળ તેની સામેના ખૂણાના સાઈનના સમપ્રમાણમાં હોય છે).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60050",
+    "subject": "Engineering Mechanics",
+    "topic": "છે?",
+    "question": "060. આકૃતિમાં દર્શાવ્યા મુજબ 150 kg માસ ધરાવતા બ્લોક S પર 100 kg માસ ધરાવતો બ્લોક R મૂકવામાં આવ્યો છે. બ્લોક R ને માસલેસ અને ઈન-એક્સટેન્સિબલ સ્ટ્રિંગ PQ દ્વારા દીવાલ સાથે બાંધવામાં આવ્યો છે. જો તમામ સપાટીઓ માટે કોએફિશિયન્ટ ઓફ સ્ટેટિક ફ્રિક્શન 0.4 હોય, તો બ્લોક S ને ખસેડવા માટે કેટલા ન્યૂનતમ ફોર્સ F (kN માં) ની જરૂર પડશે?",
+    "options": [
+      "0.69",
+      "0.88",
+      "0.98",
+      "1.37"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "1.37",
+    "explanation": "R-S વચ્ચે ફ્રિક્શન f1 = N1 = 0.4 × (100 × 9.81) = 392.4 N. S-ગ્રાઉન્ડ વચ્ચે ફ્રિક્શન f2 = N2 = 0.4 × (250 × 9.81) = 981 N. ફોર્સ F = f1 + f2 = 392.4 + 981 = 1373.4 N = 1.37 kN.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60096",
+    "subject": "Engineering Mechanics",
+    "topic": "392.4 + 981 = 1373.4 N = 1.37 kN[cite: 9].",
+    "question": "0115. જો પ્લેન લેમિના _____ હોય, તો તેનું સેન્ટર ઓફ ગ્રેવિટી તેના જિયોમેટ્રિકલ સેન્ટર પર નહિ હોય.",
+    "options": [
+      "સર્કલ (વર્તુળ)",
+      "સ્ક્વેર (ચોરસ)",
+      "રેક્ટેંગલ (લંબચોરસ)",
+      "રાઈટ એન્ગલ્ડ ટ્રાયેન્ગલ (કાટકોણ ત્રિકોણ)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "રાઈટ એન્ગલ્ડ ટ્રાયેન્ગલ (કાટકોણ ત્રિકોણ)",
+    "explanation": "કાટકોણ ત્રિકોણનું સેન્ટ્રોઇડ કાટખૂણેથી b/3 અને h/3 અંતરે હોય છે, જે સપ્રમાણ ભૌમિતિક મધ્યબિંદુ પર હોતું નથી.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60114",
+    "subject": "Engineering Mechanics",
+    "topic": "392.4 + 981 = 1373.4 N = 1.37 kN[cite: 9].",
+    "question": "Q133. બંને છેડે ફિક્સ (fixed) કરેલી કોલમની ઇક્વિવેલેન્ટ (equivalent) લંબાઈ કેટલી હોય છે?",
+    "options": [
+      "0.7 L",
+      "0.5 L (L/2)",
+      "L",
+      "2 L"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "0.5 L (L/2)",
+    "explanation": "બંને છેડે ફિક્સ કોલમ માટે યુલર ઇફેક્ટિવ લંબાઈ Le = L / 2 = 0.5 L થાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60130",
+    "subject": "Engineering Mechanics",
+    "topic": "392.4 + 981 = 1373.4 N = 1.37 kN[cite: 9].",
+    "question": "Plane equilibriumમાં particle માટે forcesનો vector sum કેટલો છે?",
+    "options": [
+      "Maximum",
+      "Zero",
+      "Equal to mass",
+      "Equal to velocity"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Zero",
+    "explanation": "Expected MCQ: F=0.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60136",
+    "subject": "Engineering Mechanics",
+    "topic": "392.4 + 981 = 1373.4 N = 1.37 kN[cite: 9].",
+    "question": "070. એક પુલી સિસ્ટમની એફિશિયન્સી શોધો કે જેનો મિકેનિકલ એડવાન્ટેજ 2.5 છે અને દોરડાને 10 m ખેંચતા લોડ 2.5 મીટર જેટલો ઊંચકાય છે.",
+    "options": [
+      "62.50%",
+      "25.00%",
+      "40.00%",
+      "100.00%"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "62.50%",
+    "explanation": "VR = y / x = 10 / 2.5 = 4. Efficiency = MA / VR = 2.5 / 4 = 0.625 = 62.50%.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60138",
+    "subject": "Engineering Mechanics",
+    "topic": "જેટલો ઊંચકાય છે.",
+    "question": "લામીનું પ્રમેય (Lami's Theorem) સંતુલનમાં રહેલા કેટલા સમતલીય સંગામી બળો (Coplanar concurrent forces) માટે લાગુ પડે છે?",
+    "options": [
+      "Three forces (ત્રણ બળો)",
+      "Two forces",
+      "Four forces",
+      "Any number of forces"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Three forces (ત્રણ બળો)",
+    "explanation": "લામી પ્રમેય મુજબ સંતુલનમાં રહેલા ૩ સંગામી બળો માટે P/sin(alpha) = Q/sin(beta) = R/sin(gamma) થાય છે.",
+    "sourceLabel": "GPSC AE Mechanical 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60140",
+    "subject": "Engineering Mechanics",
+    "topic": "માટે લાગુ પડે છે?",
+    "question": "05. લાઈક અને અનલાઈક પેરેલલ ફોર્સિસ વચ્ચેનો મુખ્ય તફાવત શું છે?",
+    "options": [
+      "ફોર્સિસનું મેગ્નિટ્યુડ",
+      "પોઈન્ટ ઓફ એપ્લિકેશન",
+      "શું તેઓ કન્કરન્ટ છે",
+      "ફોર્સિસની દિશા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ફોર્સિસની દિશા",
+    "explanation": "લાઈક પેરેલલ બળોની દિશા સમાન હોય છે, જ્યારે અનલાઈક પેરેલલ બળોની દિશા પરસ્પર વિરુદ્ધ હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60142",
+    "subject": "Engineering Mechanics",
+    "topic": "માટે લાગુ પડે છે?",
+    "question": "09. ફ્રી-બોડી ડાયાગ્રામ દોરતી વખતે નીચેનામાંથી શું દર્શાવવામાં આવે છે?",
+    "options": [
+      "માત્ર એક્ટિવ ફોર્સ",
+      "માત્ર રિએક્શન ફોર્સ",
+      "બોડીને આઈસોલેટ કરીને તેના પર લાગતા તમામ બાહ્ય અને રિએક્શન ફોર્સ",
+      "માત્ર બોડીનું વજન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બોડીને આઈસોલેટ કરીને તેના પર લાગતા તમામ બાહ્ય અને રિએક્શન ફોર્સ",
+    "explanation": "FBD માં બોડીને આસપાસના જોડાણોથી મુક્ત કરીને તેના પર લાગતા તમામ બાહ્ય સક્રિય બળો અને સપોર્ટ રિએક્શન્સ દર્શાવાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60143",
+    "subject": "Engineering Mechanics",
+    "topic": "માટે લાગુ પડે છે?",
+    "question": "011. કોઈ બિંદુની સાપેક્ષમાં ફોર્સના મોમેન્ટની વ્યાખ્યા શું છે?",
+    "options": [
+      "ફોર્સ × સમાંતર અંતર",
+      "ફોર્સ × લંબ અંતર",
+      "ફોર્સ / લંબ અંતર",
+      "ફોર્સ + લંબ અંતર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ફોર્સ × લંબ અંતર",
+    "explanation": "મોમેન્ટ એટલે બળનું મૂલ્ય અને તે બિંદુથી બળની ક્રિયારેખા વચ્ચેનું લંબ અંતર (M = F × d).",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60145",
+    "subject": "Engineering Mechanics",
+    "topic": "માટે લાગુ પડે છે?",
+    "question": "031. જ્યારે કોઈ બોડી બીજી બોડીની સપાટી પર ગતિ કરવાની શરૂઆત કરે છે ત્યારે લાગતા મહત્તમ ફ્રિક્શન ફોર્સને શું કહે છે?",
+    "options": [
+      "કાઈનેમેટિક ફ્રિક્શન",
+      "રોલિંગ ફ્રિક્શન",
+      "લિમિટિંગ ફ્રિક્શન",
+      "સ્ટેટિક ફ્રિક્શન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "લિમિટિંગ ફ્રિક્શન",
+    "explanation": "ગતિ શરૂ થવાની અણી પર લાગતા મહત્તમ સ્થિત ઘર્ષણ બળને લિમિટિંગ ફ્રિક્શન (Limiting friction) કહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60155",
+    "subject": "Engineering Mechanics",
+    "topic": "છે?",
+    "question": "Q138. ઓર્થોગ્રાફિક પ્રોજેક્શન દોરવાની બે રીતો કઈ છે?",
+    "options": [
+      "ફર્સ્ટ એન્ગલ, સેકન્ડ એન્ગલ",
+      "ફર્સ્ટ એન્ગલ, થર્ડ એન્ગલ",
+      "સેકન્ડ એન્ગલ, થર્ડ એન્ગલ",
+      "સેકન્ડ એન્ગલ, ફોર્થ એન્ગલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ફર્સ્ટ એન્ગલ, થર્ડ એન્ગલ",
+    "explanation": "ઓર્થોગ્રાફિક પ્રોજેક્શનમાં મુખ્યત્વે ફર્સ્ટ એંગલ પ્રોજેક્શન અને થર્ડ એંગલ પ્રોજેક્શન પદ્ધતિઓ માન્ય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60048",
+    "subject": "Engineering Mechanics",
+    "topic": "Virtual Work",
+    "question": "058. પ્રિન્સિપલ ઓફ વર્ચ્યુઅલ વર્ક મુજબ, ઇક્વિલિબ્રિયમમાં રહેલી સિસ્ટમ પર લાગતા તમામ એક્ટિવ ફોર્સ દ્વારા થતું કુલ વર્ચ્યુઅલ વર્ક કેટલું હોય છે?",
+    "options": [
+      "મહત્તમ",
+      "શૂન્ય (Zero)",
+      "અનંત",
+      "ફોર્સ જેટલું"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "શૂન્ય (Zero)",
+    "explanation": "વર્ચ્યુઅલ વર્કના સિદ્ધાંત મુજબ સંતુલનમાં રહેલી સિસ્ટમ માટે વર્ચ્યુઅલ ડિસ્પ્લેસમેન્ટ દરમિયાન કુલ વર્ચ્યુઅલ વર્ક શૂન્ય થાય છે (W = 0).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60049",
+    "subject": "Engineering Mechanics",
+    "topic": "કુલ વર્ચ્યુઅલ વર્ક કેટલું હોય છે?",
+    "question": "059. વર્ચ્યુઅલ ડિસ્પ્લેસમેન્ટ નીચેનામાંથી કેવું ડિસ્પ્લેસમેન્ટ છે?",
+    "options": [
+      "વાસ્તવિક અને મોટું",
+      "કાલ્પનિક અને અત્યંત સૂક્ષ્મ (Imaginary infinitesimal)",
+      "ફક્ત શિરોલંબ દિશાનું",
+      "સમય પર આધારિત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કાલ્પનિક અને અત્યંત સૂક્ષ્મ (Imaginary infinitesimal)",
+    "explanation": "વર્ચ્યુઅલ ડિસ્પ્લેસમેન્ટ એ સમય બદલાયા વગર કન્સ્ટ્રેઇન્ટ્સ સાથે સુસંગત કાલ્પનિક અને અતિ-સૂક્ષ્મ ડિસ્પ્લેસમેન્ટ (r) છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60051",
+    "subject": "Engineering Mechanics",
+    "topic": "કુલ વર્ચ્યુઅલ વર્ક કેટલું હોય છે?",
+    "question": "061. વર્ચ્યુઅલ વર્ક સિદ્ધાંતનો ઉપયોગ મુખ્યત્વે શું શોધવા માટે થાય છે?",
+    "options": [
+      "સિસ્ટમની ઇક્વિલિબ્રિયમ સ્થિતિ / અજ્ઞાત રિએક્શન",
+      "ફ્રિક્શન લોસ",
+      "કુલ ગતિ ઊર્જા",
+      "ટેમ્પરેચરનો ફેરફાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "સિસ્ટમની ઇક્વિલિબ્રિયમ સ્થિતિ / અજ્ઞાત રિએક્શન",
+    "explanation": "વર્ચ્યુઅલ વર્ક પદ્ધતિ જટિલ મિકેનિઝમ્સની સંતુલન સ્થિતિ અને સપોર્ટ રિએક્શન્સ સરળતાથી શોધવા વપરાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60052",
+    "subject": "Engineering Mechanics",
+    "topic": "કુલ વર્ચ્યુઅલ વર્ક કેટલું હોય છે?",
+    "question": "062. આદર્શ ફ્રિક્શનલેસ મિકેનિઝમમાં ઇન્ટરનલ રિએક્શન ફોર્સ દ્વારા થતું વર્ચ્યુઅલ વર્ક કેટલું હોય છે?",
+    "options": [
+      "હંમેશા પોઝિટિવ",
+      "હંમેશા નેગેટિવ",
+      "શૂન્ય",
+      "ઈનપુટ વર્ક જેટલું"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "સંપૂર્ણ રિજિડ અને ઘર્ષણરહિત જોડાણો પર આંતરિક બળો સમાન અને વિરુદ્ધ હોવાથી તેમના દ્વારા થતું કુલ વર્ચ્યુઅલ વર્ક શૂન્ય (0) હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60154",
+    "subject": "Engineering Mechanics",
+    "topic": "કુલ વર્ચ્યુઅલ વર્ક કેટલું હોય છે?",
+    "question": "0112. વર્ચ્યુઅલ ડિસ્પ્લેસમેન્ટની પ્રોસેસ દરમિયાન સમયમાં થતો ફેરફાર (dt) કેટલો લેવામાં આવે છે?",
+    "options": [
+      "અનંત",
+      "એક સેકન્ડ",
+      "શૂન્ય (Zero)",
+      "ધન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય (Zero)",
+    "explanation": "વર્ચ્યુઅલ ડિસ્પ્લેસમેન્ટ સમય પસાર થયા વિના કલ્પવામાં આવતું હોવાથી dt = 0 લેવાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60029",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "037. લિનિયર મોશનમાં બોડીના ઇનર્શિયાને માપતી ક્વોન્ટિટી (રાશિ) કઈ છે?",
+    "options": [
+      "વેલોસિટી (v)",
+      "માસ (m)",
+      "લિનિયર મોમેન્ટમ (mv)",
+      "લિનિયર કાઈનેટિક એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "માસ (m)",
+    "explanation": "રેખીય ગતિમાં પદાર્થની જડતા (Inertia) નું માપ તેનું માસ એટલે કે માસ (Mass - m) છે. 221",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60081",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "097. જો ટર્ન લેતી વખતે નોર્મલ સાથે સાઈકલિસ્ટનો એંગલ વધે, તો સાઈકલિસ્ટ પાસે શું હોવું જોઈએ?",
+    "options": [
+      "હાયર સ્પીડ",
+      "પહેલા જેટલી જ સ્પીડ",
+      "લોઅર સ્પીડ",
+      "આમાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "હાયર સ્પીડ",
+    "explanation": "tan = v / (rg) મુજબ શિરોલંબ સાથેનો ઝુકાવ ખૂણો () વધતાં સાઇકલિસ્ટની ગતિ (v) ઊંચી હોવી જરૂરી છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60085",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "Q101. રેઝોનન્સ વખતે, વાઈબ્રેશનનો એમ્પ્લિટ્યુડ કેવો હોય છે?",
+    "options": [
+      "ખૂબ મોટો (અનંત સૈદ્ધાંતિક)",
+      "નાનો",
+      "શૂન્ય",
+      "ફ્રિક્વન્સી પર આધારિત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ખૂબ મોટો (અનંત સૈદ્ધાંતિક)",
+    "explanation": "જ્યારે એક્સાઇટેશન ફ્રિક્વન્સી નેચરલ ફ્રિક્વન્સી જેટલી થાય (Resonance) ત્યારે વાઇબ્રેશનનો એમ્પ્લિટ્યુડ અત્યંત મોટો (મહત્તમ) બને છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60086",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "0102. સિમ્પલ હાર્મોનિક મોશન (SHM) કરતા કણનું એક્સેલરેશન કોના સમપ્રમાણમાં હોય છે?",
+    "options": [
+      "સ્પીડના",
+      "ડિસ્પ્લેસમેન્ટના",
+      "માસના",
+      "સમયના"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડિસ્પ્લેસમેન્ટના",
+    "explanation": "SHM માં પ્રવેલોસિટી a = -x મુજબ મધ્યમાન સ્થાનથી સ્થાનાંતર (Displacement) ના સમપ્રમાણમાં અને વિરુદ્ધ દિશામાં હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60090",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "0107. મિકેનિક્સમાં કાઈનેટિક્સ (Kinetics) માં કોનો અભ્યાસ થાય છે?",
+    "options": [
+      "માત્ર ફોર્સનો",
+      "ફોર્સને ધ્યાનમાં લીધા વિના માત્ર ગતિનો",
+      "ગતિ અને તેને ઉત્પન્ન કરતા ફોર્સ બંનેનો",
+      "માત્ર સ્થિર પદાર્થોનો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ગતિ અને તેને ઉત્પન્ન કરતા ફોર્સ બંનેનો",
+    "explanation": "કાઇનેટિક્સ એ પદાર્થની ગતિ અને તેની પાછળ રહેલા કારણભૂત બળો (Forces and Moments) બંનેનો સંયુક્ત અભ્યાસ છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60097",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "0116. ન્યૂટનના ગતિના બીજા નિયમ મુજબ ફોર્સ (F) નું સાચું સમીકરણ કયું છે?",
+    "options": [
+      "F = mv",
+      "F = ma",
+      "F = m / a",
+      "F = v / m"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "F = ma",
+    "explanation": "ન્યૂટનનો બીજો નિયમ F = m a આપે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60098",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "Q117. ડી-અલેમ્બર્ટનો સિદ્ધાંત (D'Alembert's principle) કયા સમીકરણનું ગતિશીલ સ્વરૂપ દર્શાવે છે?",
+    "options": [
+      "F = 0",
+      "F - ma = 0",
+      "M = 0",
+      "F + ma = 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "F - ma = 0",
+    "explanation": "ડી-એલમ્બર્ટ સિદ્ધાંત બાહ્ય બળ F અને ઇનર્શિયા બળ (-ma) ના સંતુલન સમીકરણ F - ma = 0 પર આધારિત છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60105",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "0124. આપેલ મટિરિયલમાં સ્ટ્રેઈન એ કોનો ગુણોત્તર (ratio) છે?",
+    "options": [
+      "એપ્લાઇડ લોડ અને લોડનો વિરોધ કરતા ક્રોસ-સેક્શનના એરિયાનો",
+      "ડાયમેન્શનમાં થતા ફેરફાર અને ઓરિજિનલ ડાયમેન્શનનો",
+      "એપ્લાઇડ લોડ અને ઑરિજિનલ ડાયમેન્શનનો",
+      "ડાયમેન્શનમાં થતા ફેરફાર અને લોડનો વિરોધ કરતા ક્રોસ-સેક્શનના એરિયાનો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડાયમેન્શનમાં થતા ફેરફાર અને ઓરિજિનલ ડાયમેન્શનનો",
+    "explanation": "સ્ટ્રેઇન (Strain ) = પરિમાણમાં થતો ફેરફાર / મૂળ પરિમાણ (Change in dimension / Original dimension).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60119",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "Q139. 10 kg માસના પદાર્થ પર 50 N નો ફોર્સ લાગતા તેમાં ઉત્પન્ન થતું એક્સેલરેશન કેટલું હશે?",
+    "options": [
+      "500 m/s",
+      "50 m/s",
+      "5 m/s",
+      "0.2 m/s"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "5 m/s",
+    "explanation": "a = F / m = 50 N / 10 kg = 5 m/s.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60126",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "Q147. ડી-અલેમ્બર્ટના સિદ્ધાંત (D-Alembert's principle) નો ઉપયોગ નીચેનામાંથી શેના માટે થાય છે?",
+    "options": [
+      "સ્ટેટિક પ્રોબ્લેમને ડાયનેમિક પ્રોબ્લેમમાં બદલવા",
+      "ડાયનેમિક પ્રોબ્લેમને સ્ટેટિક ઇક્વિલિબ્રિયમ પ્રોબ્લેમમાં બદલવા",
+      "રિજિડ બોડીઝનો મોમેન્ટ ઓફ ઇનર્શિયા ગણવા",
+      "માસીસ (masses) ની સિસ્ટમનું એંગ્યુલર મોમેન્ટમ ગણવા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડાયનેમિક પ્રોબ્લેમને સ્ટેટિક ઇક્વિલિબ્રિયમ પ્રોબ્લેમમાં બદલવા",
+    "explanation": "ડી-એલમ્બર્ટ સિદ્ધાંત ઇનર્શિયા ફોર્સ (-ma) ઉમેરીને ડાયનેમિક સમસ્યાને સમકક્ષ સ્ટેટિક સંતુલન પદ્ધતિમાં રૂપાંતરિત કરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60129",
+    "subject": "Engineering Mechanics",
+    "topic": "Dynamics of Particles",
+    "question": "0151. ઈનર્શિયા ફોર્સ (ડી-અલેમ્બર્ટના સિદ્ધાંતમાં ઉલ્લેખિત) ના સંદર્ભમાં નીચેનામાંથી કયું વિધાન ખોટું છે?",
+    "options": [
+      "કાલ્પનિક ફોર્સ છે",
+      "રિજિડ બોડી પર વર્ક કરે છે",
+      "બોડીને ઇક્વિલિબ્રિયમ (સંતુલન) માં લાવે છે",
+      "એક્સેલરેટિંગ ફોર્સની સમાન દિશામાં હોય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "એક્સેલરેટિંગ ફોર્સની સમાન દિશામાં હોય છે",
+    "explanation": "ઇનર્શિયા બળ (Fi = -ma) હંમેશા પ્રવેલોસિટીની દિશાની પરસ્પર વિરુદ્ધ દિશામાં લાગે છે, સમાન દિશામાં નહીં.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60022",
+    "subject": "Engineering Mechanics",
+    "topic": "Impulse Linear/Angular Momentum",
+    "question": "028. સિસ્ટમ પર કોઈ બાહ્ય ફોર્સ ન લાગતો હોય તેવા બે ઇન્ટરએક્ટિંગ પાર્ટીકલ્સ \"a\" અને \"b\" માટે, પાર્ટીકલ 'a' ના લિનિયર મોમેન્ટમમાં થતો ફેરફાર:",
+    "options": [
+      "પાર્ટીકલ 'b' ના મોમેન્ટમમાં થતા ફેરફાર બરાબર હોય છે",
+      "પાર્ટીકલ 'b' ના મોમેન્ટમમાં થતા ફેરફારનું નેગેટિવ (સમાન અને વિરુદ્ધ) હોય છે",
+      "પાર્ટીકલ 'b' થી સ્વતંત્ર હોય છે",
+      "હંમેશા શૂન્ય હોય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પાર્ટીકલ 'b' ના મોમેન્ટમમાં થતા ફેરફારનું નેગેટિવ (સમાન અને વિરુદ્ધ) હોય છે",
+    "explanation": "વેલોસિટીમાન સંરક્ષણ મુજબ Pa + Pb = 0 => Pa = -Pb (પાર્ટીકલ b ના મોમેન્ટમ ફેરફારનું ઋણ).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60026",
+    "subject": "Engineering Mechanics",
+    "topic": "લિનિયર મોમેન્ટમમાં થતો ફેરફાર:",
+    "question": "033. એંગ્યુલર મોમેન્ટમની દિશા કયા નિયમ દ્વારા નક્કી થાય છે?",
+    "options": [
+      "રાઈટ-હેન્ડ રૂલ",
+      "લેફ્ટ-હેન્ડ રૂલ",
+      "માત્ર વેલોસિટીની દિશા",
+      "માત્ર એક્સેલરેશનની દિશા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "રાઈટ-હેન્ડ રૂલ",
+    "explanation": "એંગ્યુલર મોમેન્ટમ L = r × p સદિશ ગુણાકાર હોવાથી તેની દિશા રાઇટ-હેન્ડ સ્ક્રૂ રૂલ (Right-hand thumb rule) વડે નક્કી થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60099",
+    "subject": "Engineering Mechanics",
+    "topic": "લિનિયર મોમેન્ટમમાં થતો ફેરફાર:",
+    "question": "0118. ઈમ્પલ્સ (Impulse) ને કઈ રીતે વ્યાખ્યાયિત કરવામાં આવે છે?",
+    "options": [
+      "ફોર્સ અને વેલોસિટીનો ગુણાકાર",
+      "ફોર્સ અને ડિસ્પ્લેસમેન્ટનો ગુણાકાર",
+      "ફોર્સ અને સમયનો ગુણાકાર (અથવા સમય સંકલન)",
+      "માસ અને એક્સેલરેશનનો ગુણાકાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ફોર્સ અને સમયનો ગુણાકાર (અથવા સમય સંકલન)",
+    "explanation": "ઇમ્પલ્સ એટલે ખૂબ મોટા બળ અને તેના લાગવાના અલ્પ સમયગાળાનો ગુણાકાર J = F × t = F dt.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60100",
+    "subject": "Engineering Mechanics",
+    "topic": "લિનિયર મોમેન્ટમમાં થતો ફેરફાર:",
+    "question": "0119. જ્યારે બંદૂકમાંથી ગોળી છોડવામાં આવે છે, ત્યારે તે _____ ને લીધે પાછળની તરફ રિકોઈલ થાય છે.",
+    "options": [
+      "ઈમ્પલ્સ",
+      "ઈનર્શિયા",
+      "કન્ઝર્વેશન ઓફ મોમેન્ટમ",
+      "કન્ઝર્વેશન ઓફ એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કન્ઝર્વેશન ઓફ મોમેન્ટમ",
+    "explanation": "બાહ્ય બળ શૂન્ય હોવાથી વેલોસિટીમાન સંરક્ષણ (Conservation of Momentum) મુજબ ગોળીના આગળના વેલોસિટીમાનને સંતુલિત કરવા બંદૂક પાછળ ધકેલાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60101",
+    "subject": "Engineering Mechanics",
+    "topic": "9].",
+    "question": "0120. લિનિયર મોમેન્ટમ (Linear momentum) શોધવાનું સાચું સૂત્ર કયું છે?",
+    "options": [
+      "માસ × એક્સેલરેશન",
+      "માસ × વેલોસિટી (m v)",
+      "ફોર્સ × સમય",
+      "માસ × અંતર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "માસ × વેલોસિટી (m v)",
+    "explanation": "રેખીય વેલોસિટીમાન P = માસ × વેલોસિટી = m v.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60102",
+    "subject": "Engineering Mechanics",
+    "topic": "9].",
+    "question": "0121. લો ઓફ કન્ઝર્વેશન ઓફ મોમેન્ટમ મુજબ, જ્યારે સિસ્ટમ પર કોઈ બાહ્ય બળ ન લાગતું હોય ત્યારે સિસ્ટમનું કુલ મોમેન્ટમ...",
+    "options": [
+      "શૂન્ય થઈ જાય છે",
+      "સતત વધે છે",
+      "સતત ઘટે છે",
+      "અચળ રહે છે (Constant)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "અચળ રહે છે (Constant)",
+    "explanation": "જો F_ext = 0 હોય, તો સિસ્ટમનું કુલ રેખીય વેલોસિટીમાન સમય સાથે અચળ (સંરક્ષિત) રહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60103",
+    "subject": "Engineering Mechanics",
+    "topic": "મોમેન્ટમ...",
+    "question": "0122. જો કોઈ ફરતા પદાર્થ પર લાગતો બાહ્ય ટોર્ક શૂન્ય હોય, તો તેનું શું અચળ રહે છે?",
+    "options": [
+      "લિનિયર મોમેન્ટમ",
+      "એન્ગ્યુલર મોમેન્ટમ (L = I)",
+      "પોટેન્શિયલ એનર્જી",
+      "લીનિયર વેલોસિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એન્ગ્યુલર મોમેન્ટમ (L = I)",
+    "explanation": "જો T_ext = 0 હોય, તો કોણીય વેલોસિટીમાન સંરક્ષણ મુજબ એન્ગ્યુલર મોમેન્ટમ (L = I) અચળ રહે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60118",
+    "subject": "Engineering Mechanics",
+    "topic": "મોમેન્ટમ...",
+    "question": "0137. ઈમ્પલ્સ-મોમેન્ટમ પ્રિન્સિપલ મુજબ, પદાર્થ પર લાગતો ઈમ્પલ્સ કોના બરાબર હોય છે?",
+    "options": [
+      "મોમેન્ટમમાં થતા ફેરફાર બરાબર (p)",
+      "કાઈનેટિક એનર્જીમાં થતા ફેરફાર બરાબર",
+      "કુલ માસ બરાબર",
+      "એક્સેલરેશન બરાબર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "મોમેન્ટમમાં થતા ફેરફાર બરાબર (p)",
+    "explanation": "ઇમ્પલ્સ-મોમેન્ટમ પ્રમેય મુજબ Impulse J = F t = mv2 - mv1 = Change in linear momentum.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60127",
+    "subject": "Engineering Mechanics",
+    "topic": "મોમેન્ટમ...",
+    "question": "0148. એન્ગ્યુલર મોમેન્ટમ (Angular momentum) નું સમીકરણ કયું છે? (I = મોમેન્ટ ઓફ ઇનર્શિયા, = એન્ગ્યુલર વેલોસિટી)",
+    "options": [
+      "I /",
+      "I",
+      "0.5 I",
+      "m v"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "I",
+    "explanation": "કોણીય વેલોસિટીમાન L = I થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60128",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી)",
+    "question": "0149. લિનિયર મોમેન્ટમ (Linear momentum) નો S.I. એકમ કયો છે?",
+    "options": [
+      "kgm/s (અથવા Ns)",
+      "kgm/s",
+      "N-m",
+      "J/s"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "kgm/s (અથવા Ns)",
+    "explanation": "લિનિયર મોમેન્ટમ P = mv નો એકમ kgm/s અથવા Ns છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60132",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી)",
+    "question": "Impulse કયા change બરાબર છે?",
+    "options": [
+      "Energy",
+      "Linear momentum",
+      "Mass density",
+      "Displacement"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Linear momentum",
+    "explanation": "Expected MCQ: J=p.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60009",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "014. પરફેક્ટ ફ્રેમના એનાલિસિસમાં, લોડ્સને ક્યાં લાગુ પડેલા ધારી લેવામાં આવે છે?",
+    "options": [
+      "માત્ર જોઈન્ટ્સ પર જ",
+      "મેમ્બર્સના મિડ-સ્પાન પર",
+      "મેમ્બર્સ પર સમાન રીતે વિતરિત (uniformly distributed)",
+      "ડાયાગોનલ્સ (diagonals) ની સમાંતર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "માત્ર જોઈન્ટ્સ પર જ",
+    "explanation": "ટ્રસની મૂળભૂત ધારણા મુજબ તમામ બાહ્ય લોડ્સ માત્ર તેના જોઈન્ટ્સ (Nodes) પર જ લાગુ પડે છે તેમ માનવામાં આવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60025",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "032. ફ્રેમ અથવા ટ્રસના સભ્યો (Members) માં કેવા પ્રકારના લોડ જોવા મળે છે?",
+    "options": [
+      "માત્ર બેન્ડિંગ",
+      "માત્ર શિયર",
+      "એક્સિયલ ટેન્શન અથવા કમ્પ્રેશન",
+      "ટોર્ઝન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એક્સિયલ ટેન્શન અથવા કમ્પ્રેશન",
+    "explanation": "આદર્શ ટ્રસના સભ્યો ટુ-ફોર્સ મેમ્બર્સ હોવાથી તેમાં માત્ર અક્ષીય તણાવ (Tension) અથવા દાબ (Compression) બળો જ હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60027",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "034. જો n એ મેમ્બર્સની સંખ્યા હોય અને j એ જોઈન્ટ્સની સંખ્યા હોય, તો પરફેક્ટ ફ્રેમ માટેનું સૂત્ર કયું છે?",
+    "options": [
+      "n = 2j - 1",
+      "n = 2j - 3",
+      "n = 3j - 2",
+      "n = j - 3"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "n = 2j - 3",
+    "explanation": "સ્થિર અને પરફેક્ટ 2D ટ્રસ માટે સભ્યો અને જોઈન્ટ્સ વચ્ચેનું સમીકરણ n = 2j - 3 છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60028",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "035. જો ફ્રેમમાં n < 2j - 3 હોય, તો તે ફ્રેમને શું કહેવાય છે?",
+    "options": [
+      "પરફેક્ટ ફ્રેમ",
+      "રિડન્ડન્ટ ફ્રેમ",
+      "ડેફિસિયન્ટ ફ્રેમ",
+      "રિજિડ ફ્રેમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ડેફિસિયન્ટ ફ્રેમ",
+    "explanation": "જ્યારે જરૂરી કરતાં ઓછા મેમ્બર્સ હોય (n < 2j - 3), ત્યારે તેને ડેફિસિયન્ટ ફ્રેમ (Deficient / Imperfect frame) કહેવાય છે. 226",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60030",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "038. સૌથી સરળ અને મૂળભૂત પરફેક્ટ ફ્રેમ કયા આકારની હોય છે?",
+    "options": [
+      "ચોરસ",
+      "લંબચોરસ",
+      "ત્રિકોણ",
+      "પંચકોણ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ત્રિકોણ",
+    "explanation": "ત્રણ મેમ્બર્સ અને ત્રણ જોઈન્ટ્સ (j=3, n=2(3)-3=3) ધરાવતો ત્રિકોણ (Triangle) એ સૌથી સરળ પરફેક્ટ ફ્રેમ છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60031",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "039. ટ્રસનું એનાલિસિસ કરતી વખતે જોઈન્ટ્સને કેવા માનવામાં આવે છે?",
+    "options": [
+      "રિજિડ જોઇન્ટ",
+      "ફ્રિક્શનરહિત પિન જોઇન્ટ",
+      "વેલ્ડેડ જોઇન્ટ",
+      "ફિક્સ જોઈન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ફ્રિક્શનરહિત પિન જોઇન્ટ",
+    "explanation": "ટ્રસ થિયરી મુજબ તમામ જોઈન્ટ્સ સંપૂર્ણ ઘર્ષણરહિત હિંજ્ડ અથવા પિન જોઈન્ટ્સ (Frictionless pin joints) માનવામાં આવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60032",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "041. ટ્રસના જે મેમ્બરમાં કમ્પ્રેશન ફોર્સ લાગતો હોય, તેને શું કહેવાય છે?",
+    "options": [
+      "ટાઈ",
+      "સ્ટ્રટ (Strut)",
+      "વાયર",
+      "કેબલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સ્ટ્રટ (Strut)",
+    "explanation": "દાબ બળ (Compressive force) સહન કરતા મેમ્બરને સ્ટ્રટ (Strut) અથવા કોલમ કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60033",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "Q43. 4 જોઇન્ટ અને 4 મેમ્બર ધરાવતી લંબચોરસ ફ્રેમ કેવા પ્રકારની ફ્રેમ છે?",
+    "options": [
+      "પરફેક્ટ ફ્રેમ",
+      "ડેફિસિયન્ટ ફ્રેમ",
+      "રિડન્ડન્ટ ફ્રેમ",
+      "મિકેનિઝમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડેફિસિયન્ટ ફ્રેમ",
+    "explanation": "4 જોઈન્ટ માટે જરૂરી મેમ્બર્સ n = 2j - 3 = 2(4) - 3 = 5 હોવા જોઈએ. અહીં 4 મેમ્બર્સ હોવાથી (n < 5) તે ડેફિસિયન્ટ ફ્રેમ છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60034",
+    "subject": "Engineering Mechanics",
+    "topic": "Trusses Frames",
+    "question": "044. કોઈ એક જોઈન્ટ પર માત્ર બે જ મેમ્બર મળતા હોય, અને તે એક સીધી રેખામાં ન હોય, તથા તે જોઈન્ટ પર કોઈ બાહ્ય ફોર્સ ન લાગતો હોય, તો તે બંને મેમ્બરમાં ફોર્સ કેટલો હશે?",
+    "options": [
+      "બંનેમાં સમાન",
+      "શૂન્ય (Zero force members)",
+      "અનંત",
+      "મહત્તમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "શૂન્ય (Zero force members)",
+    "explanation": "જોઈન્ટ સંતુલન (Fx = 0 અને Fy = 0) મુજબ બંને નોન-કોલિનિયર મેમ્બર્સમાં ફોર્સ શૂન્ય (0) થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60035",
+    "subject": "Engineering Mechanics",
+    "topic": "ફોર્સ ન લાગતો હોય, તો તે બંને મેમ્બરમાં ફોર્સ કેટલો હશે?",
+    "question": "Q45. જો કોઈ જોઈન્ટ પર ત્રણ મેમ્બર મળતા હોય, જેમાંથી બે સીધી રેખામાં હોય, અને જોઈન્ટ પર કોઈ બાહ્ય લોડ ન હોય, તો ત્રીજા મેમ્બરમાં ફોર્સ કેટલો હશે?",
+    "options": [
+      "શૂન્ય",
+      "પેલા બે મેમ્બરના સરવાળા જેટલો",
+      "બાહ્ય લોડ જેટલો",
+      "પેરેલલ ફોર્સ જેટલો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "શૂન્ય",
+    "explanation": "કોલિનિયર દિશાને લંબ સંતુલન લેતાં ત્રીજા બિન-સમાંતર મેમ્બરનો ફોર્સ શૂન્ય (Zero) બને છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60037",
+    "subject": "Engineering Mechanics",
+    "topic": "તો ત્રીજા મેમ્બરમાં ફોર્સ કેટલો હશે?",
+    "question": "Q47. મેથડ ઓફ જોઇન્ટ્સ નો ઉપયોગ ટ્રસ એનાલિસિસમાં ક્યારે વધુ અનુકૂળ છે?",
+    "options": [
+      "જ્યારે માત્ર એક મેમ્બરનો ફોર્સ શોધવો હોય",
+      "જ્યારે બધા જ મેમ્બર્સનો ફોર્સ શોધવો હોય",
+      "જ્યારે સેક્શન લેવો હોય",
+      "જ્યારે રિએક્શન શૂન્ય હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જ્યારે બધા જ મેમ્બર્સનો ફોર્સ શોધવો હોય",
+    "explanation": "જ્યારે ટ્રસના તમામ મેમ્બર્સમાં આંતરિક બળો શોધવાના હોય ત્યારે ક્રમિક જોઈન્ટ્સ સોલ્વ કરતી મેથડ ઓફ જોઈન્ટ્સ શ્રેષ્ઠ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60038",
+    "subject": "Engineering Mechanics",
+    "topic": "તો ત્રીજા મેમ્બરમાં ફોર્સ કેટલો હશે?",
+    "question": "048. મેથડ ઓફ સેક્શન્સ નો ઉપયોગ ટ્રસ માટે ક્યારે વધુ અનુકૂળ છે?",
+    "options": [
+      "જ્યારે બધા મેમ્બરના ફોર્સ શોધવા હોય",
+      "જ્યારે માત્ર અમુક ચોક્કસ મેમ્બરમાં જ ફોર્સ શોધવો હોય",
+      "જ્યારે ટ્રસ રિડન્ડન્ટ હોય",
+      "જ્યારે ટ્રસ ડેફિસિયન્ટ હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જ્યારે માત્ર અમુક ચોક્કસ મેમ્બરમાં જ ફોર્સ શોધવો હોય",
+    "explanation": "ટ્રસના મધ્યમાં રહેલા માત્ર થોડા ચોક્કસ મેમ્બર્સના બળો સીધા શોધવા માટે મેથડ ઓફ સેક્શન્સ ઝડપી છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60039",
+    "subject": "Engineering Mechanics",
+    "topic": "તો ત્રીજા મેમ્બરમાં ફોર્સ કેટલો હશે?",
+    "question": "049. જો કોઈ ટ્રસના મેમ્બરમાં ફોર્સની ગણતરી કરતી વખતે જવાબ નેગેટિવ આવે (ધારો કે ગણતરીમાં ટેન્શન પોઝિટિવ લીધું છે), તો તેનો અર્થ શું થાય?",
+    "options": [
+      "મેમ્બરમાં ટેન્શન છે",
+      "મેમ્બરમાં કમ્પ્રેશન છે",
+      "મેમ્બર ડેફિસિયન્ટ છે",
+      "ગણતરી ખોટી છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મેમ્બરમાં કમ્પ્રેશન છે",
+    "explanation": "ધારેલી ટેન્શન દિશાથી ઋણ ચિન્હ આવે તો તેનો અર્થ એ થાય કે મેમ્બરમાં વાસ્તવમાં કમ્પ્રેશન (દાબ બળ) છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60040",
+    "subject": "Engineering Mechanics",
+    "topic": "છે), તો તેનો અર્થ શું થાય?",
+    "question": "050. એક ટ્રસમાં 5 જોઇન્ટ્સ છે. પરફેક્ટ ટ્રસ બનવા માટે ઓછામાં ઓછા કેટલા મેમ્બર્સની જરૂર પડશે?",
+    "options": [
+      "5",
+      "7",
+      "10",
+      "13"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "7",
+    "explanation": "m = 2j - 3 = 2(5) - 3 = 10 - 3 = 7 મેમ્બર્સ.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60041",
+    "subject": "Engineering Mechanics",
+    "topic": "છે), તો તેનો અર્થ શું થાય?",
+    "question": "051. જો જોઇન્ટ્સની સંખ્યા j અને મેમ્બર્સની સંખ્યા m વચ્ચે નીચે મુજબનો સંબંધ હોય, તો ફ્રેમ્ડ સ્ટ્રક્ચરને પરફેક્ટ કહેવાય છેઃ",
+    "options": [
+      "m = 2j - 3",
+      "m = 3j - 3",
+      "m = 2j - 1",
+      "m = j - 2"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "m = 2j - 3",
+    "explanation": "પરફેક્ટ 2D ફ્રેમ માટે પ્રમાણભૂત શરત m = 2j - 3 છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60042",
+    "subject": "Engineering Mechanics",
+    "topic": "કહેવાય છેઃ",
+    "question": "Q52. ટ્રસ એનાલિસિસમાં મેથડ ઓફ સેક્શન્સનો ઉપયોગ કરતી વખતે, સેક્શન લાઈન વધુમાં વધુ કેટલા અજ્ઞાત ફોર્સવાળા મેમ્બર્સમાંથી પસાર થવી જોઈએ?",
+    "options": [
+      "એક",
+      "બે",
+      "ત્રણ",
+      "ચાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ત્રણ",
+    "explanation": "2D સમતલમાં 3 સંતુલન સમીકરણો (Fx=0, Fy=0, M=0) હોવાથી સેક્શન લાઇન વધુમાં વધુ 3 અજ્ઞાત મેમ્બર્સને કાપવી જોઈએ.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60044",
+    "subject": "Engineering Mechanics",
+    "topic": "મેમ્બર્સમાંથી પસાર થવી જોઈએ?",
+    "question": "054. જો એક સરળ ત્રિકોણાકાર ટ્રસમાં ત્રણ જોઈન્ટ્સ હોય, તો તે પરફેક્ટ ટ્રસ બનવા માટે કેટલા મેમ્બર હોવા જોઈએ?",
+    "options": [
+      "બે",
+      "ત્રણ",
+      "ચાર",
+      "પાંચ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ત્રણ",
+    "explanation": "m = 2j - 3 = 2(3) - 3 = 3 મેમ્બર્સ.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60046",
+    "subject": "Engineering Mechanics",
+    "topic": "મેમ્બર્સમાંથી પસાર થવી જોઈએ?",
+    "question": "056. ટ્રસના કમ્પ્રેશન મેમ્બર (સ્ટ્રટ) માં અતિશય લોડ આવવાથી તે કઈ રીતે ફેલ થઈ શકે છે?",
+    "options": [
+      "ટેન્સાઈલ ફ્રેક્ચર",
+      "ટોર્ઝનલ શીયર",
+      "બકલિંગ (Buckling)",
+      "પિટિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બકલિંગ (Buckling)",
+    "explanation": "પાતળા કમ્પ્રેશન મેમ્બર્સ (સ્ટ્રટ્સ) વધુ પડતા અક્ષીય પ્રેશર હેઠળ લેટરલ બકલિંગ (વાંકા વળી જવા) થી ફેલ થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60047",
+    "subject": "Engineering Mechanics",
+    "topic": "મેમ્બર્સમાંથી પસાર થવી જોઈએ?",
+    "question": "057. ટ્રસનું વિશ્લેષણ કરતી વખતે એવું માનવામાં આવે છે કે ફોર્સ અથવા લોડ માત્ર ક્યાં લાગે છે?",
+    "options": [
+      "મેમ્બરની મધ્યમાં",
+      "માત્ર જોઇન્ટ્સ પર",
+      "મેમ્બરની લંબાઈ પર સમાન રીતે",
+      "માત્ર સપોર્ટ પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "માત્ર જોઇન્ટ્સ પર",
+    "explanation": "ટ્રસના સભ્યોમાં બેન્ડિંગ મોમેન્ટ ન બને તે માટે લોડ્સ માત્ર જોઈન્ટ્સ (Nodes) પર જ લાગુ થાય છે તેમ મનાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60055",
+    "subject": "Engineering Mechanics",
+    "topic": "મેમ્બર્સમાંથી પસાર થવી જોઈએ?",
+    "question": "065. આકૃતિમાં દર્શાવ્યા મુજબ સમાન સાઈઝના બે સ્ટીલ ટ્રસ XY અને YZ, 200 N નો લોડ સપોર્ટ કરે છે. ટ્રસની લંબાઈ 1m છે. ટ્રસ XY માં ફોર્સ (ન્યૂટનમાં) કેટલો હશે?",
+    "options": [
+      "100 N",
+      "200 N",
+      "150 N",
+      "50 N"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "200 N",
+    "explanation": "જોઈન્ટ Y આગળ સંતુલન લેતાં: 2 F_XY sin(30) = 200 => 2 F_XY 0.5 = 200 => F_XY = 200 N (Tension).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60133",
+    "subject": "Engineering Mechanics",
+    "topic": "1m છે. ટ્રસ XY માં ફોર્સ (ન્યૂટનમાં) કેટલો હશે?",
+    "question": "Ideal pin-jointed trussમાં loads ક્યાં act કરે છે?",
+    "options": [
+      "Midspan of every member",
+      "Joints",
+      "Member centrelines randomly",
+      "Supports only"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Joints",
+    "explanation": "Expected MCQ: Truss analysis assumes external loads at joints and two-force members.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60137",
+    "subject": "Engineering Mechanics",
+    "topic": "1m છે. ટ્રસ XY માં ફોર્સ (ન્યૂટનમાં) કેટલો હશે?",
+    "question": "0126. ફ્રેમમાં ફોર્સિસ શોધવા માટે નીચેનામાંથી કઈ એનાલિટિકલ મેથડ છે?",
+    "options": [
+      "મેથડ ઓફ પિન્સ",
+      "મેથડ ઓફ ફ્રેમ્સ",
+      "મેથડ ઓફ જોઇન્ટ્સ",
+      "મેથડ ઓફ હિન્જીસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મેથડ ઓફ જોઇન્ટ્સ",
+    "explanation": "ટ્રસના સભ્યોમાં આંતરિક બળો શોધવા મેથડ ઓફ જોઈન્ટ્સ (Method of Joints) અને મેથડ ઓફ સેક્શન્સ વપરાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60146",
+    "subject": "Engineering Mechanics",
+    "topic": "1m છે. ટ્રસ XY માં ફોર્સ (ન્યૂટનમાં) કેટલો હશે?",
+    "question": "040. ટ્રસના જે મેમ્બરમાં ટેન્શન ફોર્સ લાગતો હોય, તેને શું કહેવાય છે?",
+    "options": [
+      "સ્ટ્રટ",
+      "ટાઈ (Tie)",
+      "બીમ",
+      "કોલમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ટાઈ (Tie)",
+    "explanation": "તણાવ બળ (Tensile force) સહન કરતા મેમ્બરને ટાઇ (Tie) કહેવાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60053",
+    "subject": "Engineering Mechanics",
+    "topic": "Kinematics of Particles",
+    "question": "063. કિનેમેટિક્સ (Kinematics) માં મુખ્યત્વે કોનો અભ્યાસ કરવામાં આવે છે?",
+    "options": [
+      "ફોર્સને ધ્યાનમાં લીધા વિના માત્ર ગતિનો",
+      "ગતિ અને તેને ઉત્પન્ન કરતા ફોર્સ બંનેનો",
+      "માત્ર સ્થિર પદાર્થોનો",
+      "માત્ર ફ્લુઇડ પદાર્થોનો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ફોર્સને ધ્યાનમાં લીધા વિના માત્ર ગતિનો",
+    "explanation": "ગતિ પેદા કરતાં બળોને ધ્યાને લીધા વગર માત્ર સ્થાનાંતર, વેલોસિટી અને પ્રવેલોસિટીના ભૌમિતિક સંબંધોનો અભ્યાસ એટલે કિનેમેટિક્સ. 230",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60054",
+    "subject": "Engineering Mechanics",
+    "topic": "Kinematics of Particles",
+    "question": "064. ડિસ્પ્લેસમેન્ટમાં થતા ફેરફારના દરને શું કહેવામાં આવે છે?",
+    "options": [
+      "એક્સેલરેશન",
+      "વેલોસિટી",
+      "મોમેન્ટમ",
+      "ઈમ્પલ્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વેલોસિટી",
+    "explanation": "સમય સાથે સ્થાનાંતરમાં થતા ફેરફારના દરને વેલોસિટી (Velocity = ds/dt) કહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60056",
+    "subject": "Engineering Mechanics",
+    "topic": "Kinematics of Particles",
+    "question": "067. જો કણની વેલોસિટી v અને ડિસ્પ્લેસમેન્ટ s હોય, તો એક્સેલરેશન a નું સાચું સમીકરણ કયું છે?",
+    "options": [
+      "v (dv/ds)",
+      "s (dv/dt)",
+      "dv/ds",
+      "v (ds/dt)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "v (dv/ds)",
+    "explanation": "a = dv/dt = (dv/ds) (ds/dt) = v (dv/ds).",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60057",
+    "subject": "Engineering Mechanics",
+    "topic": "Kinematics of Particles",
+    "question": "068. સમયની સાપેક્ષે ડિસ્પ્લેસમેન્ટનું દ્વિતીય વિકલન શું દર્શાવે છે?",
+    "options": [
+      "સ્પીડ",
+      "વેલોસિટી",
+      "એક્સેલરેશન",
+      "ફોર્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એક્સેલરેશન",
+    "explanation": "સ્થાનાંતરનું સમયની સાપેક્ષે બીજું વિકલન ds/dt પ્રવેલોસિટી (Acceleration) દર્શાવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60058",
+    "subject": "Engineering Mechanics",
+    "topic": "Kinematics of Particles",
+    "question": "069. શક્ય તેટલો સૌથી લાંબો જમ્પ લગાવવા માટે, એથ્લેટે જમીન સાથે કેટલાનો એંગલ બનાવવો જોઈએ?",
+    "options": [
+      "જમીન સાથે 90 ડિગ્રી",
+      "જમીન સાથે 60 ડિગ્રી",
+      "જમીન સાથે 45 ડિગ્રી",
+      "જમીન સાથે 30 ડિગ્રી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "જમીન સાથે 45 ડિગ્રી",
+    "explanation": "મહત્તમ હોરિઝોન્ટલ રેન્જ R = (u sin 2)/g માટે sin(2) = 1 થતાં પ્રોજેક્શન એંગલ = 45 હોવો જોઈએ.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60059",
+    "subject": "Engineering Mechanics",
+    "topic": "Kinematics of Particles",
+    "question": "070. વેલોસિટી-ટાઈમ (v-t) ગ્રાફની નીચે ઘેરાયેલો વિસ્તાર શું દર્શાવે છે?",
+    "options": [
+      "કુલ કાપેલું અંતર કે ડિસ્પ્લેસમેન્ટ",
+      "એક્સેલરેશન",
+      "પાવર",
+      "ફોર્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કુલ કાપેલું અંતર કે ડિસ્પ્લેસમેન્ટ",
+    "explanation": "v dt = s હોવાથી વેલોસિટી-ટાઇમ ગ્રાફ નીચેનો વિસ્તાર કાપેલું અંતર અથવા ડિસ્પ્લેસમેન્ટ દર્શાવે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60060",
+    "subject": "Engineering Mechanics",
+    "topic": "Kinematics of Particles",
+    "question": "071. જો બોડી યુનિફોર્મ (અચળ) વેલોસિટીથી ગતિ કરતી હોય, તો તેનું એક્સેલરેશન કેટલું હોય છે?",
+    "options": [
+      "મહત્તમ",
+      "એક સરખું વધતું",
+      "શૂન્ય",
+      "નેગેટિવ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "વેલોસિટીમાં કોઈ ફેરફાર થતો ન હોવાથી (dv = 0), પ્રવેલોસિટી a = dv/dt = 0 (શૂન્ય) હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60061",
+    "subject": "Engineering Mechanics",
+    "topic": "Kinematics of Particles",
+    "question": "072. એક કણ સ્થિર અવસ્થામાંથી ગતિ શરૂ કરી 5 m/s ના અચળ એક્સેલરેશનથી ગતિ કરે છે, તો 5 સેકન્ડમાં તેણે કેટલું અંતર કાપ્યું હશે?",
+    "options": [
+      "25 m",
+      "62.5 m",
+      "125 m",
+      "10 m"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "62.5 m",
+    "explanation": "s = ut + 1/2 at = 0 + 1/2 × 5 × (5) = 1/2 × 5 × 25 = 62.5 m.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60062",
+    "subject": "Engineering Mechanics",
+    "topic": "અંતર કાપ્યું હશે?",
+    "question": "Q73. શૂન્યાવકાશમાં (vacuum) સમાન ઊંચાઈથી પડતા અલગ અલગ વજનના પદાર્થો જમીન પર ક્યારે પહોંચશે?",
+    "options": [
+      "ભારે પદાર્થ પહેલાં પહોંચશે",
+      "હલકો પદાર્થ પહેલાં પહોંચશે",
+      "બંને એક જ સમયે પહોંચશે",
+      "અનિશ્ચિત છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બંને એક જ સમયે પહોંચશે",
+    "explanation": "શૂન્યાવકાશમાં હવાનો અવરોધ ન હોવાથી તમામ પદાર્થો પર સમાન ગુરુત્વ પ્રવેલોસિટી (g) લાગે છે, જેથી t = (2h/g) મુજબ બંને એક જ સમયે પહોંચશે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60063",
+    "subject": "Engineering Mechanics",
+    "topic": "અંતર કાપ્યું હશે?",
+    "question": "075. પ્રોજેક્ટાઈલ મોશનમાં પદાર્થનો ગતિપથ (trajectory) કયા આકારનો હોય છે?",
+    "options": [
+      "સીધી રેખા",
+      "હાઈપરબોલા",
+      "પેરાબોલા",
+      "વર્તુળ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પેરાબોલા",
+    "explanation": "પ્રોજેક્ટાઇલ ગતિનું પથ સમીકરણ y = x tan - (gx)/(2u cos ) પરવલય એટલે કે પેરાબોલા (Parabola) દર્શાવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60064",
+    "subject": "Engineering Mechanics",
+    "topic": "અંતર કાપ્યું હશે?",
+    "question": "Q77. પ્રોજેક્ટાઈલ મોશનમાં મહત્તમ હોરિઝોન્ટલ રેન્જ મેળવવા માટે પ્રોજેક્શન એન્ગલ કેટલો હોવો જોઈએ?",
+    "options": [
+      "30",
+      "45",
+      "60",
+      "90"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "45",
+    "explanation": "મહત્તમ રેન્જ R = (u sin 2)/g માટે sin(2) = 1 થતાં પ્રોજેક્શન એંગલ = 45 હોવો જોઈએ.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60066",
+    "subject": "Engineering Mechanics",
+    "topic": "અંતર કાપ્યું હશે?",
+    "question": "Q79. જ્યારે કણ વર્તુળાકાર પથ પર અચળ ઝડપે ગતિ કરે છે, ત્યારે નોર્મલ એક્સેલરેશનની દિશા હંમેશા કઈ તરફ હોય છે?",
+    "options": [
+      "ગતિની દિશામાં",
+      "ગતિની વિરુદ્ધ દિશામાં",
+      "વર્તુળના કેન્દ્ર તરફ",
+      "કેન્દ્રથી દૂર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "વર્તુળના કેન્દ્ર તરફ",
+    "explanation": "વર્તુળાકાર ગતિમાં કેન્દ્રગામી અથવા નોર્મલ પ્રવેલોસિટી હંમેશા ત્રિજ્યાવર્તી અને વર્તુળના કેન્દ્ર તરફની દિશામાં હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60067",
+    "subject": "Engineering Mechanics",
+    "topic": "અંતર કાપ્યું હશે?",
+    "question": "080. વક્ર પથ પર ગતિ કરતા કણ માટે નોર્મલ એક્સેલરેશન (an) નું સૂત્ર શું છે? (r = ત્રિજ્યા)",
+    "options": [
+      "v / r",
+      "v / r",
+      "v / r",
+      "v r"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "v / r",
+    "explanation": "નોર્મલ (કેન્દ્રગામી) પ્રવેલોસિટી an = v/r = r થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60068",
+    "subject": "Engineering Mechanics",
+    "topic": "અંતર કાપ્યું હશે?",
+    "question": "081. બે કાર A અને B એક જ દિશામાં અનુક્રમે 60 km/h અને 40 km/h ની ઝડપે ગતિ કરે છે. તો કાર B ની સાપેક્ષે કાર A ની રિલેટિવ વેલોસિટી કેટલી હશે?",
+    "options": [
+      "100 km/h",
+      "60 km/h",
+      "20 km/h",
+      "40 km/h"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "20 km/h",
+    "explanation": "સમાન દિશામાં ગતિ માટે સાપેક્ષ વેલોસિટી V_AB = V_A - V_B = 60 - 40 = 20 km/h.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60075",
+    "subject": "Engineering Mechanics",
+    "topic": "રિલેટિવ વેલોસિટી કેટલી હશે?",
+    "question": "090. એન્ગ્યુલર એક્સેલરેશન () નો SI એકમ કયો છે?",
+    "options": [
+      "rad/s",
+      "rad/s",
+      "m/s",
+      "m/s"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "rad/s",
+    "explanation": "કોણીય પ્રવેલોસિટી = d/dt નો SI એકમ રેડિયન પ્રતિ સેકન્ડ સ્ક્વેર (rad/s) છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60076",
+    "subject": "Engineering Mechanics",
+    "topic": "રિલેટિવ વેલોસિટી કેટલી હશે?",
+    "question": "091. એક મોટરની શાફ્ટ અચળ 600 rpm થી ફરે છે, તો તેની એન્ગ્યુલર વેલોસિટી કેટલી થશે?",
+    "options": [
+      "10 rad/s",
+      "20 rad/s",
+      "30 rad/s",
+      "60 rad/s"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "20 rad/s",
+    "explanation": "= 2N / 60 = (2 × 600) / 60 = 20 rad/s.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60079",
+    "subject": "Engineering Mechanics",
+    "topic": "રિલેટિવ વેલોસિટી કેટલી હશે?",
+    "question": "095. કોરિઓલિસ એક્સેલરેશનનું મૂલ્ય કેટલું હોય છે? (v = લીનિયર વેલોસિટી અને = એન્ગ્યુલર વેલોસિટી)",
+    "options": [
+      "v",
+      "2v",
+      "v /",
+      "v"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "2v",
+    "explanation": "કોરિઓલિસ પ્રવેલોસિટી ઘટકનું મૂલ્ય ac = 2v થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60080",
+    "subject": "Engineering Mechanics",
+    "topic": "રિલેટિવ વેલોસિટી કેટલી હશે?",
+    "question": "096. સમય-ડિસ્પ્લેસમેન્ટ ગ્રાફનો ઢાળ (slope) શું દર્શાવે છે?",
+    "options": [
+      "વેલોસિટી",
+      "એક્સેલરેશન",
+      "ફોર્સ",
+      "વર્ક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "વેલોસિટી",
+    "explanation": "s-t ગ્રાફનો ઢાળ ds/dt એ કણનો તત્કાલીન વેલોસિટી (Velocity) દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60082",
+    "subject": "Engineering Mechanics",
+    "topic": "રિલેટિવ વેલોસિટી કેટલી હશે?",
+    "question": "098. સમય-વેલોસિટી ગ્રાફનો ઢાળ (slope) શું દર્શાવે છે?",
+    "options": [
+      "ડિસ્પ્લેસમેન્ટ",
+      "એક્સેલરેશન",
+      "મોમેન્ટમ",
+      "ટોર્ક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એક્સેલરેશન",
+    "explanation": "v-t ગ્રાફનો ઢાળ dv/dt એ કણનો પ્રવેલોસિટી (Acceleration) દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60083",
+    "subject": "Engineering Mechanics",
+    "topic": "રિલેટિવ વેલોસિટી કેટલી હશે?",
+    "question": "099. ટેન્જેન્શિયલ એક્સેલરેશન (at) અને એન્ગ્યુલર એક્સેલરેશન () વચ્ચેનો સંબંધ કયો છે?",
+    "options": [
+      "at = r /",
+      "at = r",
+      "at = / r",
+      "at = r"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "at = r",
+    "explanation": "સ્પર્શીય પ્રવેલોસિટી અને કોણીય પ્રવેલોસિટી વચ્ચેનો સંબંધ at = r છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60084",
+    "subject": "Engineering Mechanics",
+    "topic": "રિલેટિવ વેલોસિટી કેટલી હશે?",
+    "question": "Q100. જો બે કણો એકબીજાની વિરુદ્ધ દિશામાં સમાન ઝડપ V થી આવતા હોય, તો એક કણની સાપેક્ષે બીજા કણની રિલેટિવ વેલોસિટી કેટલી થશે?",
+    "options": [
+      "શૂન્ય",
+      "V",
+      "2V",
+      "V/2"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "2V",
+    "explanation": "પરસ્પર વિરુદ્ધ દિશામાં ગતિ માટે સાપેક્ષ વેલોસિટી V_rel = V - (-V) = 2V થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60087",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી કેટલી થશે?",
+    "question": "0103. વક્ર પથ પર ગતિ કરતા કણના વેલોસિટી વેક્ટરની દિશા હંમેશા કઈ બાજુ હોય છે?",
+    "options": [
+      "પથની અંદર તરફ",
+      "પથની બહાર તરફ",
+      "પથના સ્પર્શક (ટેન્જેન્ટ) ની દિશામાં",
+      "પથને લંબરૂપ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પથના સ્પર્શક (ટેન્જેન્ટ) ની દિશામાં",
+    "explanation": "વક્રાકાર પથ પર કોઈપણ ક્ષણે વેલોસિટી સદિશ હંમેશા તે બિંદુએ દોરેલા સ્પર્શક (Tangent to path) ની દિશામાં હોય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60088",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી કેટલી થશે?",
+    "question": "0104. ગતિના સમીકરણ v = u + at માં u શું દર્શાવે છે?",
+    "options": [
+      "અંતિમ વેલોસિટી",
+      "પ્રારંભિક વેલોસિટી",
+      "કુલ સમય",
+      "ડીસેલરેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પ્રારંભિક વેલોસિટી",
+    "explanation": "સમીકરણ v = u + at માં 'u' પ્રારંભિક વેલોસિટી (Initial velocity) અને 'v' અંતિમ વેલોસિટી દર્શાવે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60089",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી કેટલી થશે?",
+    "question": "0105. જો ગતિની દિશા અને એક્સેલરેશનની દિશા એકબીજાથી વિરુદ્ધ હોય, તો તેને શું કહેવાય છે?",
+    "options": [
+      "પોઝિટિવ એક્સેલરેશન",
+      "ડિસેલરેશન અથવા રીટાર્ડેશન",
+      "કોન્સ્ટન્ટ વેલોસિટી",
+      "ઝીરો એક્સેલરેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડિસેલરેશન અથવા રીટાર્ડેશન",
+    "explanation": "વેલોસિટી ઘટાડતા ઋણ પ્રવેલોસિટીને ડિસેલરેશન અથવા રીટાર્ડેશન (Deceleration / Retardation) કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60091",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી કેટલી થશે?",
+    "question": "0108. જો ds/dt નું મૂલ્ય ઋણ (negative) હોય, તો કણની ગતિ કેવી ગણાય?",
+    "options": [
+      "ધીમી પડતી (Retarded motion)",
+      "ઝડપી થતી",
+      "અચળ",
+      "શૂન્ય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ધીમી પડતી (Retarded motion)",
+    "explanation": "પ્રવેલોસિટી a = ds/dt ઋણ હોવાનો અર્થ એ છે કે કણ રીટાર્ડેશન અનુભવે છે અને તેની ગતિ ધીમી પડી રહી છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60093",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી કેટલી થશે?",
+    "question": "Q111. જો કણ સ્થિર અવસ્થામાંથી ગતિ શરૂ કરી t સેકન્ડમાં s અંતર કાપે, તો તેની સરેરાશ વેલોસિટી કેટલી થશે?",
+    "options": [
+      "2s / t",
+      "s / t",
+      "s t",
+      "0.5 (s / t)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "s / t",
+    "explanation": "સરેરાશ વેલોસિટી V_avg = કુલ સ્થાનાંતર / કુલ સમય = s / t.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60094",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી કેટલી થશે?",
+    "question": "0113. જો એક કણ વર્તુળાકાર પથ પર ગતિ કરતો હોય અને તેની ઝડપ સતત બદલાતી હોય, તો તેના પર કયા એક્સેલરેશન કામ કરતા હોય છે?",
+    "options": [
+      "માત્ર નોર્મલ એક્સેલરેશન",
+      "માત્ર ટેન્જેન્શિયલ એક્સેલરેશન",
+      "નોર્મલ અને ટેન્જેન્શિયલ બંને એક્સેલરેશન",
+      "શૂન્ય એક્સેલરેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "નોર્મલ અને ટેન્જેન્શિયલ બંને એક્સેલરેશન",
+    "explanation": "દિશા બદલાવાથી નોર્મલ પ્રવેલોસિટી (an = v/r) અને ઝડપ બદલાવાથી ટેન્જેન્શિયલ પ્રવેલોસિટી (at = dv/dt) બંને વર્ક કરે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60122",
+    "subject": "Engineering Mechanics",
+    "topic": "કરતા હોય છે?",
+    "question": "0142. જ્યારે કોઈ પાર્ટીકલ સર્ક્યુલર પાથ પર યુનિફોર્મ વેલોસિટીથી ગતિ કરતો હોય, ત્યારે પાર્ટીકલ પાસે:",
+    "options": [
+      "માત્ર ટેન્જેન્શિયલ એક્સેલરેશન હોય છે",
+      "માત્ર સેન્ટ્રિપેટલ (નોર્મલ) એક્સેલરેશન હોય છે",
+      "ટેન્જેન્શિયલ અને સેન્ટ્રિપેટલ બંને એક્સેલરેશન હોય છે",
+      "આપેલ વિકલ્પોમાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "માત્ર સેન્ટ્રિપેટલ (નોર્મલ) એક્સેલરેશન હોય છે",
+    "explanation": "અચળ ઝડપ હોવાથી at = dv/dt = 0 થાય છે, પરંતુ દિશા બદલાતી હોવાથી માત્ર કેન્દ્રગામી (Centripetal/Normal an = v/r) પ્રવેલોસિટી હાજર રહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60134",
+    "subject": "Engineering Mechanics",
+    "topic": "કરતા હોય છે?",
+    "question": "Tangential acceleration કયા change સાથે જોડાયેલ છે?",
+    "options": [
+      "Direction only",
+      "Speed magnitude",
+      "Mass",
+      "Density"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Speed magnitude",
+    "explanation": "Expected MCQ: at=dv/dt.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60148",
+    "subject": "Engineering Mechanics",
+    "topic": "કરતા હોય છે?",
+    "question": "066. વેલોસિટીમાં સમયની સાપેક્ષે થતા ફેરફારના દરને શું કહે છે?",
+    "options": [
+      "ડિસ્પ્લેસમેન્ટ",
+      "સ્પીડ",
+      "એક્સેલરેશન",
+      "વર્ક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એક્સેલરેશન",
+    "explanation": "સમય સાથે વેલોસિટીમાં થતા ફેરફારના દરને પ્રવેલોસિટી (Acceleration = dv/dt) કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60150",
+    "subject": "Engineering Mechanics",
+    "topic": "કરતા હોય છે?",
+    "question": "076. પ્રોજેક્ટાઈલની ફ્લાઈટ દરમિયાન કયો વેલોસિટી ઘટક હંમેશા અચળ રહે છે?",
+    "options": [
+      "વર્ટિકલ ઘટક",
+      "હોરિઝોન્ટલ ઘટક",
+      "રિઝલ્ટન્ટ વેલોસિટી",
+      "આપેલ તમામ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હોરિઝોન્ટલ ઘટક",
+    "explanation": "હવાના અવરોધને અવગણતાં આડી દિશામાં કોઈ પ્રવેલોસિટી લાગતો ન હોવાથી (ax = 0) હોરિઝોન્ટલ વેલોસિટી ઘટક (u cos ) સમગ્ર ગતિ દરમિયાન અચળ રહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60153",
+    "subject": "Engineering Mechanics",
+    "topic": "કરતા હોય છે?",
+    "question": "Q94. જ્યારે કોઈ કણ ફરતી (rotating) લિંક પર ગતિ કરતો હોય, ત્યારે ઉત્પન્ન થતા એક્સેલરેશન ઘટકને શું કહેવાય છે?",
+    "options": [
+      "નોર્મલ એક્સેલરેશન",
+      "ટેન્જેન્શિયલ એક્સેલરેશન",
+      "કોરિઓલિસ એક્સેલરેશન",
+      "ગ્રેવિટેશનલ એક્સેલરેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોરિઓલિસ એક્સેલરેશન",
+    "explanation": "ફરતી ફ્રેમ પર રેખીય સ્લાઇડિંગ ગતિ કરતી વખતે કોરિઓલિસ પ્રવેલોસિટી (Coriolis acceleration) ઉત્પન્ન થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60013",
+    "subject": "Engineering Mechanics",
+    "topic": "Plane Motion of Rigid Bodies",
+    "question": "019. જનરલ પ્લેન મોશનમાં ફ્રી-બોડી ડાયાગ્રામનો ઉપયોગ શેના માટે થાય છે?",
+    "options": [
+      "બોડીની વેલોસિટી અને તેના મોશનને દર્શાવવા",
+      "બહારથી લગાવેલા ફોર્સિસ અને પોઈન્ટ ઓફ એપ્લિકેશન દર્શાવવા",
+      "મોશનમાં રહેલી બોડીનું એક્સેલરેશન દર્શાવવા",
+      "બોડીનું એંગ્યુલર ડિસ્પ્લેસમેન્ટ દર્શાવવા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બહારથી લગાવેલા ફોર્સિસ અને પોઈન્ટ ઓફ એપ્લિકેશન દર્શાવવા",
+    "explanation": "FBD બોડી પર લાગતા તમામ બાહ્ય બળો, કપલ્સ અને તેમના એપ્લિકેશન બિંદુઓને દર્શાવવા વપરાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60065",
+    "subject": "Engineering Mechanics",
+    "topic": "Plane Motion of Rigid Bodies",
+    "question": "Q78. L લંબાઈ અને M માસ ધરાવતા એક પાતળા સળિયા (thin rod) નો, તેની કોઈ એક ધારમાંથી પસાર થતી અને સળિયાને લંબ ધરી પર મોમેન્ટ ઓફ ઈનર્શિયા કેટલો હશે?",
+    "options": [
+      "ML / 12",
+      "ML / 16",
+      "ML / 3",
+      "ML / 9"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ML / 3",
+    "explanation": "સળિયાના છેડેથી લંબ અક્ષ પર મોમેન્ટ ઓફ ઇનર્શિયા I = ML/3 થાય છે (કેન્દ્રમાંથી ML/12 હોય છે).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60069",
+    "subject": "Engineering Mechanics",
+    "topic": "લંબ ધરી પર મોમેન્ટ ઓફ ઈનર્શિયા કેટલો હશે?",
+    "question": "082. જો કોઈ રિજિડ બોડી એવી રીતે ગતિ કરે કે તેના કોઈપણ બે કણોને જોડતી રેખા હંમેશા તેની પ્રારંભિક સ્થિતિને સમાંતર રહે, તો તે કઈ ગતિ છે?",
+    "options": [
+      "રોટેશન",
+      "ટ્રાન્સલેશન",
+      "ઓસિલેશન",
+      "જનરલ પ્લેન મોશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ટ્રાન્સલેશન",
+    "explanation": "જ્યારે બોડી પરની રેખાઓ હંમેશા પોતાની મૂળ દિશાને સમાંતર રહે ત્યારે તે શુદ્ધ ટ્રાન્સલેટરી મોશન (Translation) કહેવાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60071",
+    "subject": "Engineering Mechanics",
+    "topic": "રહે, તો તે કઈ ગતિ છે?",
+    "question": "Q84. રિજિડ બોડીના શુદ્ધ રોટેશન (pure rotation) દરમિયાન, ફરવાની ધરી (axis of rotation) પર આવેલા કણોની વેલોસિટી કેટલી હોય છે?",
+    "options": [
+      "મહત્તમ",
+      "અચળ",
+      "શૂન્ય",
+      "ત્રિજ્યા જેટલી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "v = r મુજબ રોટેશન અક્ષ પર ત્રિજ્યા r = 0 હોવાથી અક્ષ પરના કણોનો રેખીય વેલોસિટી શૂન્ય (0) હોય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60072",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી કેટલી હોય છે?",
+    "question": "085. રિજિડ બોડીની ગતિમાં એન્ગ્યુલર વેલોસિટી અને લીનિયર વેલોસિટી v વચ્ચેનો સાચો સંબંધ કયો છે?",
+    "options": [
+      "v = r /",
+      "v = / r",
+      "v = r",
+      "v = r"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "v = r",
+    "explanation": "રેખીય વેલોસિટી અને કોણીય વેલોસિટી વચ્ચેનો પ્રમાણભૂત સંબંધ v = r છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60074",
+    "subject": "Engineering Mechanics",
+    "topic": "વેલોસિટી કેટલી હોય છે?",
+    "question": "Q89. કેનેડીના પ્રમેય (Kennedy's theorem) અનુસાર, જો ત્રણ બોડી પ્લેન મોશનમાં હોય, તો તેમના ત્રણેય ઇન્સ્ટન્ટેનિયસ સેન્ટર્સ ક્યાં આવેલા હોય છે?",
+    "options": [
+      "એક જ બિંદુ પર",
+      "ત્રિકોણના ત્રણ ખૂણા પર",
+      "એક જ સીધી રેખા પર (collinear)",
+      "એકબીજાને લંબ રૂપે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એક જ સીધી રેખા પર (collinear)",
+    "explanation": "કેનેડીના થિયરમ (Three Centres Theorem) મુજબ ત્રણ બોડીના ત્રણ સંબંધિત ઇન્સ્ટન્ટેનિયસ સેન્ટર્સ એક જ સીધી રેખા પર (Collinear) સ્થિત હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60078",
+    "subject": "Engineering Mechanics",
+    "topic": "ઇન્સ્ટન્ટેનિયસ સેન્ટર્સ ક્યાં આવેલા હોય છે?",
+    "question": "093. જો ગતિ કરતી રિજિક બોડીની એન્ગ્યુલર વેલોસિટી અચળ હોય, તો તેનું એન્ગ્યુલર એક્સેલરેશન કેટલું થશે?",
+    "options": [
+      "મહત્તમ",
+      "શૂન્ય",
+      "અચળ",
+      "લીનિયર એક્સેલરેશન જેટલું"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "શૂન્ય",
+    "explanation": "અચળ કોણીય વેલોસિટી ( = const) માટે કોણીય પ્રવેલોસિટી = d/dt = 0 (શૂન્ય) થાય.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60092",
+    "subject": "Engineering Mechanics",
+    "topic": "ઇન્સ્ટન્ટેનિયસ સેન્ટર્સ ક્યાં આવેલા હોય છે?",
+    "question": "0109. રોટેશનલ ગતિ કરતા રિજિક બોડી માટે કાઈનેટિક એનર્જી (Kinetic energy) નું સૂત્ર કયું છે?",
+    "options": [
+      "0.5 mv",
+      "0.5 I",
+      "I",
+      "m v"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "0.5 I",
+    "explanation": "રોટેશન કરતી બોડીની ગતિઊર્જા KE_rot = 0.5 I થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60095",
+    "subject": "Engineering Mechanics",
+    "topic": "ઇન્સ્ટન્ટેનિયસ સેન્ટર્સ ક્યાં આવેલા હોય છે?",
+    "question": "0114. ઈન્સ્ટન્ટેનિયસ સેન્ટર ઓફ રોટેશન એટલે શું?",
+    "options": [
+      "એવું બિંદુ જે હંમેશા સ્થિર જ રહે છે",
+      "એવું બિંદુ જેની સાપેક્ષે બોડી તે ક્ષણે માત્ર રોટેશન કરતી હોય તેવું માની શકાય",
+      "બોડીનું સેન્ટર ઓફ ગ્રેવિટી",
+      "પૃથ્વીનું કેન્દ્ર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એવું બિંદુ જેની સાપેક્ષે બોડી તે ક્ષણે માત્ર રોટેશન કરતી હોય તેવું માની શકાય",
+    "explanation": "પ્લેન મોશન કરતી બોડી માટે ચોક્કસ ક્ષણે જે બિંદુની સાપેક્ષે ગતિ શુદ્ધ રોટેશન જેવી વર્તે તેને ઇન્સ્ટન્ટેનિયસ સેન્ટર કહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60152",
+    "subject": "Engineering Mechanics",
+    "topic": "ઇન્સ્ટન્ટેનિયસ સેન્ટર્સ ક્યાં આવેલા હોય છે?",
+    "question": "088. સ્લિપિંગ વગર રોલિંગ કરતા પૈડાના જમીન સાથે સંપર્કમાં રહેલા બિંદુ (point of contact) ની ઈન્સ્ટન્ટેનિયસ વેલોસિટી કેટલી હોય છે?",
+    "options": [
+      "પૈડાની વેલોસિટી જેટલી",
+      "પૈડાની વેલોસિટીથી બમણી",
+      "શૂન્ય",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "શુદ્ધ રોલિંગમાં સંપર્ક બિંદુ એ ઇન્સ્ટન્ટેનિયસ સેન્ટર ઓફ રોટેશન હોવાથી તે ક્ષણે તેનો તાત્ક્ષણિક રેખીય વેલોસિટી શૂન્ય (0) હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60006",
+    "subject": "Engineering Mechanics",
+    "topic": "Energy Formulations Collisions",
+    "question": "010. કોઈ બોડીની કાઈનેટિક એનર્જીને કેવી રીતે વ્યાખ્યાયિત કરવામાં આવે છે?",
+    "options": [
+      "સ્પેસમાં તેની પોઝિશનને કારણે રહેલી એનર્જી",
+      "તેના માસ અને ગતિ (motion) ની વેલોસિટીને કારણે રહેલી એનર્જી",
+      "ખેંચાયેલી અથવા દબાયેલી સ્પ્રિંગમાં સંગ્રહિત એનર્જી",
+      "ફ્રિક્શન અથવા અવરોધને કારણે ગુમાવેલી એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "તેના માસ અને ગતિ (motion) ની વેલોસિટીને કારણે રહેલી એનર્જી",
+    "explanation": "પદાર્થની ગતિ અને માસના કારણે તેમાં રહેલી ઊર્જા (E = 1/2 mv) ને કાઇનેટિક એનર્જી (ગતિઊર્જા) કહેવાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60017",
+    "subject": "Engineering Mechanics",
+    "topic": "Energy Formulations Collisions",
+    "question": "023. વર્ક-એનર્જી થિયરમ શું દર્શાવે છે?",
+    "options": [
+      "બોડી પર થયેલું વર્ક તેના પર લગાવેલા ફોર્સ બરાબર હોય છે",
+      "જો બોડી સર્કલ પર ગતિ કરતી હોય તો થયેલું વર્ક હંમેશા શૂન્ય હોય છે",
+      "થયેલું વર્ક ગતિશીલ બોડીના માસ બરાબર હોય છે",
+      "તમામ ફોર્સિસ દ્વારા થયેલું વર્ક બોડીની કાઈનેટિક એનર્જીમાં થતા ફેરફાર બરાબર હોય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "તમામ ફોર્સિસ દ્વારા થયેલું વર્ક બોડીની કાઈનેટિક એનર્જીમાં થતા ફેરફાર બરાબર હોય છે",
+    "explanation": "વર્ક-એનર્જી પ્રમેય મુજબ તમામ પરિણામી બળો દ્વારા થયેલું નેટ વર્ક પદાર્થની ગતિઊર્જામાં થતા ફેરફાર બરાબર હોય છે (W_net = KE).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60070",
+    "subject": "Engineering Mechanics",
+    "topic": "Energy Formulations Collisions",
+    "question": "083. ઈલાસ્ટિક અને ઈન-ઇલાસ્ટિક કોલિઝન દરમિયાન, _____ કન્ઝર્વ (સંરક્ષિત) રહે છે.",
+    "options": [
+      "કાઈનેટિક એનર્જી",
+      "વેલોસિટી",
+      "વિસ્કોસિટી",
+      "મોમેન્ટમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "મોમેન્ટમ",
+    "explanation": "કોઈપણ પ્રકારની અથડામણ (ઈલાસ્ટિક કે ઈન-ઈલાસ્ટિક) માં સિસ્ટમનું કુલ રેખીય વેલોસિટીમાન (Linear momentum) હંમેશા સંરક્ષિત રહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60073",
+    "subject": "Engineering Mechanics",
+    "topic": "Energy Formulations Collisions",
+    "question": "Q87. 10 kg માસ ધરાવતા બે ઇન-ઇલાસ્ટિક ગોળા એક જ દિશામાં અનુક્રમે 15 m/s અને 5 m/s ની વેલોસિટીથી ગતિ કરે છે. જ્યારે તેઓ અથડાય (collide) ત્યારે કાઈનેટિક એનર્જીમાં થતો ઘટાડો કેટલો હશે?",
+    "options": [
+      "500 Nm",
+      "0 Nm",
+      "250 Nm",
+      "1000 Nm"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "250 Nm",
+    "explanation": "ઇન-ઇલાસ્ટિક અથડામણમાં ઊર્જા લોસ KE = [m1m2 / (2(m1+m2))] (u1 - u2) = [10×10 / (2×20)] (15 - 5) = 2.5 × 100 = 250 J (Nm).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60077",
+    "subject": "Engineering Mechanics",
+    "topic": "9].",
+    "question": "092. એક પુલી સિસ્ટમની એફિશિયન્સી શોધો કે જેનો મિકેનિકલ એડવાન્ટેજ 2.5 છે અને દોરડાને 10 m ખેંચતા લોડ 2.5 મીટર જેટલો ઊંચકાય છે.",
+    "options": [
+      "62.50%",
+      "25.00%",
+      "40.00%",
+      "100.00%"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "62.50%",
+    "explanation": "વેલોસિટી રેશિયો VR = y / x = 10 / 2.5 = 4. વર્કક્ષમતા = MA / VR = 2.5 / 4 = 0.625 = 62.50%.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60104",
+    "subject": "Engineering Mechanics",
+    "topic": "જેટલો ઊંચકાય છે.",
+    "question": "Q123. વર્ક-એનર્જી પ્રિન્સિપલ (Work-energy principle) મુજબ, પદાર્થ પર લાગતા તમામ બળો દ્વારા થતું કુલ વર્ક કોના ફેરફાર બરાબર હોય છે?",
+    "options": [
+      "પોટેન્શિયલ એનર્જી",
+      "કાઇનેટિક એનર્જી (KE)",
+      "કુલ મોમેન્ટમ",
+      "ઈમ્પલ્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કાઇનેટિક એનર્જી (KE)",
+    "explanation": "વર્ક-એનર્જી સિદ્ધાંત મુજબ W = KE_final - KE_initial = KE.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60106",
+    "subject": "Engineering Mechanics",
+    "topic": "કોના ફેરફાર બરાબર હોય છે?",
+    "question": "Q125. m માસ ધરાવતા પદાર્થની v વેલોસિટી હોય, તો તેની કાઈનેટિક એનર્જી કેટલી થાય?",
+    "options": [
+      "mv",
+      "0.5 mv",
+      "mgh",
+      "ma"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "0.5 mv",
+    "explanation": "ટ્રાન્સલેશનલ ગતિઊર્જા KE = 1/2 mv = 0.5 mv.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60107",
+    "subject": "Engineering Mechanics",
+    "topic": "કોના ફેરફાર બરાબર હોય છે?",
+    "question": "0126. પદાર્થની સ્થિતિ અથવા ઊંચાઈના કારણે તેમાં રહેલી ઊર્જાને શું કહેવાય છે?",
+    "options": [
+      "કાઈનેટિક એનર્જી",
+      "મિકેનિકલ એનર્જી",
+      "પોટેન્શિયલ એનર્જી (સ્થિતિઊર્જા)",
+      "થર્મલ એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પોટેન્શિયલ એનર્જી (સ્થિતિઊર્જા)",
+    "explanation": "સ્થિતિ કે ઊંચાઈને કારણે રહેલી ઊર્જાને પોટેન્શિયલ એનર્જી (PE = mgh) કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60108",
+    "subject": "Engineering Mechanics",
+    "topic": "કોના ફેરફાર બરાબર હોય છે?",
+    "question": "0127. લો ઓફ કન્ઝર્વેશન ઓફ એનર્જી મુજબ શું સાચું છે?",
+    "options": [
+      "ઊર્જા માત્ર ઉત્પન્ન કરી શકાય છે",
+      "ઊર્જા માત્ર નષ્ટ કરી શકાય છે",
+      "ઊર્જા ઉત્પન્ન કે નષ્ટ કરી શકાતી નથી, માત્ર એક સ્વરૂપમાંથી બીજા સ્વરૂપમાં બદલાય છે",
+      "સિસ્ટમની કુલ ઊર્જા સતત ઘટતી રહે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ઊર્જા ઉત્પન્ન કે નષ્ટ કરી શકાતી નથી, માત્ર એક સ્વરૂપમાંથી બીજા સ્વરૂપમાં બદલાય છે",
+    "explanation": "ઊર્જા સંરક્ષણ નિયમ મુજબ ઊર્જાનું સર્જન કે વિનાશ શક્ય નથી, માત્ર તેનું એક સ્વરૂપમાંથી બીજા સ્વરૂપમાં રૂપાંતરણ થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60109",
+    "subject": "Engineering Mechanics",
+    "topic": "કોના ફેરફાર બરાબર હોય છે?",
+    "question": "0128. બે પદાર્થોની અથડામણ (Collision) માટે નીચેનામાંથી કયો નિયમ હંમેશા લાગુ પડે છે?",
+    "options": [
+      "અથડામણ પહેલાનું કુલ મોમેન્ટમ = અથડામણ પછીનું કુલ મોમેન્ટમ",
+      "અથડામણ પહેલાની કાઈનેટિક એનર્જી = અથડામણ પછીની કાઈનેટિક એનર્જી",
+      "અથડામણ પછી વેલોસિટી શૂન્ય થાય છે",
+      "અથડામણ પછી માસ બમણું થાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "અથડામણ પહેલાનું કુલ મોમેન્ટમ = અથડામણ પછીનું કુલ મોમેન્ટમ",
+    "explanation": "તમામ અથડામણોમાં કુલ રેખીય વેલોસિટીમાન સંરક્ષણનો નિયમ (m1u1 + m2u2 = m1v1 + m2v2) હંમેશા લાગુ પડે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60110",
+    "subject": "Engineering Mechanics",
+    "topic": "કોના ફેરફાર બરાબર હોય છે?",
+    "question": "0129. એક ગોળો P, સ્થિર રહેલા બીજા સમાન ગોળા Q સાથે સીધી રીતે અથડાય છે. જો કોએફિશિયન્ટ ઑફ રેસ્ટિટ્યુશન 0.5 હોય, તો અથડામણ પછી વેલોસિટીનો ગુણોત્તર V_q / V_p કેટલો હશે?",
+    "options": [
+      "1:1",
+      "2:1",
+      "3:1",
+      "2:3"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "3:1",
+    "explanation": "સમાન માસ (m) અને u2 = 0 માટે: v1 = u1(1 - e)/2 = u1(1 - 0.5)/2 = 0.25 u1. v2 = u1(1 + e)/2 = u1(1 + 0.5)/2 = 0.75 u1. તેથી V_q / V_p = 0.75 / 0.25 = 3:1.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60111",
+    "subject": "Engineering Mechanics",
+    "topic": "0.25 = 3:1[cite: 9].",
+    "question": "0130. કોફિશિયન્ટ ઓફ રેસ્ટિટ્યુશન (Coefficient of restitution) e એટલે શું?",
+    "options": [
+      "નજીક આવવાની સાપેક્ષ વેલોસિટી / અલગ થવાની સાપેક્ષ વેલોસિટી",
+      "અલગ થવાની સાપેક્ષ વેલોસિટી / નજીક આવવાની સાપેક્ષ વેલોસિટી",
+      "અંતિમ મોમેન્ટમ / પ્રારંભિક મોમેન્ટમ",
+      "પ્રારંભિક કાઈનેટિક એનર્જી / અંતિમ કાઇનેટિક એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "અલગ થવાની સાપેક્ષ વેલોસિટી / નજીક આવવાની સાપેક્ષ વેલોસિટી",
+    "explanation": "e = Relative velocity of separation / Relative velocity of approach = (v2 - v1) / (u1 - u2). 241",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60112",
+    "subject": "Engineering Mechanics",
+    "topic": "0.25 = 3:1[cite: 9].",
+    "question": "0131. સંપૂર્ણ ઈલાસ્ટિક કૉલિઝન (Perfectly elastic collision) માટે કોફિશિયન્ટ ઓફ રેસ્ટિટ્યુશન (e) નું મૂલ્ય કેટલું હોય છે?",
+    "options": [
+      "0",
+      "0.5",
+      "1",
+      "અનંત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "1",
+    "explanation": "સંપૂર્ણ ઈલાસ્ટિક અથડામણ માટે e = 1 હોય છે જેમાં કાઇનેટિક એનર્જીનો કોઈ લોસ થતો નથી.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60113",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "Q132. સંપૂર્ણ ઇન-ઇલાસ્ટિક કોલિઝન (Perfectly inelastic collision) માટે e નું મૂલ્ય કેટલું હોય છે?",
+    "options": [
+      "0",
+      "0.5",
+      "1",
+      "-1"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "0",
+    "explanation": "સંપૂર્ણ ઇન-ઇલાસ્ટિક અથડામણ માટે e = 0 હોય છે અને બંને પદાર્થો અથડામણ પછી એકબીજા સાથે જોડાઈને ગતિ કરે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60115",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "0134. સંપૂર્ણ ઈન-ઈલાસ્ટિક કોલિઝન પછી બંને પદાર્થોની ગતિ કેવી હોય છે?",
+    "options": [
+      "અલગ અલગ દિશામાં ગતિ કરે છે",
+      "એકબીજા સાથે જોડાઈને સમાન વેલોસિટીથી ગતિ કરે છે",
+      "બંને પદાર્થો સ્થિર થઇ જાય છે",
+      "બંને પદાર્થો વિરુદ્ધ દિશામાં સમાન ઝડપથી જાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એકબીજા સાથે જોડાઈને સમાન વેલોસિટીથી ગતિ કરે છે",
+    "explanation": "સંપૂર્ણ ઇન-ઇલાસ્ટિક અથડામણમાં (e = 0) બંને બોડી એકબીજા સાથે ચોંટીને સામાન્ય વેલોસિટી (Common velocity) થી ગતિ કરે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60116",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "0135. ઈલાસ્ટિક કૉલિઝન (Elastic collision) માં નીચેનામાંથી શેનું સંરક્ષણ (Conservation) થાય છે?",
+    "options": [
+      "માત્ર મોમેન્ટમ",
+      "માત્ર કાઈનેટિક એનર્જી",
+      "મોમેન્ટમ અને કાઈનેટિક એનર્જી બંને",
+      "માત્ર પોટેન્શિયલ એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મોમેન્ટમ અને કાઈનેટિક એનર્જી બંને",
+    "explanation": "ઇલાસ્ટિક અથડામણમાં રેખીય વેલોસિટીમાન અને ગતિઊર્જા (Momentum and Kinetic Energy) બંનેનું સંપૂર્ણ સંરક્ષણ થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60117",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "Q136. ઈન-ઈલાસ્ટિક કૉલિઝનમાં સામાન્ય રીતે કઈ ઊર્જાનો લોસ (Loss of energy) થાય છે?",
+    "options": [
+      "પોટેન્શિયલ એનર્જી",
+      "કાઈનેટિક એનર્જી",
+      "ઇલેક્ટ્રિકલ એનર્જી",
+      "ન્યુક્લિયર એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કાઈનેટિક એનર્જી",
+    "explanation": "ઇન-ઇલાસ્ટિક અથડામણમાં પ્લાસ્ટિક ડિફોર્મેશન, હીટ અને અવાજમાં ગતિઊર્જા (Kinetic energy) નો લોસ થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60120",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "Q140. જો કોઈ પદાર્થની વેલોસિટી બમણી કરવામાં આવે, તો તેની કાઈનેટિક એનર્જી પર શું અસર થશે?",
+    "options": [
+      "અડધી થશે",
+      "બમણી થશે",
+      "ચાર ગણી થશે",
+      "સમાન રહેશે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ચાર ગણી થશે",
+    "explanation": "KE = 1/2 m v. વેલોસિટી બમણો (2v) કરતાં નવી KE' = 1/2 m (2v) = 4 × (1/2 mv) એટલે કે 4 ગણી થશે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60121",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "Q141. ડાયરેક્ટ કોલિઝન (Direct collision) એટલે શું?",
+    "options": [
+      "જ્યારે પદાર્થોની ગતિની દિશા તેમની સેન્ટર લાઈનથી અલગ હોય",
+      "જ્યારે બંને પદાર્થોની ગતિની દિશા તેમની સેન્ટર લાઇન (Line of impact) પર જ હોય",
+      "જ્યારે બંને પદાર્થો એકબીજાને સ્પર્શ કર્યા વિના પસાર થાય",
+      "જ્યારે એક પદાર્થ સ્થિર હોય અને બીજો ગતિમાં હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જ્યારે બંને પદાર્થોની ગતિની દિશા તેમની સેન્ટર લાઇન (Line of impact) પર જ હોય",
+    "explanation": "જ્યારે અથડાતા પદાર્થોની વેલોસિટી અથડામણની લાઇન ઓફ ઇમ્પેક્ટ (સામાન્ય લંબરેખા) ની દિશામાં જ હોય ત્યારે તેને ડાયરેક્ટ ઇમ્પેક્ટ કહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60123",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "0143. ઓબ્લિક કોલિઝન (Oblique collision) માં અથડાતા પદાર્થોની ગતિની દિશા ક્યાં હોય છે?",
+    "options": [
+      "સેન્ટર લાઈન પર જ",
+      "સેન્ટર લાઈન (Line of impact) થી કોઈ ખૂણા પર",
+      "હંમેશા 90 પર",
+      "હંમેશા એકબીજાની સમાંતર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સેન્ટર લાઈન (Line of impact) થી કોઈ ખૂણા પર",
+    "explanation": "જ્યારે પ્રારંભિક વેલોસિટી સદિશો લાઇન ઓફ ઇમ્પેક્ટ સાથે ચોક્કસ ખૂણો બનાવતા હોય ત્યારે તે ત્રાંસી અથડામણ (Oblique collision) બને છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60124",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "Q144. પાવર અને ઊર્જાનો S.I. એકમ અનુક્રમે કયો છે?",
+    "options": [
+      "ન્યૂટન અને જુલ",
+      "વોટ અને જુલ",
+      "જુલ અને વોટ",
+      "પાસ્કલ અને ન્યૂટન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વોટ અને જુલ",
+    "explanation": "પાવરનો SI એકમ વોટ (Watt = J/s) અને ઊર્જા/વર્કનો SI એકમ જૂલ (Joule = Nm) છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60125",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "0145. પૃથ્વીની સપાટીથી h ઊંચાઈ પર રહેલા m માસના પદાર્થની પોટેન્શિયલ એનર્જી કેટલી હોય છે?",
+    "options": [
+      "mgh",
+      "0.5 mv",
+      "mg / h",
+      "h / mg"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "mgh",
+    "explanation": "ગુરુત્વીય સ્થિતિઊર્જા PE = m g h.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60131",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "Work-energy principle net workને કયા change સાથે relate કરે છે?",
+    "options": [
+      "Momentum only",
+      "Kinetic energy",
+      "Potential energy only",
+      "Mass"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Kinetic energy",
+    "explanation": "Expected MCQ: Net work equals change in kinetic energy.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60135",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "વ્યાસ (d) ધરાવતા ગોળાકાર આડછેદનો તેના સેન્ટ્રોઇડલ એક્સિસ પર મોમેન્ટ ઓફ ઇનર્શિયા (MOI) કેટલો થાય?",
+    "options": [
+      "( d^4) / 64",
+      "( d^4) / 32",
+      "( d^3) / 32",
+      "( d^4) / 12"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "( d^4) / 64",
+    "explanation": "Circle માટે I_xx = I_yy = ( d^4) / 64 અને Polar MOI J = ( d^4) / 32. [GSSSB AAE 2023]",
+    "sourceLabel": "GSSSB AAE 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "60149",
+    "subject": "Engineering Mechanics",
+    "topic": "હોય છે?",
+    "question": "Q74. એક બોડીની કાઈનેટિક એનર્જી 300 ટકા વધે છે. તો બોડીના મોમેન્ટમમાં થતો અનુરૂપ વધારો કેટલા % હશે?",
+    "options": [
+      "50%",
+      "100%",
+      "200%",
+      "300%"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "100%",
+    "explanation": "KE = p/(2m) => p KE. નવી KE = KE + 3KE = 4 KE. તેથી નવું p' = 4 p = 2p. મોમેન્ટમમાં વધારો = [(2p - p)/p] × 100 = 100%.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  }
+]

@@ -6,7 +6,9 @@ import '../models/ai_context.dart';
 import '../services/mistake_service.dart';
 import 'review_screen.dart';
 import 'question_practice_screen.dart';
+import '../widgets/math_text.dart';
 import 'ai_assistant/ai_chat_dialog.dart';
+import 'weak_points_screen.dart';
 
 class MistakesScreen extends StatefulWidget {
   const MistakesScreen({super.key});
@@ -18,6 +20,7 @@ class MistakesScreen extends StatefulWidget {
 class _MistakesScreenState extends State<MistakesScreen> {
   List<Mistake> mistakes = [];
   bool isLoading = true;
+  bool showOnlyRepeated = false;
 
   @override
   void initState() {
@@ -27,10 +30,12 @@ class _MistakesScreenState extends State<MistakesScreen> {
 
   Future<void> _loadMistakes() async {
     final data = await MistakeService.loadMistakes();
-    setState(() {
-      mistakes = data;
-      isLoading = false;
-    });
+    if (mounted) {
+      setState(() {
+        mistakes = data;
+        isLoading = false;
+      });
+    }
   }
 
   Question _toQuestion(Mistake m) {
@@ -49,15 +54,19 @@ class _MistakesScreenState extends State<MistakesScreen> {
   }
 
   void _startMistakePractice() {
-    if (mistakes.isEmpty) return;
+    final targetList = showOnlyRepeated
+        ? mistakes.where((m) => m.wrongCount > 1).toList()
+        : mistakes;
 
-    final questions = mistakes.map((m) => _toQuestion(m)).toList();
+    if (targetList.isEmpty) return;
+
+    final questions = targetList.map((m) => _toQuestion(m)).toList();
     Navigator.push(
       context,
       MaterialPageRoute(
         builder: (_) => QuestionPracticeScreen(
           questions: questions,
-          subject: 'Mistakes',
+          subject: showOnlyRepeated ? 'Repeated Mistakes' : 'Mistakes',
           config: PracticeConfig.mistakePractice,
         ),
       ),
@@ -66,10 +75,26 @@ class _MistakesScreenState extends State<MistakesScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final displayedMistakes = showOnlyRepeated
+        ? mistakes.where((m) => m.wrongCount > 1).toList()
+        : mistakes;
+
+    final repeatedCount = mistakes.where((m) => m.wrongCount > 1).length;
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('📕 My AI Mistakes'),
         actions: [
+          IconButton(
+            icon: const Icon(Icons.analytics_outlined, color: Colors.amber),
+            tooltip: 'My Weak Points',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const WeakPointsScreen()),
+              ).then((_) => _loadMistakes());
+            },
+          ),
           if (mistakes.isNotEmpty) ...[
             IconButton(
               icon: const Icon(Icons.play_circle_outline, color: Colors.blue),
@@ -133,19 +158,22 @@ class _MistakesScreenState extends State<MistakesScreen> {
                 )
               : ListView.builder(
                   padding: const EdgeInsets.all(16),
-                  itemCount: mistakes.length + 1,
+                  itemCount: displayedMistakes.length + 1,
                   itemBuilder: (context, index) {
                     if (index == 0) {
-                      return _buildTopHeader();
+                      return _buildTopHeader(repeatedCount);
                     }
-                    final mistake = mistakes[index - 1];
+                    final mistake = displayedMistakes[index - 1];
                     final question = _toQuestion(mistake);
 
                     return Card(
                       margin: const EdgeInsets.only(bottom: 12),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(12),
-                        side: BorderSide(color: Colors.grey.shade200),
+                        side: BorderSide(
+                          color: mistake.wrongCount > 1 ? Colors.red.shade300 : Colors.grey.shade200,
+                          width: mistake.wrongCount > 1 ? 1.5 : 1.0,
+                        ),
                       ),
                       child: Padding(
                         padding: const EdgeInsets.all(12),
@@ -175,15 +203,19 @@ class _MistakesScreenState extends State<MistakesScreen> {
                                 ),
                                 if (mistake.wrongCount > 1) ...[
                                   const SizedBox(width: 6),
-                                  Container(
-                                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                                    decoration: BoxDecoration(
-                                      color: Colors.red.shade100,
-                                      borderRadius: BorderRadius.circular(6),
-                                    ),
-                                    child: Text(
-                                      'Wrong ${mistake.wrongCount}x',
-                                      style: TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: Colors.red.shade900),
+                                  Flexible(
+                                    child: Container(
+                                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                                      decoration: BoxDecoration(
+                                        color: Colors.red.shade100,
+                                        borderRadius: BorderRadius.circular(6),
+                                        border: Border.all(color: Colors.red.shade300),
+                                      ),
+                                      child: Text(
+                                        'આ પ્રશ્ન ${mistake.wrongCount} વાર ખોટો પડ્યો છે!',
+                                        style: TextStyle(fontSize: 10.5, fontWeight: FontWeight.bold, color: Colors.red.shade900),
+                                        overflow: TextOverflow.ellipsis,
+                                      ),
                                     ),
                                   ),
                                 ],
@@ -197,7 +229,7 @@ class _MistakesScreenState extends State<MistakesScreen> {
                               ),
                               const SizedBox(height: 4),
                             ],
-                            Text(
+                            MathText(
                               mistake.question,
                               style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 13.5),
                             ),
@@ -211,7 +243,7 @@ class _MistakesScreenState extends State<MistakesScreen> {
                                   borderRadius: BorderRadius.circular(8),
                                   border: Border.all(color: Colors.red.shade200),
                                 ),
-                                child: Text(
+                                child: MathText(
                                   'Your Answer: ${String.fromCharCode(65 + mistake.userWrongAnswer!)}. ${mistake.options[mistake.userWrongAnswer!]} ❌',
                                   style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Colors.red.shade900),
                                 ),
@@ -227,7 +259,7 @@ class _MistakesScreenState extends State<MistakesScreen> {
                                   borderRadius: BorderRadius.circular(8),
                                   border: Border.all(color: Colors.green.shade200),
                                 ),
-                                child: Text(
+                                child: MathText(
                                   'Correct Answer: ${String.fromCharCode(65 + mistake.correctAnswer)}. ${mistake.options[mistake.correctAnswer]} ✅',
                                   style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Colors.green.shade900),
                                 ),
@@ -289,7 +321,7 @@ class _MistakesScreenState extends State<MistakesScreen> {
     );
   }
 
-  Widget _buildTopHeader() {
+  Widget _buildTopHeader(int repeatedCount) {
     return Container(
       margin: const EdgeInsets.only(bottom: 16),
       padding: const EdgeInsets.all(16),
@@ -302,19 +334,47 @@ class _MistakesScreenState extends State<MistakesScreen> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Icon(Icons.menu_book, color: Colors.red.shade700, size: 24),
-              const SizedBox(width: 10),
-              Text(
-                '🤖 AI Mistake Notebook (${mistakes.length})',
-                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16, color: Colors.red.shade900),
+              Row(
+                children: [
+                  Icon(Icons.menu_book, color: Colors.red.shade700, size: 24),
+                  const SizedBox(width: 8),
+                  Text(
+                    '🤖 AI Mistake Notebook (${mistakes.length})',
+                    style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15, color: Colors.red.shade900),
+                  ),
+                ],
+              ),
+              OutlinedButton.icon(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const WeakPointsScreen()),
+                  ).then((_) => _loadMistakes());
+                },
+                icon: const Icon(Icons.warning_amber_rounded, size: 16, color: Colors.red),
+                label: const Text('Weak Points', style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold, color: Colors.red)),
+                style: OutlinedButton.styleFrom(visualDensity: VisualDensity.compact),
               ),
             ],
           ),
-          const SizedBox(height: 8),
-          const Text(
-            'તમારા દ્વારા ખોટા પડેલા તમામ પ્રશ્નો અહીં સેવ છે. AI દ્વારા તમારી ભૂલ સમજો અને ફરીથી પ્રેક્ટિસ કરો.',
-            style: TextStyle(fontSize: 12.5, height: 1.4, color: Colors.black87),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              ChoiceChip(
+                label: Text('તમામ ભૂલો (${mistakes.length})'),
+                selected: !showOnlyRepeated,
+                onSelected: (val) => setState(() => showOnlyRepeated = false),
+              ),
+              const SizedBox(width: 8),
+              ChoiceChip(
+                label: Text('૧ થી વધુ વાર ખોટા ($repeatedCount)'),
+                selected: showOnlyRepeated,
+                selectedColor: Colors.red.shade200,
+                onSelected: (val) => setState(() => showOnlyRepeated = true),
+              ),
+            ],
           ),
           const SizedBox(height: 12),
           SizedBox(
@@ -327,7 +387,12 @@ class _MistakesScreenState extends State<MistakesScreen> {
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
               ),
               icon: const Icon(Icons.play_arrow_rounded),
-              label: const Text('Revise My Mistakes Now', style: TextStyle(fontWeight: FontWeight.bold)),
+              label: Text(
+                showOnlyRepeated
+                    ? 'Revise Repeated Mistakes ($repeatedCount)'
+                    : 'Revise All Mistakes (${mistakes.length})',
+                style: const TextStyle(fontWeight: FontWeight.bold),
+              ),
             ),
           ),
         ],

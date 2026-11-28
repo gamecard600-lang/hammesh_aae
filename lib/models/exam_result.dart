@@ -18,6 +18,8 @@ class ExamResult {
   final List<int> questionTimeSpent;
   final String? date;
 
+  int get totalTimeSpent => questionTimeSpent.fold(0, (sum, t) => sum + t);
+
   ExamResult({
     required this.subject,
     required this.subTopic,

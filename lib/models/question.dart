@@ -1,3 +1,5 @@
+import '../utils/math_formatter.dart';
+
 class Question {
   final int id;
   final String subject;
@@ -10,6 +12,9 @@ class Question {
   final bool isMSQ;
   final String explanation;
   final String? examSource;
+  final String? officialPdfRef;
+  final String? officialAnswerKeyRef;
+  final String? originalQuestionNo;
 
   const Question({
     required this.id,
@@ -23,18 +28,25 @@ class Question {
     required this.isMSQ,
     required this.explanation,
     this.examSource,
+    this.officialPdfRef,
+    this.officialAnswerKeyRef,
+    this.originalQuestionNo,
   });
 
   factory Question.fromJson(Map<String, dynamic> json) {
-    final raw = json['correctAnswers'];
-    final List<int> correctAnswers = raw is List ? raw.whereType<num>().map((e) => e.toInt()).toList() : <int>[];
-    final fallback = json['correctAnswer'] is num ? (json['correctAnswer'] as num).toInt() : null;
+    final rawAnswers = json['correctAnswers'];
+    final List<int> correctAnswers = rawAnswers is List
+        ? rawAnswers.map((e) => e is num ? e.toInt() : int.tryParse(e.toString())).whereType<int>().toList()
+        : <int>[];
+
+    final rawCA = json['correctAnswer'] ?? json['correctAnswerIndex'];
+    final int? fallback = rawCA is num ? rawCA.toInt() : (rawCA != null ? int.tryParse(rawCA.toString()) : null);
     if (correctAnswers.isEmpty && fallback != null) correctAnswers.add(fallback);
 
-    final bool isMSQ = json['isMSQ'] as bool? ?? correctAnswers.length > 1;
+    final bool isMSQ = json['isMSQ'] == true || correctAnswers.length > 1;
 
-    String exp = (json['explanation'] as String? ?? '').trim();
-    String? src = (json['examSource'] ?? json['exam_source'] ?? json['pyqReference'] ?? json['source'])?.toString().trim();
+    String exp = (json['explanation']?.toString() ?? '').trim();
+    String? src = (json['examSource'] ?? json['exam_source'] ?? json['pyqReference'] ?? json['source'] ?? json['sourceLabel'])?.toString().trim();
     if (src != null && src.isEmpty) src = null;
 
     // Extract exam source from explanation if not explicitly set in json
@@ -54,23 +66,35 @@ class Question {
     // Check if json explicitly flagged isPYQ
     final bool explicitPyq = json['isPYQ'] == true || json['is_pyq'] == true;
 
+    final rawId = json['id'];
+    final int parsedId = rawId is num ? rawId.toInt() : (int.tryParse(rawId?.toString() ?? '0') ?? 0);
+
+    final String qText = MathFormatter.format((json['question']?.toString() ?? '').trim());
+    final String gqText = MathFormatter.format((json['gujaratiQuestion']?.toString() ?? '').trim());
+    final String formattedExp = MathFormatter.format(exp);
+
     return Question(
-      id: (json['id'] as num?)?.toInt() ?? 0,
-      subject: (json['subject'] as String? ?? '').trim(),
-      subTopic: (json['subTopic'] as String? ?? '').trim(),
-      question: (json['question'] as String? ?? '').trim(),
-      gujaratiQuestion: (json['gujaratiQuestion'] as String? ?? '').trim(),
+      id: parsedId,
+      subject: (json['subject']?.toString() ?? '').trim(),
+      subTopic: (json['subTopic'] ?? json['topic'])?.toString().trim() ?? '',
+      question: qText,
+      gujaratiQuestion: gqText.isNotEmpty ? gqText : qText,
       options: json['options'] is List
           ? (json['options'] as List)
-              .map<String>((e) => e?.toString().trim() ?? '')
+              .map<String>((e) {
+                final s = e?.toString().trim() ?? '';
+                return s.isEmpty ? 'N/A' : MathFormatter.format(s);
+              })
               .toList()
           : [],
-      correctAnswer: (json['correctAnswer'] as num?)?.toInt() ??
-          (correctAnswers.isNotEmpty ? correctAnswers.first : 0),
+      correctAnswer: fallback ?? (correctAnswers.isNotEmpty ? correctAnswers.first : 0),
       correctAnswers: correctAnswers,
       isMSQ: isMSQ,
-      explanation: exp,
+      explanation: formattedExp,
       examSource: src ?? (explicitPyq ? 'GSSSB AAE Genuine PYQ' : null),
+      officialPdfRef: json['officialPdfRef']?.toString().trim(),
+      officialAnswerKeyRef: json['officialAnswerKeyRef']?.toString().trim(),
+      originalQuestionNo: json['originalQuestionNo']?.toString().trim(),
     );
   }
 
@@ -87,6 +111,9 @@ class Question {
       'isMSQ': isMSQ,
       'explanation': explanation,
       if (examSource != null && examSource!.isNotEmpty) 'examSource': examSource,
+      if (officialPdfRef != null && officialPdfRef!.isNotEmpty) 'officialPdfRef': officialPdfRef,
+      if (officialAnswerKeyRef != null && officialAnswerKeyRef!.isNotEmpty) 'officialAnswerKeyRef': officialAnswerKeyRef,
+      if (originalQuestionNo != null && originalQuestionNo!.isNotEmpty) 'originalQuestionNo': originalQuestionNo,
     };
   }
 
@@ -110,4 +137,70 @@ class Question {
 
     return isPYQ || isComplex;
   }
+
+  static final List<RegExp> _verifiedSourcePatterns = [
+    RegExp(r'GWSSB\s+AAE\s+Mechanical\s+2021', caseSensitive: false),
+    RegExp(r'GSSSB\s+AAE\s+Mechanical\s+2023', caseSensitive: false),
+    RegExp(r'GSSSB\s+AAE\s+(?:2020|2023|2024)', caseSensitive: false),
+    RegExp(r'GIDC\s+Additional\s+Assistant\s+Engineer\s+2022', caseSensitive: false),
+    RegExp(r'GSECL\s+Junior\s+Engineer\s+Mechanical\s+2020', caseSensitive: false),
+    RegExp(r'DRDO\s+STA\s+2021', caseSensitive: false),
+    RegExp(r'ISRO\s+TA\s+2022', caseSensitive: false),
+    RegExp(r'GMC\s+AE\s+2022', caseSensitive: false),
+    RegExp(r'GPSC\s+AE\s+Mechanical\s+(?:2021|2022)', caseSensitive: false),
+    RegExp(r'GPSC\s+AE\s+(?:2021|2022)', caseSensitive: false),
+    RegExp(r'SSC\s+JE\s+Mechanical\s+(?:2019|2020|2021|2022|2023|2024)', caseSensitive: false),
+    RegExp(r'SSC\s+JE\s+(?:2019|2020|2021|2022|2023|2024)', caseSensitive: false),
+    RegExp(r'RRB\s+JE\s+Mechanical\s+(?:2018|2019|2024|2025)', caseSensitive: false),
+    RegExp(r'RRB\s+JE\s+(?:2018|2019|2024|2025)', caseSensitive: false),
+    RegExp(r'PGVCL\s+JE\s+2021', caseSensitive: false),
+    RegExp(r'GETCO\s+JE\s+2021', caseSensitive: false),
+  ];
+
+  /// Checks if a question belongs to Model/Expected/2026 Future Exam Papers
+  bool get isExpectedQuestion {
+    final src = (examSource ?? '').toLowerCase();
+    final exp = explanation.toLowerCase();
+    final qText = question.toLowerCase();
+
+    if (src.contains('2026') ||
+        src.contains('model') ||
+        src.contains('expected') ||
+        exp.contains('model paper') ||
+        exp.contains('7-dec-2026') ||
+        qText.contains('7-dec-2026')) {
+      return true;
+    }
+    return isExpected;
+  }
+
+  /// Checks if question has independently verified original-paper evidence
+  bool get isVerifiedPyq {
+    if (isExpectedQuestion) return false;
+    if (!isPYQ || examSource == null || examSource!.isEmpty) return false;
+    final exp = explanation.toLowerCase();
+    if (exp.contains('expected mcq') || exp.contains('expected')) return false;
+    final src = examSource!.toLowerCase();
+    if (src.contains('gidc') || src.contains('gsecl')) return false;
+    return _verifiedSourcePatterns.any((pattern) => pattern.hasMatch(examSource!));
+  }
+
+  /// Checks if question is a PYQ without independently verified original-paper evidence
+  bool get isUnverifiedPyq {
+    if (isExpectedQuestion) return false;
+    return isPYQ && !isVerifiedPyq;
+  }
+
+  /// Label for UI verification display
+  String get pyqVerificationLabel {
+    if (isExpectedQuestion) return '🎯 Model / Expected';
+    return '🏛️ PYQ Question';
+  }
 }
+
+enum PyqVerificationStatus {
+  verifiedPyq,
+  unverifiedPyq,
+  expectedModel,
+}
+

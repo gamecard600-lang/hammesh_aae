@@ -1,0 +1,4988 @@
+[
+  {
+    "id": "130015",
+    "subject": "Operations Research",
+    "topic": "Linear Programming",
+    "question": "Q112. જો તરતા પદાર્થ માટે, મેટા સેન્ટર પદાર્થના ગુરુત્વકેન્દ્ર (centre of gravity) સાથે એકરૂપ થતું હોય, તો પદાર્થ કઈ સ્થિતિમાં રહેશે?",
+    "options": [
+      "ન્યુટ્રલ ઇક્વિલિબ્રિયમ",
+      "સ્ટેબલ ઇક્વિલિબ્રિયમ",
+      "અનસ્ટેબલ ઇક્વિલિબ્રિયમ",
+      "કશું જ કહી શકાય નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ન્યુટ્રલ ઇક્વિલિબ્રિયમ",
+    "explanation": "જ્યારે મેટાસેન્ટ્રિક હાઇટ GM = 0 થાય (M અને G એકરૂપ બને) ત્યારે પદાર્થ ન્યુટ્રલ સંતુલનમાં રહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130038",
+    "subject": "Operations Research",
+    "topic": "કઈ સ્થિતિમાં રહેશે?",
+    "question": "Q2. Linear Programming Problem (LPP) માં Objective function કેવું હોવું જોઈએ?",
+    "options": [
+      "ક્વોડ્રેટિક",
+      "લીનિયર",
+      "એક્સપોનેન્શિયલ",
+      "નોન-લીનિયર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "લીનિયર",
+    "explanation": "LPP માં હેતુલક્ષી વિધેય (Objective function) અને તમામ મર્યાદાઓ એકઘાતી (લીનિયર) હોવા જરૂરી છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130039",
+    "subject": "Operations Research",
+    "topic": "કઈ સ્થિતિમાં રહેશે?",
+    "question": "Q3. LPP માં Decision variables નું મૂલ્ય કેવું હોવું જોઈએ?",
+    "options": [
+      "હંમેશા ઋણ",
+      "હંમેશા અપૂર્ણાંક",
+      "શૂન્ય અથવા ધન",
+      "ગમે તે હોઈ શકે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય અથવા ધન",
+    "explanation": "નોન-નેગેટિવિટી શરત અનુસાર તમામ ડિસિઝન વેરિયેબલ્સ શૂન્ય અથવા ધન (>= 0) હોવા જોઈએ.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130040",
+    "subject": "Operations Research",
+    "topic": "કઈ સ્થિતિમાં રહેશે?",
+    "question": "04. લિનિયર પ્રોગ્રામિંગ પ્રોબ્લેમ (LPP) ને ફોર્મ્યુલેટ કરવાનું પ્રથમ પગથિયું કયું છે?",
+    "options": [
+      "ડિસિઝન વેરીએબલ્સ ઓળખવા",
+      "ઓબ્જેક્ટિવ ફંક્શન વ્યાખ્યાયિત કરવું",
+      "કન્સ્ટ્રેઈન્ટ્સ (constraints) નક્કી કરવા",
+      "ફિઝિબલ રીજિયન સ્પષ્ટ કરવો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ડિસિઝન વેરીએબલ્સ ઓળખવા",
+    "explanation": "LPP ફોર્મ્યુલેશનમાં સૌથી પ્રથમ પગલું અજ્ઞાત ચલો એટલે કે ડિસિઝન વેરિયેબલ્સને ઓળખવાનું છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130041",
+    "subject": "Operations Research",
+    "topic": "કઈ સ્થિતિમાં રહેશે?",
+    "question": "Q5. LPP માં જ્યારે કોઈ એક constraint (મર્યાદા) ને કારણે feasible region માં કોઈ ફેરફાર થતો ન હોય, તો તે constraint ને શું કહેવાય છે?",
+    "options": [
+      "બેઝિક કન્સ્ટ્રેઇન્ટ",
+      "રિડન્ડન્ટ કન્સ્ટ્રેઇન્ટ",
+      "ઓબ્જેક્ટિવ કન્સ્ટ્રેઇન્ટ",
+      "અનબાઉન્ડેડ કન્સ્ટ્રેઇન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "રિડન્ડન્ટ કન્સ્ટ્રેઇન્ટ",
+    "explanation": "જે મર્યાદા ફિઝિબલ વિસ્તાર પર કોઈ અસર ન કરતી હોય તેને બિનજરૂરી અથવા રિડન્ડન્ટ કન્સ્ટ્રેઇન્ટ (Redundant constraint) કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130042",
+    "subject": "Operations Research",
+    "topic": "constraint ને શું કહેવાય છે?",
+    "question": "06. ગ્રાફિકલ મેથડનો ઉપયોગ કરીને LPP નો ઉકેલ મેળવવા મહત્તમ કેટલા decision variables હોવા જોઈએ?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "ગમે તેટલા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "2",
+    "explanation": "આલેખ પદ્ધતિ માત્ર 2-પરિમાણીય હોવાથી મહત્તમ 2 ડિસિઝન વેરિયેબલ્સ માટે જ વાપરી શકાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130043",
+    "subject": "Operations Research",
+    "topic": "constraint ને શું કહેવાય છે?",
+    "question": "07. લિનિયર પ્રોગ્રામિંગમાં ગ્રાફિકલ મેથડનો મુખ્ય હેતુ શું છે?",
+    "options": [
+      "બે-વેરીએબલ પ્રોબ્લેમ્સ માટે ઓપ્ટિમમ (optimum) શોધવો",
+      "બે કરતા વધુ વેરીએબલવાળા પ્રોબ્લેમ્સ સોલ્વ કરવા",
+      "ઓબ્જેક્ટિવ ફંક્શનની ગણતરી કરવી",
+      "કન્સ્ટ્રેઇન્ટ્સ ફોર્મ્યુલેટ કરવા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "બે-વેરીએબલ પ્રોબ્લેમ્સ માટે ઓપ્ટિમમ (optimum) શોધવો",
+    "explanation": "ગ્રાફિકલ મેથડનો ઉપયોગ બે વેરિયેબલવાળા પ્રશ્નો માટે શ્રેષ્ઠતમ ઉકેલ (Optimum solution) શોધવા થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130044",
+    "subject": "Operations Research",
+    "topic": "constraint ને શું કહેવાય છે?",
+    "question": "08. LPP માં બધા જ constraints નું પાલન કરતા પ્રદેશને શું કહેવામાં આવે છે?",
+    "options": [
+      "ઓપ્ટિમલ રીજિયન",
+      "પ્રોફિટ રીજિયન",
+      "ફિઝિબલ રીજિયન",
+      "આર્ટિફિશિયલ રીજિયન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ફિઝિબલ રીજિયન",
+    "explanation": "તમામ મર્યાદાઓ અને અસમતાઓને સંતોષતા સામાન્ય પ્રદેશને ફિઝિબલ રીજિયન (Feasible region) કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130045",
+    "subject": "Operations Research",
+    "topic": "constraint ને શું કહેવાય છે?",
+    "question": "Q9. જો LPP નો Feasible region બધી બાજુથી બંધ ન હોય, તો તેવા ઉકેલને શું કહેવાય?",
+    "options": [
+      "ઈનફિઝિબલ સોલ્યુશન",
+      "અનબાઉન્ડેડ સોલ્યુશન",
+      "યુનિક સોલ્યુશન",
+      "ડીજનરેટ સોલ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "અનબાઉન્ડેડ સોલ્યુશન",
+    "explanation": "જ્યારે ફિઝિબલ વિસ્તાર ખુલ્લો હોય અને મહત્તમ મૂલ્ય અનંત તરફ જતું હોય ત્યારે અનબાઉન્ડેડ સોલ્યુશન મળે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130049",
+    "subject": "Operations Research",
+    "topic": "constraint ને શું કહેવાય છે?",
+    "question": "014. LPP નું મોડેલ બનાવતી વખતે 'Proportionality' અને 'Additivity' કઈ લાક્ષણિકતા દર્શાવે છે?",
+    "options": [
+      "લીનિયારિટી",
+      "ડિવિઝિબિલિટી",
+      "સર્ટનટી",
+      "ફાઈનાઈટનેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "લીનિયારિટી",
+    "explanation": "સમપ્રમાણતા (Proportionality) અને સરવાળાનો પ્રોપર્ટી (Additivity) લિનિયારિટી (રેખીયતા) વ્યાખ્યાયિત કરે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130051",
+    "subject": "Operations Research",
+    "topic": "constraint ને શું કહેવાય છે?",
+    "question": "Q17. LPP માં જ્યારે constraints નો સમૂહ એકબીજાનો વિરોધ કરતો હોય અને કોઈ સામાન્ય પ્રદેશ ન મળે, ત્યારે ઉકેલ કેવો હોય છે?",
+    "options": [
+      "ઓપ્ટિમલ સોલ્યુશન",
+      "ફિઝિબલ સોલ્યુશન",
+      "ઈનફિઝિબલ સોલ્યુશન",
+      "અનબાઉન્ડેડ સોલ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ઈનફિઝિબલ સોલ્યુશન",
+    "explanation": "જ્યારે કોઈ પણ બિંદુ તમામ શરતોને એકસાથે સંતોષી ન શકે ત્યારે ઈનફિઝિબલ સોલ્યુશન (Infeasible solution) મળે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130052",
+    "subject": "Operations Research",
+    "topic": "કેવો હોય છે?",
+    "question": "Q19. નીચેનામાંથી કઈ લિનિયર પ્રોગ્રામિંગ મોડલની લાક્ષણિકતા છે?",
+    "options": [
+      "ઓબ્જેક્ટિવ ફંક્શન અને કન્સ્ટ્રેઈન્ટ્સ નોન-લિનિયર હોય છે",
+      "ડિસિઝન વેરીએબલ્સ કન્ટીન્યુઅસ હોય છે",
+      "ડિસિઝન વેરીએબલ્સ ડિસ્ક્રીટ હોય છે",
+      "ઓબ્જેક્ટિવ ફંક્શન ક્વોડ્રેટિક હોય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડિસિઝન વેરીએબલ્સ કન્ટીન્યુઅસ હોય છે",
+    "explanation": "LPP માં ડિસિઝન વેરિયેબલ્સ કન્ટીન્યુઅસ (સતત) હોય છે અને કોઈપણ વાસ્તવિક મૂલ્ય ધારણ કરી શકે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130053",
+    "subject": "Operations Research",
+    "topic": "કેવો હોય છે?",
+    "question": "020. જો LPP ના ગ્રાફમાં corner points પર Z ના મૂલ્યો 100, 150 અને 150 મળે, અને Z ને maximize કરવાનું હોય, તો આ કેસ શેનો છે?",
+    "options": [
+      "યુનિક સોલ્યુશન",
+      "મલ્ટિપલ ઓપ્ટિમલ સોલ્યુશન્સ",
+      "અનબાઉન્ડેડ સોલ્યુશન",
+      "ડીજનરેસી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મલ્ટિપલ ઓપ્ટિમલ સોલ્યુશન્સ",
+    "explanation": "બે અલગ અલગ કોર્નર પોઇન્ટ પર સમાન મહત્તમ મૂલ્ય (150) મળતું હોવાથી મલ્ટિપલ ઓપ્ટિમલ સોલ્યુશન મળે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130054",
+    "subject": "Operations Research",
+    "topic": "તો આ કેસ શેનો છે?",
+    "question": "Q21. LPP માં Optimum solution એ Feasible region ના કયા ભાગ પર મળે છે?",
+    "options": [
+      "પ્રદેશની મધ્યમાં",
+      "ઉગમબિંદુ પર",
+      "કોર્નર પોઈન્ટ પર",
+      "x-અક્ષ પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કોર્નર પોઈન્ટ પર",
+    "explanation": "કોર્નર પોઇન્ટ થિયરમ મુજબ શ્રેષ્ઠતમ ઉકેલ હંમેશા ફિઝિબલ પ્રદેશના શિરોબિંદુ (Corner point) પર જ સ્થિત હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130055",
+    "subject": "Operations Research",
+    "topic": "તો આ કેસ શેનો છે?",
+    "question": "022. એક કંપની બે પ્રોડક્ટ X અને Y બનાવે છે, બંનેના ઉત્પાદન માટેની શરતો LPP માં દર્શાવેલ છે. આમાં X અને Y ને શું કહેવાય?",
+    "options": [
+      "કન્સ્ટ્રેઇન્ટ્સ",
+      "ડિસિઝન વેરિયેબલ્સ",
+      "ઓબ્જેક્ટિવ ફંક્શન",
+      "રિસોર્સિસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડિસિઝન વેરિયેબલ્સ",
+    "explanation": "ઉત્પાદન જથ્થો દર્શાવતા ચલો X અને Y ને ડિસિઝન વેરિયેબલ્સ (Decision variables) કહે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130057",
+    "subject": "Operations Research",
+    "topic": "કહેવાય?",
+    "question": "024. LPP ફોર્મ્યુલેશનમાં મહત્તમ નફો કે ન્યૂનતમ ખર્ચ દર્શાવતા સમીકરણને શું કહેવાય છે?",
+    "options": [
+      "કન્સ્ટ્રેઇન્ટ ઈક્વેશન",
+      "નોન-નેગેટિવિટી કન્ડિશન",
+      "ઓબ્જેક્ટિવ ફંક્શન",
+      "સ્લેક ફંક્શન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ઓબ્જેક્ટિવ ફંક્શન",
+    "explanation": "મુખ્ય લક્ષ્ય (નફો મહત્તમ કે ખર્ચ ન્યૂનતમ કરવો) દર્શાવતા ગાણિતિક સમીકરણને ઓબ્જેક્ટિવ ફંક્શન કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130059",
+    "subject": "Operations Research",
+    "topic": "કહેવાય?",
+    "question": "Q27. LPP માં '<=' પ્રકારના constraint ને સમીકરણમાં ફેરવવા માટે કયો ચલ ઉમેરવામાં આવે છે?",
+    "options": [
+      "આર્ટિફિશિયલ વેરિયેબલ",
+      "સરપ્લસ વેરિયેબલ",
+      "સ્લેક વેરિયેબલ",
+      "ડિસિઝન વેરિયેબલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સ્લેક વેરિયેબલ",
+    "explanation": "'<=' અસમતાને સમાનતામાં ફેરવવા ડાબી બાજુ સ્લેક વેરિયેબલ (Slack variable) ઉમેરવામાં આવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130060",
+    "subject": "Operations Research",
+    "topic": "કહેવાય?",
+    "question": "028. LPP માં '>=' પ્રકારના constraint ને સમીકરણમાં ફેરવવા માટે કયો ચલ બાદ કરવામાં આવે છે?",
+    "options": [
+      "સ્લેક વેરિયેબલ",
+      "સરપ્લસ વેરિયેબલ",
+      "આર્ટિફિશિયલ વેરિયેબલ",
+      "ડમી વેરિયેબલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સરપ્લસ વેરિયેબલ",
+    "explanation": "'>=' અસમતાને સમીકરણ બનાવવા વધારાનો જથ્થો એટલે કે સરપ્લસ વેરિયેબલ (Surplus variable) બાદ કરાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130061",
+    "subject": "Operations Research",
+    "topic": "કહેવાય?",
+    "question": "029. એવો સમય કે જેના દ્વારા સક્સીડિંગ (પછીની) ઍક્ટિવિટીઝની શરૂઆતને અસર કર્યા વિના ઍક્ટિવિટી પૂર્ણ થવાના સમયમાં વિલંબ (delay) કરી શકાય, તેને શું કહેવાય છે?",
+    "options": [
+      "ડ્યુરેશન",
+      "ટોટલ ફ્લોટ",
+      "ફ્રી ફ્લોટ",
+      "ઇન્ટરફિયરિંગ ફ્લોટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ફ્રી ફ્લોટ",
+    "explanation": "પછીની પ્રવૃત્તિઓના વહેલા શરૂ થવાના સમય (EST) ને અસર કર્યા વિના મળતી છૂટછાટને ફ્રી ફ્લોટ (Free float) કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130073",
+    "subject": "Operations Research",
+    "topic": "સમયમાં વિલંબ (delay) કરી શકાય, તેને શું કહેવાય છે?",
+    "question": "Q44. દરેક પ્રાઈમલ LPP સાથે જોડાયેલા અન્ય સંબંધિત LPP ને શું કહે છે?",
+    "options": [
+      "ડ્યુઅલ",
+      "આર્ટિફિશિયલ",
+      "સ્લેક",
+      "પેનલ્ટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ડ્યુઅલ",
+    "explanation": "દરેક પ્રાઇમલ (Primal) સમસ્યા સાથે ગાણિતિક રીતે જોડાયેલ દ્વૈત સમસ્યાને ડ્યુઅલ (Dual) કહે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130075",
+    "subject": "Operations Research",
+    "topic": "સમયમાં વિલંબ (delay) કરી શકાય, તેને શું કહેવાય છે?",
+    "question": "046. જો પ્રાઈમલ પ્રોબ્લેમ Maximization નો હોય, તો તેનો Dual પ્રોબ્લેમ કેવો હોય છે?",
+    "options": [
+      "મેક્સિમાઇઝેશન",
+      "મિનિમાઈઝેશન",
+      "શૂન્ય",
+      "ગમે તે હોઈ શકે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મિનિમાઈઝેશન",
+    "explanation": "ડ્યુઆલિટી સિદ્ધાંત મુજબ જો પ્રાઇમલ મેક્સિમાઇઝેશન હોય તો તેનો ડ્યુઅલ હંમેશા મિનિમાઇઝેશન બને છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130155",
+    "subject": "Operations Research",
+    "topic": "સમયમાં વિલંબ (delay) કરી શકાય, તેને શું કહેવાય છે?",
+    "question": "0136. લિનિયર પ્રોગ્રામિંગ પ્રોબ્લેમ સોલ્વ કરવા માટેની ગ્રાફિકલ મેથડ શેનો ઉપયોગ કરે છે?",
+    "options": [
+      "ફિઝિબલ રીજિયનના તમામ પોઈન્ટ્સ",
+      "ફિઝિબલ રીજિયનના માત્ર કોર્નર પોઇન્ટ્સ",
+      "ઈન-ફિઝિબલ રીજિયનની અંદરના ઇન્ટરમીડિયેટ પોઇન્ટ્સ",
+      "ફિઝિબલ રીજિયનના માત્ર ઇન્ટિરિયર પોઇન્ટ્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ફિઝિબલ રીજિયનના માત્ર કોર્નર પોઇન્ટ્સ",
+    "explanation": "ગ્રાફિકલ મેથડમાં ઓપ્ટિમલ પોઈન્ટ શોધવા ફિઝિબલ રીજિયનના કોર્નર પોઇન્ટ્સનું મૂલ્યાંકન કરાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130169",
+    "subject": "Operations Research",
+    "topic": "સમયમાં વિલંબ (delay) કરી શકાય, તેને શું કહેવાય છે?",
+    "question": "Q150. કોઈપણ એક્ટિવિટીને શરૂ કરવામાં વધુમાં વધુ કેટલો વિલંબ કરી શકાય જેથી પ્રોજેક્ટ પૂર્ણ થવાના સમયમાં કોઈ ફેર ન પડે, તેને શું કહેવાય?",
+    "options": [
+      "ફ્રી ફ્લોટ",
+      "ઇન્ડિપેન્ડન્ટ ફ્લોટ",
+      "ટોટલ ફ્લોટ",
+      "ઇન્ટરફિયરિંગ ફ્લોટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ટોટલ ફ્લોટ",
+    "explanation": "પ્રોજેક્ટ પૂરો થવાના સમયને અસર કર્યા વિના મળતી કુલ છૂટછાટને ટોટલ ફ્લોટ (Total Float) કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130171",
+    "subject": "Operations Research",
+    "topic": "પડે, તેને શું કહેવાય?",
+    "question": "Q152. એવી છૂટછાટ કે જેનો ઉપયોગ કરવાથી પછીની એક્ટિવિટીના વહેલા શરૂ થવાના સમય પર કોઈ અસર ન પડે, તેને શું કહે છે?",
+    "options": [
+      "ટોટલ ફ્લોટ",
+      "ફ્રી ફ્લોટ",
+      "ઇન્ડિપેન્ડન્ટ ફ્લોટ",
+      "ઇવેન્ટ સ્લેક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ફ્રી ફ્લોટ",
+    "explanation": "પછીની પ્રવૃત્તિઓના Earliest Start Time ને અસર કર્યા વિના મળતી છૂટછાટને ફ્રી ફ્લોટ (Free Float) કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130172",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q153. 'Interfering float' એ કયા બે float નો તફાવત છે?",
+    "options": [
+      "ટોટલ ફ્લોટ - ફ્રી ફ્લોટ",
+      "ફ્રી ફ્લોટ - ઈન્ડિપેન્ડન્ટ ફ્લોટ",
+      "ટોટલ ફ્લોટ - ઇન્ડિપેન્ડન્ટ ફ્લોટ",
+      "ઈવેન્ટ સ્લેક - ફ્રી ફ્લોટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ટોટલ ફ્લોટ - ફ્રી ફ્લોટ",
+    "explanation": "ઇન્ટરફિયરિંગ ફ્લોટ એ ટોટલ ફ્લોટ અને ફ્રી ફ્લોટ વચ્ચેનો તફાવત (Total Float - Free Float) છે, જે હેડ ઇવેન્ટ સ્લેક બરાબર થાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130173",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q154. 'Independent float' માટે કયું સૂત્ર સાચું છે?",
+    "options": [
+      "ફ્રી ફ્લોટ - ટેલ ઇવેન્ટ સ્લેક",
+      "ટોટલ ફ્લોટ - ફ્રી ફ્લોટ",
+      "ફ્રી ફ્લોટ + હેડ ઇવેન્ટ સ્લેક",
+      "ટોટલ ફ્લોટ - હેડ ઇવેન્ટ સ્લેક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ફ્રી ફ્લોટ - ટેલ ઇવેન્ટ સ્લેક",
+    "explanation": "ઇન્ડિપેન્ડન્ટ ફ્લોટ = ફ્રી ફ્લોટ - ટેલ ઇવેન્ટ સ્લેક (Free Float - Tail Event Slack) સૂત્ર વડે મળે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130191",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Linear programmingમાં feasible region કઈ રીતે define થાય છે?",
+    "options": [
+      "Constraints",
+      "Objective only",
+      "Random values",
+      "Only integer variables"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Constraints",
+    "explanation": "Expected MCQ: The feasible region contains points satisfying all constraints.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130198",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "લિનિયર પ્રોગ્રામિંગ (LPP) માં તમામ અવરોધોનું પાલન કરતા ક્ષેત્રને શું કહે છે?",
+    "options": [
+      "Feasible region",
+      "Infeasible region",
+      "Unbounded region",
+      "Optimal region"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Feasible region",
+    "explanation": "Feasible region એ તમામ સિમ્યુલેટેડ કન્સ્ટ્રેન્ટ્સ અને non-negativity વિધેયોને સંતોષતો વિસ્તાર છે. [GPSC AE 2022]",
+    "sourceLabel": "GPSC AE 2022",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130201",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q11. LPP માં જ્યારે Objective function ની રેખા Feasible region ની કોઈ એક બાજુને સમાંતર હોય, ત્યારે કેવો ઉકેલ મળે?",
+    "options": [
+      "નો સોલ્યુશન",
+      "અનબાઉન્ડેડ સોલ્યુશન",
+      "મલ્ટિપલ ઓપ્ટિમલ સોલ્યુશન્સ",
+      "ઈનફિઝિબલ સોલ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "મલ્ટિપલ ઓપ્ટિમલ સોલ્યુશન્સ",
+    "explanation": "જ્યારે ઓબ્જેક્ટિવ લાઇન બાઉન્ડ્રીને સમાંતર બને ત્યારે તે બાજુ પરના અનંત બિંદુઓ મલ્ટિપલ ઓપ્ટિમલ સોલ્યુશન્સ આપે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130202",
+    "subject": "Operations Research",
+    "topic": "ઉકેલ મળે?",
+    "question": "Q15. LPP માં 'Divisibility' ની ધારણા શું દર્શાવે છે?",
+    "options": [
+      "ડિસિઝન વેરિયેબલ્સ અપૂર્ણાંક મૂલ્ય ધરાવી શકે છે",
+      "ડિસિઝન વેરિયેબલ્સ માત્ર પૂર્ણાંક હોવા જોઈએ",
+      "ડિસિઝન વેરિયેબલ્સ માત્ર 1 કે 0 હોવા જોઇએ",
+      "મશીનોને વિભાજીત કરી શકાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ડિસિઝન વેરિયેબલ્સ અપૂર્ણાંક મૂલ્ય ધરાવી શકે છે",
+    "explanation": "ડિવિઝિબિલિટીનો અર્થ એ છે કે ડિસિઝન વેરિયેબલ્સ સતત (Continuous) અને અપૂર્ણાંક હોઈ શકે છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130203",
+    "subject": "Operations Research",
+    "topic": "ઉકેલ મળે?",
+    "question": "Q18. LPP માં વપરાતી 'Certainty' ની ધારણા મુજબ પેરામીટર્સ (જેવા કે નફો, સંસાધનની મર્યાદા) કેવા હોય છે?",
+    "options": [
+      "સમય સાથે બદલાતા",
+      "અજ્ઞાત",
+      "સંભાવના આધારિત",
+      "નિશ્ચિત અને જ્ઞાત"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "નિશ્ચિત અને જ્ઞાત",
+    "explanation": "Certainty ની ધારણા મુજબ તમામ ગુણાંકો (Coefficients) ચોક્કસ, અચળ અને પૂર્વનિર્ધારિત જ્ઞાત હોય છે. Transportation Model",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130048",
+    "subject": "Operations Research",
+    "topic": "Transportation Model",
+    "question": "Q13. નોર્થ-વેસ્ટ કોર્નર મેથડ (North-West Corner Method) કોના માટે સૌથી વધુ યોગ્ય છે?",
+    "options": [
+      "લાર્જ-સ્કેલ ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ્સ",
+      "ઓપ્ટિમલ સોલ્યુશન્સ શોધવા",
+      "સ્મોલ-સ્કેલ ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ્સ",
+      "એસાઈનમેન્ટ પ્રોબ્લેમ્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "લાર્જ-સ્કેલ ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ્સ",
+    "explanation": "નોર્થ-વેસ્ટ કોર્નર પદ્ધતિ પ્રારંભિક ઉકેલ મેળવવાની સૌથી ઝડપી રીત છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130056",
+    "subject": "Operations Research",
+    "topic": "Transportation Model",
+    "question": "023. વોગેલની એપ્રોક્સિમેશન મેથડ (VAM) ને શું માનવામાં આવે છે?",
+    "options": [
+      "એક્ઝેક્ટ ઑપ્ટિમાઇઝેશન મેથડ",
+      "હ્યુરિસ્ટિક મેથડ",
+      "એપ્રોક્સિમેશન મેથડ",
+      "એક્ઝેક્ટ અલ્ગોરિધમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હ્યુરિસ્ટિક મેથડ",
+    "explanation": "VAM એ પેનલ્ટી કોસ્ટના આધારે કામ કરતી હ્યુરિસ્ટિક (Heuristic) પદ્ધતિ છે જે શ્રેષ્ઠ પ્રારંભિક ઉકેલ આપે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130070",
+    "subject": "Operations Research",
+    "topic": "Transportation Model",
+    "question": "Q41. 4 સપ્લાય પોઈન્ટ અને 5 ડિમાન્ડ પોઈન્ટ ધરાવતા ટ્રાન્સપોર્ટેશન પ્રોબ્લેમના ફોર્મ્યુલેશનમાં કેટલા કન્સ્ટ્રેઈન્ટ્સ (constraints) જરૂરી છે?",
+    "options": [
+      "20",
+      "1",
+      "0",
+      "9"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "9",
+    "explanation": "ટ્રાન્સપોર્ટેશન સમસ્યામાં કુલ મર્યાદાઓની સંખ્યા = m + n = 4 + 5 = 9 થાય.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130074",
+    "subject": "Operations Research",
+    "topic": "(constraints) જરૂરી છે?",
+    "question": "Q45. વોગેલની એપ્રોક્સિમેશન મેથડ (VAM) કોની સાથે સંકળાયેલી છે?",
+    "options": [
+      "એસાઈનમેન્ટ પ્રોબ્લેમ",
+      "ઇન્વેન્ટરી પ્રોબ્લેમ",
+      "ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ",
+      "PERT"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ",
+    "explanation": "VAM પદ્ધતિ ટ્રાન્સપોર્ટેશન સમસ્યામાં પ્રારંભિક ઉકેલ મેળવવા માટે વપરાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130078",
+    "subject": "Operations Research",
+    "topic": "(constraints) જરૂરી છે?",
+    "question": "050. જ્યારે કુલ સપ્લાય અને કુલ માંગ સમાન હોય, ત્યારે તેને કયો Transportation problem કહેવાય છે?",
+    "options": [
+      "અનબેલેન્સ્ડ",
+      "બેલેન્સ્ડ",
+      "ડીજનરેટ",
+      "પ્રોહિબિટેડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બેલેન્સ્ડ",
+    "explanation": "કુલ પુરવઠો = કુલ માંગ (Total Supply = Total Demand) હોય તે સમસ્યાને બેલેન્સ્ડ ટ્રાન્સપોર્ટેશન કહેવાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130080",
+    "subject": "Operations Research",
+    "topic": "(constraints) જરૂરી છે?",
+    "question": "Q52. Unbalanced transportation problem ને ઉકેલવા માટે શું ઉમેરવામાં આવે છે?",
+    "options": [
+      "આર્ટિફિશિયલ સેલ",
+      "પેનલ્ટી કોસ્ટ",
+      "ડમી રો અથવા ડમી કૉલમ",
+      "સ્લેક મશીન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ડમી રો અથવા ડમી કૉલમ",
+    "explanation": "પુરવઠો કે માંગ સરખી કરવા માટે જરૂરિયાત મુજબ શૂન્ય ખર્ચવાળી ડમી રો અથવા ડમી કોલમ ઉમેરવામાં આવે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130081",
+    "subject": "Operations Research",
+    "topic": "(constraints) જરૂરી છે?",
+    "question": "Q53. Dummy rows કે Dummy column નો પરિફ્લો ખર્ચ સામાન્ય રીતે કેટલો લેવામાં આવે છે?",
+    "options": [
+      "1",
+      "100",
+      "M",
+      "0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "0",
+    "explanation": "ડમી રો કે કોલમ વાસ્તવિક ન હોવાથી તેમાં પ્રતિ યુનિટ પરિફ્લો ખર્ચ 0 (શૂન્ય) લેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130083",
+    "subject": "Operations Research",
+    "topic": "(constraints) જરૂરી છે?",
+    "question": "Q55. નીચેનામાંથી કઈ પદ્ધતિ Transportation problem નો Initial Basic Feasible Solution (IBFS) શોધવા માટે વપરાતી નથી?",
+    "options": [
+      "નોર્થ-વેસ્ટ કોર્નર મેથડ",
+      "લીસ્ટ કોસ્ટ મેથડ",
+      "વોગેલની એપ્રોક્સિમેશન મેથડ",
+      "MODI મેથડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "MODI મેથડ",
+    "explanation": "MODI પદ્ધતિ ઉકેલની ઓપ્ટિમાલિટી ચકાસવા માટે વપરાય છે, IBFS શોધવા માટે નહીં.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130084",
+    "subject": "Operations Research",
+    "topic": "માટે વપરાતી નથી?",
+    "question": "Q56. North-West Corner Method માં સૌથી પહેલી ફાળવણી ક્યાંથી શરૂ થાય છે?",
+    "options": [
+      "મેટ્રિક્સની મધ્યમાંથી",
+      "સૌથી ઓછા ખર્ચ વાળા સેલમાંથી",
+      "સૌથી ઉપરના અને ડાબી બાજુના ખૂણાથી",
+      "સૌથી નીચેના અને જમણી બાજુના ખૂણાથી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સૌથી ઉપરના અને ડાબી બાજુના ખૂણાથી",
+    "explanation": "આ પદ્ધતિમાં પ્રથમ ફાળવણી મેટ્રિક્સના સૌથી ઉપરના ડાબા ખૂણાના સેલ (1,1) થી શરૂ થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130086",
+    "subject": "Operations Research",
+    "topic": "માટે વપરાતી નથી?",
+    "question": "Q58. Initial Basic Feasible Solution શોધવા માટે કઈ પદ્ધતિ સામાન્ય રીતે સૌથી શ્રેષ્ઠ માનવામાં આવે છે?",
+    "options": [
+      "નોર્થ-વેસ્ટ કોર્નર મેથડ",
+      "લીસ્ટ કોસ્ટ મેથડ",
+      "રો મિનિમા મેથડ",
+      "વોગેલની એપ્રોક્સિમેશન મેથડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "વોગેલની એપ્રોક્સિમેશન મેથડ",
+    "explanation": "VAM પદ્ધતિ પેનલ્ટી કોસ્ટ ધ્યાને લેતી હોવાથી સૌથી શ્રેષ્ઠ અને ઓપ્ટિમમની નજીકનો ઉકેલ આપે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130087",
+    "subject": "Operations Research",
+    "topic": "માટે વપરાતી નથી?",
+    "question": "059. VAM માં 'Penalty' કેવી રીતે ગણવામાં આવે છે?",
+    "options": [
+      "જે-તે રો કે કોલમના સૌથી નાના બે ખર્ચનો સરવાળો",
+      "જે-તે રો કે કૉલમના સૌથી નાના બે ખર્ચ વચ્ચેનો તફાવત",
+      "જે-તે રો કે કૉલમના સૌથી મોટા બે ખર્ચ વચ્ચેનો તફાવત",
+      "રો અને કૉલમના ખર્ચનો ગુણાકાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જે-તે રો કે કૉલમના સૌથી નાના બે ખર્ચ વચ્ચેનો તફાવત",
+    "explanation": "પેનલ્ટી એ દરેક રો અથવા કોલમના સૌથી નાના બે પરિફ્લો ખર્ચ વચ્ચેનો તફાવત છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130089",
+    "subject": "Operations Research",
+    "topic": "માટે વપરાતી નથી?",
+    "question": "Q62. જો Transportation problem માં ફાળવણીઓની સંખ્યા m + n - 1 કરતાં ઓછી હોય, તો તે સ્થિતિને શું કહેવાય છે?",
+    "options": [
+      "ઓપ્ટિમલ",
+      "અનબેલેન્સ્ડ",
+      "ડીજનરેસી",
+      "ઇનફિઝિબલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ડીજનરેસી",
+    "explanation": "ફાળવણીઓની સંખ્યા m + n - 1 કરતાં ઓછી થાય ત્યારે સમસ્યામાં ડીજનરેસી (Degeneracy) ઉત્પન્ન થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130091",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q64. Transportation problem માં Degeneracy દૂર કરવા માટે ખાલી સેલમાં કયો કાલ્પનિક મૂલ્ય ઉમેરવામાં આવે છે?",
+    "options": [
+      "ઈન્ફિનિટી",
+      "એપ્સાયલોન ()",
+      "M",
+      "નેગેટિવ 1"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એપ્સાયલોન ()",
+    "explanation": "ડીજનરેસી ઉકેલવા માટે સ્વતંત્ર બિન-ફાળવેલ સેલમાં અત્યંત નાનું ધન મૂલ્ય એપ્સાયલોન () મૂકવામાં આવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130092",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q66. MODI method માં ભરેલા (Occupied) સેલ માટે કયું સમીકરણ વપરાય છે?",
+    "options": [
+      "ui + vj = Cij",
+      "ui - vj = Cij",
+      "ui + vj = 0",
+      "Cij = 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ui + vj = Cij",
+    "explanation": "ફાળવેલ (Occupied) સેલ્સ માટે ડ્યુઅલ વેરિયેબલ્સ ui અને vj નો સંબંધ ui + vj = Cij લેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130094",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q68. MODI method માં ખાલી (Unoccupied) સેલ માટે Opportunity cost (ij) શોધવાનું સૂત્ર શું છે?",
+    "options": [
+      "ij = Cij + (ui + vj)",
+      "ij = Cij - (ui + vj)",
+      "ij = ui - vj",
+      "ij = Cij × (ui + vj)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ij = Cij - (ui + vj)",
+    "explanation": "ખાલી સેલ માટે ઓપોર્ચ્યુનિટી કોસ્ટનું સૂત્ર ij = Cij - (ui + vj) છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130095",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q69. Transportation problem માં Optimal ઉકેલની શરત શું છે? (Minimization માટે)",
+    "options": [
+      "બધા જ ખાલી સેલના Opportunity cost ઋણ હોવા જોઈએ",
+      "બધા જ ખાલી સેલના Opportunity cost ધન કે શૂન્ય (>= 0) હોવા જોઈએ",
+      "બધા જ સેલ શૂન્ય હોવા જોઈએ",
+      "કોઈ પણ એક Opportunity cost ઋણ હોવો જોઈએ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બધા જ ખાલી સેલના Opportunity cost ધન કે શૂન્ય (>= 0) હોવા જોઈએ",
+    "explanation": "ખર્ચ ન્યૂનતમ કરવા માટે તમામ ખાલી સેલ્સના ij >= 0 હોવા જરૂરી છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130097",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q71. Optimal table માં કોઈ એક ખાલી સેલનો Opportunity cost બરાબર શૂન્ય આવે, તો તે શું દર્શાવે છે?",
+    "options": [
+      "ડીજનરેસી",
+      "અનબાઉન્ડેડ સોલ્યુશન",
+      "ઓલ્ટરનેટિવ ઓપ્ટિમલ સોલ્યુશન શક્ય છે",
+      "ઇનફિઝિબલ સોલ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ઓલ્ટરનેટિવ ઓપ્ટિમલ સોલ્યુશન શક્ય છે",
+    "explanation": "બિન-ફાળવેલ સેલ માટે ij = 0 હોવું વૈકલ્પિક શ્રેષ્ઠતમ ઉકેલ (Alternative optimal solution) ની હાજરી સૂચવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130102",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q76. 8 રો (rows) અને 7 કોલમ ધરાવતા ટ્રાન્સપોર્ટેશન મેટ્રિક્સમાં કેટલા ઓક્યુપાઈડ સેલ્સ હોવા જોઈએ જેથી તે ડીજનરેટ (degenerate) ન થાય?",
+    "options": [
+      "15",
+      "55",
+      "56",
+      "14"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "14",
+    "explanation": "નોન-ડીજનરેટ સોલ્યુશન માટે ફાળવણીઓની સંખ્યા = m + n - 1 = 8 + 7 - 1 = 14 હોવી જરૂરી છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130161",
+    "subject": "Operations Research",
+    "topic": "ડીજનરેટ (degenerate) ન થાય?",
+    "question": "0142. ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ ક્યારે બેલેન્સ્ડ (balanced) કહેવાય છે?",
+    "options": [
+      "કુલ ડિમાન્ડ અને કુલ સપ્લાય સમાન હોય અને સોર્સની સંખ્યા ડેસ્ટિનેશનની સંખ્યા બરાબર હોય",
+      "સોર્સ અને ડેસ્ટિનેશનની સંખ્યાને ધ્યાનમાં લીધા વિના કુલ ડિમાન્ડ અને કુલ સપ્લાય સમાન હોય",
+      "સોર્સની સંખ્યા ડેસ્ટિનેશનની સંખ્યા સાથે મેચ થતી હોય",
+      "આપેલ વિકલ્પોમાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સોર્સ અને ડેસ્ટિનેશનની સંખ્યાને ધ્યાનમાં લીધા વિના કુલ ડિમાન્ડ અને કુલ સપ્લાય સમાન હોય",
+    "explanation": "જ્યારે કુલ સપ્લાય અને કુલ ડિમાન્ડ સમાન હોય (ભલે m n હોય) ત્યારે તે બેલેન્સ્ડ કહેવાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130164",
+    "subject": "Operations Research",
+    "topic": "ડીજનરેટ (degenerate) ન થાય?",
+    "question": "0145. જો ટ્રાન્સપોર્ટેશન પ્રોબ્લેમમાં m સોર્સ અને n ડેસ્ટિનેશન હોય, તો બેઝિક ફિઝિબલ સોલ્યુશનમાં બેઝિક વેરીએબલ્સની કુલ સંખ્યા કેટલી હોય છે?",
+    "options": [
+      "m + n",
+      "m + n + 1",
+      "m + n - 1",
+      "m × n"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "m + n - 1",
+    "explanation": "નોન-ડીજનરેટ બેઝિક ફિઝિબલ ઉકેલમાં બેઝિક વેરિયેબલ્સની સંખ્યા m + n - 1 હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130167",
+    "subject": "Operations Research",
+    "topic": "વેરીએબલ્સની કુલ સંખ્યા કેટલી હોય છે?",
+    "question": "0148. ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ સોલ્વ કરતી વખતે ડીજનરેસી (degeneracy) ના ઉદ્ભવનો અર્થ શું થાય છે?",
+    "options": [
+      "કુલ સપ્લાય અને કુલ ડિમાન્ડ સમાન છે",
+      "મળેલું સોલ્યુશન ફિઝિબલ નથી",
+      "કેટલીક ફાળવણીઓ (allocations) નેગેટિવ થઈ જાય છે",
+      "ઉપરનામાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ઉપરનામાંથી એક પણ નહીં",
+    "explanation": "ડીજનરેસીનો અર્થ એ છે કે સ્વતંત્ર ફાળવણીઓની સંખ્યા m + n - 1 કરતાં ઓછી થઈ જાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130193",
+    "subject": "Operations Research",
+    "topic": "વેરીએબલ્સની કુલ સંખ્યા કેટલી હોય છે?",
+    "question": "Balanced transportation problemમાં total supply શું હોય છે?",
+    "options": [
+      "Greater than demand",
+      "Less than demand",
+      "Equal to demand",
+      "Always zero"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "Equal to demand",
+    "explanation": "Expected MCQ: Balanced means total supply equals total demand.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130208",
+    "subject": "Operations Research",
+    "topic": "વેરીએબલ્સની કુલ સંખ્યા કેટલી હોય છે?",
+    "question": "Q49. Transportation problem નો મુખ્ય ઉદ્દેશ્ય શું હોય છે?",
+    "options": [
+      "કુલ નફો શૂન્ય કરવો",
+      "પરિફ્લો ખર્ચ ન્યૂનતમ કરવો",
+      "માત્ર માંગ વધારવી",
+      "સપ્લાય ઘટાડવો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પરિફ્લો ખર્ચ ન્યૂનતમ કરવો",
+    "explanation": "ટ્રાન્સપોર્ટેશન પ્રોબ્લેમનો મૂળ ઉદ્દેશ વિવિધ સ્રોતોથી ગંતવ્ય સ્થાનો સુધી માલ પહોંચાડવાનો કુલ પરિફ્લો ખર્ચ ન્યૂનતમ કરવાનો છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130210",
+    "subject": "Operations Research",
+    "topic": "વેરીએબલ્સની કુલ સંખ્યા કેટલી હોય છે?",
+    "question": "Q65. Transportation problem નો ઉકેલ Optimal છે કે નહીં તે ચકાસવા માટે કઈ પદ્ધતિ વપરાય છે?",
+    "options": [
+      "VAM",
+      "NWCR",
+      "MODI મેથડ",
+      "લીસ્ટ કોસ્ટ મેથડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "MODI મેથડ",
+    "explanation": "ટ્રાન્સપોર્ટેશન ઉકેલની ઓપ્ટિમાલિટી ચકાસવા માટે MODI (Modified Distribution) મેથડ વપરાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130050",
+    "subject": "Operations Research",
+    "topic": "Network Flow Models",
+    "question": "016. નેટવર્કમાં મેક્સિમમ ફ્લો (maximum Flow) ની ગણતરી કરવા માટે સામાન્ય રીતે કયા અલ્ગોરિધમનો ઉપયોગ થાય છે?",
+    "options": [
+      "ડાઇકસ્ટ્રા અલ્ગોરિધમ",
+      "ફોર્ડ-ફુલકરસન અલ્ગોરિધમ",
+      "કુસ્કલ અલ્ગોરિધમ",
+      "બેલમેન-ફોર્ડ અલ્ગોરિધમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ફોર્ડ-ફુલકરસન અલ્ગોરિધમ",
+    "explanation": "નેટવર્કમાં મહત્તમ ફ્લો શોધવા માટે ફોર્ડ-ફુલકરસન (Ford-Fulkerson) અલ્ગોરિધમ વપરાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130115",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "091. નેટવર્ક ફ્લો મોડેલમાં જે બિંદુઓ વચ્ચે ફ્લો વહે છે તેને શું કહેવાય છે?",
+    "options": [
+      "આર્ક",
+      "નોડ્સ",
+      "કટ્સ",
+      "લૂપ્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "નોડ્સ",
+    "explanation": "નેટવર્કમાં જંક્શન અથવા બિંદુઓને નોડ્સ (Nodes અથવા Vertices) કહેવાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130117",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q93. નેટવર્કમાં બે નોડ્સને જોડતી લાઈન કે માર્ગને શું કહેવાય છે?",
+    "options": [
+      "એજ અથવા આર્ક",
+      "ઓરિજિન",
+      "સિંક",
+      "એક્ટિવિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "એજ અથવા આર્ક",
+    "explanation": "બે નોડ્સને જોડતી શાખાને એજ (Edge), આર્ક (Arc) અથવા લિંક કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130118",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q94. જો આર્કમાં ફ્લોની દિશા નિશ્ચિત હોય (માત્ર એક જ દિશામાં), તો તેને કેવો આલેખ કહેવાય?",
+    "options": [
+      "અનડાયરેક્ટેડ ગ્રાફ",
+      "ડાયરેક્ટેડ ગ્રાફ",
+      "ટ્રી",
+      "લૂપ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડાયરેક્ટેડ ગ્રાફ",
+    "explanation": "ફ્લોની દિશા નક્કી હોય તેવા નેટવર્કને ડાયરેક્ટેડ ગ્રાફ (Directed graph અથવા Digraph) કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130120",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "096. નેટવર્કમાં જે નોડમાંથી માત્ર ફ્લો બહાર નીકળતો હોય (કોઈ ફ્લો અંદર આવતો ન હોય) તેને કયો નોડ કહે છે?",
+    "options": [
+      "સિંક નોડ",
+      "સોર્સ નોડ",
+      "ઈન્ટરમીડિયેટ નોડ",
+      "ડમી નોડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સોર્સ નોડ",
+    "explanation": "જ્યાંથી ફ્લોની શરૂઆત થાય છે તેને સોર્સ નોડ (Source node) કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130121",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "097. નેટવર્કમાં જે નોડમાં માત્ર ફ્લો અંદર આવતો હોય (કોઈ ફ્લો બહાર જતો ન હોય) તેને કયો નોડ કહે છે?",
+    "options": [
+      "સોર્સ નોડ",
+      "સિંક નોડ",
+      "ટ્રાન્સશિપમેન્ટ નોડ",
+      "સપ્લાય નોડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સિંક નોડ",
+    "explanation": "જ્યાં નેટવર્કનો તમામ ફ્લો સમાપ્ત થાય છે તેને સિંક નોડ (Sink node) કહેવાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130123",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q99. Shortest Path Problem નો ઉકેલ શોધવા માટે કયો પ્રચલિત અલ્ગોરિધમ વપરાય છે?",
+    "options": [
+      "હંગેરિયન અલ્ગોરિધમ",
+      "ડાઈજક્સ્ટ્રાનો અલ્ગોરિધમ",
+      "વોગેલનો અલ્ગોરિધમ",
+      "સિમ્પ્લેક્સ અલ્ગોરિધમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડાઈજક્સ્ટ્રાનો અલ્ગોરિધમ",
+    "explanation": "સૌથી ટૂંકો માર્ગ શોધવા માટે ડાઇજક્સ્ટ્રા અલ્ગોરિધમ (Dijkstra's Algorithm) વપરાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130124",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q100. Maximum Flow Problem નો મુખ્ય હેતુ શું હોય છે?",
+    "options": [
+      "નેટવર્કનો ખર્ચ ન્યૂનતમ કરવો",
+      "સોર્સથી સિંક સુધી મહત્તમ ફ્લો મોકલવો",
+      "બધા નોડ્સની મુલાકાત લેવી",
+      "ટૂંકો રસ્તો શોધવો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સોર્સથી સિંક સુધી મહત્તમ ફ્લો મોકલવો",
+    "explanation": "આર્કની ક્ષમતાઓને આધીન રહીને સોર્સથી સિંક વચ્ચે મહત્તમ કુલ ફ્લો મોકલવો તે તેનો મુખ્ય ઉદ્દેશ છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130126",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q102. Maximum Flow Problem ઉકેલવા માટે સામાન્ય રીતે કયો અલ્ગોરિધમ વપરાય છે?",
+    "options": [
+      "ક્રુસ્કલનો અલ્ગોરિધમ",
+      "ડાઈજક્સ્ટ્રાનો અલ્ગોરિધમ",
+      "ફૉર્ડ-ફલ્કર્સન અલ્ગોરિધમ",
+      "નોર્થ-વેસ્ટ કોર્નર મેથડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ફૉર્ડ-ફલ્કર્સન અલ્ગોરિધમ",
+    "explanation": "મેક્સિમમ ફ્લો પ્રોબ્લેમ માટે ફોર્ડ-ફલ્કર્સન ઓગમેન્ટીંગ પાથ અલ્ગોરિધમ વપરાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130127",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q103. 'Max Flow - Min Cut' થિયરમ મુજબ, નેટવર્કનો મહત્તમ ફ્લો કોના બરાબર હોય છે?",
+    "options": [
+      "મહત્તમ કટની ક્ષમતા",
+      "ન્યૂનતમ કટની ક્ષમતા",
+      "શૂન્ય",
+      "સોર્સની ક્ષમતા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ન્યૂનતમ કટની ક્ષમતા",
+    "explanation": "મેક્સ ફ્લો - મિન કટ પ્રમેય અનુસાર નેટવર્કનો મહત્તમ ફ્લો લઘુત્તમ કટ કેપેસિટી (Capacity of minimum cut) બરાબર હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130128",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q105. Minimal Spanning Tree (MST) નો ઉકેલ શું દર્શાવે છે?",
+    "options": [
+      "નેટવર્કના બધા નોડ્સને જોડતો લૂપ વગરનો ન્યૂનતમ ખર્ચનો માર્ગ",
+      "માત્ર સોર્સ અને સિંકને જોડતો માર્ગ",
+      "ફ્લોને મહત્તમ કરવો",
+      "કતારની લંબાઇ ઘટાડવી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "નેટવર્કના બધા નોડ્સને જોડતો લૂપ વગરનો ન્યૂનતમ ખર્ચનો માર્ગ",
+    "explanation": "MST એ નેટવર્કના તમામ નોડ્સને કોઈ સાયકલ/લૂપ વગર લઘુત્તમ કુલ લંબાઈ કે ખર્ચથી જોડે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130129",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q106. Minimal Spanning Tree (MST) શોધવા માટે કયા અલ્ગોરિધમ્સ જાણીતા છે?",
+    "options": [
+      "ફોર્ડ-ફલ્કર્સન",
+      "કુસ્કલ અને પ્રિમના અલ્ગોરિધમ",
+      "MODI મેથડ",
+      "હંગેરિયન મેથડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કુસ્કલ અને પ્રિમના અલ્ગોરિધમ",
+    "explanation": "ન્યૂનતમ સ્પાનિંગ ટ્રી મેળવવા માટે ક્રુસ્કલ (Kruskal's) અને પ્રિમ (Prim's) અલ્ગોરિધમ વપરાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130131",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "0108. નેટવર્ક મોડેલમાં 'Flow conservation' નો નિયમ શું સૂચવે છે?",
+    "options": [
+      "Inflow > Outflow",
+      "Inflow < Outflow",
+      "Inflow = Outflow",
+      "Inflow = 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "Inflow = Outflow",
+    "explanation": "ઇન્ટરમીડિયેટ નોડ્સ પર કુલ પ્રવેશતો ફ્લો એ બહાર નીકળતા કુલ ફ્લો બરાબર હોવો જોઈએ (Inflow = Outflow).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130165",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q146. નેટવર્ક ડાયાગ્રામમાં કઈ એક્ટિવિટી સમય કે સંસાધનો લેતી નથી, પરંતુ માત્ર તાર્કિક સંબંધ દર્શાવે છે?",
+    "options": [
+      "ક્રિટિકલ એક્ટિવિટી",
+      "ડમી એક્ટિવિટી",
+      "સક્સેસર એક્ટિવિટી",
+      "પ્રિડિસેસર એક્ટિવિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડમી એક્ટિવિટી",
+    "explanation": "ડમી એક્ટિવિટી (Dummy activity) શૂન્ય સમય અને શૂન્ય સંસાધન વાપરી માત્ર તાર્કિક સંબંધ દર્શાવે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130002",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "03. એક્સટેન્સિવ પ્રોપર્ટી (Extensive property) કોના પર આધાર રાખે છે?",
+    "options": [
+      "સિસ્ટમના ટેમ્પરેચર પર",
+      "સિસ્ટમના માસ પર",
+      "સિસ્ટમના પ્રેશર પર",
+      "સિસ્ટમના પાથ પર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સિસ્ટમના માસ પર",
+    "explanation": "એક્સટેન્સિવ પ્રોપર્ટી સિસ્ટમના માસ (માસ) અથવા તેના વોલ્યુમ પર આધાર રાખે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130003",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "05. નીચેનામાંથી કઈ ઇન્ટેન્સિવ પ્રોપર્ટી (Intensive property) છે?",
+    "options": [
+      "ટોટલ વોલ્યુમ",
+      "એન્થેલ્પી",
+      "પ્રેશર",
+      "કાઈનેટિક એનર્જી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પ્રેશર",
+    "explanation": "પ્રેશર એ સિસ્ટમના માસથી સ્વતંત્ર હોવાથી ઇન્ટેન્સિવ પ્રોપર્ટી છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130004",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "08. પદાર્થની પ્રોપર્ટી જેવી કે પ્રેશર, ટેમ્પરેચર અને ડેન્સિટી એ શું છે?",
+    "options": [
+      "પાથ ફંક્શન",
+      "પોઈન્ટ ફંક્શન",
+      "સાયક્લિક ફંક્શન",
+      "રિયલ ફંક્શન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "પોઈન્ટ ફંક્શન",
+    "explanation": "થર્મોડાયનેમિક પ્રોપર્ટી માત્ર સિસ્ટમની સ્થિતિ દર્શાવે છે જેથી તે પોઈન્ટ ફંક્શન છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130016",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "060. પેટ્રોલની ઝડપથી બાષ્પીભવન થવાની ક્ષમતાને શું કહે છે?",
+    "options": [
+      "વિસ્કોસિટી",
+      "ડેન્સિટી",
+      "વોલેટિલિટી",
+      "ઓક્ટેન રેટિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "વોલેટિલિટી",
+    "explanation": "ઇંધણની ઝડપથી વરાળ બની જવાની વૃત્તિ/ક્ષમતાને વોલેટિલિટી (Volatility) કહેવામાં આવે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130018",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "0200. રેઝિલિયન્સ પદાર્થનો કયો પ્રોપર્ટી દર્શાવે છે?",
+    "options": [
+      "આંચકા (શોક) સહન કરવાની ક્ષમતા",
+      "કપાવાની ક્ષમતા",
+      "ઘસાવાની ક્ષમતા",
+      "હીટ સહન કરવાની ક્ષમતા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "આંચકા (શોક) સહન કરવાની ક્ષમતા",
+    "explanation": "રેઝિલિયન્સ એ સ્થિતિસ્થાપક સીમામાં આંચકા કે શોક લોડ સહન કરવાની ક્ષમતા દર્શાવે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130019",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "0216. ફટિગ ટેસ્ટથી મટીરીયલની કઈ પ્રોપર્ટી ચેક થાય છે?",
+    "options": [
+      "યીલ્ડ સ્ટ્રેન્થ",
+      "અલ્ટીમેટ સ્ટ્રેન્થ",
+      "એન્ડ્યોરન્સ લિમિટ",
+      "હાર્ડનેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એન્ડ્યોરન્સ લિમિટ",
+    "explanation": "સાયક્લિક લોડિંગ હેઠળ ફટિગ ટેસ્ટ દ્વારા એન્ડ્યોરન્સ લિમિટ (Endurance limit) નક્કી થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130033",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "082. કોલ્ડ વર્કિંગના કારણે મેટલના પ્રોપર્ટીઝમાં શું ફેરફાર થાય છે?",
+    "options": [
+      "મજબૂતાઈ ઘટે છે",
+      "ડક્ટિલિટી વધે છે",
+      "સ્ટ્રેન હાર્ડનિંગના કારણે મજબૂતાઈ વધે છે",
+      "રિક્રિસ્ટલાઈઝેશન થાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સ્ટ્રેન હાર્ડનિંગના કારણે મજબૂતાઈ વધે છે",
+    "explanation": "કોલ્ડ વર્કિંગથી ધાતુમાં સ્ટ્રેઇન હાર્ડનિંગ (વર્ક હાર્ડનિંગ) થતાં તેની તાકાત અને હાર્ડનેસ વધે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130034",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "0127. સ્ટીલમાં ક્રોમિયમ ઉમેરવાથી કયા પ્રોપર્ટીમાં મુખ્યત્વે વધારો થાય છે?",
+    "options": [
+      "મશીનેબિલિટી",
+      "ઇલેક્ટ્રિકલ કન્ડક્ટિવિટી",
+      "કાટ સામેનો પ્રતિકાર",
+      "સોફ્ટનેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કાટ સામેનો પ્રતિકાર",
+    "explanation": "સ્ટીલમાં ક્રોમિયમ ઉમેરવાથી કાટ પ્રતિકારકતા (Corrosion resistance) વધે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130035",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "0144. ઑસ્ટેનિટિક સ્ટેનલેસ સ્ટીલનો એક અગત્યનો પ્રોપર્ટી કયો છે?",
+    "options": [
+      "તે ચુંબકીય છે",
+      "તે નોન-મેગ્નેટિક છે",
+      "તેને હીટ ટ્રીટમેન્ટથી હાર્ડ કરી શકાય છે",
+      "તે કાસ્ટ આયર્ન કરતા સસ્તું છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "તે નોન-મેગ્નેટિક છે",
+    "explanation": "ઓસ્ટેનિટિક સ્ટેનલેસ સ્ટીલ બિન-ચુંબકીય (Non-magnetic) હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130036",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "0153. નિકલ-બેઝ્ડ સુપરએલોય (જેમ કે ઈન્કોનેલ) નો મુખ્ય પ્રોપર્ટી શું છે?",
+    "options": [
+      "ખૂબ જ ઓછું વજન",
+      "ઊંચા ટેમ્પરેચરે ઊંચી તાકાત અને ક્રીપ રેઝિસ્ટન્સ",
+      "હાઈ મેગ્નેટિક પ્રોપર્ટી",
+      "સરળ મશીનિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઊંચા ટેમ્પરેચરે ઊંચી તાકાત અને ક્રીપ રેઝિસ્ટન્સ",
+    "explanation": "ઇન્કોનેલ જેવા સુપરએલોય ઊંચા ટેમ્પરેચરે ઉચ્ચ યાંત્રિક મજબૂતાઈ અને ઉત્કૃષ્ટ ક્રીપ રેઝિસ્ટન્સ ધરાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130037",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "કોલ્ડ વર્કિંગના કારણે મેટલના પ્રોપર્ટીઝમાં શું ફેરફાર થાય છે?",
+    "options": [
+      "મજબૂતાઇ ઘટે છે",
+      "ડક્ટિલિટી વધે છે",
+      "સ્ટ્રેન હાર્ડનિંગના કારણે મજબૂતાઈ વધે છે",
+      "રિક્રિસ્ટલાઈઝેશન થાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સ્ટ્રેન હાર્ડનિંગના કારણે મજબૂતાઈ વધે છે",
+    "explanation": "કોલ્ડ વર્કિંગ દરમિયાન ડિસલોકેશનની ડેન્સિટી વધવાથી સ્ટ્રેન હાર્ડનિંગ થાય છે, જેનાથી ધાતુની મજબૂતાઈ અને હાર્ડનેસ વધે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130066",
+    "subject": "Operations Research",
+    "topic": "PERT",
+    "question": "035. એક ઍક્ટિવિટી પૂર્ણ થવાનો પેસિમિસ્ટિક ટાઈમ અને ઓપ્ટિમિસ્ટિક ટાઈમ અનુક્રમે 10 દિવસ અને 4 દિવસ છે, તો એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "options": [
+      "1",
+      "6",
+      "36",
+      "18"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "1",
+    "explanation": "સ્ટાન્ડર્ડ ડેવિએશન = (tp - to) / 6 = (10 - 4) / 6 = 1. વેરિયન્સ = 1 = 1.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130068",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "038. PERT માં એક્ટિવિટી ડિસ્ટ્રિબ્યુશન કયું હોય છે?",
+    "options": [
+      "બાઈનોમિયલ",
+      "નોર્મલ",
+      "પોઈઝન",
+      "બીટા (Beta)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "બીટા (Beta)",
+    "explanation": "PERT માં વ્યક્તિગત પ્રવૃત્તિઓનો સમય બીટા ડિસ્ટ્રિબ્યુશન (Beta distribution) અનુસરે છે તેમ માનવામાં આવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130079",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "Q51. PERT નેટવર્કમાં ડમી ઍક્ટિવિટી (dummy activity) નો ઉપયોગ શું દર્શાવવા માટે થાય છે?",
+    "options": [
+      "પ્રેસિડેન્સ રિલેશનશિપ",
+      "જરૂરી ટાઈમ ડીલે",
+      "રિસોર્સ રિસ્ટ્રિક્શન",
+      "રિસોર્સ આઇડલનેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "પ્રેસિડેન્સ રિલેશનશિપ",
+    "explanation": "ડમી એક્ટિવિટી કોઈ સમય કે સંસાધન વાપર્યા વિના માત્ર તાર્કિક પૂર્વાધિકાર સંબંધ (Precedence relationship) દર્શાવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130082",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "Q54. PERT/CPM ચાર્ટ પર ક્રિટિકલ પાથ પરના વિવિધ ઈવેન્ટ્સ પરનો સ્લેક (slack) કેવો હોય છે?",
+    "options": [
+      "સતત ઘટે છે",
+      "સતત વધે છે",
+      "અચળ રહે છે",
+      "અણધારી (અનુમાન ન કરી શકાય તેવો)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "અચળ રહે છે",
+    "explanation": "ક્રિટિકલ પાથ પરના તમામ ઇવેન્ટ્સ માટે સ્લેક શૂન્ય હોય છે (એટલે કે સમગ્ર પાથ પર અચળ શૂન્ય રહે છે).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130088",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "060. સ્લેક (Slack) કોના વચ્ચેનો તફાવત દર્શાવે છે?",
+    "options": [
+      "પ્રપોઝ્ડ એલાવેબલ ટાઈમ અને અર્લિએસ્ટ એક્સપેક્ટેડ ટાઈમ",
+      "નોર્મલ એલાવેબલ ટાઈમ અને લેટેસ્ટ એક્સપેક્ટેડ ટાઈમ",
+      "લેટેસ્ટ એલાવેબલ ટાઈમ અને નોર્મલ એક્સપેક્ટેડ ટાઈમ",
+      "લેટેસ્ટ એલાવેબલ ટાઈમ અને અર્લિએસ્ટ એક્સપેક્ટેડ ટાઈમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "લેટેસ્ટ એલાવેબલ ટાઈમ અને અર્લિએસ્ટ એક્સપેક્ટેડ ટાઈમ",
+    "explanation": "ઇવેન્ટ સ્લેક = લેટેસ્ટ એલાવેબલ અકરન્સ ટાઇમ (TL) - અર્લિએસ્ટ એક્સપેક્ટેડ ટાઇમ (TE).",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130125",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "0101. PERT માં, એક્ટિવિટીના સમયનું ડિસ્ટ્રિબ્યુશન કયું હોવાનું માનવામાં આવે છે?",
+    "options": [
+      "નોર્મલ",
+      "પોઈઝન",
+      "બીટા (Beta)",
+      "એક્સપોનેન્શિયલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બીટા (Beta)",
+    "explanation": "PERT માં દરેક પ્રવૃત્તિનો સમયગાળો બીટા વિતરણ (Beta distribution) અનુસરે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130154",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "0135. પ્રોજેક્ટ મેનેજમેન્ટમાં PERT નું પૂરું નામ શું છે?",
+    "options": [
+      "Program Evaluation and Review Technique",
+      "Project Execution and Review Technique",
+      "Program Evaluation and Record Technique",
+      "Project Engineering and Research Technique"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Program Evaluation and Review Technique",
+    "explanation": "PERT એટલે Program Evaluation and Review Technique. 515",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130157",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "Q138. PERT પદ્ધતિ કયા પ્રકારના મોડેલ પર આધારિત છે?",
+    "options": [
+      "નિશ્ચિત",
+      "સંભાવના આધારિત",
+      "અચળ",
+      "સ્ટેટિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સંભાવના આધારિત",
+    "explanation": "સંશોધન પ્રોજેક્ટ્સ માટે અનિશ્ચિત સમય હોવાથી PERT એ સંભાવના આધારિત (Probabilistic) મોડેલ છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130158",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "Q139. કાસ્ટ આયર્નની વિશિષ્ટ પ્રોપર્ટી કઈ છે કે જે ખૂબ ઊંચી હોય છે?",
+    "options": [
+      "મેલિએબિલિટી",
+      "ડક્ટિલિટી",
+      "સરફેસ ફિનિશ",
+      "ડેમ્પિંગ કેરેક્ટરિસ્ટિક્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ડેમ્પિંગ કેરેક્ટરિસ્ટિક્સ",
+    "explanation": "કાસ્ટ આયર્નમાં વાઇબ્રેશન શોષવાની ક્ષમતા (Damping capacity) ખૂબ જ ઊંચી હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130160",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "Q141. PERT માં સમયના અંદાજ માટે કેટલા પ્રકારના સમય લેવામાં આવે છે?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "3",
+    "explanation": "PERT માં 3 સમય અંદાજ લેવાય છે: Optimistic (to), Most likely (tm), અને Pessimistic (tp).",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130162",
+    "subject": "Operations Research",
+    "topic": "એક્ટિવિટીનો વેરિઅન્સ (variance) કેટલો હશે?",
+    "question": "Q143. PERT માં અપેક્ષિત સમય (te) ગણવાનું સૂત્ર કયું છે? (to = optimistic, tm = most likely, tp = pessimistic)",
+    "options": [
+      "te = (to + tm + tp) / 3",
+      "te = (to + 2tm + tp) / 4",
+      "te = (to + 4tm + tp) / 6",
+      "te = (to + tm + 4tp) / 6"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "te = (to + 4tm + tp) / 6",
+    "explanation": "બીટા વિતરણ મુજબ અપેક્ષિત સમય te = (to + 4tm + tp) / 6 થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130163",
+    "subject": "Operations Research",
+    "topic": "pessimistic)",
+    "question": "Q144. PERT માં એક્ટિવિટીના સમયનો વેરિયાન્સ () કયા સૂત્રથી ગણવામાં આવે છે?",
+    "options": [
+      "[(tp - to) / 6]",
+      "(tp - to) / 6",
+      "(tp + to) / 2",
+      "[(tp - to) / 3.5]"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "[(tp - to) / 6]",
+    "explanation": "વેરિયન્સ = [(tp - to) / 6] થાય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130174",
+    "subject": "Operations Research",
+    "topic": "pessimistic)",
+    "question": "0155. મટિરિયલનો એવો પ્રોપર્ટી કે જે હાઇ ઇમ્પેક્ટ લોડને કારણે થતા ફ્રેક્ચરનો પ્રતિકાર કરે છે, તેને શું કહેવાય છે?",
+    "options": [
+      "ઈલાસ્ટિસિટી",
+      "એન્ડ્યોરન્સ",
+      "સ્ટ્રેન્થ",
+      "ટફનેસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ટફનેસ",
+    "explanation": "આંચકાજનક અથવા ઇમ્પેક્ટ લોડ સામે તૂટ્યા વગર ઊર્જા શોષવાની ક્ષમતાને ટફનેસ (Toughness) કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130178",
+    "subject": "Operations Research",
+    "topic": "pessimistic)",
+    "question": "Q160. PERT માં આખા પ્રોજેક્ટને પૂર્ણ થવાના સમયનું વિતરણ કયા વિતરણ મુજબ હોવાનું મનાય છે?",
+    "options": [
+      "બીટા ડિસ્ટ્રિબ્યુશન",
+      "પોઈસન ડિસ્ટ્રિબ્યુશન",
+      "નોર્મલ ડિસ્ટ્રિબ્યુશન",
+      "એક્સપોનેન્શિયલ ડિસ્ટ્રિબ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "નોર્મલ ડિસ્ટ્રિબ્યુશન",
+    "explanation": "સેન્ટ્રલ લિમિટ થિયરમ (CLT) મુજબ સમગ્ર પ્રોજેક્ટ પૂર્ણ થવાનો કુલ સમય નોર્મલ ડિસ્ટ્રિબ્યુશન (Normal distribution) અનુસરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130180",
+    "subject": "Operations Research",
+    "topic": "pessimistic)",
+    "question": "0162. એક્ટિવિટીના સમયનું વિતરણ PERT માં કયા કર્વને અનુસરે છે?",
+    "options": [
+      "નોર્મલ ડિસ્ટ્રિબ્યુશન",
+      "બીટા ડિસ્ટ્રિબ્યુશન",
+      "એક્સપોનેન્શિયલ ડિસ્ટ્રિબ્યુશન",
+      "યુનિફોર્મ ડિસ્ટ્રિબ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "બીટા ડિસ્ટ્રિબ્યુશન",
+    "explanation": "PERT માં વ્યક્તિગત પ્રવૃત્તિનો સમયગાળો બીટા વિતરણ (Beta distribution) વક્રને અનુસરે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130184",
+    "subject": "Operations Research",
+    "topic": "pessimistic)",
+    "question": "Q167. PERT માં, એક્ટિવિટીના સમયનું ડિસ્ટ્રિબ્યુશન કયું હોવાનું માનવામાં આવે છે?",
+    "options": [
+      "નોર્મલ",
+      "પોઈઝન",
+      "બીટા (Beta)",
+      "એક્સપોનેન્શિયલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બીટા (Beta)",
+    "explanation": "PERT મોડેલમાં પ્રત્યેક પ્રવૃત્તિનો સમય બીટા ડિસ્ટ્રિબ્યુશન (Beta distribution) અનુસરે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130186",
+    "subject": "Operations Research",
+    "topic": "pessimistic)",
+    "question": "Q169. PERT નેટવર્ક કયા પ્રકારનું નેટવર્ક છે?",
+    "options": [
+      "એક્ટિવિટી-ઓરિએન્ટેડ",
+      "ઇવેન્ટ-ઓરિએન્ટેડ",
+      "કોસ્ટ-ઓરિએન્ટેડ",
+      "રિસોર્સ-ઓરિએન્ટેડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઇવેન્ટ-ઓરિએન્ટેડ",
+    "explanation": "PERT પદ્ધતિ ચોક્કસ ઘટનાઓ કે માઇલસ્ટોન પર આધારિત હોવાથી તે ઇવેન્ટ-ઓરિએન્ટેડ (Event-oriented) નેટવર્ક છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130189",
+    "subject": "Operations Research",
+    "topic": "pessimistic)",
+    "question": "0172. જો કોઈ એક્ટિવિટી માટે Optimistic time 2 દિવસ, Pessimistic time 14 દિવસ અને Most likely time 5 દિવસ હોય, તો તેનો Expected time કેટલો થશે?",
+    "options": [
+      "5 દિવસ",
+      "6 દિવસ",
+      "7 દિવસ",
+      "8 દિવસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "6 દિવસ",
+    "explanation": "Expected time te = (to + 4tm + tp) / 6 = (2 + 4×5 + 14) / 6 = (2 + 20 + 14) / 6 = 36 / 6 = 6 દિવસ.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130195",
+    "subject": "Operations Research",
+    "topic": "દિવસ હોય, તો તેનો Expected time કેટલો થશે?",
+    "question": "PERT ખાસ કરીને ક્યારે useful છે?",
+    "options": [
+      "Known exactly",
+      "Uncertain/probabilistic",
+      "Always zero",
+      "Independent of project"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Uncertain/probabilistic",
+    "explanation": "Expected MCQ: PERT uses probabilistic time estimates for uncertain activities.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130047",
+    "subject": "Operations Research",
+    "topic": "Optimization Concepts",
+    "question": "Q12. Feasible solution માં objective function નું મૂલ્ય મહત્તમ કે ન્યૂનતમ મળે તેને શું કહે છે?",
+    "options": [
+      "બેઝિક સોલ્યુશન",
+      "ઓપ્ટિમલ સોલ્યુશન",
+      "ડીજનરેટ સોલ્યુશન",
+      "આર્ટિફિશિયલ સોલ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઓપ્ટિમલ સોલ્યુશન",
+    "explanation": "શ્રેષ્ઠતમ પરિણામ (મહત્તમ કે ન્યૂનતમ) આપતા ઉકેલને ઓપ્ટિમલ સોલ્યુશન કહેવામાં આવે છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130214",
+    "subject": "Operations Research",
+    "topic": "Optimization Concepts",
+    "question": "Q114. બેઝિક EOQ મોડલ અને પ્રોડક્શન ઓર્ડર ક્વોન્ટિટી (POQ) મોડલ વચ્ચેનો તફાવત એ છે કે:",
+    "options": [
+      "POQ મોડલમાં ડિલિવરી તત્કાળ (instantaneous) થાય છે તેવી ધારણાની જરૂર નથી",
+      "POQ મોડલમાં જાણીતી અને અચળ ડિમાન્ડની ધારણાની જરૂર નથી",
+      "EOQ મોડલમાં અવગણી શકાય તેવા (negligible) લીડ ટાઈમની ધારણાની જરૂર નથી",
+      "આપેલ તમામ વિકલ્પો સાચા છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "POQ મોડલમાં ડિલિવરી તત્કાળ (instantaneous) થાય છે તેવી ધારણાની જરૂર નથી",
+    "explanation": "POQ મોડેલમાં માલ એકસાથે આવવાને બદલે ક્રમશઃ ઉત્પાદન સાથે જમા થાય છે (Non-instantaneous receipt).",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130220",
+    "subject": "Operations Research",
+    "topic": "Optimization Concepts",
+    "question": "ઓપ્ટિમાઇઝેશનમાં ફિઝિબલ રીજન (Feasible Region) એટલે શું?",
+    "options": [
+      "Region satisfying all constraints non-negativity conditions (તમામ શરતોનું પાલન કરતો વિસ્તાર)",
+      "Infeasible region",
+      "Unbounded region only",
+      "Optimal point only"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Region satisfying all constraints non-negativity conditions (તમામ શરતોનું પાલન કરતો વિસ્તાર)",
+    "explanation": "ફિઝિબલ રીજન એવો ગ્રાફિકલ વિસ્તાર છે જે સિસ્ટમના તમામ વિષમતા કન્સ્ટ્રેઇન્ટ્સનું પાલન કરે છે. Simplex Method 518",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130046",
+    "subject": "Operations Research",
+    "topic": "Simplex Method",
+    "question": "010. સિમ્પ્લેક્સ મેથડમાં, પિવોટ (pivot) ઓપરેશન શું કરે છે?",
+    "options": [
+      "બેઝિસ (basis) માં વેરીએબલને રિપ્લેસ કરે છે",
+      "ઓબ્જેક્ટિવ ફંક્શન બદલે છે",
+      "કન્સ્ટ્રેઇન્ટ્સ દૂર કરે છે",
+      "ઈન-ફિઝિબિલિટી (infeasibility) પેદા કરે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "બેઝિસ (basis) માં વેરીએબલને રિપ્લેસ કરે છે",
+    "explanation": "પિવોટિંગ ઓપરેશન ઇનકમિંગ વેરિયેબલને બેઝિસમાં દાખલ કરીને આઉટગોઇંગ વેરિયેબલને બદલે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130062",
+    "subject": "Operations Research",
+    "topic": "Simplex Method",
+    "question": "Q30. Simplex method માં Objective function માં Slack variable નો Cost coefficient કેટલો લેવામાં આવે છે?",
+    "options": [
+      "1",
+      "-1",
+      "M",
+      "0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "0",
+    "explanation": "સ્લેક વેરિયેબલ કાલ્પનિક હોવાથી ઓબ્જેક્ટિવ ફંક્શનમાં તેનો કોસ્ટ ગુણાંક શૂન્ય (0) લેવાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130064",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q33. Big-M method માં Maximization ના પ્રોબ્લેમમાં Artificial variable નો Cost coefficient Objective function માં શું લેવામાં આવે છે?",
+    "options": [
+      "+M",
+      "-M",
+      "0",
+      "1"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "-M",
+    "explanation": "મેક્સિમાઇઝેશન પ્રોબ્લેમમાં આર્ટિફિશિયલ ચલને ઉકેલમાંથી બહાર કાઢવા પેનલ્ટી તરીકે -M ગુણાંક અપાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130065",
+    "subject": "Operations Research",
+    "topic": "function માં શું લેવામાં આવે છે?",
+    "question": "Q34. Two-phase simplex method માં Phase-I નો મુખ્ય ઉદ્દેશ્ય શું હોય છે?",
+    "options": [
+      "નફો મહત્તમ કરવો",
+      "ખર્ચ ન્યૂનતમ કરવો",
+      "આર્ટિફિશિયલ વેરિયેબલ્સને દૂર કરવા",
+      "સ્લેક વેરિયેબલ્સને દૂર કરવા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "આર્ટિફિશિયલ વેરિયેબલ્સને દૂર કરવા",
+    "explanation": "ટુ-ફેઝ સિમ્પ્લેક્સ મેથડના પ્રથમ તબક્કા (Phase-I) નો હેતુ આર્ટિફિશિયલ વેરિયેબલ્સનું મૂલ્ય શૂન્ય કરીને તેને દૂર કરવાનો છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130067",
+    "subject": "Operations Research",
+    "topic": "function માં શું લેવામાં આવે છે?",
+    "question": "036. Simplex table માં જે કોલમમાં Cj - Zj ની કિંમત સૌથી વધુ ધન હોય (Maximization માટે), તે કૉલમને શું કહે છે?",
+    "options": [
+      "કી રો",
+      "કી એલિમેન્ટ",
+      "કી કોલમ",
+      "આઉટગોઇંગ વેરિયેબલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "કી કોલમ",
+    "explanation": "મહત્તમ ધન Cj - Zj ધરાવતી કોલમ એન્ટરિંગ વેરિયેબલ નક્કી કરે છે, જેને કી કોલમ (Key column) કહેવાય છે. 519",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130069",
+    "subject": "Operations Research",
+    "topic": "function માં શું લેવામાં આવે છે?",
+    "question": "Q40. Simplex table માં જો બે કે તેથી વધુ rows નો Minimum positive ratio સમાન થઈ જાય, તો તેને શું કહેવાય છે?",
+    "options": [
+      "ઈનફિઝિબિલિટી",
+      "ડીજનરેસી",
+      "અનબાઉન્ડેડનેસ",
+      "ઓપ્ટિમાલિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ડીજનરેસી",
+    "explanation": "મિનિમમ પોઝિટિવ રેશિયોમાં ટાઈ થવાની સ્થિતિને ડીજનરેસી (Degeneracy) કહેવામાં આવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130071",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q42. Simplex method માં જો Cj - Zj ની લાઈનમાં (Maximization માટે) બધા જ મૂલ્યો શૂન્ય કે ઋણ (<= 0) થઈ જાય, તો તે શું દર્શાવે છે?",
+    "options": [
+      "ઇનિશિયલ સોલ્યુશન",
+      "ઓપ્ટિમલ સોલ્યુશન",
+      "અનબાઉન્ડેડ સોલ્યુશન",
+      "નો સોલ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ઓપ્ટિમલ સોલ્યુશન",
+    "explanation": "મેક્સિમાઇઝેશન માટે તમામ Cj - Zj <= 0 થતાં ઓપ્ટિમાલિટી શરત સંતોષાય છે અને શ્રેષ્ઠતમ ઉકેલ મળે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130072",
+    "subject": "Operations Research",
+    "topic": "જાય, તો તે શું દર્શાવે છે?",
+    "question": "043. જો Simplex table ની કોઈ કોલમમાં Cj - Zj ધન હોય, પરંતુ તે કૉલમના બધા જ ઘટકો ઋણ કે શૂન્ય હોય, તો તે કયો ઉકેલ દર્શાવે છે?",
+    "options": [
+      "અનબાઉન્ડેડ સોલ્યુશન",
+      "ઇનફિઝિબલ સોલ્યુશન",
+      "ડીજનરેટ સોલ્યુશન",
+      "ઓપ્ટિમલ સોલ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "અનબાઉન્ડેડ સોલ્યુશન",
+    "explanation": "કી કોલમમાં કોઈ ધન ઘટક ન હોવાથી રેશિયો શોધી શકાતો નથી અને ઉકેલ અનબાઉન્ડેડ (Unbounded) બને છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130076",
+    "subject": "Operations Research",
+    "topic": "ઉકેલ દર્શાવે છે?",
+    "question": "Q47. Dual simplex method ક્યારે વાપરવામાં આવે છે?",
+    "options": [
+      "જ્યારે ઉકેલ ફિઝિબલ હોય પણ ઓપ્ટિમલ ના હોય",
+      "જ્યારે ઉકેલ ઓપ્ટિમલ હોય પણ ફિઝિબલ ના હોય",
+      "જ્યારે આર્ટિફિશિયલ વેરિયેબલ્સ દૂર કરવાના હોય",
+      "જ્યારે પ્રોબ્લેમમાં માત્ર 2 વેરિયેબલ્સ હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જ્યારે ઉકેલ ઓપ્ટિમલ હોય પણ ફિઝિબલ ના હોય",
+    "explanation": "જ્યારે ટેબલ ઓપ્ટિમલ હોય (તમામ Cj - Zj <= 0) પરંતુ ફિઝિબલ ન હોય (RHS માં ઋણ મૂલ્ય હોય) ત્યારે ડ્યુઅલ સિમ્પ્લેક્સ વપરાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130093",
+    "subject": "Operations Research",
+    "topic": "ઉકેલ દર્શાવે છે?",
+    "question": "067. સિમ્પ્લેક્સ પ્રોબ્લેમને ઈન-ફિઝિબલ (infeasible) ક્યારે ગણવામાં આવે છે?",
+    "options": [
+      "એન્ટરિંગ કોલમમાં તમામ વેરીએબલ્સ નેગેટિવ હોય",
+      "બેઝિસમાં વેરીએબલ્સ નેગેટિવ હોય",
+      "બેઝિસમાં આર્ટિફિશિયલ વેરીએબલ હાજર હોય",
+      "પિવોટલ વેલ્યુ નેગેટિવ હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "બેઝિસમાં આર્ટિફિશિયલ વેરીએબલ હાજર હોય",
+    "explanation": "ઓપ્ટિમાલિટી ટેબલમાં જો ધન મૂલ્ય સાથે આર્ટિફિશિયલ વેરિયેબલ બેઝિસમાં રહે તો સમસ્યા ઈનફિઝિબલ ગણાય.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130096",
+    "subject": "Operations Research",
+    "topic": "ઉકેલ દર્શાવે છે?",
+    "question": "Q70. જો x એ LPP નો ડિસિઝન વેરીએબલ હોય અને ચિહ્ન (sign) માટે અનરિસ્ટ્રિક્ટેડ (unrestricted) હોય, તો સિમ્પ્લેક્સ મેથડથી LPP સોલ્વ કરવા માટે આ વેરીએબલને x = x' - x'' માં કન્વર્ટ કરી શકાય છે, જ્યાં:",
+    "options": [
+      "x' <= 0 અને x'' >= 0",
+      "x' >= 0 અને x'' <= 0",
+      "x' >= 0 અને x'' <= 0",
+      "x' >= 0 અને x'' >= 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "x' >= 0 અને x'' >= 0",
+    "explanation": "અનરિસ્ટ્રિક્ટેડ ચલને બે અઋણ ચલોની બાદબાકી x = x' - x'' તરીકે લખાય છે જ્યાં x' >= 0 અને x'' >= 0.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130099",
+    "subject": "Operations Research",
+    "topic": "સિમ્પ્લેક્સ મેથડથી LPP સોલ્વ કરવા માટે આ વેરીએબલને x = x' - x'' માં કન્વર્ટ કરી શકાય છે, જ્યાં:",
+    "question": "073. સિમ્પ્લેક્સના ફાઈનલ ટેબલના આધારે, જો (Cj-Zj) રો (row) માં _____ હોય તો LPP નું અલ્ટરનેટ (વૈકલ્પિક) સોલ્યુશન છે તેમ કહેવાય.",
+    "options": [
+      "એક કે તેથી વધુ બેઝિક વેરીએબલનું મૂલ્ય શૂન્ય હોય",
+      "એન્ટરિંગ વેરીએબલનો કોએફિશિયન્ટ નેગેટિવ હોય",
+      "નોન-બેઝિક વેરીએબલની નીચે શૂન્ય હોય",
+      "ઓપ્ટિમમ ફંક્શન વેલ્યુ શૂન્ય હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "નોન-બેઝિક વેરીએબલની નીચે શૂન્ય હોય",
+    "explanation": "ઓપ્ટિમલ ટેબલમાં જો કોઈ નોન-બેઝિક વેરિયેબલ માટે Cj - Zj = 0 હોય, તો વૈકલ્પિક ઓપ્ટિમલ સોલ્યુશન શક્ય બને છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130149",
+    "subject": "Operations Research",
+    "topic": "સોલ્યુશન છે તેમ કહેવાય.",
+    "question": "Q129. લિનિયર પ્રોગ્રામિંગ પ્રોબ્લેમનું અનબાઉન્ડેડ (unbounded) સોલ્યુશન સિમ્પ્લેક્સ મેથડમાં ક્યારે જોવા મળે છે?",
+    "options": [
+      "કી કોલમમાંના કોએફિશિયન્ટ્સ સાથે 'રાઈટ હેન્ડ સાઇડ્સ' ના તમામ રેશિયો નેગેટિવ બની જાય",
+      "કી કોલમમાંના કોએફિશિયન્ટ્સ અને રાઇટ હેન્ડ સાઈડ્સ ના તમામ ગુણોત્તર શૂન્ય બની જાય",
+      "તમામ રાઈટ હેન્ડ સાઇડ્સ નેગેટિવ બની જાય",
+      "તમામ રાઈટ હેન્ડ સાઇડ્સ શૂન્ય બની જાય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કી કોલમમાંના કોએફિશિયન્ટ્સ સાથે 'રાઈટ હેન્ડ સાઇડ્સ' ના તમામ રેશિયો નેગેટિવ બની જાય",
+    "explanation": "જ્યારે કી કોલમના તમામ ઘટકો ઋણ કે શૂન્ય હોય અને રેશિયો નેગેટિવ/અવ્યાખ્યાયિત બને ત્યારે અનબાઉન્ડેડ ઉકેલ મળે છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130152",
+    "subject": "Operations Research",
+    "topic": "સોલ્યુશન છે તેમ કહેવાય.",
+    "question": "0133. સિમ્પ્લેક્સ મેથડમાં, ઇટરેશન દરમિયાન જે વેરીએબલ્સને શૂન્ય મૂલ્ય અસાઈન કરવામાં આવતું નથી, તેને શું કહેવાય છે?",
+    "options": [
+      "બેઝિક વેરીએબલ્સ",
+      "એક્ચ્યુઅલ વેરીએબલ્સ",
+      "આર્ટિફિશિયલ વેરીએબલ્સ",
+      "આપેલ વિકલ્પોમાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "બેઝિક વેરીએબલ્સ",
+    "explanation": "જે ચલોનું મૂલ્ય શૂન્ય સિવાયનું હોય અને બેઝિસમાં હોય તેને બેઝિક વેરિયેબલ્સ (Basic variables) કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130192",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Simplex method basic feasible solutionમાંથી બીજી solution તરફ શા માટે move કરે છે?",
+    "options": [
+      "Improve the objective value",
+      "Change units",
+      "Remove all constraints",
+      "Increase variables indefinitely"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Improve the objective value",
+    "explanation": "Expected MCQ: Simplex iteratively improves the objective until optimality conditions are met.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130204",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "025. Simplex method ની શોધ કયા ગણિતશાસ્ત્રીએ કરી હતી?",
+    "options": [
+      "જ્યોર્જ બી. ડેન્ટઝિગ",
+      "આર. ઈ. બેલમેન",
+      "એ.કે. અર્લીંગ",
+      "એચ. ડબલ્યુ. કુહ્ન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "જ્યોર્જ બી. ડેન્ટઝિગ",
+    "explanation": "સિમ્પ્લેક્સ મેથડની શોધ 1947 માં જ્યોર્જ બી. ડેન્ટઝિગ (George B. Dantzig) દ્વારા કરવામાં આવી હતી.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130206",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q37. Simplex method માં Outgoing variable પસંદ કરવા માટે કયો રેશિયો ધ્યાનમાં લેવાય છે?",
+    "options": [
+      "મેક્સિમમ પોઝિટિવ રેશિયો",
+      "મિનિમમ પોઝિટિવ રેશિયો",
+      "મિનિમમ નેગેટિવ રેશિયો",
+      "ઝીરો રેશિયો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મિનિમમ પોઝિટિવ રેશિયો",
+    "explanation": "ફિઝિબિલિટી જાળવવા માટે રાઈટ-હેન્ડ સાઇડ અને કી-કોલમનો લઘુત્તમ ધન ગુણોત્તર (Minimum positive ratio) લેવાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130212",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "0104. લિનિયર પ્રોગ્રામિંગ પ્રોબ્લેમ સોલ્વ કરવા માટેની સિમ્પ્લેક્સ મેથડ શેનો ઉપયોગ કરે છે?",
+    "options": [
+      "ફિઝિબલ રીજિયનના તમામ પોઈન્ટ્સ",
+      "ફિઝિબલ રીજિયનના માત્ર કોર્નર પોઇન્ટ્સ",
+      "ઈન-ફિઝિબલ રીજિયનની અંદરના ઇન્ટરમીડિયેટ પોઇન્ટ્સ",
+      "ફિઝિબલ રીજિયનના માત્ર ઇન્ટિરિયર પોઇન્ટ્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ફિઝિબલ રીજિયનના માત્ર કોર્નર પોઇન્ટ્સ",
+    "explanation": "સિમ્પ્લેક્સ મેથડ માત્ર ફિઝિબલ રીજિયનના એક્સ્ટ્રીમ/કોર્નર પોઇન્ટ્સ (Extreme points) ની ઇટરેટિવ તપાસ કરે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130098",
+    "subject": "Operations Research",
+    "topic": "Assignment Model",
+    "question": "Q72. Assignment problem એ કોનો સ્પેશિયલ કેસ છે?",
+    "options": [
+      "નેટવર્ક ફ્લો પ્રોબ્લેમ",
+      "ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ",
+      "ડિસિઝન પ્રોબ્લેમ",
+      "ક્યુઇંગ પ્રોબ્લેમ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "ટ્રાન્સપોર્ટેશન પ્રોબ્લેમ",
+    "explanation": "એસાઇન્મેન્ટ પ્રોબ્લેમ એ ટ્રાન્સપોર્ટેશન પ્રોબ્લેમનો વિશિષ્ટ કેસ છે જેમાં દરેક સપ્લાય અને ડિમાન્ડ 1 હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130100",
+    "subject": "Operations Research",
+    "topic": "Assignment Model",
+    "question": "Q74. Assignment problem માં મેટ્રિક્સ કેવો હોવો જોઈએ?",
+    "options": [
+      "હંમેશા લંબચોરસ",
+      "હંમેશા ચોરસ",
+      "કોઇપણ સાઈઝનો ચાલે",
+      "1 x N સાઈઝનો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "હંમેશા ચોરસ",
+    "explanation": "જોબ અને મશીનોની સંખ્યા સમાન રાખવા એસાઇન્મેન્ટ મેટ્રિક્સ હંમેશા ચોરસ (N × N) હોવો જરૂરી છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130101",
+    "subject": "Operations Research",
+    "topic": "Assignment Model",
+    "question": "Q75. Assignment problem નો મુખ્ય ઉદ્દેશ્ય શું હોય છે?",
+    "options": [
+      "બધી જ જોબ્સ એક જ મશીનને આપવી",
+      "1 જોબ 1 મશીનને આપવી જેથી કુલ ખર્ચ ન્યૂનતમ થાય",
+      "મશીનોને ખાલી રાખવા",
+      "માત્ર નફો 0 કરવો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "1 જોબ 1 મશીનને આપવી જેથી કુલ ખર્ચ ન્યૂનતમ થાય",
+    "explanation": "વન-ટુ-વન આધારે 1 કામ 1 સાધનને સોંપીને કુલ ખર્ચ કે સમય લઘુત્તમ કરવાનો ઉદ્દેશ હોય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130103",
+    "subject": "Operations Research",
+    "topic": "Assignment Model",
+    "question": "Q77. Assignment problem સોલ્વ કરવા માટે સૌથી વધુ વપરાતી પદ્ધતિ કઈ છે?",
+    "options": [
+      "સિમ્પ્લેક્સ મેથડ",
+      "VAM",
+      "હંગેરિયન મેથડ",
+      "MODI મેથડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "હંગેરિયન મેથડ",
+    "explanation": "એસાઇન્મેન્ટ સમસ્યાનો ઇષ્ટતમ ઉકેલ મેળવવા માટે હંગેરિયન મેથડ (Hungarian Method) સૌથી પ્રચલિત પદ્ધતિ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130104",
+    "subject": "Operations Research",
+    "topic": "Assignment Model",
+    "question": "Q78. જો Assignment problem માં 4 મશીન અને 3 જોબ હોય, તો તેને Balanced કરવા શું કરવું પડે?",
+    "options": [
+      "1 ડમી જોબ ઉમેરવી",
+      "1 ડમી મશીન ઉમેરવું",
+      "1 મશીન કાઢી નાખવું",
+      "પ્રોબ્લેમ ઉકેલી ન શકાય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "1 ડમી જોબ ઉમેરવી",
+    "explanation": "ચોરસ મેટ્રિક્સ (4 × 4) બનાવવા માટે શૂન્ય ખર્ચવાળી 1 ડમી જોબ (Dummy row/column) ઉમેરવામાં આવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130105",
+    "subject": "Operations Research",
+    "topic": "Assignment Model",
+    "question": "Q80. Hungarian method નું પહેલું સ્ટેપ શું છે?",
+    "options": [
+      "કૉલમ રિડક્શન",
+      "રો રિડક્શન",
+      "ડાયાગોનલ રિડક્શન",
+      "ઝીરો એસાઈનમેન્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "રો રિડક્શન",
+    "explanation": "હંગેરિયન પદ્ધતિનું પ્રથમ પગથિયું દરેક રોમાંથી લઘુત્તમ ઘટક બાદ કરવાનું એટલે કે રો રિડક્શન (Row reduction) છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130106",
+    "subject": "Operations Research",
+    "topic": "Assignment Model",
+    "question": "Q81. Hungarian method માં Optimal assignment ક્યારે શક્ય બને છે?",
+    "options": [
+      "જ્યારે બધા શૂન્યોને કવર કરતી ન્યૂનતમ લાઈનોની સંખ્યા મેટ્રિક્સની સાઈઝ (N) જેટલી થાય",
+      "જ્યારે લાઈનોની સંખ્યા શૂન્ય હોય",
+      "જ્યારે લાઈનોની સંખ્યા મેટ્રિક્સની સાઈઝ (N) કરતાં ઓછી હોય",
+      "જ્યારે મેટ્રિક્સમાં કોઈ શૂન્ય ન હોય"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "જ્યારે બધા શૂન્યોને કવર કરતી ન્યૂનતમ લાઈનોની સંખ્યા મેટ્રિક્સની સાઈઝ (N) જેટલી થાય",
+    "explanation": "જ્યારે તમામ શૂન્યને આવરી લેતી ન્યૂનતમ આડી અને ઊભી લાઈનોની સંખ્યા મેટ્રિક્સના ક્રમ N જેટલી થાય ત્યારે ઓપ્ટિમલ એસાઇન્મેન્ટ શક્ય બને છે. 523",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130108",
+    "subject": "Operations Research",
+    "topic": "Assignment Model",
+    "question": "083. જો Hungarian method માં ન્યૂનતમ લાઈનોની સંખ્યા મેટ્રિક્સની સાઈઝ (N) કરતાં ઓછી આવે, તો આગળનું સ્ટેપ શું હોય છે?",
+    "options": [
+      "પ્રોબ્લેમ પૂર્ણ થઈ ગયો ગણાય",
+      "કવર ન થયેલા ઘટકોમાંથી સૌથી નાનો ઘટક પસંદ કરી, તેને બાદ કરવો અને છેદન બિંદુ પર ઉમેરવો",
+      "બધા જ 0 ને 1માં ફેરવવા",
+      "મેટ્રિક્સને 2 વડે ભાગી દેવો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "કવર ન થયેલા ઘટકોમાંથી સૌથી નાનો ઘટક પસંદ કરી, તેને બાદ કરવો અને છેદન બિંદુ પર ઉમેરવો",
+    "explanation": "અનકવર્ડ ઘટકોમાંથી લઘુત્તમ મૂલ્ય શોધીને તેને અનકવર્ડમાંથી બાદ કરવું અને છેદન બિંદુ (Intersection) પર ઉમેરવું.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130110",
+    "subject": "Operations Research",
+    "topic": "સ્ટેપ શું હોય છે?",
+    "question": "Q86. N × N ના Assignment problem માં ફાળવણીઓની કુલ સંખ્યા કેટલી હોય છે?",
+    "options": [
+      "2N",
+      "N",
+      "N - 1",
+      "N"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "N",
+    "explanation": "વન-ટુ-વન એસાઇન્મેન્ટ મુજબ N વોલ્યુમના મેટ્રિક્સમાં ચોક્કસ N ફાળવણીઓ થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130111",
+    "subject": "Operations Research",
+    "topic": "સ્ટેપ શું હોય છે?",
+    "question": "Q87. Assignment problem એ Transportation problem નું એવું સ્વરૂપ છે જેમાં દરેક Supply અને Demand કેટલી હોય છે?",
+    "options": [
+      "શૂન્ય",
+      "અનંત",
+      "1",
+      "M"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "1",
+    "explanation": "એસાઇન્મેન્ટ સમસ્યામાં પ્રત્યેક સ્રોતનો સપ્લાય 1 અને પ્રત્યેક ડેસ્ટિનેશનની ડિમાન્ડ 1 હોય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130112",
+    "subject": "Operations Research",
+    "topic": "કેટલી હોય છે?",
+    "question": "088. Traveling Salesman Problem (TSP) એ કયા મોડેલનું વિશિષ્ટ સ્વરૂપ છે?",
+    "options": [
+      "ક્યુઈંગ મોડેલ",
+      "નેટવર્ક મોડેલ",
+      "એસાઈનમેન્ટ મોડેલ",
+      "રિપ્લેસમેન્ટ મોડેલ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એસાઈનમેન્ટ મોડેલ",
+    "explanation": "TSP એ એસાઇન્મેન્ટ મોડેલનું વિશેષ સ્વરૂપ છે જેમાં સબ-ટૂર ન બને તેવી વધારાની શરત હોય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130114",
+    "subject": "Operations Research",
+    "topic": "કેટલી હોય છે?",
+    "question": "Q90. Traveling Salesman Problem (TSP) માં કઈ વધારાની શરત હોય છે?",
+    "options": [
+      "સેલ્સમેને એક પણ શહેરની મુલાકાત લેવાની નથી",
+      "સેલ્સમેને દરેક શહેરની બરાબર એક વાર મુલાકાત લઇને મૂળ શહેરમાં પાછું ફરવાનું છે",
+      "સેલ્સમેને કોઈ એક શહેરમાં બે વાર જવાનું છે",
+      "સેલ્સમેને અડધા શહેરો જ ફરવાના છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સેલ્સમેને દરેક શહેરની બરાબર એક વાર મુલાકાત લઇને મૂળ શહેરમાં પાછું ફરવાનું છે",
+    "explanation": "સેલ્સમેને દરેક શહેરની એક જ વાર મુલાકાત લઈને ફરી મૂળ શરૂઆતના શહેરે પાછા ફરવાનું હોય છે (No sub-tour condition).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130170",
+    "subject": "Operations Research",
+    "topic": "કેટલી હોય છે?",
+    "question": "0151. એસાઈનમેન્ટ પ્રોબ્લેમ એ ટ્રાન્સપોર્ટેશન પ્રોબ્લેમનો એક સ્પેશિયલ કેસ છે જેમાં ઑરિજિન્સ (origins) ની સંખ્યા...",
+    "options": [
+      "ડેસ્ટિનેશન્સની સંખ્યા જેટલી હોય છે",
+      "ડેસ્ટિનેશન્સની સંખ્યા કરતા વધારે હોય છે",
+      "ડેસ્ટિનેશન્સની સંખ્યા કરતા ઓછી હોય છે",
+      "આપેલ વિકલ્પોમાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ડેસ્ટિનેશન્સની સંખ્યા જેટલી હોય છે",
+    "explanation": "એસાઇન્મેન્ટ સમસ્યા એ ચોરસ મેટ્રિક્સ ધરાવતી ટ્રાન્સપોર્ટેશન સમસ્યા છે જેમાં સ્રોતો (Origins) અને ગંતવ્યો (Destinations) ની સંખ્યા સમાન હોય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130179",
+    "subject": "Operations Research",
+    "topic": "સંખ્યા...",
+    "question": "Q161. n × n (n જોબ્સ અને n મશીનો) ના એસાઈનમેન્ટ પ્રોબ્લેમના ઓબ્જેક્ટિવ ફંક્શનમાં ડિસિઝન વેરીએબલ્સની કુલ સંખ્યા કેટલી હોય છે?",
+    "options": [
+      "2n",
+      "n",
+      "2n - 1",
+      "n"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "n",
+    "explanation": "n × n મેટ્રિક્સમાં દરેક સેલ દીઠ એક બાઈનરી વેરિયેબલ x_ij હોવાથી કુલ ડિસિઝન વેરિયેબલ્સની સંખ્યા n થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130211",
+    "subject": "Operations Research",
+    "topic": "સંખ્યા કેટલી હોય છે?",
+    "question": "Q84. Assignment problem માં જ્યારે કોઈ ચોક્કસ જોબ કોઈ ચોક્કસ મશીન પર કરવાની મનાઈ હોય, તો તે સેલનો ખર્ચ કેટલો લેવામાં આવે છે?",
+    "options": [
+      "0",
+      "-1",
+      "અનંત (M)",
+      "100"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "અનંત (M)",
+    "explanation": "પ્રતિબંધિત એસાઇન્મેન્ટ (Prohibited assignment) માટે તે સેલનો ખર્ચ અત્યંત મોટો એટલે કે અનંત (M અથવા ) લેવામાં આવે છે.",
+    "sourceLabel": null,
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Top Predicted MCQ - GSSSB Pattern"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130058",
+    "subject": "Operations Research",
+    "topic": "Queuing Models",
+    "question": "026. M/M/1 ક્યૂ (queue) માં, જો અરાઇવલ રેટ () 10 કસ્ટમર્સ પ્રતિ કલાક હોય અને સર્વિસ રેટ () 12 કસ્ટમર્સ પ્રતિ કલાક હોય, તો ક્યૂમાં સરેરાશ વેઈટિંગ ટાઈમ (Wq) કેટલો હશે?",
+    "options": [
+      "0.5 કલાક",
+      "1 કલાક",
+      "25 મિનિટ",
+      "3 કલાક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "25 મિનિટ",
+    "explanation": "Wq = / [( - )] = 10 / [12 × (12 - 10)] = 10 / 24 કલાક = (10/24) × 60 = 25 મિનિટ.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130063",
+    "subject": "Operations Research",
+    "topic": "પ્રતિ કલાક હોય, તો ક્યૂમાં સરેરાશ વેઈટિંગ ટાઈમ (Wq) કેટલો હશે?",
+    "question": "032. ઓપરેશન્સ રિસર્ચની કઈ ટેકનિક ટોટલ વેઇટિંગ અને સર્વિસ કોસ્ટ ઘટાડવામાં મદદ કરે છે?",
+    "options": [
+      "ક્યૂઇંગ થિયરી",
+      "ડિસિઝન થિયરી",
+      "ગેમ થિયરી",
+      "નેટવર્ક થિયરી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ક્યૂઇંગ થિયરી",
+    "explanation": "ક્યૂઇંગ થિયરી (Queuing theory) ગ્રાહકોના વેઇટિંગ ખર્ચ અને સર્વિસ આપવાના ખર્ચ વચ્ચે સંતુલન બનાવે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130107",
+    "subject": "Operations Research",
+    "topic": "પ્રતિ કલાક હોય, તો ક્યૂમાં સરેરાશ વેઈટિંગ ટાઈમ (Wq) કેટલો હશે?",
+    "question": "082. ક્યૂઇંગ થિયરી કયા પ્રોબ્લેમ સાથે સંબંધિત છે?",
+    "options": [
+      "મટિરિયલ હેન્ડલિંગ",
+      "મશીનોનો અસરકારક ઉપયોગ",
+      "વેઇટિંગ ટાઈમ ઘટાડવો",
+      "મેન સર્વિસનો વધુ સારો ઉપયોગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "વેઇટિંગ ટાઈમ ઘટાડવો",
+    "explanation": "ક્યૂઇંગ થિયરી મુખ્યત્વે ગ્રાહકો કે જોબ્સના લાઈનમાં ઊભા રહેવાના વેઇટિંગ ટાઈમ અને સંબંધિત ખર્ચ ઘટાડવા સાથે સંબંધિત છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130132",
+    "subject": "Operations Research",
+    "topic": "પ્રતિ કલાક હોય, તો ક્યૂમાં સરેરાશ વેઈટિંગ ટાઈમ (Wq) કેટલો હશે?",
+    "question": "0109. ક્યુઇંગ થિયરી નો મુખ્ય હેતુ કયા બે ખર્ચ વચ્ચે સંતુલન જાળવવાનો છે?",
+    "options": [
+      "માલસામાનનો ખર્ચ અને મજૂરી ખર્ચ",
+      "સર્વિસ ખર્ચ અને ગ્રાહકના વેઇટિંગનો ખર્ચ",
+      "ઉત્પાદન ખર્ચ અને વેચાણ ખર્ચ",
+      "ફ્લો ખર્ચ અને સંગ્રહ ખર્ચ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સર્વિસ ખર્ચ અને ગ્રાહકના વેઇટિંગનો ખર્ચ",
+    "explanation": "ક્યૂઇંગ સિસ્ટમમાં સર્વિસ સુવિધા ઊભી કરવાનો ખર્ચ અને ગ્રાહકના વેઇટિંગ ખર્ચ વચ્ચે કુલ ખર્ચ ન્યૂનતમ કરાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130134",
+    "subject": "Operations Research",
+    "topic": "પ્રતિ કલાક હોય, તો ક્યૂમાં સરેરાશ વેઈટિંગ ટાઈમ (Wq) કેટલો હશે?",
+    "question": "Q112. Queuing મોડેલમાં બે ગ્રાહકોના આગમન વચ્ચેનો સમય અને સર્વિસ સમય સામાન્ય રીતે કયા વિતરણને અનુસરે છે?",
+    "options": [
+      "પોઈસન ડિસ્ટ્રિબ્યુશન",
+      "એક્સપોનેન્શિયલ ડિસ્ટ્રિબ્યુશન",
+      "નોર્મલ ડિસ્ટ્રિબ્યુશન",
+      "બીટા ડિસ્ટ્રિબ્યુશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "એક્સપોનેન્શિયલ ડિસ્ટ્રિબ્યુશન",
+    "explanation": "બે આગમન વચ્ચેનો સમયગાળો ઘાતાંકીય એટલે કે એક્સપોનેન્શિયલ ડિસ્ટ્રિબ્યુશન (Exponential distribution) અનુસરે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130135",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "Q113. ક્યુઇંગ થિયરીમાં Kendall's notation (A/B/C/D/E) માં પ્રથમ અક્ષર 'A' શું દર્શાવે છે?",
+    "options": [
+      "સર્વિસ ટાઈમ ડિસ્ટ્રિબ્યુશન",
+      "અરાઇવલ ટાઈમ ડિસ્ટ્રિબ્યુશન",
+      "સર્વર્સની સંખ્યા",
+      "ક્યૂ ડિસિપ્લિન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "અરાઇવલ ટાઈમ ડિસ્ટ્રિબ્યુશન",
+    "explanation": "કેન્ડાલ નોટેશનમાં A = આગમન વિતરણ (Arrival distribution) અને B = સર્વિસ વિતરણ દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130136",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "0115. M/M/1 ક્યૂઇંગ મોડેલમાં '1' શું દર્શાવે છે?",
+    "options": [
+      "1 ગ્રાહક",
+      "1 મિનિટનો સર્વિસ સમય",
+      "સિંગલ સર્વર",
+      "1 કલાકનો આગમન દર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "સિંગલ સર્વર",
+    "explanation": "M/M/1 માં ત્રીજો અક્ષર સર્વિસ ચેનલ/સર્વરની સંખ્યા દર્શાવે છે, જે અહીં સિંગલ સર્વર (Single Server) છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130137",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "0116. Queuing theory માં ટ્રાફિક ઇન્ટેન્સિટી () અથવા યુટિલાઈઝેશન ફેક્ટરનું સૂત્ર શું છે? (જ્યાં = અરાઇવલ રેટ, = સર્વિસ રેટ)",
+    "options": [
+      "= /",
+      "=",
+      "= /",
+      "= +"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "= /",
+    "explanation": "ટ્રાફિક ઇન્ટેન્સિટી = અરાઇવલ રેટ / સર્વિસ રેટ = / થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130139",
+    "subject": "Operations Research",
+    "topic": "= સર્વિસ રેટ)",
+    "question": "Q118. M/M/1 મોડેલમાં સિસ્ટમ સ્થિર રહે તે માટેની જરૂરી શરત કઈ છે?",
+    "options": [
+      ">",
+      "=",
+      "<",
+      "= 0"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "<",
+    "explanation": "કતાર અનંત ન બને તે માટે આગમન દર સર્વિસ દર કરતાં ઓછો ( < એટલે કે < 1) હોવો જરૂરી છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130140",
+    "subject": "Operations Research",
+    "topic": "= સર્વિસ રેટ)",
+    "question": "Q119. સામાન્ય રીતે કતારમાં કઈ શિસ્ત પાળવામાં આવે છે, જેમાં પહેલા આવનારને પહેલા સર્વિસ મળે?",
+    "options": [
+      "LIFO",
+      "SIRO",
+      "FIFO/FCFS",
+      "Priority"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "FIFO/FCFS",
+    "explanation": "પહેલા આવનારને પ્રથમ સેવા એટલે First-In First-Out (FIFO) અથવા First-Come First-Served (FCFS).",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130142",
+    "subject": "Operations Research",
+    "topic": "= સર્વિસ રેટ)",
+    "question": "Q121. ક્યુઇંગ સિસ્ટમમાં ગ્રાહક કતાર લાંબી જોઈને કતારમાં જોડાયા વગર જ જતો રહે, તે વર્તનને શું કહેવાય છે?",
+    "options": [
+      "Reneging",
+      "Balking",
+      "Jockeying",
+      "Waiting"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Balking",
+    "explanation": "લાઈન જોઈને દાખલ થયા વગર જ જતા રહેવાના વર્તનને બાલ્કિંગ (Balking) કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130143",
+    "subject": "Operations Research",
+    "topic": "= સર્વિસ રેટ)",
+    "question": "Q122. કયુઇંગ સિસ્ટમમાં ગ્રાહક કતારમાં જોડાય, પરંતુ વધુ સમય રાહ જોવી પડતાં કંટાળીને સર્વિસ લીધા વગર જતો રહે, તેને શું કહેવાય છે?",
+    "options": [
+      "Balking",
+      "Reneging",
+      "Jockeying",
+      "Collusion"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Reneging",
+    "explanation": "લાઈનમાં ઊભા રહ્યા પછી કંટાળીને અધવચ્ચેથી જતા રહેવાને રિનેગિંગ (Reneging) કહેવાય છે.",
+    "sourceLabel": "ISRO / DRDO Tech Assistant PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130145",
+    "subject": "Operations Research",
+    "topic": "તેને શું કહેવાય છે?",
+    "question": "0124. જ્યારે ગ્રાહક એક કતારમાંથી બીજી કતારમાં વારંવાર બદલાતો રહે, તેને શું કહેવાય છે?",
+    "options": [
+      "Balking",
+      "Reneging",
+      "Jockeying",
+      "Skipping"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "Jockeying",
+    "explanation": "એક લાઇનમાંથી બીજી ઝડપી લાઇનમાં સ્વિચ કરવાના વર્તનને જોકીઇંગ (Jockeying) કહે છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130146",
+    "subject": "Operations Research",
+    "topic": "તેને શું કહેવાય છે?",
+    "question": "Q125. M/M/1 સિસ્ટમમાં કતારમાં એક પણ ગ્રાહક ન હોય તેની સંભાવના (P0) નું સૂત્ર શું છે?",
+    "options": [
+      "",
+      "1 +",
+      "1 -",
+      "1 /"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "1 -",
+    "explanation": "સિસ્ટમ આઇડલ (ખાલી) હોવાની સંભાવના P0 = 1 - (જ્યાં = /) થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130148",
+    "subject": "Operations Research",
+    "topic": "તેને શું કહેવાય છે?",
+    "question": "Q127. M/M/1 સિસ્ટમમાં સિસ્ટમમાં રહેલા ગ્રાહકોની અપેક્ષિત સંખ્યા (Ls) કેટલી હોય છે?",
+    "options": [
+      "/ (1 - )",
+      "/ (1 - )",
+      "/",
+      "/"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "/ (1 - )",
+    "explanation": "સિસ્ટમમાં રહેલા સરેરાશ ગ્રાહકોની સંખ્યા Ls = / (1 - ) અથવા / ( - ) થાય.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130150",
+    "subject": "Operations Research",
+    "topic": "તેને શું કહેવાય છે?",
+    "question": "Q130. Little's Law મુજબ સિસ્ટમમાં રહેલા ગ્રાહકોની સંખ્યા (L) અને સિસ્ટમમાં વિતાવેલ સમય (W) વચ્ચેનો સંબંધ કયો છે?",
+    "options": [
+      "L = + W",
+      "L = W /",
+      "L = W",
+      "L = - W"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "L = W",
+    "explanation": "લિટલનો નિયમ L = W (અથવા Lq = Wq) નો સંબંધ આપે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130151",
+    "subject": "Operations Research",
+    "topic": "કયો છે?",
+    "question": "Q131. M/M/1 મોડેલમાં ગ્રાહકે સિસ્ટમમાં વિતાવેલો અપેક્ષિત સમય (Ws) કેટલો હોય છે?",
+    "options": [
+      "1 / ( - )",
+      "/ ( - )",
+      "1 /",
+      "1 /"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "1 / ( - )",
+    "explanation": "સિસ્ટમમાં વિતાવેલો કુલ સરેરાશ સમય Ws = 1 / ( - ) થાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130153",
+    "subject": "Operations Research",
+    "topic": "કયો છે?",
+    "question": "Q134. M/M/c મોડેલમાં 'c' શું દર્શાવે છે?",
+    "options": [
+      "ખર્ચ",
+      "મલ્ટિપલ સર્વર્સ",
+      "કસ્ટમર કેપેસિટી",
+      "કોલિંગ પોપ્યુલેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "મલ્ટિપલ સર્વર્સ",
+    "explanation": "'c' એ સમાંતર કામ કરતા સર્વિસ ચેનલો અથવા સર્વર્સની સંખ્યા (Multiple servers) દર્શાવે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130077",
+    "subject": "Operations Research",
+    "topic": "CPM",
+    "question": "Q48. Y એક્ટિવિટી માટે એક્ટિવિટી A, B અને C ઇમીડિએટ પ્રિડિસેસર (immediate predecessors) છે. જો આ ત્રણેય એક્ટિવિટીના અર્લિએસ્ટ ફિનિશિંગ ટાઈમ 12, 15 અને 10 હોય, તો Y નો અર્લિએસ્ટ સ્ટાર્ટિંગ ટાઈમ કેટલો હશે?",
+    "options": [
+      "10",
+      "15",
+      "12",
+      "18.5"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "15",
+    "explanation": "પછીની પ્રવૃત્તિ ત્યારે જ શરૂ થઈ શકે જ્યારે અગાઉની તમામ પ્રવૃત્તિઓ પૂર્ણ થાય, તેથી EST(Y) = Max(12, 15, 10) = 15.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130085",
+    "subject": "Operations Research",
+    "topic": "ત્રણેય એક્ટિવિટીના અર્લિએસ્ટ ફિનિશિંગ ટાઈમ 12, 15 અને 10 હોય, તો Y નો અર્લિએસ્ટ સ્ટાર્ટિંગ ટાઈમ કેટલો હશે?",
+    "question": "057. CPM કોના પર આધારિત (oriented) છે?",
+    "options": [
+      "ઇવેન્ટ",
+      "કોસ્ટ",
+      "એક્ટિવિટી",
+      "ઓબ્જેક્ટિવ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એક્ટિવિટી",
+    "explanation": "CPM (Critical Path Method) એ એક્ટિવિટી-ઓરિએન્ટેડ (Activity-oriented) પદ્ધતિ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130090",
+    "subject": "Operations Research",
+    "topic": "ત્રણેય એક્ટિવિટીના અર્લિએસ્ટ ફિનિશિંગ ટાઈમ 12, 15 અને 10 હોય, તો Y નો અર્લિએસ્ટ સ્ટાર્ટિંગ ટાઈમ કેટલો હશે?",
+    "question": "Q63. ન્યૂનતમ (minimum) _____ ધરાવતી એક્ટિવિટીને પહેલા ક્રેશ (crash) કરવી જોઈએ.",
+    "options": [
+      "કોસ્ટ સ્લોપ",
+      "કોસ્ટ ઇન્ડેક્સ",
+      "ક્રેશ કોસ્ટ",
+      "નોર્મલ કોસ્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કોસ્ટ સ્લોપ",
+    "explanation": "પ્રોજેક્ટ ક્રેશિંગમાં સૌથી ઓછો વધારાનો ખર્ચ કરવા લઘુત્તમ કોસ્ટ સ્લોપવાળી ક્રિટિકલ એક્ટિવિટી પ્રથમ ક્રેશ કરાય છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130156",
+    "subject": "Operations Research",
+    "topic": "ત્રણેય એક્ટિવિટીના અર્લિએસ્ટ ફિનિશિંગ ટાઈમ 12, 15 અને 10 હોય, તો Y નો અર્લિએસ્ટ સ્ટાર્ટિંગ ટાઈમ કેટલો હશે?",
+    "question": "0137. પ્રોજેક્ટ મેનેજમેન્ટમાં CPM નું પૂરું નામ શું છે?",
+    "options": [
+      "Critical Project Method",
+      "Critical Path Method",
+      "Control Path Method",
+      "Common Program Method"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Critical Path Method",
+    "explanation": "CPM નું પૂરું નામ Critical Path Method છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130159",
+    "subject": "Operations Research",
+    "topic": "ત્રણેય એક્ટિવિટીના અર્લિએસ્ટ ફિનિશિંગ ટાઈમ 12, 15 અને 10 હોય, તો Y નો અર્લિએસ્ટ સ્ટાર્ટિંગ ટાઈમ કેટલો હશે?",
+    "question": "Q140. CPM પદ્ધતિ કયા પ્રકારના મોડેલ પર આધારિત છે?",
+    "options": [
+      "સંભાવના આધારિત",
+      "નિશ્ચિત",
+      "રેન્ડમ",
+      "સ્ટોકેસ્ટિક"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "નિશ્ચિત",
+    "explanation": "બાંધકામ અને પુનરાવર્તિત પ્રોજેક્ટ્સમાં પ્રવૃત્તિનો સમય જ્ઞાત હોવાથી CPM એ ડિટરમિનિસ્ટિક (નિશ્ચિત) મોડેલ છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130166",
+    "subject": "Operations Research",
+    "topic": "ત્રણેય એક્ટિવિટીના અર્લિએસ્ટ ફિનિશિંગ ટાઈમ 12, 15 અને 10 હોય, તો Y નો અર્લિએસ્ટ સ્ટાર્ટિંગ ટાઈમ કેટલો હશે?",
+    "question": "Q147. નેટવર્કમાં Critical Path કયો હોય છે?",
+    "options": [
+      "સૌથી ટૂંકો પાથ",
+      "સૌથી લાંબો પાથ",
+      "સૌથી વધુ એક્ટિવિટી વાળો પાથ",
+      "સૌથી ઓછો ખર્ચ વાળો પાથ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "સૌથી લાંબો પાથ",
+    "explanation": "ક્રિટિકલ પાથ એ પ્રોજેક્ટ નેટવર્કનો સમયગાળાની દ્રષ્ટિએ સૌથી લાંબો પાથ છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130168",
+    "subject": "Operations Research",
+    "topic": "ત્રણેય એક્ટિવિટીના અર્લિએસ્ટ ફિનિશિંગ ટાઈમ 12, 15 અને 10 હોય, તો Y નો અર્લિએસ્ટ સ્ટાર્ટિંગ ટાઈમ કેટલો હશે?",
+    "question": "Q149. Critical path પર આવેલી એક્ટિવિટીનો Float કેટલો હોય છે?",
+    "options": [
+      "1",
+      "મહત્તમ",
+      "શૂન્ય",
+      "ઋણ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "શૂન્ય",
+    "explanation": "ક્રિટિકલ એક્ટિવિટીમાં વિલંબ સહન ન થઈ શકતો હોવાથી તેનો ટોટલ ફ્લોટ શૂન્ય (0) હોય છે.",
+    "sourceLabel": "RRB JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130175",
+    "subject": "Operations Research",
+    "topic": "ત્રણેય એક્ટિવિટીના અર્લિએસ્ટ ફિનિશિંગ ટાઈમ 12, 15 અને 10 હોય, તો Y નો અર્લિએસ્ટ સ્ટાર્ટિંગ ટાઈમ કેટલો હશે?",
+    "question": "Q156. CPM માં પ્રોજેક્ટનો સમય ઘટાડવા માટે વધારાનો ખર્ચ કરીને ઍક્ટિવિટીનો સમય ઓછો કરવાની પ્રોસેસને શું કહેવાય છે?",
+    "options": [
+      "ફ્લોટિંગ",
+      "સ્લેકનિંગ",
+      "ક્રેશિંગ",
+      "સ્કૂલિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ક્રેશિંગ",
+    "explanation": "વધારાના સંસાધનો કે ખર્ચ ફાળવીને પ્રવૃત્તિનો સમયગાળો ઘટાડવાની તકનીકને ક્રેશિંગ (Crashing) કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130176",
+    "subject": "Operations Research",
+    "topic": "કહેવાય છે?",
+    "question": "0157. Crashing દરમિયાન 'Cost Slope' શોધવાનું સૂત્ર શું છે?",
+    "options": [
+      "(ક્રેશ કોસ્ટ - નોર્મલ કોસ્ટ) / (નોર્મલ ટાઈમ - ક્રેશ ટાઈમ)",
+      "(ક્રેશ કોસ્ટ + નોર્મલ કોસ્ટ) / (ક્રેશ ટાઈમ - નોર્મલ ટાઈમ)",
+      "(નોર્મલ ટાઈમ + ક્રેશ ટાઈમ) / (ક્રેશ કોસ્ટ - નોર્મલ કોસ્ટ)",
+      "(ક્રેશ ટાઈમ - નોર્મલ ટાઈમ) / (ક્રેશ કોસ્ટ - નોર્મલ કોસ્ટ)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "(ક્રેશ કોસ્ટ - નોર્મલ કોસ્ટ) / (નોર્મલ ટાઈમ - ક્રેશ ટાઈમ)",
+    "explanation": "કોસ્ટ સ્લોપ = (Crash Cost - Normal Cost) / (Normal Time - Crash Time).",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130177",
+    "subject": "Operations Research",
+    "topic": "કહેવાય છે?",
+    "question": "0159. પ્રોજેક્ટ Crashing માં સૌથી પહેલા કઈ એક્ટિવિટી ક્રેશ કરવામાં આવે છે?",
+    "options": [
+      "નોન-ક્રિટિકલ એક્ટિવિટી",
+      "જેનો કોસ્ટ સ્લોપ સૌથી વધુ હોય",
+      "ક્રિટિકલ એક્ટિવિટી કે જેનો કોસ્ટ સ્લોપ સૌથી ઓછો હોય",
+      "સૌથી લાંબો સમય લેતી એક્ટિવિટી"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ક્રિટિકલ એક્ટિવિટી કે જેનો કોસ્ટ સ્લોપ સૌથી ઓછો હોય",
+    "explanation": "ખર્ચમાં ન્યૂનતમ વધારો કરવા માટે ક્રિટિકલ પાથ પર રહેલી લઘુત્તમ કોસ્ટ સ્લોપવાળી એક્ટિવિટી સૌથી પહેલાં ક્રેશ કરાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130185",
+    "subject": "Operations Research",
+    "topic": "કહેવાય છે?",
+    "question": "Q168. કઈ પદ્ધતિ મુખ્યત્વે 'Time-cost trade-off' પર ધ્યાન કેન્દ્રિત કરે છે?",
+    "options": [
+      "PERT",
+      "CPM",
+      "LPP",
+      "VAM"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "CPM",
+    "explanation": "CPM પદ્ધતિમાં સમય ઘટાડવા અને ખર્ચ વચ્ચેના સંબંધ (Time-Cost Trade-Off / Crashing) પર પ્રાથમિક ધ્યાન અપાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130188",
+    "subject": "Operations Research",
+    "topic": "કહેવાય છે?",
+    "question": "Q171. CPM નેટવર્ક કયા પ્રકારનું નેટવર્ક છે?",
+    "options": [
+      "ઇવેન્ટ-ઓરિએન્ટેડ",
+      "કોસ્ટ-ઓરિએન્ટેડ",
+      "એક્ટિવિટી-ઓરિએન્ટેડ",
+      "ટાઈમ-ઓરિએન્ટેડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "એક્ટિવિટી-ઓરિએન્ટેડ",
+    "explanation": "CPM (Critical Path Method) એ ચોક્કસ વર્કો અને પ્રવૃત્તિઓ પર કેન્દ્રિત હોવાથી એક્ટિવિટી-ઓરિએન્ટેડ (Activity-oriented) છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130190",
+    "subject": "Operations Research",
+    "topic": "કહેવાય છે?",
+    "question": "Q173. ક્રિટિકલ પાથ મેથડ (CPM) કેવા પ્રકારની છે?",
+    "options": [
+      "ડાયનેમિક (dynamic) સ્વરૂપની",
+      "પ્રોબેબિલિસ્ટિક (probabilistic) સ્વરૂપની",
+      "ડિટરમિનિસ્ટિક (deterministic) સ્વરૂપની",
+      "આપેલ વિકલ્પોમાંથી એક પણ નહીં"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "ડિટરમિનિસ્ટિક (deterministic) સ્વરૂપની",
+    "explanation": "CPM માં પ્રવૃત્તિઓનો સમયગાળો અગાઉથી નિશ્ચિત જ્ઞાત હોવાથી તે ડિટરમિનિસ્ટિક (Deterministic) સ્વરૂપની પદ્ધતિ છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130194",
+    "subject": "Operations Research",
+    "topic": "કહેવાય છે?",
+    "question": "CPMમાં critical pathમાં શું હોય છે?",
+    "options": [
+      "Maximum float",
+      "Zero total float",
+      "Minimum activity count always",
+      "No precedence"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Zero total float",
+    "explanation": "Expected MCQ: Critical activities have zero total float.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130199",
+    "subject": "Operations Research",
+    "topic": "કહેવાય છે?",
+    "question": "પ્રોજેક્ટ નેટવર્ક ડાયાગ્રામમાં ક્રિટિકલ પાથ (Critical Path) કયો હોય છે?",
+    "options": [
+      "Maximum duration and zero total float (સૌથી વધુ સમય)",
+      "Minimum duration",
+      "Maximum cost",
+      "Maximum number of nodes"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "Maximum duration and zero total float (સૌથી વધુ સમય)",
+    "explanation": "ક્રિટિકલ પાથ પ્રોજેક્ટનો સૌથી લાંબો સમય ધરાવતો પાથ છે જેના પર દરેક એક્ટિવિટીનો ફ્લોટ (Float) શૂન્ય હોય છે.",
+    "sourceLabel": "GSSSB AAE Mechanical 2023",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130109",
+    "subject": "Operations Research",
+    "topic": "Decision-Making Tools",
+    "question": "085. SIMO ચાર્ટ્સનો ઉપયોગ શેમાં થાય છે?",
+    "options": [
+      "મોશન સ્ટડી",
+      "માઈક્રોમોશન સ્ટડી",
+      "પ્રોસેસ એનાલિસિસ",
+      "લેઆઉટ એનાલિસિસ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "માઈક્રોમોશન સ્ટડી",
+    "explanation": "SIMO (Simultaneous Motion Cycle) ચાર્ટનો ઉપયોગ થર્બલિગ્સની સૂક્ષ્મ ગતિવિધિઓ નોંધવા માઇક્રોમોશન સ્ટડીમાં થાય છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130113",
+    "subject": "Operations Research",
+    "topic": "Decision-Making Tools",
+    "question": "089. ભારતમાં, ઇન્ડસ્ટ્રીયલ ડિસ્પ્યુટ્સ એક્ટ, 1947 હેઠળ વર્ક્સ કમિટીની સ્થાપના માટે _____ છે.",
+    "options": [
+      "ફરજિયાત જોગવાઈ (Mandatory provision)",
+      "વૈધાનિક જોગવાઈ (Statutory provision)",
+      "સ્વૈચ્છિક જોગવાઈ",
+      "પેટા-કાયદા"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "વૈધાનિક જોગવાઈ (Statutory provision)",
+    "explanation": "100 કે તેથી વધુ કામદારો ધરાવતા ઔદ્યોગિક એકમો માટે વર્ક્સ કમિટી એ કાયદાકીય વૈધાનિક જોગવાઈ (Statutory provision) છે. 532",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130116",
+    "subject": "Operations Research",
+    "topic": "Decision-Making Tools",
+    "question": "092. કોઈ ચોક્કસ રાજ્યમાં તમામ ઘટક યુનિયન્સ (constituent unions) ના સંગઠનને શું કહેવાય છે?",
+    "options": [
+      "પ્લાન્ટ-લેવલ ફેડરેશન",
+      "લોકલ-લેવલ ફેડરેશન",
+      "રીજિયોનલ-લેવલ ફેડરેશન",
+      "નેશનલ-લેવલ ફેડરેશન"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "રીજિયોનલ-લેવલ ફેડરેશન",
+    "explanation": "ચોક્કસ ભૌગોલિક પ્રદેશ કે રાજ્યસ્તરના યુનિયનોના જોડાણને રીજિયોનલ-લેવલ ફેડરેશન કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130119",
+    "subject": "Operations Research",
+    "topic": "Decision-Making Tools",
+    "question": "095. સખત માટી અથવા નરમ ખડકોના સ્તરોમાં (soft rock strata) બોરહોલ ડ્રિલ કરવા માટે કઈ મેથડ સૌથી વધુ યોગ્ય છે?",
+    "options": [
+      "ઓગર બોરિંગ",
+      "પરક્યુશન ડ્રિલિંગ",
+      "રોટરી ડ્રિલિંગ",
+      "વોશ બોરિંગ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "રોટરી ડ્રિલિંગ",
+    "explanation": "સખત માટી અને નરમ ખડકોના સ્તરોમાં બોરહોલ માટે રોટરી ડ્રિલિંગ (Rotary drilling) સૌથી ઝડપી અને યોગ્ય પદ્ધતિ છે.",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130122",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "098. અનડિસ્ટર્બ્ડ (અવિક્ષેપિત) સોઈલ સેમ્પલ શેના માટે જરૂરી છે?",
+    "options": [
+      "કન્સોલિડેશન ટેસ્ટ",
+      "સ્પેસિફિક ગ્રેવિટી ટેસ્ટ",
+      "શ્રિન્કેજ લિમિટ ટેસ્ટ",
+      "હાઈડ્રોમીટર ટેસ્ટ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કન્સોલિડેશન ટેસ્ટ",
+    "explanation": "માટીની કુદરતી રચના અને શિયર સ્ટ્રેન્થ માપવા માટે કન્સોલિડેશન ટેસ્ટમાં અનડિસ્ટર્બ્ડ સેમ્પલ જરૂરી છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130130",
+    "subject": "Operations Research",
+    "topic": "છે?",
+    "question": "0107. કોઈ ચોક્કસ વર્ષમાં પ્રોડક્ટના ઉત્પાદન માટેનું ફિક્સ્ડ ઇન્વેસ્ટમેન્ટ રૂ. 80,000/- છે. આ સમયગાળા માટે અંદાજિત વેચાણ રૂ. 2,00,000/- છે. આ પ્રોડક્ટ માટે યુનિટ દીઠ વેરીએબલ કોસ્ટ રૂ. 4/- છે. જો દરેક યુનિટ રૂ. 20/- માં વેચવામાં આવે, તો બ્રેક-ઇવન (breakeven) કેટલું હશે?",
+    "options": [
+      "4,000",
+      "5,000",
+      "10,000",
+      "20,000"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "5,000",
+    "explanation": "BEP (Units) = Fixed Cost / (Selling Price - Variable Cost) = 80000 / (20 - 4) = 80000 / 16 = 5000 units.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130144",
+    "subject": "Operations Research",
+    "topic": "બ્રેક-ઇવન (breakeven) કેટલું હશે?",
+    "question": "Q123. પ્રોડક્ટિવિટી:",
+    "options": [
+      "ડાયમેન્શનલેસ (પરિમાણરહિત) ફોર્મમાં દર્શાવી શકાય છે",
+      "એફિશિયન્સી સમાન છે",
+      "માત્ર પ્રતિ કલાક ઉત્પાદિત યુનિટ્સ તરીકે જ દર્શાવી શકાય છે",
+      "અંશ (numerator) તરીકે ઘણા ફેક્ટર્સનો ઉપયોગ કરી શકે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "ડાયમેન્શનલેસ (પરિમાણરહિત) ફોર્મમાં દર્શાવી શકાય છે",
+    "explanation": "જ્યારે આઉટપુટ અને ઇનપુટ બંને નાણાકીય મૂલ્યમાં મપાય ત્યારે ઉત્પાદકતા પરિમાણરહિત બને છે. Project Planning 533",
+    "sourceLabel": null,
+    "sourceType": "Source not specified",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130133",
+    "subject": "Operations Research",
+    "topic": "Project Planning",
+    "question": "Q111. પ્રોસેસ ઓરિએન્ટેડ લેઆઉટ:",
+    "options": [
+      "ગ્રાહકના વર્તનના આધારે શેલ્ફ સ્પેસ ફાળવે છે",
+      "જહાજો અને ઈમારતો જેવા મોટા ભારે પ્રોજેક્ટ્સની લેઆઉટ જરૂરિયાતોને પૂર્ણ કરે છે",
+      "લો વોલ્યુમ, હાઈ વેરાયટી પ્રોડક્શન સાથે સંબંધિત છે",
+      "કન્ટીન્યુઅસ પ્રોડક્શનમાં બેસ્ટ મશીન યુટિલાઇઝેશન શોધે છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "લો વોલ્યુમ, હાઈ વેરાયટી પ્રોડક્શન સાથે સંબંધિત છે",
+    "explanation": "પ્રોસેસ (અથવા ફંક્શનલ) લેઆઉટ ઓછો જથ્થો અને વિવિધ પ્રકારના ઉત્પાદન (Low volume, High variety) માટે વપરાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130138",
+    "subject": "Operations Research",
+    "topic": "Project Planning",
+    "question": "0117. ક્રિટિકલ રેશિયો, CR > 1 નો અર્થ શું છે?",
+    "options": [
+      "જોબ બરાબર સમયસર (on time) છે",
+      "આવા તારણો ન કાઢી શકાય કારણ કે તે પ્રોજેક્ટ મેનેજમેન્ટ સંબંધિત છે",
+      "જોબ શિડ્યુલ કરતા આગળ (ahead) ચાલી રહી છે",
+      "જોબ શિડ્યુલ કરતા પાછળ (behind) ચાલી રહી છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "જોબ શિડ્યુલ કરતા આગળ (ahead) ચાલી રહી છે",
+    "explanation": "જ્યારે CR > 1 હોય ત્યારે વર્ક સમય કરતાં આગળ ચાલી રહ્યું છે (Ahead of schedule).",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130147",
+    "subject": "Operations Research",
+    "topic": "Project Planning",
+    "question": "0126. એગ્રીગેટ પ્રોડક્શન પ્લાનિંગ કોને પૂર્ણ કરે છે (caters to)?",
+    "options": [
+      "શોર્ટ રેન્જ પ્રોડક્શન પ્લાન્સ",
+      "રેવન્યુ મેનેજમેન્ટ પ્લાન્સ",
+      "ડિટેઈલ્ડ પ્રોડક્શન શિડ્યુલ્સ",
+      "મિડિયમ રેન્જ પ્રોડક્શન પ્લાન્સ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "મિડિયમ રેન્જ પ્રોડક્શન પ્લાન્સ",
+    "explanation": "એગ્રીગેટ પ્લાનિંગ સામાન્ય રીતે 3 થી 18 મહિનાના મધ્યમ ગાળાના (Medium range) પ્લાનિંગ માટે વપરાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130181",
+    "subject": "Operations Research",
+    "topic": "Project Planning",
+    "question": "0163. પ્રોજેક્ટ મેનેજમેન્ટમાં કોઈ એક્ટિવિટીના સૌથી વહેલા શરૂ થઈ શકવાના સમયને શું કહે છે?",
+    "options": [
+      "Earliest Finish Time (EFT)",
+      "Earliest Start Time (EST)",
+      "Latest Start Time (LST)",
+      "Latest Finish Time (LFT)"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "Earliest Start Time (EST)",
+    "explanation": "અગાઉની તમામ પ્રવૃત્તિઓ વહેલી પૂર્ણ થતાં જે વહેલામાં વહેલી શરૂઆત શક્ય બને તેને Earliest Start Time (EST) કહે છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130182",
+    "subject": "Operations Research",
+    "topic": "Project Planning",
+    "question": "0165. પ્રોજેક્ટ નેટવર્કમાં 'Dangling' નો અર્થ શું થાય છે?",
+    "options": [
+      "કોઈ એક્ટિવિટી અંતિમ નોડ સિવાય અટકી જવી",
+      "એક્ટિવિટી લૂપમાં ફસાઇ જવી",
+      "ડમી એક્ટિવિટીનો વધુ પડતો ઉપયોગ",
+      "પ્રોજેક્ટ વહેલો પૂરો થવો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "કોઈ એક્ટિવિટી અંતિમ નોડ સિવાય અટકી જવી",
+    "explanation": "જ્યારે કોઈ પ્રવૃત્તિ પ્રોજેક્ટના અંતિમ નોડ સાથે જોડાયા વગર અધવચ્ચે જ લટકતી (અસંપૂર્ણ) રહી જાય તેને ડૅંગલિંગ (Dangling) એરર કહે છે.",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130183",
+    "subject": "Operations Research",
+    "topic": "Project Planning",
+    "question": "Q166. પ્રોજેક્ટ નેટવર્કમાં 'Looping' કેવું ગણાય છે?",
+    "options": [
+      "જરૂરી",
+      "અમાન્ય (Error)",
+      "વૈકલ્પિક",
+      "સમય બચાવનાર"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "અમાન્ય (Error)",
+    "explanation": "નેટવર્કમાં લૂપ અથવા સાયકલ બનવાથી પ્રોસેસ અનંત બની જાય છે, જે નેટવર્ક રૂલ્સ મુજબ અમાન્ય ત્રુટિ (Error) ગણાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130187",
+    "subject": "Operations Research",
+    "topic": "Project Planning",
+    "question": "0170. નેટવર્કની રચનામાં ડમી ઍક્ટિવિટીઝ (dummy activities) શા માટે રજૂ કરવામાં આવે છે?",
+    "options": [
+      "તમામ ઇવેન્ટ્સ પરનો સ્લેક ગણવા માટે",
+      "મોનિટરિંગ દરમિયાન જરૂરી હોય તો રિસોર્સ ટ્રાન્સફર કરવા માટે",
+      "પ્રેસિડેન્સ રિલેશનશિપ સ્પષ્ટપણે દર્શાવવા માટે",
+      "ક્રેશિંગ પ્લાનને સરળ બનાવવા માટે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 2,
+    "correctOptionLabel": "ક",
+    "answerText": "પ્રેસિડેન્સ રિલેશનશિપ સ્પષ્ટપણે દર્શાવવા માટે",
+    "explanation": "ડમી એક્ટિવિટી કોઈપણ સમય કે સંસાધન લીધા વિના માત્ર પ્રવૃત્તિઓ વચ્ચેનો તાર્કિક પૂર્વાધિકાર સંબંધ દર્શાવવા વપરાય છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [
+      "Most Likely Exam Question - Concept Trap"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130141",
+    "subject": "Operations Research",
+    "topic": "Industrial Engineering Production Planning (PPC)",
+    "question": "Q120. ટિપિકલ ઇન્વેન્ટરી મોડલ દ્વારા કયા બે સૌથી મહત્વપૂર્ણ પ્રશ્નોના જવાબ આપવામાં આવે છે?",
+    "options": [
+      "આઈટમનો કેટલો ઓર્ડર આપવો અને ઓર્ડરની કોસ્ટ કેટલી",
+      "ઓર્ડર ક્યારે આપવો અને ઓર્ડરની કોસ્ટ કેટલી",
+      "આઈટમનો કેટલો ઓર્ડર આપવો અને ઓર્ડર કોને આપવો",
+      "ઓર્ડર ક્યારે આપવો અને આઈટમનો કેટલો ઓર્ડર આપવો"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 3,
+    "correctOptionLabel": "ડ",
+    "answerText": "ઓર્ડર ક્યારે આપવો અને આઈટમનો કેટલો ઓર્ડર આપવો",
+    "explanation": "ઇન્વેન્ટરી કંટ્રોલ મુખ્ય બે બાબતો નક્કી કરે છે: ક્યારે ઓર્ડર કરવો (ROP) અને કેટલો ઓર્ડર કરવો (EOQ).",
+    "sourceLabel": "GSSSB AAE (Mechanical) PYQ",
+    "sourceType": "Expected/Predicted (not PYQ)",
+    "tags": [
+      "Expected GSSSB AAE 2026 Question - High Probability"
+    ],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130196",
+    "subject": "Operations Research",
+    "topic": "Industrial Engineering Production Planning (PPC)",
+    "question": "Production Planning and Control mainly coordinates: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "planning, scheduling and control of production",
+      "only payroll",
+      "only product advertising",
+      "only machine painting"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "planning, scheduling and control of production",
+    "explanation": "PPC ensures resources and production activities are planned and controlled to meet demand.",
+    "sourceLabel": "GWSSB AAE Mechanical 2021",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "130197",
+    "subject": "Operations Research",
+    "topic": "Industrial Engineering Production Planning (PPC)",
+    "question": "Routing in PPC determines: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
+    "options": [
+      "sequence of operations and work centres",
+      "selling price only",
+      "employee leave",
+      "product colour"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "sequence of operations and work centres",
+    "explanation": "Routing defines the path a job follows through machines or work centres.",
+    "sourceLabel": "GSECL Junior Engineer Mechanical 2020",
+    "sourceType": "Exam/source label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "140015",
+    "subject": "Operations Research",
+    "topic": "Industrial Engineering Production Planning (PPC)",
+    "question": "020. ઉત્પાદન પ્લાનિંગમાં જોબ-શોપ શેડ્યુલિંગને ઓપ્ટિમાઈઝ કરવાથી મુખ્યત્વે કયો ફાયદો થાય છે?",
+    "options": [
+      "મેક્સપાન (કુલ ઉત્પાદન સમય) અને મશીનનો આઈડલ ટાઈમ ઘટે છે",
+      "મશીનની સાઈઝ ઘટે છે",
+      "લેબર વધે છે",
+      "ટૂલ તૂટી જાય છે"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 0,
+    "correctOptionLabel": "અ",
+    "answerText": "મેક્સપાન (કુલ ઉત્પાદન સમય) અને મશીનનો આઈડલ ટાઈમ ઘટે છે",
+    "explanation": "ઓપ્ટિમાઇઝ્ડ શેડ્યુલિંગથી કુલ ઉત્પાદન સમય (Makespan), મશીન આઇડલ ટાઇમ અને વર્ક-ઇન-પ્રોસેસ ઇન્વેન્ટરી ન્યૂનતમ થાય છે.",
+    "sourceLabel": "GPSC Assistant Engineer PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  },
+  {
+    "id": "140074",
+    "subject": "Operations Research",
+    "topic": "Industrial Engineering Production Planning (PPC)",
+    "question": "0110. ઓપરેશન્સ રિસર્ચ (OR) માં મોર્ડન શેડ્યુલિંગ પ્રોબ્લેમ્સ ઉકેલવા કયા મેટાહ્યુરિસ્ટિક અલ્ગોરિધમ્સનો વ્યાપક ઉપયોગ ટ્રેન્ડમાં છે?",
+    "options": [
+      "ગ્રાફિકલ મેથડ",
+      "જિનેટિક અલ્ગોરિધમ (GA) અને પાર્ટીકલ સ્વોર્મ ઓપ્ટિમાઇઝેશન (PSO)",
+      "માત્ર સિમ્પ્લેક્સ મેથડ",
+      "નોર્થ-વેસ્ટ કોર્નર મેથડ"
+    ],
+    "optionLabels": [
+      "અ",
+      "બ",
+      "ક",
+      "ડ"
+    ],
+    "correctAnswerIndex": 1,
+    "correctOptionLabel": "બ",
+    "answerText": "જિનેટિક અલ્ગોરિધમ (GA) અને પાર્ટીકલ સ્વોર્મ ઓપ્ટિમાઇઝેશન (PSO)",
+    "explanation": "જટિલ ઔદ્યોગિક શેડ્યુલિંગ માટે જિનેટિક અલ્ગોરિધમ્સ (GA) અને પાર્ટીકલ સ્વોર્મ ઓપ્ટિમાઇઝેશન (PSO) વૈશ્વિક શ્રેષ્ઠ ઉકેલ આપે છે.",
+    "sourceLabel": "SSC JE (Mechanical) PYQ",
+    "sourceType": "PYQ label (unverified)",
+    "tags": [],
+    "verificationStatus": "Not independently verified"
+  }
+]

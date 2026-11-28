@@ -4,6 +4,7 @@ import '../models/practice_mode.dart';
 import '../services/bookmark_service.dart';
 import 'review_screen.dart';
 import 'question_practice_screen.dart';
+import '../widgets/math_text.dart';
 
 class BookmarksScreen extends StatefulWidget {
   const BookmarksScreen({super.key});
@@ -158,7 +159,7 @@ class _BookmarksScreenState extends State<BookmarksScreen> {
                                 return Card(
                                   margin: const EdgeInsets.only(bottom: 12),
                                   child: ListTile(
-                                    title: Text(
+                                    title: MathText(
                                       question.gujaratiQuestion.isNotEmpty
                                           ? question.gujaratiQuestion
                                           : question.question,
