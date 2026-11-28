@@ -8001,7 +8001,7 @@
   },
   {
     "id": "100397",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Spillways & Spillway Crest Gates",
     "question": "કયા પ્રકારના spillway ને morning glory spillway તરીકે પણ ઓળખવામાં આવે છે?",
     "options": [
@@ -8875,7 +8875,7 @@
   },
   {
     "id": "100377",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "પંપ ચાલુ કરતા પહેલા તેની કેસિંગ અને સક્શન પાઈપને ફ્લુઇડથી ભરવાની ક્રિયાને શું કહે છે?",
     "options": [
@@ -8904,7 +8904,7 @@
   },
   {
     "id": "100378",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "કેવિટેશન (Cavitation) થવાનું મુખ્ય કારણ શું છે?",
     "options": [
@@ -8933,7 +8933,7 @@
   },
   {
     "id": "100379",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "NPSH નું પૂરું નામ શું છે?",
     "options": [
@@ -8962,7 +8962,7 @@
   },
   {
     "id": "100380",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "પંપમાં કેવિટેશન અટકાવવા માટે કઈ શરત જરૂરી છે?",
     "options": [
@@ -8991,7 +8991,7 @@
   },
   {
     "id": "100381",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "પંપની ઍફિનિટી લો (Affinity Laws) મુજબ, પંપનો ફ્લો રેટ (Q) તેની સ્પીડ (N) સાથે કેવી રીતે બદલાય છે?",
     "options": [
@@ -9020,7 +9020,7 @@
   },
   {
     "id": "100383",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "થિક અને સ્લજ જેવા ફ્લુઇડને પંપ કરવા કયા પ્રકારનો પંપ વધુ યોગ્ય છે?",
     "options": [
@@ -9049,7 +9049,7 @@
   },
   {
     "id": "100384",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "હાઈડ્રોલિક ટર્બાઈનમાં પાણીની એનર્જીનું શેમાં રૂપાંતર થાય છે?",
     "options": [
@@ -9080,7 +9080,7 @@
   },
   {
     "id": "100387",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "સબમર્સિબલ પંપ (Submersible pump) મોટેભાગે ક્યાં વપરાય છે?",
     "options": [
@@ -9109,7 +9109,7 @@
   },
   {
     "id": "100389",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "રોપ પંપ (Rope pump) કયા પ્રકારનો પંપ છે?",
     "options": [
@@ -9138,7 +9138,7 @@
   },
   {
     "id": "100390",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "ઊંડા બોરવેલમાં મોટર અને પંપને જોડતા ભાગને શું કહે છે?",
     "options": [
@@ -9167,7 +9167,7 @@
   },
   {
     "id": "100391",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "ફ્લુઇડની સ્થિર અવસ્થામાં પ્રેશર માપવા કયો નિયમ વપરાય છે?",
     "options": [
@@ -9196,7 +9196,7 @@
   },
   {
     "id": "100392",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "પાઈપમાં વહેતા ફ્લુઇડમાં અચાનક વાલ્વ બંધ કરવાથી પાઈપમાં ઉત્પન્ન થતા પ્રેસર સર્જ (Surge) ને શું કહે છે?",
     "options": [
@@ -9225,7 +9225,7 @@
   },
   {
     "id": "100394",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "પંપ દ્વારા ફ્લુઇડને જે ઊંચાઈ સુધી ધકેલવામાં આવે છે તેને શું કહેવાય છે?",
     "options": [
@@ -9254,7 +9254,7 @@
   },
   {
     "id": "100395",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "હાઈડ્રોલિક પ્રેસ કયા નિયમ પર આધારિત છે?",
     "options": [
@@ -9283,7 +9283,7 @@
   },
   {
     "id": "100396",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Industrial Pumps & Pumping Fundamentals",
     "question": "પંપની એકંદર વર્કક્ષમતા (Overall efficiency) કોનો ગુણોત્તર છે?",
     "options": [
@@ -9312,7 +9312,7 @@
   },
   {
     "id": "100398",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Spillways & Spillway Crest Gates",
     "question": "કયો crest gate pie-shaped હોય છે અને horizontal axisની આસપાસ rotate થાય છે?",
     "options": [
@@ -9340,7 +9340,7 @@
   },
   {
     "id": "100399",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Spillways & Spillway Crest Gates",
     "question": "Ogee spillway નો profile ventilated કયા પ્રકારના weir ની lower nappeને અનુરૂપ બનાવવામાં આવે છે?",
     "options": [
@@ -9370,7 +9370,7 @@
   },
   {
     "id": "110075",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Spillways & Spillway Crest Gates",
     "question": "સ્પિલવે (Spillway) નું મુખ્ય વર્ક શું છે?",
     "options": [
@@ -9400,7 +9400,7 @@
   },
   {
     "id": "110078",
-    "subject": "Manufacturing Processes",
+    "subject": "Fluid Mechanics",
     "topic": "Spillways & Spillway Crest Gates",
     "question": "સાયફન સ્પિલવે (Siphon spillway) કયા સિદ્ધાંત પર વર્ક કરે છે?",
     "options": [
@@ -9565,1245 +9565,1291 @@
     "correctAnswer": 0
   },
   {
-    "id": 200426,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Forging, Rolling, Extrusion & Drawing",
-    "question": "12. Forging, Rolling, Extrusion & Drawing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "12. Forging, Rolling, Extrusion & Drawing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Forging, Rolling, Extrusion & Drawing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Forging, Rolling, Extrusion & Drawing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Forging, Rolling, Extrusion & Drawing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Forging, Rolling, Extrusion & Drawing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Forging, Rolling, Extrusion & Drawing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Forging, Rolling, Extrusion & Drawing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200427,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Forging, Rolling, Extrusion & Drawing",
-    "question": "13. Forging, Rolling, Extrusion & Drawing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "13. Forging, Rolling, Extrusion & Drawing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Forging, Rolling, Extrusion & Drawing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Forging, Rolling, Extrusion & Drawing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Forging, Rolling, Extrusion & Drawing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Forging, Rolling, Extrusion & Drawing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Forging, Rolling, Extrusion & Drawing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Forging, Rolling, Extrusion & Drawing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200428,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Forging, Rolling, Extrusion & Drawing",
-    "question": "14. Forging, Rolling, Extrusion & Drawing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "14. Forging, Rolling, Extrusion & Drawing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Forging, Rolling, Extrusion & Drawing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Forging, Rolling, Extrusion & Drawing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Forging, Rolling, Extrusion & Drawing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Forging, Rolling, Extrusion & Drawing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Forging, Rolling, Extrusion & Drawing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Forging, Rolling, Extrusion & Drawing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200429,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Forging, Rolling, Extrusion & Drawing",
-    "question": "15. Forging, Rolling, Extrusion & Drawing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "15. Forging, Rolling, Extrusion & Drawing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Forging, Rolling, Extrusion & Drawing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Forging, Rolling, Extrusion & Drawing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Forging, Rolling, Extrusion & Drawing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Forging, Rolling, Extrusion & Drawing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Forging, Rolling, Extrusion & Drawing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Forging, Rolling, Extrusion & Drawing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200430,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Powder Metallurgy",
-    "question": "12. Powder Metallurgy ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "12. Powder Metallurgy ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Powder Metallurgy નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Powder Metallurgy માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Powder Metallurgy નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Powder Metallurgy માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Powder Metallurgy નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Powder Metallurgy ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200431,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Powder Metallurgy",
-    "question": "13. Powder Metallurgy ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "13. Powder Metallurgy ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Powder Metallurgy નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Powder Metallurgy માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Powder Metallurgy નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Powder Metallurgy માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Powder Metallurgy નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Powder Metallurgy ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200432,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Powder Metallurgy",
-    "question": "14. Powder Metallurgy ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "14. Powder Metallurgy ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Powder Metallurgy નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Powder Metallurgy માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Powder Metallurgy નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Powder Metallurgy માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Powder Metallurgy નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Powder Metallurgy ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200433,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Powder Metallurgy",
-    "question": "15. Powder Metallurgy ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "15. Powder Metallurgy ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Powder Metallurgy નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Powder Metallurgy માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Powder Metallurgy નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Powder Metallurgy માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Powder Metallurgy નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Powder Metallurgy ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200434,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Industrial Heat Treatment & Surface Hardening",
-    "question": "14. Industrial Heat Treatment & Surface Hardening ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "14. Industrial Heat Treatment & Surface Hardening ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Industrial Heat Treatment & Surface Hardening નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Heat Treatment & Surface Hardening માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Heat Treatment & Surface Hardening નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Heat Treatment & Surface Hardening માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Heat Treatment & Surface Hardening નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Heat Treatment & Surface Hardening ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200435,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Industrial Heat Treatment & Surface Hardening",
-    "question": "15. Industrial Heat Treatment & Surface Hardening ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "15. Industrial Heat Treatment & Surface Hardening ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Industrial Heat Treatment & Surface Hardening નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Heat Treatment & Surface Hardening માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Heat Treatment & Surface Hardening નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Heat Treatment & Surface Hardening માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Heat Treatment & Surface Hardening નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Heat Treatment & Surface Hardening ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200436,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Non-Ferrous Materials & Super Alloys",
-    "question": "08. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "08. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Non-Ferrous Materials & Super Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Non-Ferrous Materials & Super Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Non-Ferrous Materials & Super Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Non-Ferrous Materials & Super Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200437,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Non-Ferrous Materials & Super Alloys",
-    "question": "09. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "09. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Non-Ferrous Materials & Super Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Non-Ferrous Materials & Super Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Non-Ferrous Materials & Super Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Non-Ferrous Materials & Super Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200438,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Non-Ferrous Materials & Super Alloys",
-    "question": "10. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "10. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Non-Ferrous Materials & Super Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Non-Ferrous Materials & Super Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Non-Ferrous Materials & Super Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Non-Ferrous Materials & Super Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200439,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Non-Ferrous Materials & Super Alloys",
-    "question": "11. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "11. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Non-Ferrous Materials & Super Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Non-Ferrous Materials & Super Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Non-Ferrous Materials & Super Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Non-Ferrous Materials & Super Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200440,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Non-Ferrous Materials & Super Alloys",
-    "question": "12. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "12. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Non-Ferrous Materials & Super Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Non-Ferrous Materials & Super Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Non-Ferrous Materials & Super Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Non-Ferrous Materials & Super Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200441,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Non-Ferrous Materials & Super Alloys",
-    "question": "13. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "13. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Non-Ferrous Materials & Super Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Non-Ferrous Materials & Super Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Non-Ferrous Materials & Super Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Non-Ferrous Materials & Super Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200442,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Non-Ferrous Materials & Super Alloys",
-    "question": "14. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "14. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Non-Ferrous Materials & Super Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Non-Ferrous Materials & Super Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Non-Ferrous Materials & Super Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Non-Ferrous Materials & Super Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200443,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Non-Ferrous Materials & Super Alloys",
-    "question": "15. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "15. Non-Ferrous Materials & Super Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Non-Ferrous Materials & Super Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Non-Ferrous Materials & Super Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Non-Ferrous Materials & Super Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Non-Ferrous Materials & Super Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Non-Ferrous Materials & Super Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200444,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Electrical, Electrochemical & Thermal Machining",
-    "question": "13. Electrical, Electrochemical & Thermal Machining ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "13. Electrical, Electrochemical & Thermal Machining ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Electrical, Electrochemical & Thermal Machining નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Electrical, Electrochemical & Thermal Machining માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Electrical, Electrochemical & Thermal Machining નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Electrical, Electrochemical & Thermal Machining માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Electrical, Electrochemical & Thermal Machining નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Electrical, Electrochemical & Thermal Machining ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200445,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Electrical, Electrochemical & Thermal Machining",
-    "question": "14. Electrical, Electrochemical & Thermal Machining ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "14. Electrical, Electrochemical & Thermal Machining ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Electrical, Electrochemical & Thermal Machining નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Electrical, Electrochemical & Thermal Machining માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Electrical, Electrochemical & Thermal Machining નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Electrical, Electrochemical & Thermal Machining માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Electrical, Electrochemical & Thermal Machining નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Electrical, Electrochemical & Thermal Machining ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200446,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Electrical, Electrochemical & Thermal Machining",
-    "question": "15. Electrical, Electrochemical & Thermal Machining ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "15. Electrical, Electrochemical & Thermal Machining ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Electrical, Electrochemical & Thermal Machining નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Electrical, Electrochemical & Thermal Machining માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Electrical, Electrochemical & Thermal Machining નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Electrical, Electrochemical & Thermal Machining માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Electrical, Electrochemical & Thermal Machining નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Electrical, Electrochemical & Thermal Machining ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200447,
+    "id": 348079,
     "subject": "Manufacturing Processes",
     "subTopic": "Pattern, Mould & Core Design",
-    "question": "14. Pattern, Mould & Core Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "14. Pattern, Mould & Core Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Which of the following is NOT a desired property of a good gating system in casting?",
+    "gujaratiQuestion": "કાસ્ટિંગમાં સારી ગેટિંગ સિસ્ટમનો નીચેનામાંથી કયો ઇચ્છનીય ગુણધર્મ નથી?",
     "options": [
-      "Pattern, Mould & Core Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Pattern, Mould & Core Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Pattern, Mould & Core Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Pattern, Mould & Core Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Smooth and uniform flow of molten metal (પીગળેલી ધાતુનો સરળ અને એકસમાન પ્રવાહ)",
+      "Minimisation of turbulence (ટર્બ્યુલન્સમાં ઘટાડો)",
+      "Quick solidification before filling the cavity (કેવિટી ભરાય તે પહેલાં ઝડપી ઘનીકરણ (Quick solidification))",
+      "Easy removal after casting (કાસ્ટિંગ પછી સરળતાથી દૂર કરી શકાય)"
     ],
-    "answer": "Pattern, Mould & Core Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Pattern, Mould & Core Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Premature solidification before the mould cavity is completely filled causes defects like misrun and cold shut.\n\nકેવિટી સંપૂર્ણ ભરાય તે પહેલાં ધાતુ જામી જાય તો મિસરન અને કોલ્ડ શટ જેવી ખામીઓ સર્જાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200448,
+    "id": 348080,
     "subject": "Manufacturing Processes",
     "subTopic": "Pattern, Mould & Core Design",
-    "question": "15. Pattern, Mould & Core Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "15. Pattern, Mould & Core Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "question": "Which moulding/casting method uses a reusable metal mould for high-volume production?",
+    "gujaratiQuestion": "વધુ જથ્થામાં ઉત્પાદન (mass production) માટે ફરીથી વાપરી શકાય તેવા ધાતુના મોલ્ડનો ઉપયોગ કઈ પદ્ધતિમાં થાય છે?",
     "options": [
-      "Pattern, Mould & Core Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Pattern, Mould & Core Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Pattern, Mould & Core Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Pattern, Mould & Core Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Shell moulding (શેલ મોલ્ડિંગ)",
+      "Die casting",
+      "Sand casting (સેન્ડ કાસ્ટિંગ)",
+      "Investment casting (ઇન્વેસ્ટમેન્ટ કાસ્ટિંગ)"
     ],
-    "answer": "Pattern, Mould & Core Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Pattern, Mould & Core Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Die casting uses permanent, reusable steel dies to inject molten metal under high pressure for mass production.\n\nડાય કાસ્ટિંગમાં કાયમી અને ફરીથી વાપરી શકાય તેવી ધાતુની ડાઈનો ઉપયોગ થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200449,
+    "id": 348081,
     "subject": "Manufacturing Processes",
-    "subTopic": "Hot & Cold Metal Working Processes",
-    "question": "09. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "09. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "subTopic": "Forging, Rolling, Extrusion & Drawing",
+    "question": "In open-die forging, the work metal is:",
+    "gujaratiQuestion": "ઓપન-ડાય ફોર્જિંગમાં (Open-die forging) ધાતુને કેવી રીતે આકાર આપવામાં આવે છે?",
     "options": [
-      "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hot & Cold Metal Working Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hot & Cold Metal Working Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hot & Cold Metal Working Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Completely enclosed in a die cavity (ડાઈ કેવિટીમાં સંપૂર્ણપણે બંધ રાખીને)",
+      "Subjected to impact without any die (કોઈપણ ડાઈ વગર ફટકા મારીને)",
+      "Compressed between flat or simple dies (સપાટ અથવા સરળ ડાઈ વચ્ચે દબાવીને (Compressed))",
+      "Heated inside a closed vacuum chamber (બંધ ચેમ્બરમાં ગરમ કરીને)"
     ],
-    "answer": "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hot & Cold Metal Working Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Open-die forging compresses the workpiece between flat or simple contoured dies without completely enclosing the metal.\n\nઓપન-ડાય ફોર્જિંગમાં ધાતુને સપાટ કે સાદી ડાઈ વચ્ચે દબાવીને આકાર આપવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200450,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Hot & Cold Metal Working Processes",
-    "question": "10. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "10. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hot & Cold Metal Working Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hot & Cold Metal Working Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hot & Cold Metal Working Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hot & Cold Metal Working Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200451,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Hot & Cold Metal Working Processes",
-    "question": "11. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "11. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hot & Cold Metal Working Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hot & Cold Metal Working Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hot & Cold Metal Working Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hot & Cold Metal Working Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200452,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Hot & Cold Metal Working Processes",
-    "question": "12. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "12. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hot & Cold Metal Working Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hot & Cold Metal Working Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hot & Cold Metal Working Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hot & Cold Metal Working Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200453,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Hot & Cold Metal Working Processes",
-    "question": "13. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "13. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hot & Cold Metal Working Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hot & Cold Metal Working Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hot & Cold Metal Working Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hot & Cold Metal Working Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200454,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Hot & Cold Metal Working Processes",
-    "question": "14. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "14. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hot & Cold Metal Working Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hot & Cold Metal Working Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hot & Cold Metal Working Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hot & Cold Metal Working Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200455,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Hot & Cold Metal Working Processes",
-    "question": "15. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "15. Hot & Cold Metal Working Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hot & Cold Metal Working Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hot & Cold Metal Working Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hot & Cold Metal Working Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Hot & Cold Metal Working Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hot & Cold Metal Working Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200456,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "06. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "06. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200457,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "07. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "07. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200458,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "08. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "08. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200459,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "09. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "09. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200460,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "10. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "10. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200461,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "11. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "11. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200462,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "12. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "12. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200463,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "13. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "13. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200464,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "14. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "14. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200465,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Sheet Metal Forming Processes",
-    "question": "15. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "15. Sheet Metal Forming Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Sheet Metal Forming Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Sheet Metal Forming Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Sheet Metal Forming Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Sheet Metal Forming Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Sheet Metal Forming Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200466,
+    "id": 348082,
     "subject": "Manufacturing Processes",
     "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
-    "question": "14. Welding, Brazing, Soldering & Adhesive Bonding ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "14. Welding, Brazing, Soldering & Adhesive Bonding ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Which gas is commonly used as a shielding gas in Metal Inert Gas (MIG) welding?",
+    "gujaratiQuestion": "મેટલ ઇનર્ટ ગેસ (MIG) વેલ્ડિંગમાં શીલ્ડિંગ ગેસ તરીકે સામાન્ય રીતે કયો વાયુ વપરાય છે?",
     "options": [
-      "Welding, Brazing, Soldering & Adhesive Bonding નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Welding, Brazing, Soldering & Adhesive Bonding માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Welding, Brazing, Soldering & Adhesive Bonding નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Welding, Brazing, Soldering & Adhesive Bonding માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Oxygen (ઓક્સિજન)",
+      "Nitrogen (નાઇટ્રોજન)",
+      "Argon (or Argon mixture) (આર્ગોન (અથવા આર્ગોન મિશ્રણ))",
+      "Hydrogen (હાઇડ્રોજન)"
     ],
-    "answer": "Welding, Brazing, Soldering & Adhesive Bonding નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Welding, Brazing, Soldering & Adhesive Bonding ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Inert gases like Argon (or Argon + CO₂/He mixtures) shield the molten weld pool from atmospheric oxygen and nitrogen.\n\nMIG વેલ્ડિંગમાં વેલ્ડ પૂલને વાતાવરણના ઓક્સિજન અને નાઇટ્રોજનથી બચાવવા આર્ગોન (અથવા તેનું મિશ્રણ) વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200467,
+    "id": 348083,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Pattern, Mould & Core Design",
+    "question": "In the Naval Research Laboratory (NRL) riser design chart, the solidification characteristics of a casting are represented using:",
+    "gujaratiQuestion": "નેવલ રિસર્ચ લેબોરેટરી (NRL) રાઇઝર ડિઝાઇન ચાર્ટમાં કાસ્ટિંગની ઘનીકરણ લાક્ષણિકતાઓ શાના દ્વારા દર્શાવવામાં આવે છે?",
+    "options": [
+      "Shape factor",
+      "Thermal conductivity (થર્મલ કન્ડક્ટિવિટી)",
+      "Shrinkage factor (શ્રિન્કેજ ફેક્ટર)",
+      "Draft angle (ડ્રાફ્ટ એંગલ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "The NRL method uses the Shape Factor = (L + W) / T to simplify riser volume calculation.\n\nNRL રાઇઝર ડિઝાઇન ચાર્ટમાં શેપ ફેક્ટર = (L + W) / T નો ઉપયોગ થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348084,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Forging, Rolling, Extrusion & Drawing",
+    "question": "Which type of bending involves pressing a sheet into a die cavity using a punch?",
+    "gujaratiQuestion": "પંચનો ઉપયોગ કરીને શીટને ડાઈ કેવિટીમાં દબાવવાની બેન્ડિંગ પ્રક્રિયા કઈ છે?",
+    "options": [
+      "Roll bending (રોલ બેન્ડિંગ)",
+      "Air bending (એર બેન્ડિંગ)",
+      "V-bending",
+      "Stretch forming (સ્ટ્રેચ ફોર્મિંગ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In V-bending, a V-shaped punch presses the sheet metal into a matching V-shaped die cavity.\n\nV-બેન્ડિંગમાં V-આકારના પંચ દ્વારા શીટને ડાઈ કેવિટીમાં દબાવવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348085,
     "subject": "Manufacturing Processes",
     "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
-    "question": "15. Welding, Brazing, Soldering & Adhesive Bonding ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "15. Welding, Brazing, Soldering & Adhesive Bonding ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "question": "In Shielded Metal Arc Welding (SMAW), the electrode serves which of the following purposes?",
+    "gujaratiQuestion": "શીલ્ડેડ મેટલ આર્ક વેલ્ડિંગ (SMAW) માં ઇલેક્ટ્રોડ કયું કાર્ય કરે છે?",
     "options": [
-      "Welding, Brazing, Soldering & Adhesive Bonding નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Welding, Brazing, Soldering & Adhesive Bonding માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Welding, Brazing, Soldering & Adhesive Bonding નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Welding, Brazing, Soldering & Adhesive Bonding માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Only provides shielding gas (ફક્ત શીલ્ડિંગ ગેસ પૂરો પાડે છે)",
+      "Only provides arc initiation (ફક્ત આર્ક શરૂ કરે છે)",
+      "Acts as both filler metal and electrical conductor (ફિલર મેટલ અને વિદ્યુત વાહક બંને તરીકે કાર્ય કરે છે)",
+      "Only melts the base metal (ફક્ત બેઝ મેટલને ઓગાળે છે)"
     ],
-    "answer": "Welding, Brazing, Soldering & Adhesive Bonding નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Welding, Brazing, Soldering & Adhesive Bonding ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In SMAW, the consumable flux-coated electrode conducts electric current to maintain the arc and melts to supply filler metal.\n\nSMAW માં ઇલેક્ટ્રોડ વિદ્યુત પ્રવાહ વહન કરવા (કન્ડક્ટર) અને પીગળીને ફિલર મેટલ પૂરું પાડવા એમ બંને કાર્ય કરે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200468,
+    "id": 348086,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "Excessive weld spatter is usually caused by:",
+    "gujaratiQuestion": "વેલ્ડિંગમાં વધુ પડતું વેલ્ડ સ્પેટર (Weld spatter) સામાન્ય રીતે શાના કારણે થાય છે?",
+    "options": [
+      "Low welding current (ઓછો વેલ્ડિંગ કરંટ)",
+      "High welding current and incorrect arc gap (વધુ વેલ્ડિંગ કરંટ અને અયોગ્ય આર્ક ગેપ)",
+      "Clean base metal (સ્વચ્છ બેઝ મેટલ)",
+      "Proper electrode angle (યોગ્ય ઇલેક્ટ્રોડ એંગલ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Excessively high welding current or too long/incorrect arc length destabilises the arc and causes molten droplets to spatter around the weld zone.\n\nવધુ પડતા વેલ્ડિંગ કરંટ અને અયોગ્ય આર્ક ગેપના કારણે વેલ્ડ સ્પેટરની ખામી સર્જાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348087,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Unconventional Machining Processes",
+    "question": "What happens if the abrasive particle size is too large in Abrasive Jet Machining (AJM)?",
+    "gujaratiQuestion": "એબ્રેસિવ જેટ મશીનિંગ (AJM) માં જો એબ્રેસિવ કણોનું કદ ખૂબ મોટું હોય તો શું થાય છે?",
+    "options": [
+      "Increases surface finish quality (સપાટીની ફિનિશ સુધરે છે)",
+      "Reduces material removal rate only (ફક્ત મટિરિયલ રિમૂવલ રેટ ઘટે છે)",
+      "Has no effect on machining (કોઈ અસર થતી નથી)",
+      "Damages/clogs the nozzle and degrades surface finish (નોઝલને નુકસાન/બ્લોક કરે છે અને સપાટીની ફિનિશ ખરાબ કરે છે)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Overly coarse abrasive particles in AJM cause rapid nozzle wear/clogging and produce a rough surface finish.\n\nમોટા એબ્રેસિવ કણોથી નોઝલ બ્લોક કે ડેમેજ થાય છે અને સપાટીની ફિનિશ ખરાબ આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348088,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Unconventional Machining Processes",
+    "question": "Electrical Discharge Machining (EDM) is particularly suitable for:",
+    "gujaratiQuestion": "ઇલેક્ટ્રિકલ ડિસ્ચાર્જ મશીનિંગ (EDM) ખાસ કરીને શાના માટે યોગ્ય છે?",
+    "options": [
+      "Producing simple shapes quickly (સરળ આકાર ઝડપથી બનાવવા માટે)",
+      "Machining complex and intricate shapes in hard materials (સખત (hard) મટિરિયલમાં જટિલ અને બારીક આકારોના મશીનિંગ માટે)",
+      "High-speed milling of soft metals (નરમ ધાતુઓના હાઇ-સ્પીડ મિલિંગ માટે)",
+      "Joining two metals (બે ધાતુઓને જોડવા માટે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "EDM uses controlled electrical sparks to machine complex, intricate geometries in hard, electrically conductive materials regardless of hardness.\n\nEDM નો ઉપયોગ સખત વિદ્યુત વાહક મટિરિયલમાં જટિલ (complex) આકારો બનાવવા માટે થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026091,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Pattern, Mould & Core Design",
+    "question": "Consider the following statements regarding slush casting:\n1. Slush casting is used for producing hollow objects.\n2. The hollow section is formed by pouring out the unsolidified molten metal after a thin solid shell forms.\n3. Slush casting is primarily used for high-melting-point metals like steel.\nWhich statements are correct?",
+    "gujaratiQuestion": "સ્લશ કાસ્ટિંગ (Slush casting) વિશે નીચેના વિધાનો તપાસો:\n1. તેનો ઉપયોગ પોલા (hollow) પદાર્થો બનાવવા માટે થાય છે.\n2. પાતળું ઘન પડ બન્યા પછી અંદરની પીગળેલી ધાતુને બહાર કાઢીને પોલો ભાગ બનાવાય છે.\n3. તે મુખ્યત્વે સ્ટીલ જેવી ઊંચા ગલનબિંદુવાળી ધાતુઓ માટે વપરાય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Slush casting produces hollow castings without cores using low-melting-point metals (zinc, lead, tin alloys), not high-melting-point metals.\n\nસ્લશ કાસ્ટિંગ નીચા ગલનબિંદુવાળી ધાતુઓ (ઝિંક, લેડ, ટિન) માંથી પોલા પદાર્થો બનાવવા વપરાય છે; વિધાન 1 અને 2 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026092,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Pattern, Mould & Core Design",
+    "question": "Consider the following statements regarding shrinkage allowance in casting:\n1. Shrinkage allowance is provided on the pattern to take care of contraction of the casting.\n2. Shrinkage allowance takes care of liquid contraction from pouring temperature to freezing temperature.\n3. The amount of shrinkage allowance depends on the linear coefficient of thermal expansion of the metal.\nWhich statements are correct?",
+    "gujaratiQuestion": "કાસ્ટિંગમાં શ્રિન્કેજ એલાઉન્સ વિશે નીચેના વિધાનો તપાસો:\n1. કાસ્ટિંગના સંકોચનને ધ્યાનમાં રાખીને પેટર્ન પર શ્રિન્કેજ એલાઉન્સ આપવામાં આવે છે.\n2. તે પોરિંગ તાપમાનથી ફ્રીઝિંગ તાપમાન સુધીના પ્રવાહી સંકોચન માટે અપાય છે.\n3. શ્રિન્કેજ એલાઉન્સનું પ્રમાણ ધાતુના લીનિયર થર્મલ એક્સપાન્શન કોએફિશિયન્ટ પર આધાર રાખે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Liquid and solidification shrinkages are compensated by the riser; pattern shrinkage allowance compensates only for solid contraction from freezing to room temperature.\n\nપ્રવાહી સંકોચનની પૂર્તિ રાઇઝર દ્વારા થાય છે, જ્યારે પેટર્ન પરનું શ્રિન્કેજ એલાઉન્સ ઘન સંકોચન માટે હોય છે; તેથી 1 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026093,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "Consider the following statements regarding the neutral point in a rolling operation:\n1. The neutral point is the point along the arc of contact where strip velocity equals roll surface velocity.\n2. Before the neutral point, the strip moves faster than the roll surface.\n3. After the neutral point, the strip moves faster than the roll surface.\nWhich statements are correct?",
+    "gujaratiQuestion": "રોલિંગ પ્રક્રિયામાં ન્યુટ્રલ પોઇન્ટ વિશે નીચેના વિધાનો તપાસો:\n1. ન્યુટ્રલ પોઇન્ટ પર સ્ટ્રિપનો વેગ રોલની સપાટીના વેગ જેટલો હોય છે.\n2. ન્યુટ્રલ પોઇન્ટ પહેલાં સ્ટ્રિપ રોલની સપાટી કરતાં ઝડપથી ગતિ કરે છે.\n3. ન્યુટ્રલ પોઇન્ટ પછી સ્ટ્રિપ રોલની સપાટી કરતાં ઝડપથી ગતિ કરે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In rolling, V_entry < V_roll < V_exit. Thus before the neutral point the strip lags behind the roll, and after the neutral point it moves faster (forward slip).\n\nરોલિંગમાં V_exit > V_roll > V_entry હોય છે, એટલે ન્યુટ્રલ પોઇન્ટ પછી સ્ટ્રિપ ઝડપથી ગતિ કરે છે; 1 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026094,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "Consider the following statements regarding arc welding power sources:\n1. A drooping power source is one in which voltage decreases rapidly when current increases.\n2. A flat (constant-voltage) power source is one in which voltage decreases only slightly when current increases.\n3. A flat characteristic is preferred for manual shielded metal arc welding (SMAW).\nWhich statements are correct?",
+    "gujaratiQuestion": "આર્ક વેલ્ડિંગ પાવર સોર્સ વિશે નીચેના વિધાનો તપાસો:\n1. ડ્રૂપિંગ પાવર સોર્સમાં કરંટ વધતાં વોલ્ટેજ ઝડપથી ઘટે છે.\n2. ફ્લેટ પાવર સોર્સમાં કરંટ વધતાં વોલ્ટેજ ખૂબ ઓછો ઘટે છે.\n3. મેન્યુઅલ આર્ક વેલ્ડિંગ (SMAW) માટે ફ્લેટ કેરેક્ટરિસ્ટિક યોગ્ય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Drooping (constant-current) power sources are used for manual SMAW/TIG welding, whereas flat (constant-voltage) sources are used for automatic/semi-automatic MIG/SAW.\n\nમેન્યુઅલ આર્ક વેલ્ડિંગ (SMAW) માટે ડ્રૂપિંગ પાવર સોર્સ વપરાય છે (ફ્લેટ નહીં), તેથી વિધાન 1 અને 2 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026095,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "Which of the following correctly differentiates a shaper machine from a planer machine?",
+    "gujaratiQuestion": "શેપર મશીન અને પ્લેનર મશીન વચ્ચેનો સાચો તફાવત કયો છે?",
+    "options": [
+      "In a shaper, the cutting tool reciprocates and workpiece is stationary; in a planer, the workpiece reciprocates and tool is stationary (શેપરમાં કટિંગ ટૂલ ગતિ કરે છે અને વર્કપીસ સ્થિર રહે છે; પ્લેનરમાં વર્કપીસ ગતિ કરે છે અને ટૂલ સ્થિર રહે છે)",
+      "In a shaper, the workpiece reciprocates; in a planer, the cutting tool reciprocates (શેપરમાં વર્કપીસ ગતિ કરે છે; પ્લેનરમાં કટિંગ ટૂલ ગતિ કરે છે)",
+      "Shaper is larger and used for heavier jobs than planer (શેપર પ્લેનર કરતાં મોટું અને ભારે જોબ માટે હોય છે)",
+      "Both machines use rotating multi-point cutters (બંને મશીનોમાં ફરતા મલ્ટી-પોઇન્ટ કટર વપરાય છે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Planers are larger machines for heavy workpieces where the table/workpiece reciprocates past stationary tools; shapers are smaller where the ram/tool reciprocates.\n\nશેપરમાં ટૂલ ગતિ કરે છે અને જોબ સ્થિર રહે છે, જ્યારે પ્લેનરમાં મોટા જોબને ટેબલ પર ગતિ કરાવી ટૂલ સ્થિર રખાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026096,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "Consider the following statements regarding milling operations:\n1. Up milling is a kind of peripheral (slab) milling.\n2. Down milling is a kind of face milling.\n3. Down milling is also known as climb milling.\nWhich statements are correct?",
+    "gujaratiQuestion": "મિલિંગ પ્રક્રિયા વિશે નીચેના વિધાનો તપાસો:\n1. અપ-મિલિંગ એ પેરિફેરલ (સ્લેબ) મિલિંગનો પ્રકાર છે.\n2. ડાઉન-મિલિંગ એ ફેસ મિલિંગનો પ્રકાર છે.\n3. ડાઉન-મિલિંગને ક્લાઇમ્બ મિલિંગ (climb milling) પણ કહેવાય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Both up milling (conventional) and down milling (climb milling) are types of peripheral/slab milling, not face milling.\n\nઅપ-મિલિંગ અને ડાઉન-મિલિંગ (ક્લાઇમ્બ મિલિંગ) બંને પેરિફેરલ મિલિંગના પ્રકાર છે; તેથી 1 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026097,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Metal Cutting & Machining",
+    "question": "A 15 mm diameter rod is turned down to 14 mm diameter in a single pass with an axial feed rate of 225 mm/min (spindle speed 450 rpm). What is the Material Removal Rate (MRR)?",
+    "gujaratiQuestion": "15 mm વ્યાસના સળિયાને સિંગલ પાસમાં ટર્નિંગ કરીને 14 mm વ્યાસનો બનાવવામાં આવે છે. જો અક્ષીય ફીડ રેટ 225 mm/min હોય, તો મટિરિયલ રિમૂવલ રેટ (MRR) કેટલો થશે?",
+    "options": [
+      "2650.7 mm³/min",
+      "5301.4 mm³/min",
+      "10602.8 mm³/min",
+      "3534.3 mm³/min"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Depth of cut d = (15 − 14)/2 = 0.5 mm. MRR = π × D × d × f_axial = π × 15 × 0.5 × 225 ≈ 5301.4 mm³/min.\n\nડેપ્થ ઓફ કટ d = (15−14)/2 = 0.5 mm. MRR = π × D × d × f_axial = π × 15 × 0.5 × 225 ≈ 5301.4 mm³/min.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026098,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "In metal cutting, Merchant's thin shear plane model makes which of the following assumptions?\n1. The cutting tool is perfectly sharp.\n2. Uncut chip thickness is constant.\n3. Width of the workpiece is greater than the width of the tool.\n4. The work moves with uniform velocity.\nWhich statements are correct?",
+    "gujaratiQuestion": "મેટલ કટિંગમાં મર્ચન્ટના થીન શીયર પ્લેન મોડલની કઈ ધારણાઓ સાચી છે?\n1. ટૂલ સંપૂર્ણપણે તીક્ષ્ણ (sharp) છે.\n2. અનકટ ચિપ થીકનેસ અચળ છે.\n3. વર્કપીસની પહોળાઈ ટૂલની પહોળાઈ કરતાં વધુ છે.\n4. વર્કપીસ એકસમાન વેગથી ગતિ કરે છે.",
+    "options": [
+      "1, 2 and 3 (1, 2 અને 3)",
+      "1, 2 and 4 (1, 2 અને 4)",
+      "2, 3 and 4 (2, 3 અને 4)",
+      "1, 3 and 4 (1, 3 અને 4)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In orthogonal cutting (Merchant's model), the tool width must be greater than the workpiece/cut width, so statement 3 is false while 1, 2, and 4 are true.\n\nમર્ચન્ટ મોડલમાં ટૂલની પહોળાઈ વર્કપીસની પહોળાઈ કરતાં વધુ હોય છે, તેથી વિધાન 3 ખોટું અને 1, 2, 4 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026099,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Unconventional Machining Processes",
+    "question": "Consider the following statements regarding Electrochemical Machining (ECM):\n1. ECM can be used for all kinds of materials including non-conductors.\n2. In ECM, the tool is connected to the positive terminal (anode).\nWhich statement is correct?",
+    "gujaratiQuestion": "ઇલેક્ટ્રોકેમિકલ મશીનિંગ (ECM) વિશે નીચેના વિધાનો તપાસો:\n1. ECM નો ઉપયોગ અવાહક સહિત તમામ પ્રકારના મટિરિયલ માટે થઈ શકે છે.\n2. ECM માં ટૂલને પોઝિટિવ ટર્મિનલ (એનોડ) સાથે જોડવામાં આવે છે.\nકયું વિધાન સાચું છે?",
+    "options": [
+      "1 only (ફક્ત 1)",
+      "2 only (ફક્ત 2)",
+      "Both 1 and 2 (1 અને 2 બંને)",
+      "Neither 1 nor 2 (1 કે 2 માંથી એકપણ નહીં)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "ECM works only on electrically conductive materials, and the workpiece is the anode (+) while the tool is the cathode (−). Both statements are false.\n\nECM ફક્ત વિદ્યુત વાહક મટિરિયલ માટે વપરાય છે અને તેમાં ટૂલ નેગેટિવ (કેથોડ) તથા વર્કપીસ પોઝિટિવ (એનોડ) હોય છે. બંને વિધાનો ખોટા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026100,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Unconventional Machining Processes",
+    "question": "In Ultrasonic Machining (USM), the rate of material removal is proportional to:\n1. Volume of work material removed per impact\n2. Number of abrasive particles making impact per cycle\n3. Frequency of vibration\n4. Random irregular abrasive shapes\nWhich statements are correct?",
+    "gujaratiQuestion": "અલ્ટ્રાસોનિક મશીનિંગ (USM) માં મટિરિયલ રિમૂવલ રેટ કોના સમપ્રમાણમાં હોય છે?\n1. પ્રતિ ઇમ્પેક્ટ દૂર થતા મટિરિયલનું કદ\n2. પ્રતિ સાયકલ ઇમ્પેક્ટ કરતા કણોની સંખ્યા\n3. વાઇબ્રેશનની ફ્રિક્વન્સી\n4. રેન્ડમ અનિયમિત કણોનો આકાર",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1, 2 and 3 only (ફક્ત 1, 2 અને 3)",
+      "2, 3 and 4 only (ફક્ત 2, 3 અને 4)",
+      "1, 2, 3 and 4 (1, 2, 3 અને 4)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In USM, MRR is proportional to volume removed per impact, number of active abrasive particles per cycle, and vibration frequency (assuming uniform spherical/identical grits).\n\nUSM માં MRR પ્રતિ ઇમ્પેક્ટ દૂર થતા કદ, કણોની સંખ્યા અને ફ્રિક્વન્સીના સમપ્રમાણમાં હોય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026101,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Unconventional Machining Processes",
+    "question": "Consider the following statements regarding Abrasive Jet Machining (AJM):\n1. AJM is suitable for machining hard and brittle materials.\n2. As the nozzle tip distance (stand-off distance) increases, the material removal rate always increases.\nWhich statement is correct?",
+    "gujaratiQuestion": "એબ્રેસિવ જેટ મશીનિંગ (AJM) વિશે નીચેના વિધાનો તપાસો:\n1. AJM સખત અને બ્રિટલ મટિરિયલના મશીનિંગ માટે યોગ્ય છે.\n2. જેમ નોઝલ ટિપનું અંતર વધે તેમ MRR હંમેશા વધે છે.\nકયું વિધાન સાચું છે?",
+    "options": [
+      "1 only (ફક્ત 1)",
+      "2 only (ફક્ત 2)",
+      "Both 1 and 2 (1 અને 2 બંને)",
+      "Neither 1 nor 2 (એકપણ નહીં)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "AJM is ideal for hard, brittle materials. Increasing nozzle tip distance initially increases MRR up to an optimum point, after which MRR decreases due to jet flaring.\n\nAJM સખત અને બ્રિટલ મટિરિયલ માટે યોગ્ય છે. નોઝલ અંતર અમુક મર્યાદાથી વધે તો MRR ઘટે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024239,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "In TIG (GTAW) welding, which type of electrode is used?",
+    "gujaratiQuestion": "TIG (GTAW) વેલ્ડિંગમાં કયા પ્રકારનો ઇલેક્ટ્રોડ વપરાય છે?",
+    "options": [
+      "Consumable mild steel electrode (કન્ઝ્યુમેબલ માઇલ્ડ સ્ટીલ ઇલેક્ટ્રોડ)",
+      "Non-consumable tungsten electrode (નોન-કન્ઝ્યુમેબલ ટંગસ્ટન ઇલેક્ટ્રોડ)",
+      "Flux-coated stick electrode (ફ્લક્સ-કોટેડ સ્ટિક ઇલેક્ટ્રોડ)",
+      "Consumable copper wire (કન્ઝ્યુમેબલ કોપર વાયર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Tungsten Inert Gas (TIG) welding uses a non-consumable tungsten electrode under an inert shielding gas.\n\nTIG વેલ્ડિંગમાં નોન-કન્ઝ્યુમેબલ ટંગસ્ટન ઇલેક્ટ્રોડ વપરાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024259,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "To grind materials with high tensile strength (such as carbon steels and alloy steels), which abrasive is predominantly used in grinding wheels?",
+    "gujaratiQuestion": "ઊંચી ટેન્સાઇલ સ્ટ્રેન્થ ધરાવતા મટિરિયલ (જેમ કે સ્ટીલ) ના ગ્રાઇન્ડિંગ માટે ગ્રાઇન્ડિંગ વ્હીલમાં મુખ્યત્વે કયું એબ્રેસિવ વપરાય છે?",
+    "options": [
+      "Silicon carbide (SiC) (સિલિકોન કાર્બાઇડ (SiC))",
+      "Quartz sand (ક્વાર્ટ્ઝ રેતી)",
+      "Aluminium oxide (Al₂O₃) (એલ્યુમિનિયમ ઓક્સાઇડ (Al₂O₃))",
+      "Soft clay (નરમ માટી)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Aluminium oxide (Al₂O₃) is tough and preferred for grinding high-tensile-strength ferrous metals (steels), whereas Silicon Carbide (SiC) is used for low-tensile brittle materials (cast iron, brass, ceramics).\n\nઊંચી ટેન્સાઇલ સ્ટ્રેન્થ ધરાવતા સ્ટીલ માટે એલ્યુમિનિયમ ઓક્સાઇડ (Al₂O₃) વપરાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025251,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "In oxy-acetylene gas welding, which component is used for mixing oxygen and acetylene gases?",
+    "gujaratiQuestion": "ઓક્સી-એસિટિલિન ગેસ વેલ્ડિંગમાં ઓક્સિજન અને એસિટિલિન વાયુઓને ભેળવવા માટે શું વપરાય છે?",
+    "options": [
+      "Welding goggles (વેલ્ડિંગ ગોગલ્સ)",
+      "Earth clamp (અર્થ ક્લેમ્પ)",
+      "Welding torch (blowpipe) (વેલ્ડિંગ ટોર્ચ (બ્લોપાઇપ))",
+      "Spark lighter (સ્પાર્ક લાઇટર)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Oxygen and acetylene enter the welding torch via separate hoses, mix in its mixing chamber, and burn at the nozzle tip.\n\nવેલ્ડિંગ ટોર્ચ (બ્લોપાઇપ) ના મિક્સિંગ ચેમ્બરમાં ઓક્સિજન અને એસિટિલિન વાયુઓ ભેગા થાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025252,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "What is 'lack of fusion' in welding defects?",
+    "gujaratiQuestion": "વેલ્ડિંગ ખામીઓમાં 'લેક ઓફ ફ્યુઝન' (Lack of fusion) એટલે શું?",
+    "options": [
+      "Entrapment of slag inside the weld (વેલ્ડમાં સ્લેગ ફસાઈ જવું)",
+      "Failure of the filler metal to fuse properly with the parent (base) metal (ફિલર મેટલનું બેઝ મેટલ સાથે યોગ્ય રીતે ન ભળવું (fuse ન થવું))",
+      "Gas bubbles trapped in the weld (વેલ્ડમાં વાયુના પરપોટા ફસાઈ જવા)",
+      "Excessive weld spatter (વધુ પડતું વેલ્ડ સ્પેટર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Lack of fusion occurs when molten filler metal fails to coalesce/bond properly with the base metal or previous weld beads.\n\nફિલર મેટલ અને બેઝ મેટલ વચ્ચે યોગ્ય ફ્યુઝન ન થાય તેને લેક ઓફ ફ્યુઝન કહેવાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025253,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Metal Cutting & Machining",
+    "question": "Which statement is TRUE regarding the weldability of mild steel and alloy steel?",
+    "gujaratiQuestion": "માઇલ્ડ સ્ટીલ અને એલોય સ્ટીલની વેલ્ડેબિલિટી વિશે કયું વિધાન સાચું છે?",
+    "options": [
+      "Alloy steel is easier to weld than mild steel (એલોય સ્ટીલનું વેલ્ડિંગ માઇલ્ડ સ્ટીલ કરતાં સરળ છે)",
+      "Mild steel is easier to weld than alloy steel (માઇલ્ડ સ્ટીલનું વેલ્ડિંગ એલોય સ્ટીલ કરતાં સરળ છે)",
+      "Neither mild steel nor alloy steel can be welded (બંનેનું વેલ્ડિંગ શક્ય નથી)",
+      "Higher carbon content always improves weldability (વધુ કાર્બન હંમેશા વેલ્ડેબિલિટી વધારે છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Mild steel has low carbon and minimal alloying elements, giving it superior weldability compared to alloy steels (which are prone to cracking and hardening in the HAZ).\n\nમાઇલ્ડ સ્ટીલમાં કાર્બન અને એલોયિંગ તત્વો ઓછા હોવાથી તેની વેલ્ડેબિલિટી એલોય સ્ટીલ કરતાં સારી હોય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025254,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Metal Cutting & Machining",
+    "question": "Blowholes in a welded joint are defects primarily caused by:",
+    "gujaratiQuestion": "વેલ્ડિંગમાં બ્લોહોલ્સ (Blowholes) ની ખામી મુખ્યત્વે શાના કારણે થાય છે?",
+    "options": [
+      "Excessive base metal thickness (બેઝ મેટલની વધુ જાડાઈના કારણે)",
+      "Gases being trapped in the solidifying weld metal (e.g., due to moisture or dirt) (ભેજ કે અશુદ્ધિના કારણે જામતા વેલ્ડ મેટલમાં વાયુઓ ફસાઈ જવાથી)",
+      "Very slow cooling rate (ખૂબ ધીમા કૂલિંગ દરના કારણે)",
+      "Proper shielding gas flow (યોગ્ય શીલ્ડિંગ ગેસના પ્રવાહના કારણે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Blowholes (porosity) occur when gases generated from moisture, oil, or rust get trapped inside the molten weld pool as it solidifies.\n\nભેજ કે કચરાના કારણે ઉત્પન્ન થતા વાયુઓ વેલ્ડમાં ફસાઈ જવાથી બ્લોહોલ્સ (છિદ્રો) બને છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025255,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "What is the main function of flux in soldering?",
+    "gujaratiQuestion": "સોલ્ડરિંગમાં ફ્લક્સ (Flux) નું મુખ્ય કાર્ય શું છે?",
+    "options": [
+      "To increase the melting point of solder (સોલ્ડરનું ગલનબિંદુ વધારવું)",
+      "To remove oxides and surface contaminants from the surfaces to be soldered (સોલ્ડર કરવાની સપાટી પરથી ઓક્સાઇડ અને અશુદ્ધિઓ દૂર કરવી)",
+      "To cool the joint rapidly (જોઇન્ટને ઝડપથી ઠંડો કરવો)",
+      "To melt the base metal (બેઝ મેટલને ઓગાળવી)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Soldering flux chemically cleans the metal surfaces by dissolving oxides and prevents re-oxidation so the molten solder wets the joint properly.\n\nફ્લક્સ સપાટી પરના ઓક્સાઇડ અને અશુદ્ધિઓ દૂર કરીને સોલ્ડરનું સારું બોન્ડિંગ સુનિશ્ચિત કરે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025256,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "Which inert gases are commonly used as shielding gases in Tungsten Inert Gas (TIG) welding?",
+    "gujaratiQuestion": "ટંગસ્ટન ઇનર્ટ ગેસ (TIG) વેલ્ડિંગમાં શીલ્ડિંગ ગેસ તરીકે કયા નિષ્ક્રિય વાયુઓ વપરાય છે?",
+    "options": [
+      "Hydrogen and nitrogen (હાઇડ્રોજન અને નાઇટ્રોજન)",
+      "Argon and helium",
+      "Oxygen and hydrogen (ઓક્સિજન અને હાઇડ્રોજન)",
+      "Oxygen and nitrogen (ઓક્સિજન અને નાઇટ્રોજન)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Argon and helium (or their mixture) are chemically inert shielding gases used in TIG welding.\n\nTIG વેલ્ડિંગમાં નિષ્ક્રિય વાયુ તરીકે આર્ગોન અને હિલિયમ વપરાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025257,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "In carbon arc welding, which type of electrode is used to create the electric arc?",
+    "gujaratiQuestion": "કાર્બન આર્ક વેલ્ડિંગમાં ઇલેક્ટ્રિક આર્ક ઉત્પન્ન કરવા કયો ઇલેક્ટ્રોડ વપરાય છે?",
+    "options": [
+      "Non-consumable carbon / graphite electrode (નોન-કન્ઝ્યુમેબલ કાર્બન / ગ્રેફાઇટ ઇલેક્ટ્રોડ)",
+      "Consumable stainless steel electrode (કન્ઝ્યુમેબલ સ્ટેનલેસ સ્ટીલ ઇલેક્ટ્રોડ)",
+      "Consumable copper electrode (કન્ઝ્યુમેબલ કોપર ઇલેક્ટ્રોડ)",
+      "Aluminium electrode (એલ્યુમિનિયમ ઇલેક્ટ્રોડ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Carbon arc welding uses a non-consumable carbon or pure graphite electrode.\n\nકાર્બન આર્ક વેલ્ડિંગમાં નોન-કન્ઝ્યુમેબલ કાર્બન અથવા ગ્રેફાઇટ ઇલેક્ટ્રોડ વપરાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025258,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "What is 'lack of penetration' in welding defects?",
+    "gujaratiQuestion": "વેલ્ડિંગ ખામીઓમાં 'લેક ઓફ પેનિટ્રેશન' (Lack of penetration) એટલે શું?",
+    "options": [
+      "Small gas holes throughout the weld (વેલ્ડમાં નાના વાયુના છિદ્રો)",
+      "Failure of the filler metal to fuse with side walls (ફિલર મેટલનું બાજુની દીવાલ સાથે ન ભળવું)",
+      "Cracks in the heat-affected zone (હીટ-અફેક્ટેડ ઝોનમાં તિરાડો)",
+      "Failure of the weld metal to penetrate fully into the root of the joint (વેલ્ડ મેટલનું જોઇન્ટના મૂળ (root) સુધી પૂરું ન પહોંચવું)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Lack of penetration means the weld metal fails to reach and fuse completely through the root of the joint.\n\nવેલ્ડ મેટલ જોઇન્ટના મૂળ (root) સુધી પૂરું ન પહોંચે તેને લેક ઓફ પેનિટ્રેશન કહેવાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025259,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Metal Cutting & Machining",
+    "question": "In production engineering, gear hobbing is classified as a:",
+    "gujaratiQuestion": "પ્રોડક્શન એન્જિનિયરિંગમાં ગિયર હોબિંગ (Gear hobbing) ને કઈ પ્રક્રિયા તરીકે વર્ગીકૃત કરવામાં આવે છે?",
+    "options": [
+      "Joining process (જોઇનિંગ પ્રક્રિયા)",
+      "Machining (gear generating) process (મશીનિંગ (ગિયર જનરેટિંગ) પ્રક્રિયા)",
+      "Casting process (કાસ્ટિંગ પ્રક્રિયા)",
+      "Forging process (ફોર્જિંગ પ્રક્રિયા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Gear hobbing is a continuous multi-point machining (generating) process used to cut gear teeth accurately.\n\nગિયર હોબિંગ એ ગિયરના દાંતા કાપવાની સતત મશીનિંગ (જનરેટિંગ) પ્રક્રિયા છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025260,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "On a centre lathe, the lead screw is engaged (via the half-nut mechanism):",
+    "gujaratiQuestion": "સેન્ટર લેથ મશીન પર લીડ સ્ક્રુ (Lead screw) ને ક્યારે એંગેજ કરવામાં આવે છે?",
+    "options": [
+      "Only during plain turning and facing (ફક્ત સાદા ટર્નિંગ અને ફેસિંગ વખતે)",
+      "Only during thread cutting operations (ફક્ત થ્રેડ કટિંગ (આંટા પાડતી) વખતે)",
+      "Only during drilling (ફક્ત ડ્રિલિંગ વખતે)",
+      "Continuously during all operations (તમામ ઓપરેશનમાં સતત)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "The lead screw is reserved strictly for thread cutting to preserve its pitch accuracy; the feed rod is used for turning and facing.\n\nલીડ સ્ક્રુનો ઉપયોગ ફક્ત થ્રેડ કટિંગ વખતે થાય છે (સાદા ટર્નિંગ-ફેસિંગ માટે ફીડ રોડ વપરાય છે).",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025261,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "In a parting-off operation on a lathe machine, the cutting tool is fed into the rotating workpiece:",
+    "gujaratiQuestion": "લેથ મશીન પર પાર્ટિંગ-ઓફ ઓપરેશનમાં કટિંગ ટૂલને ફરતા વર્કપીસમાં કેવી રીતે ફીડ આપવામાં આવે છે?",
+    "options": [
+      "Radially inward using the cross-slide (ક્રોસ-સ્લાઇડ (cross-slide) દ્વારા રેડિયલી અંદરની તરફ)",
+      "Longitudinally using the tailstock (ટેઇલસ્ટોક દ્વારા લંબાઈમાં)",
+      "By rotating the headstock manually (હેડસ્ટોકને હાથથી ફેરવીને)",
+      "By moving the carriage axially along the bed (કેરેજને અક્ષીય દિશામાં ખસેડીને)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Parting-off feeds the narrow parting tool perpendicular to the workpiece axis (radial/cross feed) using the cross-slide.\n\nપાર્ટિંગ-ઓફમાં ક્રોસ-સ્લાઇડ દ્વારા ટૂલને વર્કપીસની અક્ષને લંબ (રેડિયલી) ફીડ આપવામાં આવે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025262,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "Name the part of a horizontal milling machine on which milling cutters are mounted:",
+    "gujaratiQuestion": "હોરિઝોન્ટલ મિલિંગ મશીનના કયા ભાગ પર મિલિંગ કટરને માઉન્ટ (ફિટ) કરવામાં આવે છે?",
+    "options": [
+      "Arbor",
+      "Tailstock (ટેઇલસ્ટોક)",
+      "Lead screw (લીડ સ્ક્રુ)",
+      "Cross-slide (ક્રોસ-સ્લાઇડ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "In a horizontal milling machine, cutters are mounted and keyed onto the horizontal arbor supported by the overarm.\n\nહોરિઝોન્ટલ મિલિંગ મશીનમાં મિલિંગ કટરને આર્બર (Arbor) પર માઉન્ટ કરવામાં આવે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025263,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Metal Cutting & Machining",
+    "question": "Parallel shank and Morse taper shank are standard shank types used in:",
+    "gujaratiQuestion": "પેરેલલ શેન્ક અને મોર્સ ટેપર શેન્ક સામાન્ય રીતે શેમાં વપરાય છે?",
+    "options": [
+      "Twist drills",
+      "Hacksaw blades (હેક્સો બ્લેડ)",
+      "Grinding wheels (ગ્રાઇન્ડિંગ વ્હીલ)",
+      "Anvils (એન્વિલ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Small twist drills typically have parallel (straight) shanks held in drill chucks, while larger twist drills have Morse taper shanks fitting directly into the spindle.\n\nનાના ટ્વિસ્ટ ડ્રિલમાં પેરેલલ શેન્ક અને મોટા ટ્વિસ્ટ ડ્રિલમાં મોર્સ ટેપર શેન્ક હોય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025264,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "In the up-milling (conventional milling) process, metal is removed in the form of small chips by a cutter rotating:",
+    "gujaratiQuestion": "અપ-મિલિંગ પ્રક્રિયામાં કટર કઈ દિશામાં ફરીને ધાતુની ચિપ્સ દૂર કરે છે?",
+    "options": [
+      "In the same direction as the feed of the workpiece (વર્કપીસની ફીડની જ દિશામાં)",
+      "Perpendicular to the workpiece only (ફક્ત વર્કપીસને લંબ દિશામાં)",
+      "Against the direction of feed (travel) of the workpiece (વર્કપીસની ફીડ (ગતિ) ની વિરુદ્ધ દિશામાં)",
+      "Without touching the workpiece (વર્કપીસને અડ્યા વગર)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In up-milling, the cutter rotates against the direction of workpiece feed (chip thickness starts at zero and increases to maximum).\n\nઅપ-મિલિંગમાં કટર વર્કપીસની ગતિની વિરુદ્ધ દિશામાં ફરે છે (જ્યારે ડાઉન-મિલિંગમાં સમાન દિશામાં).",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025265,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Metal Cutting & Machining",
+    "question": "Which pigment/coating compounds are widely used to provide anti-corrosion protection on steel surfaces?",
+    "gujaratiQuestion": "સ્ટીલની સપાટીને કાટથી બચાવવા (anti-corrosion) માટે કયા પિગમેન્ટ/કોટિંગ વ્યાપકપણે વપરાય છે?",
+    "options": [
+      "Zinc and phosphates",
+      "Sodium chloride (સોડિયમ ક્લોરાઇડ)",
+      "Pure sulphur (શુદ્ધ સલ્ફર)",
+      "Carbon soot (કાર્બન કાજળ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Zinc (galvanising / zinc-rich primers) and phosphate coatings (phosphating / Parkerising) provide strong corrosion protection.\n\nઝિંક અને ફોસ્ફેટ સ્ટીલની સપાટીને કાટ સામે રક્ષણ આપવા માટે વપરાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025266,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Machine Tools & Metal Cutting Operations",
+    "question": "Which of the following cannot be used as an abrasive material in grinding wheels?",
+    "gujaratiQuestion": "નીચેનામાંથી શેનો ઉપયોગ ગ્રાઇન્ડિંગ વ્હીલમાં એબ્રેસિવ મટિરિયલ તરીકે કરી શકાતો નથી?",
+    "options": [
+      "Aluminium oxide (એલ્યુમિનિયમ ઓક્સાઇડ)",
+      "Silicon carbide (સિલિકોન કાર્બાઇડ)",
+      "Diamond (ડાયમંડ)",
+      "Superalloys"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Abrasives must be extremely hard ceramic/crystal grits (Al₂O₃, SiC, CBN, Diamond); superalloys are metallic alloys used for high-temperature structural parts, not abrasives.\n\nસુપરએલોય ધાતુની મિશ્રધાતુ છે, તેનો ઉપયોગ ગ્રાઇન્ડિંગમાં એબ્રેસિવ તરીકે થતો નથી.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025267,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Metal Cutting & Machining",
+    "question": "When a steel part is immersed in a hot manganese/zinc dihydrogen phosphate bath to form a protective phosphate coating, the process is called:",
+    "gujaratiQuestion": "જ્યારે સ્ટીલના ભાગને ગરમ મેંગેનીઝ/ઝિંક ડાયહાઇડ્રોજન ફોસ્ફેટના દ્રાવણમાં ડુબાડીને રક્ષણાત્મક ફોસ્ફેટ પડ બનાવવામાં આવે છે, ત્યારે તેને શું કહેવાય છે?",
+    "options": [
+      "Galvanising (ગેલ્વેનાઇઝિંગ)",
+      "Anodising (એનોડાઇઝિંગ)",
+      "Tinning (ટિનિંગ)",
+      "Parkerising"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Parkerising (phosphating) creates a corrosion-resistant phosphate conversion coating; galvanising coats zinc, and anodising creates an oxide layer on aluminium.\n\nફોસ્ફેટનું રક્ષણાત્મક પડ ચઢાવવાની પ્રક્રિયાને પાર્કરાઇઝિંગ (Parkerising) કહેવાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 710001,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Metal Casting Processes",
+    "question": "Which casting process is best suited for manufacturing hollow symmetrical pipes and cylinder liners without using a core?",
+    "gujaratiQuestion": "કોર (core) નો ઉપયોગ કર્યા વગર પોલા નળાકાર પાઇપ અને સિલિન્ડર લાઇનર બનાવવા માટે કઈ કાસ્ટિંગ પદ્ધતિ શ્રેષ્ઠ છે?",
+    "options": [
+      "Investment casting (ઇન્વેસ્ટમેન્ટ કાસ્ટિંગ)",
+      "True centrifugal casting (ટ્રુ સેન્ટ્રીફ્યુગલ કાસ્ટિંગ)",
+      "Shell moulding (શેલ મોલ્ડિંગ)",
+      "Green sand casting (ગ્રીન સેન્ડ કાસ્ટિંગ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In true centrifugal casting, rotating the mould throws molten metal outward against the mould wall, forming a dense hollow cylinder without a central core.\n\nટ્રુ સેન્ટ્રીફ્યુગલ કાસ્ટિંગમાં ફરતા મોલ્ડના સેન્ટ્રીફ્યુગલ બળથી કોર વગર પોલા પાઇપ અને લાઇનર બને છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710002,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Solidification, Cooling, Riser & Gating Systems",
+    "question": "According to Chvorinov's rule, the solidification time (t_s) of a casting is proportional to:",
+    "gujaratiQuestion": "ચવોરિનોવના નિયમ (Chvorinov's rule) મુજબ, કાસ્ટિંગનો ઘનીકરણ સમય (t_s) શાના સમપ્રમાણમાં હોય છે?",
+    "options": [
+      "(Volume / Surface Area)² ((કદ / સપાટી ક્ષેત્રફળ)²)",
+      "(Surface Area / Volume)² ((સપાટી ક્ષેત્રફળ / કદ)²)",
+      "Volume / Surface Area (કદ / સપાટી ક્ષેત્રફળ)",
+      "√(Volume / Surface Area) (√(કદ / સપાટી ક્ષેત્રફળ))"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Chvorinov's rule: t_s = k (V / A)², which is why a riser is designed with a higher V/A ratio (modulus) than the casting so it solidifies last.\n\nચવોરિનોવના નિયમ મુજબ t_s = k (V/A)², તેથી રાઇઝરનો V/A રેશિયો કાસ્ટિંગ કરતાં વધારે રખાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710003,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Forging, Rolling, Extrusion & Drawing",
+    "question": "In wire drawing, why is the wire pulled through a converging die rather than pushed?",
+    "gujaratiQuestion": "વાયર ડ્રોઇંગમાં વાયરને ડાઈમાંથી ધક્કો મારવાને બદલે ખેંચવામાં (pull) કેમ આવે છે?",
+    "options": [
+      "Pushing causes buckling of the slender wire (ધક્કો મારવાથી પાતળા વાયરમાં બકલિંગ (વળી જવું) થાય છે)",
+      "Pulling eliminates all friction (ખેંચવાથી બધું ઘર્ષણ શૂન્ય થઈ જાય છે)",
+      "Pushing increases ductility (ધક્કો મારવાથી ડક્ટિલિટી વધે છે)",
+      "Pulling melts the wire (ખેંચવાથી વાયર પીગળી જાય છે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A thin wire cannot withstand compressive pushing loads without buckling, so tensile pulling is used in wire drawing (unlike extrusion of thick billets).\n\nપાતળો વાયર કોમ્પ્રેસિવ ધક્કો સહન કરી શકતો નથી અને વળી (buckle) જાય છે, તેથી તેને ખેંચીને બનાવવામાં આવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710004,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Powder Metallurgy",
+    "question": "In powder metallurgy, what is the purpose of the 'sintering' operation?",
+    "gujaratiQuestion": "પાવડર મેટલર્જીમાં 'સિન્ટરિંગ' (Sintering) પ્રક્રિયાનો મુખ્ય ઉદ્દેશ્ય શું છે?",
+    "options": [
+      "To melt the metal powder completely into liquid (ધાતુના પાવડરને સંપૂર્ણ પ્રવાહીમાં ઓગાળવા)",
+      "To heat the compacted green part below its melting point to bond particles by diffusion and increase strength (દબાવેલા ગ્રીન પાર્ટને તેના ગલનબિંદુથી નીચે ગરમ કરીને કણોને મજબૂતીથી જોડવા (diffusion bonding))",
+      "To crush metal into fine powder (ધાતુનો બારીક પાવડર બનાવવા)",
+      "To coat the part with paint (પાર્ટ પર રંગ કરવા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Sintering heats the green compact to ~70–80% of the absolute melting temperature in a controlled atmosphere to fuse particles via solid-state diffusion.\n\nસિન્ટરિંગમાં ગ્રીન કોમ્પેક્ટને ગલનબિંદુથી નીચે ગરમ કરીને સોલિડ-સ્ટેટ ડિફ્યુઝન દ્વારા મજબૂતાઈ આપવામાં આવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710005,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Industrial Heat Treatment & Surface Hardening",
+    "question": "Which surface hardening process introduces nitrogen into the surface of alloy steels at a relatively low temperature (500–550 °C) and requires NO subsequent quenching?",
+    "gujaratiQuestion": "કઈ સરફેસ હાર્ડનિંગ પ્રક્રિયામાં પ્રમાણમાં નીચા તાપમાને (500–550 °C) સ્ટીલની સપાટીમાં નાઇટ્રોજન ઉમેરવામાં આવે છે અને ત્યારબાદ ક્વેન્ચિંગની જરૂર પડતી નથી?",
+    "options": [
+      "Carburising (કાર્બ્યુરાઇઝિંગ)",
+      "Nitriding",
+      "Flame hardening (ફ્લેમ હાર્ડનિંગ)",
+      "Induction hardening (ઇન્ડક્શન હાર્ડનિંગ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Nitriding forms hard alloy nitrides at 500–550 °C without phase transformation or quenching, resulting in minimal distortion.\n\nનાઇટ્રાઇડિંગ 500–550 °C પર થાય છે અને તેમાં ક્વેન્ચિંગની જરૂર ન હોવાથી ડિસ્ટોર્શન નહિવત થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710006,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Non-Ferrous Materials & Super Alloys",
+    "question": "Brass and Bronze are copper-based non-ferrous alloys. Their primary alloying elements with copper are respectively:",
+    "gujaratiQuestion": "બ્રાસ (પીતળ) અને બ્રોન્ઝ (કાંસું) એ તાંબા આધારિત મિશ્રધાતુઓ છે. તાંબા સાથે તેમના મુખ્ય એલોયિંગ તત્વો અનુક્રમે કયા છે?",
+    "options": [
+      "Tin and Zinc (ટિન અને ઝિંક)",
+      "Zinc and Tin",
+      "Nickel and Chromium (નિકલ અને ક્રોમિયમ)",
+      "Aluminium and Lead (એલ્યુમિનિયમ અને લેડ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Brass = Copper + Zinc; Bronze = Copper + Tin (phosphor bronze, aluminium bronze, etc. are special bronzes).\n\nબ્રાસ = કોપર + ઝિંક, અને બ્રોન્ઝ = કોપર + ટિન.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710007,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Electrical, Electrochemical & Thermal Machining",
+    "question": "In Electrochemical Machining (ECM), material removal from the workpiece occurs by:",
+    "gujaratiQuestion": "ઇલેક્ટ્રોકેમિકલ મશીનિંગ (ECM) માં વર્કપીસમાંથી મટિરિયલ દૂર થવાની ક્રિયા શાના દ્વારા થાય છે?",
+    "options": [
+      "Mechanical shearing (મિકેનિકલ શીયરિંગ દ્વારા)",
+      "Anodic dissolution governed by Faraday's laws of electrolysis (ફેરાડેના વિદ્યુતવિભાજનના નિયમો મુજબ એનોડિક ડિસોલ્યુશન દ્વારા)",
+      "High-temperature spark melting (ઊંચા તાપમાનના સ્પાર્ક મેલ્ટિંગ દ્વારા)",
+      "Abrasive erosion (એબ્રેસિવ ઇરોઝન દ્વારા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "ECM removes metal atom-by-atom via anodic dissolution (workpiece is anode, tool is cathode) with zero tool wear and no thermal damage.\n\nECM માં ફેરાડેના નિયમ મુજબ એનોડિક ડિસોલ્યુશનથી મટિરિયલ દૂર થાય છે અને ટૂલમાં ઘસારો થતો નથી.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710008,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Pattern, Mould & Core Design",
+    "question": "Why is a draft (taper) allowance provided on vertical surfaces of a casting pattern?",
+    "gujaratiQuestion": "કાસ્ટિંગ પેટર્નની ઊભી સપાટીઓ પર ડ્રાફ્ટ (ટેપર) એલાઉન્સ કેમ આપવામાં આવે છે?",
+    "options": [
+      "To compensate for metal shrinkage (ધાતુના સંકોચનની પૂર્તિ કરવા)",
+      "To facilitate easy withdrawal of the pattern from the sand mould without damaging the mould cavity (રેતીના મોલ્ડને નુકસાન પહોંચાડ્યા વગર પેટર્નને સરળતાથી બહાર કાઢવા માટે)",
+      "To allow extra metal for machining (મશીનિંગ માટે વધારાની ધાતુ રાખવા)",
+      "To prevent gas porosity (ગેસ પોરોસિટી અટકાવવા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A slight taper (1°–3°) on vertical walls allows clean removal of the pattern without tearing sand mould edges.\n\nપેટર્ન પર થોડો ટેપર (ડ્રાફ્ટ) રાખવાથી રેતીના મોલ્ડની કિનારી તૂટ્યા વગર પેટર્ન સરળતાથી બહાર નીકળી શકે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710009,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Hot & Cold Metal Working Processes",
+    "question": "The dividing temperature that distinguishes hot working from cold working of a metal is its:",
+    "gujaratiQuestion": "ધાતુના હોટ વર્કિંગ અને કોલ્ડ વર્કિંગને અલગ પાડતું તાપમાન કયું છે?",
+    "options": [
+      "Melting temperature (ગલનબિંદુ તાપમાન)",
+      "Recrystallisation temperature",
+      "Room temperature (25 °C) (ઓરડાનું તાપમાન)",
+      "Curie temperature (ક્યુરી તાપમાન)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Hot working is performed above the recrystallisation temperature (no strain hardening), while cold working is below it (produces strain hardening and better surface finish).\n\nરીક્રિસ્ટલાઇઝેશન તાપમાનથી ઉપર થતી પ્રક્રિયા હોટ વર્કિંગ અને નીચે થતી પ્રક્રિયા કોલ્ડ વર્કિંગ કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710010,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Sheet Metal Forming Processes",
+    "question": "In sheet metal cutting, what is the main difference between 'blanking' and 'punching (piercing)'?",
+    "gujaratiQuestion": "શીટ મેટલ કટિંગમાં 'બ્લેન્કિંગ' (Blanking) અને 'પંચિંગ' (Punching) વચ્ચે મુખ્ય તફાવત શું છે?",
+    "options": [
+      "In blanking, the punched-out piece is the desired product; in punching, the remaining sheet with the hole is the desired product (બ્લેન્કિંગમાં કપાઈને બહાર પડેલો ટુકડો મુખ્ય પ્રોડક્ટ છે; પંચિંગમાં છિદ્રવાળી બાકી રહેલી શીટ મુખ્ય પ્રોડક્ટ છે)",
+      "Blanking uses heat while punching does not (બ્લેન્કિંગમાં ગરમી વપરાય છે)",
+      "Punching does not use a die (પંચિંગમાં ડાઈ હોતી નથી)",
+      "There is no difference (બંને વચ્ચે કોઈ તફાવત નથી)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "In blanking, clearance is given on the punch (die size = blank size); in punching, clearance is given on the die (punch size = hole size).\n\nબ્લેન્કિંગમાં કપાયેલો ટુકડો ઉપયોગી પ્રોડક્ટ છે, જ્યારે પંચિંગમાં છિદ્ર પાડેલી શીટ ઉપયોગી પ્રોડક્ટ છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710011,
+    "subject": "Manufacturing Processes",
+    "subTopic": "Welding, Brazing, Soldering & Adhesive Bonding",
+    "question": "What is the standard temperature threshold that distinguishes brazing from soldering?",
+    "gujaratiQuestion": "બ્રેઝિંગ અને સોલ્ડરિંગને અલગ પાડતી પ્રમાણભૂત તાપમાન મર્યાદા કઈ છે?",
+    "options": [
+      "150 °C",
+      "450 °C",
+      "900 °C",
+      "1200 °C"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "As per AWS standards, soldering uses filler metals melting below 450 °C, whereas brazing uses filler metals melting above 450 °C (still below base metal melting point).\n\nAWS ધોરણ મુજબ 450 °C થી નીચે સોલ્ડરિંગ અને 450 °C થી ઉપર (બેઝ મેટલના ગલનબિંદુથી નીચે) બ્રેઝિંગ કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 710012,
     "subject": "Manufacturing Processes",
     "subTopic": "Ferrous Materials & Steel Alloys",
-    "question": "14. Ferrous Materials & Steel Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "14. Ferrous Materials & Steel Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "The standard composition of 18-4-1 High Speed Steel (HSS) cutting tool material is:",
+    "gujaratiQuestion": "18-4-1 હાઇ સ્પીડ સ્ટીલ (HSS) કટિંગ ટૂલ મટિરિયલનું પ્રમાણભૂત બંધારણ કયું છે?",
     "options": [
-      "Ferrous Materials & Steel Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Ferrous Materials & Steel Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Ferrous Materials & Steel Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Ferrous Materials & Steel Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "18% Chromium, 4% Nickel, 1% Carbon (18% ક્રોમિયમ, 4% નિકલ, 1% કાર્બન)",
+      "18% Tungsten, 4% Chromium, 1% Vanadium (18% ટંગસ્ટન, 4% ક્રોમિયમ, 1% વેનેડિયમ)",
+      "18% Vanadium, 4% Tungsten, 1% Chromium (18% વેનેડિયમ, 4% ટંગસ્ટન, 1% ક્રોમિયમ)",
+      "18% Nickel, 4% Cobalt, 1% Molybdenum (18% નિકલ, 4% કોબાલ્ટ, 1% મોલિબ્ડેનમ)"
     ],
-    "answer": "Ferrous Materials & Steel Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Ferrous Materials & Steel Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "18-4-1 (T1) HSS contains 18% Tungsten (W), 4% Chromium (Cr), and 1% Vanadium (V) with ~0.7% Carbon.\n\n18-4-1 HSS માં 18% ટંગસ્ટન, 4% ક્રોમિયમ અને 1% વેનેડિયમ હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200469,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Ferrous Materials & Steel Alloys",
-    "question": "15. Ferrous Materials & Steel Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "15. Ferrous Materials & Steel Alloys ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Ferrous Materials & Steel Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Ferrous Materials & Steel Alloys માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Ferrous Materials & Steel Alloys નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Ferrous Materials & Steel Alloys માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Ferrous Materials & Steel Alloys નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Ferrous Materials & Steel Alloys ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200470,
+    "id": 710013,
     "subject": "Manufacturing Processes",
     "subTopic": "Unconventional Machining Processes",
-    "question": "10. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "10. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Which unconventional machining process is best suited for machining hard, brittle, and electrically NON-CONDUCTIVE materials like glass, quartz, and ceramics?",
+    "gujaratiQuestion": "કાચ, ક્વાર્ટ્ઝ અને સિરામિક જેવા સખત, બ્રિટલ અને વિદ્યુત અવાહક (non-conductive) મટિરિયલના મશીનિંગ માટે કઈ અનકન્વેન્શનલ પ્રક્રિયા શ્રેષ્ઠ છે?",
     "options": [
-      "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Unconventional Machining Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Unconventional Machining Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Unconventional Machining Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "EDM",
+      "ECM",
+      "Ultrasonic Machining (USM) (અલ્ટ્રાસોનિક મશીનિંગ (USM))",
+      "Plasma Arc Machining (પ્લાઝ્મા આર્ક મશીનિંગ)"
     ],
-    "answer": "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Unconventional Machining Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "EDM and ECM require electrically conductive workpieces; USM uses high-frequency tool vibration with abrasive slurry, making it ideal for brittle non-conductors.\n\nEDM અને ECM ફક્ત વિદ્યુત વાહક ધાતુઓ માટે છે, જ્યારે USM અવાહક બ્રિટલ મટિરિયલ (કાચ, સિરામિક) માટે શ્રેષ્ઠ છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200471,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Unconventional Machining Processes",
-    "question": "11. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "11. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Unconventional Machining Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Unconventional Machining Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Unconventional Machining Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Unconventional Machining Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200472,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Unconventional Machining Processes",
-    "question": "12. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "12. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Unconventional Machining Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Unconventional Machining Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Unconventional Machining Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Unconventional Machining Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200473,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Unconventional Machining Processes",
-    "question": "13. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "13. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Unconventional Machining Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Unconventional Machining Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Unconventional Machining Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Unconventional Machining Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200474,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Unconventional Machining Processes",
-    "question": "14. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "14. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Unconventional Machining Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Unconventional Machining Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Unconventional Machining Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Unconventional Machining Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200475,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Unconventional Machining Processes",
-    "question": "15. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "15. Unconventional Machining Processes ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Unconventional Machining Processes માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Unconventional Machining Processes નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Unconventional Machining Processes માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Unconventional Machining Processes નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Unconventional Machining Processes ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200476,
+    "id": 710014,
     "subject": "Manufacturing Processes",
     "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "07. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "07. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "According to Taylor's tool life equation (V T^n = C), which cutting parameter has the MAXIMUM effect on tool life?",
+    "gujaratiQuestion": "ટેલરના ટૂલ લાઇફ સમીકરણ (V T^n = C) મુજબ, કયા કટિંગ પેરામીટરની ટૂલ લાઇફ પર સૌથી વધુ અસર પડે છે?",
     "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Cutting speed (V) (કટિંગ સ્પીડ (V))",
+      "Feed rate (f) (ફીડ રેટ (f))",
+      "Depth of cut (d) (ડેપ્થ ઓફ કટ (d))",
+      "Workpiece length (વર્કપીસની લંબાઈ)"
     ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Order of influence on tool life (highest to lowest): Cutting speed (V) > Feed (f) > Depth of cut (d).\n\nટૂલ લાઇફ પર અસરનો ક્રમ: કટિંગ સ્પીડ (સૌથી વધુ) > ફીડ > ડેપ્થ ઓફ કટ.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200477,
+    "id": 710015,
     "subject": "Manufacturing Processes",
-    "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "08. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "08. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Industrial Pumps & Pumping Fundamentals",
+    "question": "Why is 'priming' necessary before starting a centrifugal pump?",
+    "gujaratiQuestion": "સેન્ટ્રીફ્યુગલ પંપ ચાલુ કરતાં પહેલાં 'પ્રાઇમિંગ' (Priming) કરવું કેમ જરૂરી છે?",
     "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "To lubricate the motor bearings (મોટર બેરિંગને લુબ્રિકેટ કરવા)",
+      "To remove air from the suction pipe and casing and fill them with liquid so sufficient suction head can be generated (સક્શન પાઇપ અને કેસિંગમાંથી હવા કાઢી પ્રવાહી ભરવા માટે જેથી જરૂરી સક્શન હેડ ઉત્પન્ન થઈ શકે)",
+      "To increase motor speed (મોટરની ઝડપ વધારવા)",
+      "To clean the delivery valve (ડિલિવરી વાલ્વ સાફ કરવા)"
     ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Because air density is ~1/800th of water, an air-filled impeller develops negligible head and cannot draw water up the suction pipe.\n\nહવાની ઘનતા પાણી કરતાં ખૂબ ઓછી હોવાથી હવા ભરેલો પંપ પાણી ખેંચી શકતો નથી, તેથી પ્રાઇમિંગ જરૂરી છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200478,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "09. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "09. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200479,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "10. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "10. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200480,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "11. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "11. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200481,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "12. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "12. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200482,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "13. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "13. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200483,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "14. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "14. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200484,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Machine Tools & Metal Cutting Operations",
-    "question": "15. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "15. Machine Tools & Metal Cutting Operations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Machine Tools & Metal Cutting Operations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Machine Tools & Metal Cutting Operations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Machine Tools & Metal Cutting Operations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Machine Tools & Metal Cutting Operations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Machine Tools & Metal Cutting Operations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200485,
+    "id": 710016,
     "subject": "Manufacturing Processes",
     "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "06. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "06. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Which type of spillway crest gate has a curved cylindrical skin plate pivoted on trunnion pins and requires minimal hoisting force?",
+    "gujaratiQuestion": "કયા પ્રકારના સ્પિલવે ક્રેસ્ટ ગેટમાં વક્ર નળાકાર પ્લેટ ટ્રુનિયન પિન પર ફરે છે અને તેને ઊંચકવા માટે ખૂબ ઓછા બળની જરૂર પડે છે?",
     "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Vertical lift gate (વર્ટિકલ લિફ્ટ ગેટ)",
+      "Radial (Tainter) gate (રેડિયલ (ટેઇન્ટર) ગેટ (Radial / Tainter gate))",
+      "Flashboards (ફ્લેશબોર્ડ્સ)",
+      "Stop logs (સ્ટોપ લોગ્સ)"
     ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200486,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "07. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "07. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200487,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "08. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "08. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200488,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "09. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "09. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200489,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "10. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "10. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200490,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "11. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "11. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200491,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "12. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "12. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200492,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "13. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "13. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200493,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "14. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "14. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200494,
-    "subject": "Manufacturing Processes",
-    "subTopic": "Spillways & Spillway Crest Gates",
-    "question": "15. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "15. Spillways & Spillway Crest Gates ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Spillways & Spillway Crest Gates માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Spillways & Spillway Crest Gates નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Spillways & Spillway Crest Gates માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Spillways & Spillway Crest Gates નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Spillways & Spillway Crest Gates ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "isMSQ": false,
+    "explanation": "In a Radial (Tainter) gate, resultant water pressure passes directly through the trunnion pivot, creating zero hydraulic closing torque and requiring low hoisting effort.\n\nરેડિયલ (ટેઇન્ટર) ગેટમાં પાણીનું પરિણામી દબાણ પિવોટ (ટ્રુનિયન) માંથી પસાર થતું હોવાથી ઓછા બળે ગેટ ખોલી શકાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

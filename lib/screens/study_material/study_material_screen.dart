@@ -440,7 +440,7 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
     int totalTopics,
   ) {
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
       decoration: BoxDecoration(
         color: _backgroundColor,
         boxShadow: [
@@ -455,57 +455,79 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            if (hasNavigation) ...[
-              Row(
-                children: [
+            Row(
+              children: [
+                if (hasNavigation) ...[
                   Expanded(
+                    flex: 3,
                     child: OutlinedButton.icon(
                       onPressed: currentIndex > 0
                           ? () => _navigateToMaterial(
                                 widget.subjectMaterials[currentIndex - 1],
                               )
                           : null,
-                      icon: const Icon(Icons.arrow_back),
-                      label: const Text('Previous'),
+                      icon: const Icon(Icons.arrow_back, size: 16),
+                      label: const Text('Prev', style: TextStyle(fontSize: 12)),
+                      style: OutlinedButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
+                        minimumSize: const Size(0, 36),
+                        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                      ),
                     ),
                   ),
-                  const SizedBox(width: 16),
+                  const SizedBox(width: 6),
+                ],
+                Expanded(
+                  flex: 4,
+                  child: ElevatedButton.icon(
+                    onPressed: isCompleted ? null : _toggleCompletion,
+                    icon: Icon(
+                      isCompleted
+                          ? Icons.check_circle
+                          : Icons.check_circle_outline,
+                      size: 16,
+                    ),
+                    label: Text(
+                      isCompleted ? 'Completed' : 'Mark Completed',
+                      style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                    style: ElevatedButton.styleFrom(
+                      padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
+                      minimumSize: const Size(0, 36),
+                      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                      backgroundColor: isCompleted ? Colors.green.shade50 : Colors.teal.shade50,
+                      foregroundColor: isCompleted ? Colors.green.shade700 : Colors.teal.shade800,
+                      elevation: 0,
+                    ),
+                  ),
+                ),
+                if (hasNavigation) ...[
+                  const SizedBox(width: 6),
                   Expanded(
+                    flex: 3,
                     child: OutlinedButton.icon(
                       onPressed: currentIndex < totalTopics - 1
                           ? () => _navigateToMaterial(
                                 widget.subjectMaterials[currentIndex + 1],
                               )
                           : null,
-                      icon: const Icon(Icons.arrow_forward),
-                      label: const Text('Next'),
+                      icon: const Icon(Icons.arrow_forward, size: 16),
+                      label: const Text('Next', style: TextStyle(fontSize: 12)),
+                      style: OutlinedButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
+                        minimumSize: const Size(0, 36),
+                        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                      ),
                     ),
                   ),
                 ],
-              ),
-              const SizedBox(height: 10),
-            ],
-            SizedBox(
-              width: double.infinity,
-              child: ElevatedButton.icon(
-                onPressed: isCompleted ? null : _toggleCompletion,
-                icon: Icon(
-                  isCompleted
-                      ? Icons.check_circle
-                      : Icons.check_circle_outline,
-                ),
-                label: Text(
-                  isCompleted ? 'Completed' : 'Mark as Completed',
-                ),
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: isCompleted ? Colors.green.shade50 : null,
-                  foregroundColor: isCompleted ? Colors.green : null,
-                ),
-              ),
+              ],
             ),
-            const SizedBox(height: 10),
+            const SizedBox(height: 6),
             SizedBox(
               width: double.infinity,
+              height: 40,
               child: ElevatedButton.icon(
                 onPressed: (isLoadingQuestions || relatedQuestions.isEmpty)
                     ? null
@@ -524,14 +546,14 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
                       },
                 icon: isLoadingQuestions
                     ? const SizedBox(
-                        width: 20,
-                        height: 20,
+                        width: 16,
+                        height: 16,
                         child: CircularProgressIndicator(
                           strokeWidth: 2,
                           color: Colors.white,
                         ),
                       )
-                    : const Icon(Icons.assignment_turned_in, size: 22),
+                    : const Icon(Icons.assignment_turned_in, size: 18),
                 label: Text(
                   isLoadingQuestions
                       ? 'Loading Topic MCQs...'
@@ -540,16 +562,17 @@ class _StudyMaterialScreenState extends State<StudyMaterialScreen> {
                           : '📝 Practice MCQs (${relatedQuestions.length} Questions)',
                   style: const TextStyle(
                     fontWeight: FontWeight.bold,
-                    fontSize: 15,
+                    fontSize: 13,
                   ),
+                  overflow: TextOverflow.ellipsis,
                 ),
                 style: ElevatedButton.styleFrom(
-                  padding: const EdgeInsets.symmetric(vertical: 14),
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
                   backgroundColor: Colors.blue.shade700,
                   foregroundColor: Colors.white,
-                  elevation: 3,
+                  elevation: 2,
                   shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(12),
+                    borderRadius: BorderRadius.circular(10),
                   ),
                 ),
               ),

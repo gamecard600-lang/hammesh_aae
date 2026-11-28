@@ -1188,35 +1188,6 @@
     "gujaratiQuestion": "કઈ કંટ્રોલ સિસ્ટમ Point-to-Point અને Straight-cut બંને ઓપરેશન સારી રીતે કરી શકે છે?"
   },
   {
-    "id": "120102",
-    "subject": "Computer Integrated Manufacturing",
-    "topic": "NC Technology",
-    "question": "NC કન્ટુરિંગ (contouring) એ કોનું ઉદાહરણ છે?",
-    "options": [
-      "કન્ટીન્યુઅસ પાથ પોઝિશનિંગ",
-      "પોઈન્ટ-ટુ-પોઈન્ટ પોઝિશનિંગ",
-      "એબ્સોલ્યુટ પોઝિશનિંગ",
-      "ઇન્ક્રિમેન્ટલ પોઝિશનિંગ"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
-    ],
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "કન્ટીન્યુઅસ પાથ પોઝિશનિંગ",
-    "explanation": "કન્ટુરિંગ એ કન્ટીન્યુઅસ પાથ કંટ્રોલ છે.",
-    "sourceLabel": null,
-    "sourceType": "Source not specified",
-    "tags": [],
-    "verificationStatus": "Not independently verified",
-    "subTopic": "NC Technology",
-    "correctAnswer": 0,
-    "gujaratiQuestion": "NC કન્ટુરિંગ (contouring) એ કોનું ઉદાહરણ છે?"
-  },
-  {
     "id": "120129",
     "subject": "Computer Integrated Manufacturing",
     "topic": "NC Technology",
@@ -3756,132 +3727,6 @@
     "gujaratiQuestion": "માપેલી ક્વોન્ટિટીની સમાન વેલ્યુના વારંવાર માપન (series of measurements) માં મળતા પરિણામોના ડિસ્પર્ઝન (dispersion) ને કોના દ્વારા દર્શાવવામાં આવે છે?"
   },
   {
-    "id": 200610,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Flexible Manufacturing Concepts",
-    "question": "09. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "09. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Flexible Manufacturing Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Flexible Manufacturing Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Flexible Manufacturing Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Flexible Manufacturing Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200611,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Flexible Manufacturing Concepts",
-    "question": "10. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "10. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Flexible Manufacturing Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Flexible Manufacturing Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Flexible Manufacturing Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Flexible Manufacturing Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200612,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Flexible Manufacturing Concepts",
-    "question": "11. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "11. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Flexible Manufacturing Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Flexible Manufacturing Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Flexible Manufacturing Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Flexible Manufacturing Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200613,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Flexible Manufacturing Concepts",
-    "question": "12. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "12. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Flexible Manufacturing Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Flexible Manufacturing Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Flexible Manufacturing Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Flexible Manufacturing Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200614,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Flexible Manufacturing Concepts",
-    "question": "13. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "13. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Flexible Manufacturing Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Flexible Manufacturing Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Flexible Manufacturing Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Flexible Manufacturing Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200615,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Flexible Manufacturing Concepts",
-    "question": "14. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "14. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Flexible Manufacturing Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Flexible Manufacturing Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Flexible Manufacturing Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Flexible Manufacturing Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200616,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Flexible Manufacturing Concepts",
-    "question": "15. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "15. Flexible Manufacturing Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Flexible Manufacturing Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Flexible Manufacturing Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Flexible Manufacturing Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Flexible Manufacturing Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Flexible Manufacturing Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
     "id": 200617,
     "subject": "Computer Integrated Manufacturing",
     "subTopic": "Automation in Manufacturing",
@@ -3900,1083 +3745,555 @@
     "correctAnswer": 0
   },
   {
-    "id": 200627,
+    "id": 348099,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "03. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "03. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "subTopic": "CNC Machines & Programming",
+    "question": "The development of Numerical Control (NC) was primarily driven by:",
+    "gujaratiQuestion": "ન્યુમેરિકલ કંટ્રોલ (NC) નો વિકાસ મુખ્યત્વે કયા ક્ષેત્રની જરૂરિયાત માટે કરવામાં આવ્યો હતો?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Agriculture (કૃષિ ક્ષેત્ર)",
+      "Decorative industry (ડેકોરેટિવ ઉદ્યોગ)",
+      "Aerospace and defence requiring precision parts (ચોક્કસ ભાગોની જરૂરિયાત ધરાવતું એરોસ્પેસ અને ડિફેન્સ ક્ષેત્ર)",
+      "Textile industry (ટેક્સટાઇલ ઉદ્યોગ)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Numerical Control was originally developed by MIT under US Air Force sponsorship for manufacturing complex, high-precision aerospace parts.\n\nNC નો વિકાસ એરોસ્પેસ અને ડિફેન્સ ક્ષેત્રમાં અત્યંત ચોકસાઈવાળા ભાગો બનાવવા માટે થયો હતો.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200628,
+    "id": 348100,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "04. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "04. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Basic CAD/CAM Concepts",
+    "question": "Which type of output device provides 3D physical models directly from CAD data?",
+    "gujaratiQuestion": "કયું આઉટપુટ ડિવાઇસ CAD ડેટામાંથી સીધા 3D ભૌતિક મોડલ (physical models) બનાવી આપે છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Plotter (પ્લોટર)",
+      "3D printer (3D પ્રિન્ટર)",
+      "Laser scanner (લેસર સ્કેનર)",
+      "CRT monitor (CRT મોનિટર)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A 3D printer (additive manufacturing) converts digital CAD models directly into tangible 3D physical prototypes.\n\n3D પ્રિન્ટર CAD મોડલમાંથી સીધું ભૌતિક 3D મોડલ બનાવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200629,
+    "id": 348101,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "05. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "05. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Basic CAD/CAM Concepts",
+    "question": "Which benefit is associated with performing analysis and validation in CAD/CAE?",
+    "gujaratiQuestion": "CAD અને CAE માં વિશ્લેષણ (analysis) અને ચકાસણી (validation) કરવાનો મુખ્ય ફાયદો કયો છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Increased design cycle time (ડિઝાઇન સાયકલનો સમય વધે છે)",
+      "Reduced cost from catching errors early (ભૂલો વહેલી પકડાઈ જવાથી ખર્ચમાં ઘટાડો થાય છે)",
+      "Less ability to iterate designs (ડિઝાઇનમાં ફેરફાર કરવાની ક્ષમતા ઘટે છે)",
+      "More material waste (મટિરિયલનો બગાડ વધે છે)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Virtual CAD/CAE analysis detects design flaws before physical prototyping, significantly reducing development cost and material waste.\n\nCAD/CAE વિશ્લેષણથી ઉત્પાદન પહેલાં જ ડિઝાઇનની ભૂલો પકડાઈ જાય છે, જેનાથી ખર્ચ ઘટે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200630,
+    "id": 348102,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "06. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "06. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
+    "subTopic": "Basic CAD/CAM Concepts",
+    "question": "In CAD courses, three fundamental types of 3D geometric models are taught. Which of the following is NOT among those three?",
+    "gujaratiQuestion": "CAD માં શીખવવામાં આવતા ત્રણ મૂળભૂત 3D ભૂમિતિ મોડલમાંથી નીચેનામાંથી કયું તેમાં સામેલ નથી?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Wireframe model (વાયરફ્રેમ મોડલ)",
+      "Surface model (સરફેસ મોડલ)",
+      "Solid model (સોલિડ મોડલ)",
+      "Parametric model (પેરામેટ્રિક મોડલ)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "The three fundamental 3D geometric modelling types are Wireframe, Surface, and Solid modelling; parametric modelling is a feature-based design approach.\n\nત્રણ મૂળભૂત 3D મોડલ વાયરફ્રેમ, સરફેસ અને સોલિડ મોડલ છે; પેરામેટ્રિક મોડલ તેમાં સામેલ નથી.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200631,
+    "id": 348103,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "07. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "07. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
+    "subTopic": "CNC Machines & Programming",
+    "question": "In the context of generative Computer-Aided Process Planning (CAPP), the inference engine component refers to:",
+    "gujaratiQuestion": "જનરેટિવ કોમ્પ્યુટર-એઇડેડ પ્રોસેસ પ્લાનિંગ (CAPP) માં ઇન્ફરન્સ એન્જિન (Inference engine) ઘટક શું દર્શાવે છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "The physical machine running the process (પ્રક્રિયા ચલાવતું ભૌતિક મશીન)",
+      "The CAD/CAM modeller (CAD/CAM મોડલર)",
+      "The module that applies manufacturing rules to define operations (ઓપરેશન્સ નક્કી કરવા માટે મેન્યુફેક્ચરિંગ નિયમો લાગુ કરતું મોડ્યુલ)",
+      "An operator who inputs the plan manually (મેન્યુઅલી પ્લાન દાખલ કરનાર ઓપરેટર)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In generative CAPP, the inference engine applies decision logic and manufacturing rules from a knowledge base to automatically generate process plans.\n\nજનરેટિવ CAPP માં ઇન્ફરન્સ એન્જિન મેન્યુફેક્ચરિંગના નિયમો લાગુ કરીને ઓપરેશન્સ નક્કી કરે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200632,
+    "id": 348104,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "08. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "08. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
+    "subTopic": "Machine Tool Automation",
+    "question": "VAL (Variable Assembly Language) is a robot programming language primarily used for:",
+    "gujaratiQuestion": "VAL (વેરિયેબલ એસેમ્બલી લેંગ્વેજ) રોબોટ પ્રોગ્રામિંગ ભાષા મુખ્યત્વે કયા રોબોટ્સ માટે વપરાય છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "FANUC robots (FANUC રોબોટ્સ)",
+      "PUMA robots (PUMA રોબોટ્સ)",
+      "KUKA robots (KUKA રોબોટ્સ)",
+      "ABB robots (ABB રોબોટ્સ)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "VAL was developed by Unimation specifically for programming PUMA (Programmable Universal Machine for Assembly) robots.\n\nVAL પ્રોગ્રામિંગ લેંગ્વેજ મુખ્યત્વે PUMA રોબોટ્સ માટે વિકસાવવામાં આવી હતી.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200633,
+    "id": 348113,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "09. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "09. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
+    "subTopic": "CNC Machines & Programming",
+    "question": "Which technology is typically associated with modern mechanical engineering automation?",
+    "gujaratiQuestion": "આધુનિક મિકેનિકલ એન્જિનિયરિંગ ઓટોમેશન સાથે કઈ ટેકનોલોજી સામાન્ય રીતે સંકળાયેલી છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Manual lathes only (ફક્ત મેન્યુઅલ લેથ મશીન)",
+      "Robots, CNC machines and IoT sensors (રોબોટ્સ, CNC મશીન અને IoT સેન્સર)",
+      "Steam engines (સ્ટીમ એન્જિન)",
+      "Hand forging tools (હાથના ફોર્જિંગ સાધનો)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Modern mechanical automation integrates industrial robots, CNC machines, and IoT sensors (Industry 4.0).\n\nઆધુનિક મિકેનિકલ ઓટોમેશનમાં રોબોટ્સ, CNC મશીનો અને IoT સેન્સર્સનો સમાવેશ થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200634,
+    "id": 348114,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "10. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "10. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
+    "subTopic": "CNC Machines & Programming",
+    "question": "One major benefit of automation in manufacturing is:",
+    "gujaratiQuestion": "મેન્યુફેક્ચરિંગમાં ઓટોમેશનનો એક મુખ્ય ફાયદો કયો છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Increased human error (માનવીય ભૂલમાં વધારો)",
+      "Lower precision (ઓછી ચોકસાઈ)",
+      "Increased consistency",
+      "Slower production speed (ધીમી ઉત્પાદન ઝડપ)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Automation improves repeatability, precision, and product consistency while reducing human error.\n\nઓટોમેશનથી ઉત્પાદનમાં એકસમાન ગુણવત્તા અને સુસંગતતા (consistency) વધે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200635,
+    "id": 348115,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "11. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "11. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
+    "subTopic": "Machine Tool Automation",
+    "question": "Which type of robot is most commonly used for welding?",
+    "gujaratiQuestion": "વેલ્ડિંગ માટે કયા પ્રકારનો રોબોટ સૌથી વધુ વપરાય છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Cartesian robot (કાર્ટેશિયન રોબોટ)",
+      "Cylindrical robot (સિલિન્ડ્રિકલ રોબોટ)",
+      "Articulated robot (આર્ટિક્યુલેટેડ રોબોટ)",
+      "SCARA robot (SCARA રોબોટ)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Articulated (jointed-arm) robots offer high flexibility and reach across complex 3D paths, making them ideal for industrial welding.\n\nઆર્ટિક્યુલેટેડ રોબોટ વધુ લવચીકતા અને 3D ગતિ આપતા હોવાથી વેલ્ડિંગમાં સૌથી વધુ વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200636,
+    "id": 348118,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "12. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "12. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
+    "subTopic": "Machine Tool Automation",
+    "question": "Which sensor is primarily used for obstacle detection in mobile robots?",
+    "gujaratiQuestion": "મોબાઇલ રોબોટ્સમાં અવરોધ શોધવા (obstacle detection) માટે મુખ્યત્વે કયું સેન્સર વપરાય છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Thermocouple (થર્મોકપલ)",
+      "Strain gauge (સ્ટ્રેઇન ગેજ)",
+      "LiDAR",
+      "Tachometer (ટેકોમીટર)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "LiDAR (Light Detection and Ranging) uses laser pulses to map surroundings and detect obstacles accurately in mobile robots.\n\nમોબાઇલ રોબોટ્સમાં અવરોધો ઓળખવા અને અંતર માપવા માટે LiDAR સેન્સર વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200637,
+    "id": 348120,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "13. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "13. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
+    "subTopic": "Machine Tool Automation",
+    "question": "Which type of robot configuration has linear movement along the X, Y, and Z axes?",
+    "gujaratiQuestion": "કયા પ્રકારના રોબોટ કોન્ફિગરેશનમાં X, Y અને Z અક્ષ પર રેખીય ગતિ (linear movement) હોય છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Cartesian robot (કાર્ટેશિયન રોબોટ)",
+      "Polar robot (પોલર રોબોટ)",
+      "Articulated robot (આર્ટિક્યુલેટેડ રોબોટ)",
+      "Spherical robot (સ્ફેરિકલ રોબોટ)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A Cartesian (gantry) robot uses three mutually perpendicular prismatic (linear) joints along the X, Y, and Z axes.\n\nકાર્ટેશિયન રોબોટમાં X, Y અને Z અક્ષો પર ત્રણ રેખીય ગતિ (prismatic joints) હોય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200638,
+    "id": 712001,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "14. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "14. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
+    "subTopic": "Basic CAD/CAM Concepts",
+    "question": "Which 3D geometric modelling technique represents a complete solid object unambiguously with both volume and mass properties (using Boolean operations like Union, Difference, Intersection)?",
+    "gujaratiQuestion": "કઈ 3D જિયોમેટ્રિક મોડેલિંગ પદ્ધતિ બુલિયન ઓપરેશન્સ (Union, Difference, Intersection) દ્વારા કદ અને દળના ગુણધર્મો સાથે સંપૂર્ણ ઘન પદાર્થ (solid object) ને સ્પષ્ટ રીતે દર્શાવે છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Wireframe modelling (વાયરફ્રેમ મોડેલિંગ)",
+      "Surface modelling (સરફેસ મોડેલિંગ)",
+      "Solid modelling (CSG / B-Rep) (સોલિડ મોડેલિંગ (CSG / B-Rep))",
+      "2D drafting (2D ડ્રાફ્ટિંગ)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Solid modelling (Constructive Solid Geometry and Boundary Representation) defines complete interior/exterior geometry, allowing mass, CG, and interference calculations.\n\nસોલિડ મોડેલિંગ (CSG / B-Rep) પદાર્થનું સંપૂર્ણ ઘન સ્વરૂપ દર્શાવે છે, જેનાથી વજન, CG અને ઇન્ટરફેરન્સની ગણતરી થઈ શકે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200639,
+    "id": 712002,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Digital Manufacturing Basics",
-    "question": "15. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "15. Digital Manufacturing Basics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
+    "subTopic": "NC Technology",
+    "question": "In a conventional Numerical Control (NC) machine tool, which component reads the punched tape instructions and converts them into electrical control signals for the machine axes?",
+    "gujaratiQuestion": "પરંપરાગત ન્યુમેરિકલ કંટ્રોલ (NC) મશીન ટૂલમાં કયો ભાગ પંચ્ડ ટેપની સૂચનાઓ વાંચીને મશીનની અક્ષો માટે ઇલેક્ટ્રિકલ કંટ્રોલ સિગ્નલમાં ફેરવે છે?",
     "options": [
-      "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Digital Manufacturing Basics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Digital Manufacturing Basics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Digital Manufacturing Basics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Machine Control Unit (MCU) (મશીન કંટ્રોલ યુનિટ (MCU))",
+      "Hydraulic tank (હાઇડ્રોલિક ટાંકી)",
+      "Spindle gearbox (સ્પિન્ડલ ગિયરબોક્સ)",
+      "Chip conveyor (ચિપ કન્વેયર)"
     ],
-    "answer": "Digital Manufacturing Basics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Digital Manufacturing Basics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "An NC system has three basic elements: Program of instructions, Machine Control Unit (MCU), and Processing equipment (machine tool).\n\nNC સિસ્ટમમાં MCU (મશીન કંટ્રોલ યુનિટ) પ્રોગ્રામ વાંચીને મશીનની ગતિ માટે કંટ્રોલ સિગ્નલ ઉત્પન્ન કરે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200640,
+    "id": 712003,
+    "subject": "Computer Integrated Manufacturing",
+    "subTopic": "Part Programming",
+    "question": "In standard ISO CNC part programming (G-codes and M-codes), what do G00, G01, and G02 respectively command?",
+    "gujaratiQuestion": "પ્રમાણભૂત ISO CNC પાર્ટ પ્રોગ્રામિંગમાં G00, G01 અને G02 અનુક્રમે શું આદેશ આપે છે?",
+    "options": [
+      "Linear interpolation, Rapid traverse, Circular interpolation CCW (લીનિયર ઇન્ટરપોલેશન, રેપિડ ટ્રાવર્સ, સર્ક્યુલર ઇન્ટરપોલેશન CCW)",
+      "Rapid traverse (positioning), Linear interpolation (cutting), Circular interpolation CW (રેપિડ ટ્રાવર્સ (પોઝિશનિંગ), લીનિયર ઇન્ટરપોલેશન (કટિંગ), સર્ક્યુલર ઇન્ટરપોલેશન CW)",
+      "Spindle ON, Coolant ON, Program stop (સ્પિન્ડલ ચાલુ, કૂલન્ટ ચાલુ, પ્રોગ્રામ બંધ)",
+      "Absolute mode, Incremental mode, Tool change (એબ્સોલ્યુટ મોડ, ઇન્ક્રિમેન્ટલ મોડ, ટૂલ ચેન્જ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "G00 = Rapid positioning, G01 = Linear interpolation, G02 = Circular interpolation clockwise, G03 = Circular interpolation counter-clockwise.\n\nG00 = રેપિડ પોઝિશનિંગ, G01 = લીનિયર ઇન્ટરપોલેશન, G02 = ક્લોકવાઇઝ સર્ક્યુલર ઇન્ટરપોલેશન (G03 = CCW).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 712004,
+    "subject": "Computer Integrated Manufacturing",
+    "subTopic": "Part Programming",
+    "question": "In CNC programming, what is the function of G90 and G91 codes?",
+    "gujaratiQuestion": "CNC પ્રોગ્રામિંગમાં G90 અને G91 કોડનું કાર્ય શું છે?",
+    "options": [
+      "G90 = Absolute coordinate programming, G91 = Incremental coordinate programming (G90 = એબ્સોલ્યુટ કોઓર્ડિનેટ પ્રોગ્રામિંગ, G91 = ઇન્ક્રિમેન્ટલ કોઓર્ડિનેટ પ્રોગ્રામિંગ)",
+      "G90 = Metric units, G91 = Inch units (G90 = મેટ્રિક એકમ, G91 = ઇંચ એકમ)",
+      "G90 = Spindle clockwise, G91 = Spindle stop (G90 = સ્પિન્ડલ ક્લોકવાઇઝ, G91 = સ્પિન્ડલ બંધ)",
+      "G90 = Coolant ON, G91 = Coolant OFF (G90 = કૂલન્ટ ચાલુ, G91 = કૂલન્ટ બંધ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "G90 measures all coordinates from a fixed origin (absolute), whereas G91 measures each move relative to the current tool position (incremental).\n\nG90 નિશ્ચિત મૂળબિંદુથી (એબ્સોલ્યુટ) અને G91 વર્તમાન સ્થાનથી (ઇન્ક્રિમેન્ટલ) માપ દર્શાવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 712005,
+    "subject": "Computer Integrated Manufacturing",
+    "subTopic": "Flexible Manufacturing Concepts",
+    "question": "A Flexible Manufacturing System (FMS) is economically best suited for which type of production?",
+    "gujaratiQuestion": "ફ્લેક્સિબલ મેન્યુફેક્ચરિંગ સિસ્ટમ (FMS) આર્થિક રીતે કયા પ્રકારના ઉત્પાદન માટે સૌથી યોગ્ય છે?",
+    "options": [
+      "Single-piece custom prototype only (ફક્ત એક જ નમૂનાના પ્રોટોટાઇપ માટે)",
+      "Mid-volume, mid-variety batch production (મધ્યમ જથ્થો અને મધ્યમ વિવિધતા (Mid-volume, mid-variety) ધરાવતા બેચ ઉત્પાદન માટે)",
+      "Ultra-high volume mass production of a single unchanged part (એક જ પ્રકારના ભાગના અત્યંત મોટા જથ્થાના માસ પ્રોડક્શન માટે)",
+      "Purely manual handicraft production (સંપૂર્ણ મેન્યુઅલ ઉત્પાદન માટે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "FMS bridges the gap between high-flexibility job shops and high-volume transfer lines, making it ideal for mid-volume, mid-variety part families.\n\nFMS મધ્યમ જથ્થા અને મધ્યમ વિવિધતા (mid-volume, mid-variety) વાળા બેચ પ્રોડક્શન માટે શ્રેષ્ઠ છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 712006,
+    "subject": "Computer Integrated Manufacturing",
+    "subTopic": "Automation in Manufacturing",
+    "question": "Which type of industrial automation is characterised by high initial investment, high production rate, and inflexibility to product design changes (e.g., automotive engine block transfer lines)?",
+    "gujaratiQuestion": "ઊંચું પ્રારંભિક રોકાણ, ઊંચો ઉત્પાદન દર અને પ્રોડક્ટ ડિઝાઇનમાં ફેરફાર કરવાની અસમર્થતા કયા પ્રકારના ઓટોમેશનની લાક્ષણિકતા છે?",
+    "options": [
+      "Fixed (hard) automation (ફિક્સ્ડ (હાર્ડ) ઓટોમેશન)",
+      "Programmable automation (પ્રોગ્રામેબલ ઓટોમેશન)",
+      "Flexible automation (ફ્લેક્સિબલ ઓટોમેશન)",
+      "Manual assembly (મેન્યુઅલ એસેમ્બલી)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Fixed (hard) automation uses dedicated special-purpose equipment for very high production rates of a single product design.\n\nફિક્સ્ડ (હાર્ડ) ઓટોમેશનમાં એક જ પ્રોડક્ટનું અત્યંત મોટા પાયે ઉત્પાદન થાય છે, પરંતુ ડિઝાઇન બદલવી મુશ્કેલ હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 712007,
+    "subject": "Computer Integrated Manufacturing",
+    "subTopic": "Digital Manufacturing Basics",
+    "question": "What is the standard neutral file format widely used to exchange 3D solid geometry data between different CAD software packages?",
+    "gujaratiQuestion": "અલગ-અલગ CAD સોફ્ટવેર વચ્ચે 3D સોલિડ જિયોમેટ્રી ડેટાની આપ-લે કરવા માટે કયું પ્રમાણભૂત ન્યુટ્રલ ફાઇલ ફોર્મેટ વ્યાપકપણે વપરાય છે?",
+    "options": [
+      "STEP (ISO 10303) / IGES",
+      "MP3",
+      "DOCX",
+      "WAV"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "STEP (Standard for the Exchange of Product model data, ISO 10303) and IGES are standard neutral CAD exchange formats (STL is used for 3D printing/additive manufacturing).\n\nSTEP (ISO 10303) અને IGES એ CAD સિસ્ટમ વચ્ચે ડેટા એક્સચેન્જ માટેના પ્રમાણભૂત ન્યુટ્રલ ફોર્મેટ છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 712008,
     "subject": "Computer Integrated Manufacturing",
     "subTopic": "CAD/CAM Integration Tools",
-    "question": "04. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "04. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In Generative Computer-Aided Process Planning (CAPP), which AI component applies manufacturing rules to the CAD part data to automatically create a process plan?",
+    "gujaratiQuestion": "જનરેટિવ CAPP (Computer-Aided Process Planning) માં કયો AI ઘટક CAD ડેટા પર મેન્યુફેક્ચરિંગ નિયમો લાગુ કરીને આપોઆપ પ્રોસેસ પ્લાન બનાવે છે?",
     "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Inference engine (of an expert system) (ઇન્ફરન્સ એન્જિન (એક્સપર્ટ સિસ્ટમનું))",
+      "Punched tape reader (પંચ્ડ ટેપ રીડર)",
+      "Hydraulic actuator (હાઇડ્રોલિક એક્ચ્યુએટર)",
+      "Optical flat (ઓપ્ટિકલ ફ્લેટ)"
     ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Generative CAPP uses an expert system consisting of a knowledge base and an inference engine to synthesise process plans from scratch (Variant CAPP retrieves and edits existing GT plans).\n\nજનરેટિવ CAPP માં એક્સપર્ટ સિસ્ટમનું ઇન્ફરન્સ એન્જિન નિયમો લાગુ કરીને નવો પ્રોસેસ પ્લાન બનાવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200641,
+    "id": 712009,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "05. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "05. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "CNC Technology",
+    "question": "Why do closed-loop CNC machines use feedback devices (like optical encoders or resolvers) instead of open-loop stepper motors?",
+    "gujaratiQuestion": "ક્લોઝ્ડ-લૂપ CNC મશીનોમાં ઓપન-લૂપ સ્ટેપર મોટરને બદલે ફીડબેક ડિવાઇસ (જેમ કે ઓપ્ટિકલ એન્કોડર) કેમ વપરાય છે?",
     "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "To continuously compare actual slide position/velocity with commanded values and correct any error automatically (સ્લાઇડની વાસ્તવિક સ્થિતિ/વેગની કમાન્ડ સાથે સતત સરખામણી કરી ભૂલને આપોઆપ સુધારવા માટે)",
+      "To eliminate the need for servo motors (સર્વો મોટરની જરૂરિયાત દૂર કરવા)",
+      "To reduce machine rigidity (મશીનની મજબૂતાઈ ઘટાડવા)",
+      "To avoid using G-codes (G-કોડનો ઉપયોગ ટાળવા)"
     ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Closed-loop servo systems use position/velocity feedback to guarantee high accuracy even under heavy cutting loads.\n\nક્લોઝ્ડ-લૂપ સિસ્ટમમાં એન્કોડર ફીડબેક દ્વારા વાસ્તવિક સ્થિતિ તપાસીને ભૂલ સુધારવામાં આવે છે, જેનાથી ઊંચી ચોકસાઈ મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200642,
+    "id": 712010,
     "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "06. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "06. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Machine Tool Automation",
+    "question": "Why are recirculating ball-screws used instead of conventional Acme lead screws in CNC machine tool feed drives?",
+    "gujaratiQuestion": "CNC મશીન ટૂલ ફીડ ડ્રાઇવમાં સાદા એકમે લીડ સ્ક્રુને બદલે રીસર્ક્યુલેટિંગ બોલ-સ્ક્રુ (ball-screw) કેમ વપરાય છે?",
     "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "They replace sliding friction with rolling friction, eliminating backlash and giving >90% mechanical efficiency (તે સ્લાઇડિંગ ઘર્ષણને રોલિંગ ઘર્ષણમાં ફેરવી બેકલેશ દૂર કરે છે અને 90% થી વધુ કાર્યક્ષમતા આપે છે)",
+      "They are cheaper than Acme screws (તે એકમે સ્ક્રુ કરતાં સસ્તા છે)",
+      "They increase friction to act as a brake (તે બ્રેક તરીકે કામ કરવા ઘર્ષણ વધારે છે)",
+      "They cannot be preloaded (તેને પ્રીલોડ કરી શકાતા નથી)"
     ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Preloaded recirculating ball screws eliminate backlash, minimise wear/stick-slip, and provide high positioning accuracy and efficiency.\n\nબોલ-સ્ક્રુમાં રોલિંગ ઘર્ષણ હોવાથી બેકલેશ અને ઘસારો નહિવત થાય છે તથા 90% થી વધુ કાર્યક્ષમતા મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200643,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "07. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "07. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200644,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "08. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "08. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200645,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "09. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "09. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200646,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "10. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "10. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200647,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "11. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "11. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200648,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "12. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "12. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200649,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "13. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "13. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200650,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "14. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "14. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200651,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "CAD/CAM Integration Tools",
-    "question": "15. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "15. CAD/CAM Integration Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "CAD/CAM Integration Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "CAD/CAM Integration Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "CAD/CAM Integration Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "CAD/CAM Integration Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "CAD/CAM Integration Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200663,
+    "id": 712011,
     "subject": "Computer Integrated Manufacturing",
     "subTopic": "Computer-Based Production Control",
-    "question": "05. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "05. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In Direct Numerical Control (DNC), how are multiple CNC/NC machine tools controlled?",
+    "gujaratiQuestion": "ડાયરેક્ટ ન્યુમેરિકલ કંટ્રોલ (DNC) માં અનેક CNC/NC મશીન ટૂલ્સને કેવી રીતે નિયંત્રિત કરવામાં આવે છે?",
     "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "A central host computer directly stores and distributes part programs to multiple machine tools via a communication network (એક સેન્ટ્રલ હોસ્ટ કોમ્પ્યુટર નેટવર્ક દ્વારા અનેક મશીન ટૂલ્સને સીધા પાર્ટ પ્રોગ્રામ મોકલે છે)",
+      "Each machine uses a separate paper tape only (દરેક મશીન ફક્ત અલગ પેપર ટેપ વાપરે છે)",
+      "By manual handwheels only (ફક્ત મેન્યુઅલ હેન્ડવ્હીલ દ્વારા)",
+      "Without any computer (કોઈપણ કોમ્પ્યુટર વગર)"
     ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "DNC (Direct / Distributed Numerical Control) networks a central computer to multiple CNC machines for real-time program distribution and shop-floor data collection.\n\nDNC માં એક સેન્ટ્રલ કોમ્પ્યુટર નેટવર્ક દ્વારા અનેક CNC મશીનોને પ્રોગ્રામ પૂરા પાડે છે અને ડેટા મેળવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200664,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "06. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "06. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200665,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "07. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "07. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200666,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "08. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "08. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200667,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "09. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "09. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200668,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "10. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "10. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200669,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "11. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "11. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200670,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "12. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "12. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200671,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "13. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "13. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200672,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "14. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "14. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200673,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Computer-Based Production Control",
-    "question": "15. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "15. Computer-Based Production Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Computer-Based Production Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Computer-Based Production Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Computer-Based Production Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Computer-Based Production Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Computer-Based Production Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200674,
+    "id": 712012,
     "subject": "Computer Integrated Manufacturing",
     "subTopic": "Production Planning Support",
-    "question": "03. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "03. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In Group Technology (GT), grouping similar parts into 'part families' based on geometric shape and manufacturing attributes enables:",
+    "gujaratiQuestion": "ગ્રુપ ટેકનોલોજી (GT) માં સમાન આકાર અને પ્રક્રિયા ધરાવતા ભાગોને 'પાર્ટ ફેમિલી' માં વહેંચવાથી શું ફાયદો થાય છે?",
     "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Reduced setup time, cellular manufacturing layout, and standardised tooling (સેટઅપ સમયમાં ઘટાડો, સેલ્યુલર મેન્યુફેક્ચરિંગ લેઆઉટ અને પ્રમાણભૂત ટૂલિંગ)",
+      "Increased work-in-process inventory (વર્ક-ઇન-પ્રોસેસ ઇન્વેન્ટરીમાં વધારો)",
+      "Longer material handling paths (લાંબા મટિરિયલ હેન્ડલિંગ માર્ગો)",
+      "Elimination of CAD (CAD નો અંત)"
     ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Group Technology exploits part similarities to form manufacturing cells, drastically cutting setup times, WIP inventory, and lead times.\n\nગ્રુપ ટેકનોલોજીથી સેલ્યુલર લેઆઉટ બને છે, જેનાથી સેટઅપ સમય, WIP ઇન્વેન્ટરી અને લીડ ટાઇમ ઘટે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200675,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "04. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "04. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200676,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "05. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "05. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200677,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "06. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "06. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200678,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "07. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "07. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200679,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "08. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "08. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200680,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "09. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "09. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200681,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "10. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "10. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200682,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "11. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "11. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200683,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "12. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "12. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200684,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "13. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "13. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200685,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "14. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "14. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200686,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Production Planning Support",
-    "question": "15. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "15. Production Planning Support ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "options": [
-      "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Production Planning Support માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Production Planning Support નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Production Planning Support માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Production Planning Support નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Production Planning Support ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200687,
+    "id": 712013,
     "subject": "Computer Integrated Manufacturing",
     "subTopic": "Industrial Integration",
-    "question": "05. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "05. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "What is the primary goal of Computer Integrated Manufacturing (CIM)?",
+    "gujaratiQuestion": "કોમ્પ્યુટર ઇન્ટિગ્રેટેડ મેન્યુફેક્ચરિંગ (CIM) નો મુખ્ય ઉદ્દેશ્ય શું છે?",
     "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "To automate only the lathe machine (ફક્ત લેથ મશીનને ઓટોમેટ કરવું)",
+      "To integrate all enterprise functions—CAD, CAM, CAPP, MRP, inventory, and shop-floor control—through a unified shared database (એક જ કોમન ડેટાબેઝ દ્વારા CAD, CAM, CAPP, MRP, ઇન્વેન્ટરી અને શોપ-ફ્લોર કંટ્રોલને સંપૂર્ણ રીતે જોડવા)",
+      "To replace all computers with mechanical relays (કોમ્પ્યુટરને બદલે મિકેનિકલ રિલે વાપરવા)",
+      "To increase paper documentation (કાગળના દસ્તાવેજો વધારવા)"
     ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200688,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "06. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "06. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200689,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "07. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "07. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200690,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "08. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "08. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200691,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "09. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "09. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200692,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "10. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "10. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200693,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "11. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "11. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200694,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "12. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "12. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200695,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "13. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "13. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200696,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "14. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "14. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200697,
-    "subject": "Computer Integrated Manufacturing",
-    "subTopic": "Industrial Integration",
-    "question": "15. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "15. Industrial Integration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Integration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Integration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Integration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Integration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Integration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "isMSQ": false,
+    "explanation": "CIM unifies design, engineering analysis, production planning, manufacturing, and business functions via a common integrated database.\n\nCIM એક જ કોમન ડેટાબેઝ દ્વારા ડિઝાઇન (CAD), ઉત્પાદન (CAM), પ્લાનિંગ (CAPP/MRP) અને મેનેજમેન્ટને એકીકૃત કરે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

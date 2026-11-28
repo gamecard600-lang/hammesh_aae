@@ -58,7 +58,7 @@
   {
     "id": "70005",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "07. જ્યારે કોઈ પદાર્થને ગરમ કરવામાં આવે અને તેને મુક્ત રીતે વિસ્તરણ થતાં રોકવામાં આવે, તો તેમાં કયો સ્ટ્રેસ ઉત્પન્ન થાય છે?",
     "options": [
       "ટેન્સાઈલ સ્ટ્રેસ",
@@ -82,7 +82,7 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 2
   },
   {
@@ -147,7 +147,7 @@
   {
     "id": "70012",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "UTM, Hardness & Impact Testing",
     "question": "માઈલ્ડ સ્ટીલના સ્ટ્રેસ-સ્ટ્રેન ડાયાગ્રામમાં કયા પોઈન્ટ પર મટીરીયલ પ્લાસ્ટિક ડિફોર્મેશન શરૂ કરે છે?",
     "options": [
       "અલ્ટીમેટ પોઇન્ટ",
@@ -169,7 +169,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "UTM, Hardness & Impact Testing",
     "correctAnswer": 1,
     "gujaratiQuestion": "માઈલ્ડ સ્ટીલના સ્ટ્રેસ-સ્ટ્રેન ડાયાગ્રામમાં કયા પોઈન્ટ પર મટીરીયલ પ્લાસ્ટિક ડિફોર્મેશન શરૂ કરે છે?"
   },
@@ -266,7 +266,7 @@
   {
     "id": "70032",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "બંને છેડે ફિક્સ કરેલા L લંબાઈ અને D વ્યાસના સ્ટીલ રોડને સમાન રીતે T ટેમ્પરેચર સુધી ગરમ કરવામાં આવે છે. જો યંગ્સ મોડ્યુલસ E અને કોઍફિશિયન્ટ ઑફ લિનિયર-એક્સપાન્શન હોય, તો રોડમાં થર્મલ સ્ટ્રેસ કેટલો હશે?",
     "options": [
       "T",
@@ -288,7 +288,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "બંને છેડે ફિક્સ કરેલા L લંબાઈ અને D વ્યાસના સ્ટીલ રોડને સમાન રીતે T ટેમ્પરેચર સુધી ગરમ કરવામાં આવે છે. જો યંગ્સ મોડ્યુલસ E અને કોઍફિશિયન્ટ ઑફ લિનિયર-એક્સપાન્શન હોય, તો રોડમાં થર્મલ સ્ટ્રેસ કેટલો હશે?"
   },
@@ -553,7 +553,7 @@
     "sourceType": "Exam/source label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1
   },
   {
@@ -768,7 +768,7 @@
   {
     "id": "70196",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "લીનિયર સ્ટ્રેસ અને લીનિયર સ્ટ્રેનના ગુણોત્તરને શું કહેવાય છે?",
     "options": [
       "યંગ્સ મોડ્યુલસ",
@@ -792,14 +792,14 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 0,
     "gujaratiQuestion": "લીનિયર સ્ટ્રેસ અને લીનિયર સ્ટ્રેનના ગુણોત્તરને શું કહેવાય છે?"
   },
   {
     "id": "70197",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "3D સ્ટ્રેસ સિસ્ટમમાં, ડાયરેક્ટ સ્ટ્રેસ અને વોલ્યુમેટ્રિક સ્ટ્રેનના ગુણોત્તરને શું કહેવાય છે?",
     "options": [
       "યંગ્સ મોડ્યુલસ",
@@ -823,7 +823,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 2,
     "gujaratiQuestion": "3D સ્ટ્રેસ સિસ્ટમમાં, ડાયરેક્ટ સ્ટ્રેસ અને વોલ્યુમેટ્રિક સ્ટ્રેનના ગુણોત્તરને શું કહેવાય છે?"
   },
@@ -861,7 +861,7 @@
   {
     "id": "90053",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "ગ્રેજ્યુઅલી લાગુ કરેલા લોડની સરખામણીમાં ઈમ્પેક્ટ લોડિંગ દરમિયાન ઉત્પન્ન થતો સ્ટ્રેસ કેટલો હોય છે?",
     "options": [
       "1.5 ગણો",
@@ -883,14 +883,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 1,
     "gujaratiQuestion": "ગ્રેજ્યુઅલી લાગુ કરેલા લોડની સરખામણીમાં ઈમ્પેક્ટ લોડિંગ દરમિયાન ઉત્પન્ન થતો સ્ટ્રેસ કેટલો હોય છે?"
   },
   {
     "id": "90075",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "શીયર સ્ટ્રેસ અને શીયર સ્ટ્રેન વચ્ચેના ગુણોત્તરને કયા અક્ષર વડે દર્શાવવામાં આવે છે?",
     "options": [
       "E",
@@ -912,14 +912,14 @@
     "sourceType": "Exam/source label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "શીયર સ્ટ્રેસ અને શીયર સ્ટ્રેન વચ્ચેના ગુણોત્તરને કયા અક્ષર વડે દર્શાવવામાં આવે છે?"
   },
   {
     "id": "100281",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "ટ્રેસ્કા (Tresca) યિલ્ડ ક્રાઇટેરિયા બીજા કયા નામે ઓળખાય છે?",
     "options": [
       "મેક્સિમમ પ્રિન્સિપલ સ્ટ્રેસ થિયરી",
@@ -943,14 +943,14 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 1,
     "gujaratiQuestion": "ટ્રેસ્કા (Tresca) યિલ્ડ ક્રાઇટેરિયા બીજા કયા નામે ઓળખાય છે?"
   },
   {
     "id": "100282",
     "subject": "Mechanics of Materials",
-    "topic": "Energy Methods",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "વોન મિસેસ (Von Mises) યિલ્ડ ક્રાઇટેરિયા બીજા કયા નામે ઓળખાય છે?",
     "options": [
       "મેક્સિમમ પ્રિન્સિપલ સ્ટ્રેસ થિયરી",
@@ -972,14 +972,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 2,
     "gujaratiQuestion": "વોન મિસેસ (Von Mises) યિલ્ડ ક્રાઇટેરિયા બીજા કયા નામે ઓળખાય છે?"
   },
   {
     "id": "100304",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "મોહરના સર્કલમાં મેક્સિમમ શિયર સ્ટ્રેસ કોના બરાબર હોય છે?",
     "options": [
       "મોહર સર્કલની ત્રિજ્યા (radius) બરાબર",
@@ -1001,7 +1001,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 0,
     "gujaratiQuestion": "મોહરના સર્કલમાં મેક્સિમમ શિયર સ્ટ્રેસ કોના બરાબર હોય છે?"
   },
@@ -1088,14 +1088,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 2,
     "gujaratiQuestion": "જો કોઈ પદાર્થ પર x-દિશામાં 100 MPa (ટેન્સાઈલ) અને y-દિશામાં 20 MPa (ટેન્સાઈલ) નોર્મલ સ્ટ્રેસ લાગતો હોય, તો મોહર્સ સર્કલની ત્રિજ્યા કેટલી હશે?"
   },
   {
     "id": "70053",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "પ્યોર શીયરની સ્થિતિમાં મોડર્સ સર્કલનું કેન્દ્ર ક્યાં આવેલું હોય છે?",
     "options": [
       "y-અક્ષ પર",
@@ -1117,7 +1117,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 1,
     "gujaratiQuestion": "પ્યોર શીયરની સ્થિતિમાં મોડર્સ સર્કલનું કેન્દ્ર ક્યાં આવેલું હોય છે?"
   },
@@ -1153,7 +1153,7 @@
   {
     "id": "70056",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "જ્યારે બે પ્રિન્સિપલ સ્ટ્રેસ સમાન અને સજાતીય હોય (1 = 2), ત્યારે મોડર્સ સર્કલ કેવું બને છે?",
     "options": [
       "એક બિંદુ",
@@ -1175,14 +1175,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 0,
     "gujaratiQuestion": "જ્યારે બે પ્રિન્સિપલ સ્ટ્રેસ સમાન અને સજાતીય હોય (1 = 2), ત્યારે મોડર્સ સર્કલ કેવું બને છે?"
   },
   {
     "id": "70059",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "મેક્સિમમ શીયર સ્ટ્રેસ પ્લેન અને પ્રિન્સિપલ પ્લેન વચ્ચેનો ખૂણો કેટલો હોય છે?",
     "options": [
       "0",
@@ -1206,14 +1206,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 1,
     "gujaratiQuestion": "મેક્સિમમ શીયર સ્ટ્રેસ પ્લેન અને પ્રિન્સિપલ પ્લેન વચ્ચેનો ખૂણો કેટલો હોય છે?"
   },
   {
     "id": "70109",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "એક પોઈન્ટ પર પ્રિન્સિપલ સ્ટ્રેસ 1, 2 અને 3 અનુક્રમે 80 MPa, 30 MPa અને -40 MPa છે. મેક્સિમમ શિયર સ્ટ્રેસ કેટલો હશે?",
     "options": [
       "25 MPa",
@@ -1237,14 +1237,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 3,
     "gujaratiQuestion": "એક પોઈન્ટ પર પ્રિન્સિપલ સ્ટ્રેસ 1, 2 અને 3 અનુક્રમે 80 MPa, 30 MPa અને -40 MPa છે. મેક્સિમમ શિયર સ્ટ્રેસ કેટલો હશે?"
   },
   {
     "id": "70165",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "જો પ્લેન સ્ટ્રેસ પ્રોબ્લેમમાં પ્રિન્સિપલ સ્ટ્રેસ 1 = 100 MPa અને 2 = 40 MPa હોય, તો મેક્સિમમ શિયર સ્ટ્રેસનું મૂલ્ય (MPa માં) કેટલું હશે?",
     "options": [
       "60",
@@ -1266,14 +1266,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 2,
     "gujaratiQuestion": "જો પ્લેન સ્ટ્રેસ પ્રોબ્લેમમાં પ્રિન્સિપલ સ્ટ્રેસ 1 = 100 MPa અને 2 = 40 MPa હોય, તો મેક્સિમમ શિયર સ્ટ્રેસનું મૂલ્ય (MPa માં) કેટલું હશે?"
   },
   {
     "id": "70201",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "પ્રિન્સિપલ પ્લેન પર શીયર સ્ટ્રેસનું મૂલ્ય કેટલું હોય છે?",
     "options": [
       "મહત્તમ",
@@ -1297,14 +1297,14 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 2,
     "gujaratiQuestion": "પ્રિન્સિપલ પ્લેન પર શીયર સ્ટ્રેસનું મૂલ્ય કેટલું હોય છે?"
   },
   {
     "id": "70202",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "જો બે પરસ્પર લંબરૂપ દિશામાં નોર્મલ સ્ટ્રેસ x અને y લાગતા હોય, તો મોહર્સ સર્કલનું કેન્દ્ર ક્યાં હશે?",
     "options": [
       "(x + y) / 2",
@@ -1328,14 +1328,14 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 0,
     "gujaratiQuestion": "જો બે પરસ્પર લંબરૂપ દિશામાં નોર્મલ સ્ટ્રેસ x અને y લાગતા હોય, તો મોહર્સ સર્કલનું કેન્દ્ર ક્યાં હશે?"
   },
   {
     "id": "70203",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "મોડર્સ સર્કલમાં આડી ધરી (x-axis) શું દર્શાવે છે?",
     "options": [
       "શીયર સ્ટ્રેસ",
@@ -1359,7 +1359,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 1,
     "gujaratiQuestion": "મોડર્સ સર્કલમાં આડી ધરી (x-axis) શું દર્શાવે છે?"
   },
@@ -1424,7 +1424,7 @@
   {
     "id": "70061",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Thin Cylinders",
     "question": "થીક સિલિન્ડરના એનાલિસિસ માટે કઈ થિયરી લાગુ પડે છે?",
     "options": [
       "પોઈઝન્સ થિયરી",
@@ -1446,14 +1446,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Thin Cylinders",
     "correctAnswer": 1,
     "gujaratiQuestion": "થીક સિલિન્ડરના એનાલિસિસ માટે કઈ થિયરી લાગુ પડે છે?"
   },
   {
     "id": "70062",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Thin Cylinders",
     "question": "થિન સિલિન્ડરમાં લોન્ગિટ્યુડિનલ સ્ટ્રેસ (Longitudinal stress) શોધવાનું સૂત્ર કયું છે?",
     "options": [
       "Pd / t",
@@ -1475,7 +1475,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Thin Cylinders",
     "correctAnswer": 2,
     "gujaratiQuestion": "થિન સિલિન્ડરમાં લોન્ગિટ્યુડિનલ સ્ટ્રેસ (Longitudinal stress) શોધવાનું સૂત્ર કયું છે?"
   },
@@ -1540,7 +1540,7 @@
   {
     "id": "70065",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Thin Cylinders",
     "question": "થિન સ્ફેરિકલ શેલ (Spherical shell) માં ઉત્પન્ન થતો સ્ટ્રેસ કેટલો હોય છે?",
     "options": [
       "Pd / (2t)",
@@ -1562,7 +1562,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Thin Cylinders",
     "correctAnswer": 1,
     "gujaratiQuestion": "થિન સ્ફેરિકલ શેલ (Spherical shell) માં ઉત્પન્ન થતો સ્ટ્રેસ કેટલો હોય છે?"
   },
@@ -1600,7 +1600,7 @@
   {
     "id": "70067",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Thin Cylinders",
     "question": "થિન સિલિન્ડરમાં આંતરિક પ્રેશરને કારણે કયા પ્રકારના સ્ટ્રેસ ઉત્પન્ન થાય છે?",
     "options": [
       "માત્ર કોમ્પ્રેસિવ સ્ટ્રેસ",
@@ -1622,14 +1622,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Thin Cylinders",
     "correctAnswer": 2,
     "gujaratiQuestion": "થિન સિલિન્ડરમાં આંતરિક પ્રેશરને કારણે કયા પ્રકારના સ્ટ્રેસ ઉત્પન્ન થાય છે?"
   },
   {
     "id": "70068",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Thin Cylinders",
     "question": "થિન સિલિન્ડરમાં મહત્તમ શીયર સ્ટ્રેસ કેટલો હોય છે?",
     "options": [
       "Pd / (2t)",
@@ -1653,14 +1653,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Thin Cylinders",
     "correctAnswer": 2,
     "gujaratiQuestion": "થિન સિલિન્ડરમાં મહત્તમ શીયર સ્ટ્રેસ કેટલો હોય છે?"
   },
   {
     "id": "70070",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Thin Cylinders",
     "question": "જે સિલિન્ડરમાં કોઈ સાંધો (joint) ન હોય, તેને શું કહેવાય છે?",
     "options": [
       "રિવેટેડ સિલિન્ડર",
@@ -1682,7 +1682,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Thin Cylinders",
     "correctAnswer": 2,
     "gujaratiQuestion": "જે સિલિન્ડરમાં કોઈ સાંધો (joint) ન હોય, તેને શું કહેવાય છે?"
   },
@@ -1805,7 +1805,7 @@
   {
     "id": "70128",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Thin Cylinders",
     "question": "1 m વ્યાસની મેટલ પાઈપમાં 1 N/mm પ્રેશર ધરાવતું ફ્લુઇડ ભરેલું છે. જો મેટલનો પરમિસિબલ ટેન્સાઈલ સ્ટ્રેસ 20 N/mm હોય, તો પાઈપ બનાવવા માટે મેટલની કેટલી જાડાઈ જરૂરી છે?",
     "options": [
       "5 mm",
@@ -1827,7 +1827,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Thin Cylinders",
     "correctAnswer": 3,
     "gujaratiQuestion": "1 m વ્યાસની મેટલ પાઈપમાં 1 N/mm પ્રેશર ધરાવતું ફ્લુઇડ ભરેલું છે. જો મેટલનો પરમિસિબલ ટેન્સાઈલ સ્ટ્રેસ 20 N/mm હોય, તો પાઈપ બનાવવા માટે મેટલની કેટલી જાડાઈ જરૂરી છે?"
   },
@@ -2187,7 +2187,7 @@
   {
     "id": "70100",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "બીમની બેન્ડિંગ મજબૂતી (Strength) મુખ્યત્વે કોના પર આધાર રાખે છે?",
     "options": [
       "સેક્શન મોડ્યુલસ",
@@ -2211,14 +2211,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 0,
     "gujaratiQuestion": "બીમની બેન્ડિંગ મજબૂતી (Strength) મુખ્યત્વે કોના પર આધાર રાખે છે?"
   },
   {
     "id": "70103",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "જો લંબચોરસ બીમની પહોળાઈ સમાન રાખીને ઊંડાઈ (depth) બમણી કરવામાં આવે, તો તેની બેન્ડિંગ મજબૂતી (Strength) કેટલી થશે?",
     "options": [
       "અડધી",
@@ -2240,7 +2240,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 2,
     "gujaratiQuestion": "જો લંબચોરસ બીમની પહોળાઈ સમાન રાખીને ઊંડાઈ (depth) બમણી કરવામાં આવે, તો તેની બેન્ડિંગ મજબૂતી (Strength) કેટલી થશે?"
   },
@@ -2276,7 +2276,7 @@
   {
     "id": "70106",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "ન્યુટ્રલ ઍક્સિસ બીમના કયા બિંદુમાંથી પસાર થાય છે?",
     "options": [
       "સૌથી બહારના બિંદુમાંથી",
@@ -2298,14 +2298,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 1,
     "gujaratiQuestion": "ન્યુટ્રલ ઍક્સિસ બીમના કયા બિંદુમાંથી પસાર થાય છે?"
   },
   {
     "id": "70147",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "બેન્ડિંગ લોડ્સ માટે બીમનો કયો ક્રોસ-સેક્શન વધુ પસંદ કરવામાં આવે છે (preferable)?",
     "options": [
       "સર્ક્યુલર",
@@ -2329,14 +2329,14 @@
       "Expected GSSSB AAE 2026 Question - High Probability"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 3,
     "gujaratiQuestion": "બેન્ડિંગ લોડ્સ માટે બીમનો કયો ક્રોસ-સેક્શન વધુ પસંદ કરવામાં આવે છે (preferable)?"
   },
   {
     "id": "70174",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "જ્યારે બીમ પર બેન્ડિંગ મોમેન્ટ લાગે છે, ત્યારે લેયરમાં ઉત્પન્ન થતો સ્ટ્રેઈન એ ન્યુટ્રલ એક્સિસથી અંતરના _____ હોય છે.",
     "options": [
       "સમાન (equal to)",
@@ -2360,14 +2360,14 @@
       "Expected GSSSB AAE 2026 Question - High Probability"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 1,
     "gujaratiQuestion": "જ્યારે બીમ પર બેન્ડિંગ મોમેન્ટ લાગે છે, ત્યારે લેયરમાં ઉત્પન્ન થતો સ્ટ્રેઈન એ ન્યુટ્રલ એક્સિસથી અંતરના _____ હોય છે."
   },
   {
     "id": "70176",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "100 mm પહોળાઈ, 200 mm ઊંચાઈ અને 4 m લંબાઈ ધરાવતા સિમ્પલી સપોર્ટેડ બીમની સમગ્ર લંબાઈ પર 10 kN/m ની ઇન્ટેન્સિટીનો યુનિફોર્મલી ડિસ્ટ્રિબ્યુટેડ લોડ (UDL) લાગે છે. બીમમાં મહત્તમ બેન્ડિંગ સ્ટ્રેસ (MPa માં) કેટલો હશે?",
     "options": [
       "30",
@@ -2391,7 +2391,7 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 0,
     "gujaratiQuestion": "100 mm પહોળાઈ, 200 mm ઊંચાઈ અને 4 m લંબાઈ ધરાવતા સિમ્પલી સપોર્ટેડ બીમની સમગ્ર લંબાઈ પર 10 kN/m ની ઇન્ટેન્સિટીનો યુનિફોર્મલી ડિસ્ટ્રિબ્યુટેડ લોડ (UDL) લાગે છે. બીમમાં મહત્તમ બેન્ડિંગ સ્ટ્રેસ (MPa માં) કેટલો હશે?"
   },
@@ -2426,7 +2426,7 @@
   {
     "id": "70213",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "સિમ્પલી સપોર્ટેડ બીમ પર નીચેની તરફ ભાર લાગતો હોય, તો નીચેના ફાઈબરમાં કયો સ્ટ્રેસ ઉત્પન્ન થાય છે?",
     "options": [
       "કોમ્પ્રેસિવ સ્ટ્રેસ",
@@ -2450,7 +2450,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 1,
     "gujaratiQuestion": "સિમ્પલી સપોર્ટેડ બીમ પર નીચેની તરફ ભાર લાગતો હોય, તો નીચેના ફાઈબરમાં કયો સ્ટ્રેસ ઉત્પન્ન થાય છે?"
   },
@@ -2548,7 +2548,7 @@
   {
     "id": "70024",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "નીચેનામાંથી કયો સેક્શન ટોર્શન સામે સૌથી વધુ અવરોધ (resistance) આપે છે?",
     "options": [
       "ફ્લેટ",
@@ -2572,14 +2572,14 @@
       "Expected GSSSB AAE 2026 Question - High Probability"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 1,
     "gujaratiQuestion": "નીચેનામાંથી કયો સેક્શન ટોર્શન સામે સૌથી વધુ અવરોધ (resistance) આપે છે?"
   },
   {
     "id": "70057",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "60 N/mm ના મેક્સિમમ શિયર સ્ટ્રેસ પર 150 rpm ની ઝડપે ફરતા 80 mm વ્યાસના શાફ્ટ દ્વારા કેટલો પાવર ટ્રાન્સમિટ થશે?",
     "options": [
       "35.65 kW",
@@ -2601,14 +2601,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 3,
     "gujaratiQuestion": "60 N/mm ના મેક્સિમમ શિયર સ્ટ્રેસ પર 150 rpm ની ઝડપે ફરતા 80 mm વ્યાસના શાફ્ટ દ્વારા કેટલો પાવર ટ્રાન્સમિટ થશે?"
   },
   {
     "id": "70058",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "પ્યોર ટોર્શન હેઠળ સોલિડ સર્ક્યુલર શાફ્ટની સપાટી પર ઉત્પન્ન થતો મેક્સિમમ શિયર સ્ટ્રેસ 240 MPa છે. જો ટોર્ક સમાન રાખીને શાફ્ટનો વ્યાસ બમણો કરવામાં આવે, તો મેક્સિમમ શિયર સ્ટ્રેસ કેટલો થશે?",
     "options": [
       "30 MPa",
@@ -2630,14 +2630,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 0,
     "gujaratiQuestion": "પ્યોર ટોર્શન હેઠળ સોલિડ સર્ક્યુલર શાફ્ટની સપાટી પર ઉત્પન્ન થતો મેક્સિમમ શિયર સ્ટ્રેસ 240 MPa છે. જો ટોર્ક સમાન રાખીને શાફ્ટનો વ્યાસ બમણો કરવામાં આવે, તો મેક્સિમમ શિયર સ્ટ્રેસ કેટલો થશે?"
   },
   {
     "id": "70074",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "5 mm ની પહોળાઈવાળી બ્લેડ ધરાવતા સ્ક્રુડ્રાઈવરનો ઉપયોગ કરીને સ્લોટેડ હેડ સ્ક્રૂ પર 4 Nm નો ટોર્ક લગાવવામાં આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?",
     "options": [
       "40 N",
@@ -2659,14 +2659,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 1,
     "gujaratiQuestion": "5 mm ની પહોળાઈવાળી બ્લેડ ધરાવતા સ્ક્રુડ્રાઈવરનો ઉપયોગ કરીને સ્લોટેડ હેડ સ્ક્રૂ પર 4 Nm નો ટોર્ક લગાવવામાં આવે છે. બ્લેડની કિનારીઓ દ્વારા સ્ક્રૂના સ્લોટ પર લાગતો કપલ ફોર્સ કેટલો હશે?"
   },
   {
     "id": "70092",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "ટ્વિસ્ટિંગ મોમેન્ટ હેઠળ રહેલા શાફ્ટનો દરેક ક્રોસ-સેક્શન કયા સ્ટ્રેસ હેઠળ હોય છે?",
     "options": [
       "કોમ્પ્રેસિવ સ્ટ્રેસ",
@@ -2688,7 +2688,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 1,
     "gujaratiQuestion": "ટ્વિસ્ટિંગ મોમેન્ટ હેઠળ રહેલા શાફ્ટનો દરેક ક્રોસ-સેક્શન કયા સ્ટ્રેસ હેઠળ હોય છે?"
   },
@@ -2724,7 +2724,7 @@
   {
     "id": "70117",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "લગાવેલા ટોર્કને કારણે સોલિડ શાફ્ટમાં ઉત્પન્ન થતા શિયર સ્ટ્રેસનું મૂલ્ય કઈ રીતે બદલાય છે?",
     "options": [
       "સેન્ટર પર મહત્તમથી પરિઘ પર શૂન્ય",
@@ -2746,7 +2746,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 1,
     "gujaratiQuestion": "લગાવેલા ટોર્કને કારણે સોલિડ શાફ્ટમાં ઉત્પન્ન થતા શિયર સ્ટ્રેસનું મૂલ્ય કઈ રીતે બદલાય છે?"
   },
@@ -2782,7 +2782,7 @@
   {
     "id": "70121",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "સોલિડ સર્ક્યુલર શાફ્ટ માટે પોલર મોમેન્ટ ઓફ ઈનર્શિયા (J) નું સૂત્ર કયું છે?",
     "options": [
       "π d⁴ / 64",
@@ -2804,14 +2804,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 1,
     "gujaratiQuestion": "સોલિડ સર્ક્યુલર શાફ્ટ માટે પોલર મોમેન્ટ ઓફ ઈનર્શિયા (J) નું સૂત્ર કયું છે?"
   },
   {
     "id": "70123",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "ટોર્શન હેઠળ રહેલા સકર્ક્યુલર શાફ્ટમાં મહત્તમ શીયર સ્ટ્રેસ ક્યાં ઉત્પન્ન થાય છે?",
     "options": [
       "કેન્દ્ર પર",
@@ -2835,14 +2835,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 2,
     "gujaratiQuestion": "ટોર્શન હેઠળ રહેલા સકર્ક્યુલર શાફ્ટમાં મહત્તમ શીયર સ્ટ્રેસ ક્યાં ઉત્પન્ન થાય છે?"
   },
   {
     "id": "70124",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "સોલિડ સર્ક્યુલર શાફ્ટના કેન્દ્ર પર શીયર સ્ટ્રેસનું મૂલ્ય કેટલું હોય છે?",
     "options": [
       "મહત્તમ",
@@ -2864,14 +2864,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 2,
     "gujaratiQuestion": "સોલિડ સર્ક્યુલર શાફ્ટના કેન્દ્ર પર શીયર સ્ટ્રેસનું મૂલ્ય કેટલું હોય છે?"
   },
   {
     "id": "70126",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "શાફ્ટ દ્વારા ટ્રાન્સમિટ થતા પાવર (P) નું સાચું સૂત્ર કયું છે? (N = rpm, T = ટોર્ક)",
     "options": [
       "2NT / 60",
@@ -2893,14 +2893,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 0,
     "gujaratiQuestion": "શાફ્ટ દ્વારા ટ્રાન્સમિટ થતા પાવર (P) નું સાચું સૂત્ર કયું છે? (N = rpm, T = ટોર્ક)"
   },
   {
     "id": "70127",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "સમાન દ્રવ્ય અને સમાન વજન માટે કયો શાફ્ટ વધુ ટોર્ક ટ્રાન્સમિટ કરી શકે છે?",
     "options": [
       "સોલિડ શાફ્ટ",
@@ -2922,7 +2922,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 1,
     "gujaratiQuestion": "સમાન દ્રવ્ય અને સમાન વજન માટે કયો શાફ્ટ વધુ ટોર્ક ટ્રાન્સમિટ કરી શકે છે?"
   },
@@ -2960,7 +2960,7 @@
   {
     "id": "70130",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "શાફ્ટનો એન્ગલ ઓફ ટ્વિસ્ટ (θ) શાફ્ટની લંબાઈ (L) સાથે કેવો સંબંધ ધરાવે છે?",
     "options": [
       "વ્યસ્ત પ્રમાણ",
@@ -2982,14 +2982,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 1,
     "gujaratiQuestion": "શાફ્ટનો એન્ગલ ઓફ ટ્વિસ્ટ (θ) શાફ્ટની લંબાઈ (L) સાથે કેવો સંબંધ ધરાવે છે?"
   },
   {
     "id": "70132",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "સોલિડ શાફ્ટમાં મહત્તમ શીયર સ્ટ્રેસ (τ) શોધવાનું સૂત્ર કયું છે?",
     "options": [
       "16T / (π d³)",
@@ -3011,7 +3011,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 0,
     "gujaratiQuestion": "સોલિડ શાફ્ટમાં મહત્તમ શીયર સ્ટ્રેસ (τ) શોધવાનું સૂત્ર કયું છે?"
   },
@@ -3048,7 +3048,7 @@
   {
     "id": "70134",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "ટોર્શન હેઠળ શાફ્ટની સ્ટ્રેન્થ મુખ્યત્વે કોના પર આધાર રાખે છે?",
     "options": [
       "યંગ્સ મોડ્યુલસ",
@@ -3070,7 +3070,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 2,
     "gujaratiQuestion": "ટોર્શન હેઠળ શાફ્ટની સ્ટ્રેન્થ મુખ્યત્વે કોના પર આધાર રાખે છે?"
   },
@@ -3108,7 +3108,7 @@
   {
     "id": "70177",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "સમાન material અને area માટે flat, channel, box અને tubular sectionsમાં torsional resistance સામાન્ય રીતે કયા sectionની વધુ હોય છે?",
     "options": [
       "Flat",
@@ -3130,7 +3130,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 1
   },
   {
@@ -3288,7 +3288,7 @@
   {
     "id": "70223",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Torsion of Circular Shafts",
     "question": "શાફ્ટ A નો વ્યાસ શાફ્ટ B ના વ્યાસ કરતા બમણો છે અને બંને સમાન મટિરિયલમાંથી બનેલા છે. ધારો કે બંને શાફ્ટ સમાન સ્પીડ પર ફરે છે, તો શાફ્ટ B દ્વારા ટ્રાન્સમિટ થતો મેક્સિમમ પાવર કેટલો હશે?",
     "options": [
       "શાફ્ટ A જેટલો જ",
@@ -3312,7 +3312,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Torsion of Circular Shafts",
     "correctAnswer": 2,
     "gujaratiQuestion": "શાફ્ટ A નો વ્યાસ શાફ્ટ B ના વ્યાસ કરતા બમણો છે અને બંને સમાન મટિરિયલમાંથી બનેલા છે. ધારો કે બંને શાફ્ટ સમાન સ્પીડ પર ફરે છે, તો શાફ્ટ B દ્વારા ટ્રાન્સમિટ થતો મેક્સિમમ પાવર કેટલો હશે?"
   },
@@ -3407,7 +3407,7 @@
   {
     "id": "70113",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "પર્ફેક્ટલી ઇલાસ્ટિક કોલિઝન (અથડામણ) માં:",
     "options": [
       "લિનિયર મોમેન્ટમ અને કાઈનેટિક એનર્જી બંને સંરક્ષિત રહે છે",
@@ -3429,14 +3429,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 0,
     "gujaratiQuestion": "પર્ફેક્ટલી ઇલાસ્ટિક કોલિઝન (અથડામણ) માં:"
   },
   {
     "id": "70148",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "ઈલાસ્ટિક લિમિટની અંદર પદાર્થ પર બાહ્ય બળ લગાડવાથી પદાર્થમાં સંગ્રહિત થતી ઊર્જાને શું કહેવાય છે?",
     "options": [
       "કાઈનેટિક એનર્જી",
@@ -3458,14 +3458,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 2,
     "gujaratiQuestion": "ઈલાસ્ટિક લિમિટની અંદર પદાર્થ પર બાહ્ય બળ લગાડવાથી પદાર્થમાં સંગ્રહિત થતી ઊર્જાને શું કહેવાય છે?"
   },
   {
     "id": "70149",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "ગ્રેજ્યુઅલી એપ્લાઈડ લોડને કારણે સંગ્રહિત સ્ટ્રેન એનર્જીનું સૂત્ર કયું છે? (V = વોલ્યુમ)",
     "options": [
       "(σ² / 2E) V",
@@ -3487,14 +3487,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 0,
     "gujaratiQuestion": "ગ્રેજ્યુઅલી એપ્લાઈડ લોડને કારણે સંગ્રહિત સ્ટ્રેન એનર્જીનું સૂત્ર કયું છે? (V = વોલ્યુમ)"
   },
   {
     "id": "70151",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "ઈલાસ્ટિક લિમિટ સુધી પદાર્થમાં સંગ્રહિત થતી મહત્તમ સ્ટ્રેન એનર્જીને શું કહેવાય છે?",
     "options": [
       "રેઝિલિયન્સ",
@@ -3518,14 +3518,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 1,
     "gujaratiQuestion": "ઈલાસ્ટિક લિમિટ સુધી પદાર્થમાં સંગ્રહિત થતી મહત્તમ સ્ટ્રેન એનર્જીને શું કહેવાય છે?"
   },
   {
     "id": "70152",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "મોડયુલસ ઓફ રેઝિલિયન્સ કોને કહેવાય છે?",
     "options": [
       "પ્રૂફ રેઝિલિયન્સ પ્રતિ યુનિટ લંબાઈ",
@@ -3547,7 +3547,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 1,
     "gujaratiQuestion": "મોડયુલસ ઓફ રેઝિલિયન્સ કોને કહેવાય છે?"
   },
@@ -3583,7 +3583,7 @@
   {
     "id": "70156",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "પદાર્થમાં ફ્રેક્ચર થાય ત્યાં સુધી શોષાયેલી કુલ સ્ટ્રેન એનર્જીને શું કહેવાય છે?",
     "options": [
       "પ્રૂફ રેઝિલિયન્સ",
@@ -3605,14 +3605,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 1,
     "gujaratiQuestion": "પદાર્થમાં ફ્રેક્ચર થાય ત્યાં સુધી શોષાયેલી કુલ સ્ટ્રેન એનર્જીને શું કહેવાય છે?"
   },
   {
     "id": "70157",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "સ્ટ્રેન એનર્જીનો એકમ કયો છે?",
     "options": [
       "ન્યૂટન",
@@ -3634,14 +3634,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 2,
     "gujaratiQuestion": "સ્ટ્રેન એનર્જીનો એકમ કયો છે?"
   },
   {
     "id": "70226",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "ઈમ્પેક્ટ લોડ લાગવાથી પદાર્થમાં ઉત્પન્ન થતો સ્ટ્રેસ સડનલી એપ્લાઈડ લોડના સ્ટ્રેસ કરતા કેવો હોય છે?",
     "options": [
       "ઓછો",
@@ -3665,14 +3665,14 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 2,
     "gujaratiQuestion": "ઈમ્પેક્ટ લોડ લાગવાથી પદાર્થમાં ઉત્પન્ન થતો સ્ટ્રેસ સડનલી એપ્લાઈડ લોડના સ્ટ્રેસ કરતા કેવો હોય છે?"
   },
   {
     "id": "70228",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Energy Methods",
     "question": "સ્ટ્રેન એનર્જી કોના સમપ્રમાણમાં હોય છે?",
     "options": [
       "સ્ટ્રેસના",
@@ -3696,7 +3696,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Energy Methods",
     "correctAnswer": 1,
     "gujaratiQuestion": "સ્ટ્રેન એનર્જી કોના સમપ્રમાણમાં હોય છે?"
   },
@@ -3725,7 +3725,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "ડાયરેક્ટ સ્ટ્રેસ અને તેને અનુરૂપ વોલ્યુમેટ્રિક સ્ટ્રેન ના ગુણોત્તરને શું કહેવાય છે?"
   },
@@ -3783,7 +3783,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "માઈલ્ડ સ્ટીલનો યંગ્સ મોડયુલસ આશરે કેટલો હોય છે?"
   },
@@ -3841,7 +3841,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 2,
     "gujaratiQuestion": "શીયર સ્ટ્રેસ અને શીયર સ્ટ્રેનના ગુણોત્તરને શું કહેવાય છે?"
   },
@@ -3870,7 +3870,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "લેટરલ સ્ટ્રેન અને લીનિયર સ્ટ્રેનના ગુણોત્તરને શું કહે છે?"
   },
@@ -3899,7 +3899,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 0,
     "gujaratiQuestion": "જો પોઈઝન્સ રેશિયોનું મૂલ્ય શૂન્ય હોય, તો તેનો અર્થ શું થાય?"
   },
@@ -3988,7 +3988,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 0,
     "gujaratiQuestion": "યંગ્સ મોડ્યુલસ (E), બલ્ક મોડયુલસ (K) અને પોઇસન રેશિયો (μ) વચ્ચેનો સાચો સંબંધ કયો છે?"
   },
@@ -4017,7 +4017,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 0,
     "gujaratiQuestion": "યંગ્સ મોડ્યુલસ (E), બલ્ક મોડ્યુલસ (K) અને મોડ્યુલસ ઓફ રિજિડિટી (G) વચ્ચેનો સાચો સંબંધ કયો છે?"
   },
@@ -4077,7 +4077,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "એક મટીરીયલ માટે યંગ્સ મોડ્યુલસ અને બલ્ક મોડ્યુલસ સમાન છે, તો તેનો પોઈસન રેશિયો કેટલો થશે?"
   },
@@ -4106,14 +4106,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "જો કોઈ મટીરીયલ માટે પોઈસન રેશિયો 0.25 હોય, તો યંગ્સ મોડ્યુલસ અને મોડ્યુલસ ઓફ રિજિડિટી નો ગુણોત્તર કેટલો થશે?"
   },
   {
     "id": "70036",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "એક મટીરીયલ માટે યંગ્સ મોડ્યુલસ 200 GPa છે અને મૉડ્યુલસ ઓફ રિજિડિટી 80 GPa છે, તો પોઈસન રેશિયો કેટલો થશે?",
     "options": [
       "0.15",
@@ -4137,14 +4137,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "એક મટીરીયલ માટે યંગ્સ મોડ્યુલસ 200 GPa છે અને મૉડ્યુલસ ઓફ રિજિડિટી 80 GPa છે, તો પોઈસન રેશિયો કેટલો થશે?"
   },
   {
     "id": "70038",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "જો કોઈ મટીરીયલ માટે મોડયુલસ ઓફ રિજિડિટી અને બલ્ક મોડયુલસ સમાન હોય, તો તેનો પોઈસન રેશિયો કેટલો હશે?",
     "options": [
       "0.125",
@@ -4166,14 +4166,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 0,
     "gujaratiQuestion": "જો કોઈ મટીરીયલ માટે મોડયુલસ ઓફ રિજિડિટી અને બલ્ક મોડયુલસ સમાન હોય, તો તેનો પોઈસન રેશિયો કેટલો હશે?"
   },
   {
     "id": "70039",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "પદાર્થના વોલ્યુમમાં થતા ફેરફારને રોકવાની ક્ષમતા કયો ઇલાસ્ટિક કૉન્સ્ટન્ટ દર્શાવે છે?",
     "options": [
       "યંગ્સ મોડ્યુલસ",
@@ -4195,14 +4195,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 2,
     "gujaratiQuestion": "પદાર્થના વોલ્યુમમાં થતા ફેરફારને રોકવાની ક્ષમતા કયો ઇલાસ્ટિક કૉન્સ્ટન્ટ દર્શાવે છે?"
   },
   {
     "id": "70041",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "નીચેનામાંથી કઈ રાશિ ડાયમેન્શનલેસ (પરિમાણ રહિત) છે?",
     "options": [
       "શીયર સ્ટ્રેસ",
@@ -4224,7 +4224,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 2,
     "gujaratiQuestion": "નીચેનામાંથી કઈ રાશિ ડાયમેન્શનલેસ (પરિમાણ રહિત) છે?"
   },
@@ -4291,7 +4291,7 @@
   {
     "id": "70046",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "બલ્ક મોડ્યુલસનો એકમ શું છે?",
     "options": [
       "એકમ રહિત",
@@ -4315,7 +4315,7 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "બલ્ક મોડ્યુલસનો એકમ શું છે?"
   },
@@ -4344,14 +4344,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 1,
     "gujaratiQuestion": "સોલિડ ક્યુબની દરેક સપાટી પર લાગતા નોર્મલ સ્ટ્રેસ અને વોલ્યુમેટ્રિક સ્ટ્રેઈનના ગુણોત્તર (ratio) ને શું કહેવાય છે?"
   },
   {
     "id": "70125",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "યંગ્સ મોડયુલસ (E), પોઈઝન્સ રેશિયો (μ) અને બલ્ક મોડયુલસ (K) વચ્ચેનો સંબંધ કયો છે?",
     "options": [
       "E = 3K(1 - ρ 2μ)",
@@ -4373,14 +4373,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 0,
     "gujaratiQuestion": "યંગ્સ મોડયુલસ (E), પોઈઝન્સ રેશિયો (μ) અને બલ્ક મોડયુલસ (K) વચ્ચેનો સંબંધ કયો છે?"
   },
   {
     "id": "70186",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "યંગ્સ મોડ્યુલસ (E), બલ્ક મોડ્યુલસ (K) અને પોઇસન ગુણોત્તર (nu) વચ્ચેનો યોગ્ય સંબંધ કયો છે?",
     "options": [
       "E = 3K (1 - ρ 2 nu)",
@@ -4402,13 +4402,13 @@
     "sourceType": "Exam/source label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 0
   },
   {
     "id": "70233",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Elastic Constants & Poisson's Ratio",
     "question": "યંગ્સ મોડ્યુલસ (E), શિયર મોડ્યુલસ (G) અને પોઇઝન્સ રેશિયો (μ) વચ્ચેનો સાચો સંબંધ કયો છે?",
     "options": [
       "E = 2G(1 + μ)",
@@ -4432,7 +4432,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
     "correctAnswer": 0
   },
   {
@@ -4466,7 +4466,7 @@
   {
     "id": "70183",
     "subject": "Mechanics of Materials",
-    "topic": "Mohr's Circle for Plane Strain",
+    "topic": "Mohr's Circle for Plane Stress",
     "question": "On a strain Mohr circle, the radius represents: ગુજરાતી અનુવાદ ઉપલબ્ધ નથી મૂળ અંગ્રેજી પ્રશ્ન દર્શાવ્યો છે",
     "options": [
       "maximum in-plane shear strain",
@@ -4488,7 +4488,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Stress",
     "correctAnswer": 0
   },
   {
@@ -4518,7 +4518,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Mohr's Circle for Plane Strain",
     "correctAnswer": 0
   },
   {
@@ -4968,7 +4968,7 @@
   {
     "id": "70088",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Shear Force & Bending Moment Diagrams",
     "question": "જો બીમ પર યુનિફોર્મલી વેરીઇંગ લોડ (UVL) લાગતો હોય, તો તેનો શીયર ફોર્સ ડાયાગ્રામ કેવો બનશે?",
     "options": [
       "આડી રેખા",
@@ -4990,7 +4990,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
     "correctAnswer": 2,
     "gujaratiQuestion": "જો બીમ પર યુનિફોર્મલી વેરીઇંગ લોડ (UVL) લાગતો હોય, તો તેનો શીયર ફોર્સ ડાયાગ્રામ કેવો બનશે?"
   },
@@ -5143,7 +5143,7 @@
   {
     "id": "70200",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Shear Force & Bending Moment Diagrams",
     "question": "એવો બીમ કે જેના એક છેડે હિન્જ સપોર્ટ અને બીજા છેડે રોલર સપોર્ટ હોય અને હિન્જ સપોર્ટમાં બે રિએક્શન કમ્પોનન્ટ (વર્ટિકલ અને હોરિઝોન્ટલ) હોઈ શકે, તેને શું કહેવાય છે?",
     "options": [
       "ડબલ ઓવરહેંગિંગ બીમ",
@@ -5167,7 +5167,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
     "correctAnswer": 3,
     "gujaratiQuestion": "એવો બીમ કે જેના એક છેડે હિન્જ સપોર્ટ અને બીજા છેડે રોલર સપોર્ટ હોય અને હિન્જ સપોર્ટમાં બે રિએક્શન કમ્પોનન્ટ (વર્ટિકલ અને હોરિઝોન્ટલ) હોઈ શકે, તેને શું કહેવાય છે?"
   },
@@ -5298,7 +5298,7 @@
   {
     "id": "70211",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Shear Force & Bending Moment Diagrams",
     "question": "ઓવરહેંગિંગ બીમમાં સામાન્ય રીતે કયો પોઈન્ટ હંમેશા જોવા મળે છે?",
     "options": [
       "યીલ્ડ પોઈન્ટ",
@@ -5322,7 +5322,7 @@
       "Top Predicted MCQ - GSSSB Pattern"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
     "correctAnswer": 1,
     "gujaratiQuestion": "ઓવરહેંગિંગ બીમમાં સામાન્ય રીતે કયો પોઈન્ટ હંમેશા જોવા મળે છે?"
   },
@@ -5476,7 +5476,7 @@
   {
     "id": "70102",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Bending & Shear Stresses",
     "question": "ફ્લેક્સરલ રિજિડિટી (Flexural rigidity) કોને કહેવાય છે?",
     "options": [
       "E અને R નો ગુણાકાર",
@@ -5500,7 +5500,7 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Bending & Shear Stresses",
     "correctAnswer": 1,
     "gujaratiQuestion": "ફ્લેક્સરલ રિજિડિટી (Flexural rigidity) કોને કહેવાય છે?"
   },
@@ -5714,7 +5714,7 @@
   {
     "id": "70119",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "Shear Force & Bending Moment Diagrams",
     "question": "બીમના છેડે જ્યાં ફિક્સ સપોર્ટ (Fixed support) હોય ત્યાં ઢાળ (Slope) અને ડિફ્લેક્શન કેટલા હોય છે?",
     "options": [
       "બંને મહત્તમ",
@@ -5736,7 +5736,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
     "correctAnswer": 3,
     "gujaratiQuestion": "બીમના છેડે જ્યાં ફિક્સ સપોર્ટ (Fixed support) હોય ત્યાં ઢાળ (Slope) અને ડિફ્લેક્શન કેટલા હોય છે?"
   },
@@ -6416,14 +6416,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "UTM, Hardness & Impact Testing",
     "correctAnswer": 3,
     "gujaratiQuestion": "સામાન્ય રીતે, સ્ટીલ માટે સ્ટ્રેસ-સ્ટ્રેઈન પ્લોટ પર નીચેના પોઇન્ટ્સ જોવા મળે છે: a. ઈલાસ્ટિક લિમિટ, b. યીલ્ડ પોઈન્ટ, c. અલ્ટિમેટ સ્ટ્રેન્થ, d. રપ્ચર સ્ટ્રેન્થ. સાચો ક્રમ કયો છે?"
   },
   {
     "id": "70158",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "UTM, Hardness & Impact Testing",
     "question": "રાઉન્ડ બાર પર ટેન્સાઈલ ટેસ્ટ કરવામાં આવે છે. ફ્રેક્ચર પછી એવું જોવા મળે છે કે ફ્રેક્ચરના સ્થાને વ્યાસ લગભગ સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?",
     "options": [
       "માઇલ્ડ સ્ટીલ",
@@ -6445,7 +6445,7 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "UTM, Hardness & Impact Testing",
     "correctAnswer": 1,
     "gujaratiQuestion": "રાઉન્ડ બાર પર ટેન્સાઈલ ટેસ્ટ કરવામાં આવે છે. ફ્રેક્ચર પછી એવું જોવા મળે છે કે ફ્રેક્ચરના સ્થાને વ્યાસ લગભગ સમાન રહે છે. આ ટેસ્ટ હેઠળનું મટિરિયલ કયું હતું?"
   },
@@ -6481,7 +6481,7 @@
   {
     "id": "70163",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "UTM, Hardness & Impact Testing",
     "question": "વિકર્સ હાર્ડનેસ ટેસ્ટમાં ઇન્ડેન્ટર કયા આકારનો હોય છે?",
     "options": [
       "ગોળાકાર",
@@ -6503,14 +6503,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "UTM, Hardness & Impact Testing",
     "correctAnswer": 2,
     "gujaratiQuestion": "વિકર્સ હાર્ડનેસ ટેસ્ટમાં ઇન્ડેન્ટર કયા આકારનો હોય છે?"
   },
   {
     "id": "70164",
     "subject": "Mechanics of Materials",
-    "topic": "Stress & Strain",
+    "topic": "UTM, Hardness & Impact Testing",
     "question": "રોકવેલ હાર્ડનેસ ટેસ્ટમાં સ્કેલ C માટે કયો ઈન્ડેન્ટર વપરાય છે?",
     "options": [
       "સ્ટીલ બોલ",
@@ -6532,7 +6532,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Stress & Strain",
+    "subTopic": "UTM, Hardness & Impact Testing",
     "correctAnswer": 1,
     "gujaratiQuestion": "રોકવેલ હાર્ડનેસ ટેસ્ટમાં સ્કેલ C માટે કયો ઈન્ડેન્ટર વપરાય છે?"
   },
@@ -6655,1407 +6655,1015 @@
     "gujaratiQuestion": "કયા ટેસ્ટ પછી સ્પેસિમેનનો ભવિષ્યમાં પણ ઉપયોગ કરી શકાય છે?"
   },
   {
-    "id": 200204,
+    "id": 348051,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "04. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "04. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "The shear force at both supports of a simply supported beam subjected to a central point load P at mid-span is:",
+    "gujaratiQuestion": "મધ્યબિંદુ પર P પોઇન્ટ લોડ ધરાવતા સિમ્પલી સપોર્ટેડ બીમના બંને સપોર્ટ પર શીયર ફોર્સ કેટલો હોય છે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "P",
+      "P / 2",
+      "P / 4",
+      "Zero (શૂન્ય)"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Due to symmetry, vertical reactions at both supports are P/2 each, so shear force at both supports equals P/2.\n\nસંમિતિના કારણે બંને સપોર્ટ પર વર્ટિકલ રિએક્શન P/2 હોય છે, જે સપોર્ટ પરનો શીયર ફોર્સ છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200205,
+    "id": 348052,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "05. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "05. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "How much bending moment occurs at the centre of a 5 m simply supported beam with a 15 kN point load placed exactly in the middle?",
+    "gujaratiQuestion": "5 મીટર લંબાઈના સિમ્પલી સપોર્ટેડ બીમના બરાબર મધ્યમાં 15 kN નો પોઇન્ટ લોડ લાગતો હોય, તો કેન્દ્ર પર બેન્ડિંગ મોમેન્ટ કેટલી થશે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "15 kN·m",
+      "18.75 kN·m",
+      "37.5 kN·m",
+      "75 kN·m"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Maximum bending moment at centre = WL / 4 = (15 × 5) / 4 = 75 / 4 = 18.75 kN·m.\n\nમહત્તમ બેન્ડિંગ મોમેન્ટ = WL / 4 = (15 × 5) / 4 = 18.75 kN·m.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200206,
+    "id": 348053,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "06. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "06. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "The shear force between two point loads in the absence of any other load between these points on a simply supported beam is:",
+    "gujaratiQuestion": "સિમ્પલી સપોર્ટેડ બીમ પર બે પોઇન્ટ લોડ વચ્ચે અન્ય કોઈ ભાર ન હોય ત્યારે શીયર ફોર્સ કેવો રહે છે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Constant",
+      "Linear",
+      "Parabolic (પેરાબોલિક)",
+      "Zero (શૂન્ય)"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Where there is no distributed load between two point loads, dV/dx = 0, meaning shear force remains constant.\n\nબે પોઇન્ટ લોડ વચ્ચે કોઈ અન્ય લોડ ન હોવાથી શીયર ફોર્સ અચળ (Constant) રહે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200207,
+    "id": 348054,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "07. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "07. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
+    "subTopic": "Torsion of Circular Shafts",
+    "question": "The polar moment of inertia (J) of a solid circular shaft of radius r is:",
+    "gujaratiQuestion": "r ત્રિજ્યા ધરાવતા સોલિડ સર્ક્યુલર શાફ્ટની પોલર મોમેન્ટ ઓફ ઇનર્શિયા (J) કેટલી હોય છે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "π r⁴ / 4",
+      "π r² / 2",
+      "π r⁴ / 2",
+      "π r⁴ / 32"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "J = πd⁴/32 = π(2r)⁴/32 = 16πr⁴/32 = πr⁴/2.\n\nJ = πd⁴/32 માં d = 2r મૂકતાં πr⁴ / 2 મળે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200208,
+    "id": 348055,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "08. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "08. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
+    "subTopic": "Elastic Constants & Poisson's Ratio",
+    "question": "What material property most influences the torsional rigidity of a shaft?",
+    "gujaratiQuestion": "શાફ્ટની ટોર્શનલ રિજિડિટી (Torsional rigidity) પર કયા મટિરિયલ ગુણધર્મની સૌથી વધુ અસર પડે છે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Young's modulus (યંગ્સ મોડ્યુલસ)",
+      "Poisson's ratio (પોઇઝન રેશિયો)",
+      "Yield strength (યીલ્ડ સ્ટ્રેન્થ)",
+      "Shear modulus (Modulus of rigidity) (શીયર મોડ્યુલસ (મોડ્યુલસ ઓફ રિજિડિટી))"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Torsional rigidity = G × J, where G is the shear modulus (material property) and J is the polar moment of inertia (geometric property).\n\nટોર્શનલ રિજિડિટી = G × J, જેમાં G (શીયર મોડ્યુલસ) એ મટિરિયલનો ગુણધર્મ છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200209,
+    "id": 348056,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "09. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "09. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "For a simply supported beam of length L subjected to a uniformly distributed load (w) over the entire span, the deflection at the midpoint is:",
+    "gujaratiQuestion": "સમગ્ર લંબાઈ L પર યુનિફોર્મલી ડિસ્ટ્રિબ્યુટેડ લોડ (UDL) w ધરાવતા સિમ્પલી સપોર્ટેડ બીમના મધ્યબિંદુ પર ડિફ્લેક્શન કેટલું હોય છે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "5 w L⁴ / (384 E I)",
+      "w L³ / (48 E I)",
+      "w L⁴ / (8 E I)",
+      "w L² / (16 E I)"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Standard maximum deflection at mid-span for a simply supported beam with full UDL is 5wL⁴ / (384EI).\n\nસંપૂર્ણ UDL ધરાવતા સિમ્પલી સપોર્ટેડ બીમના મધ્યબિંદુ પર મહત્તમ ડિફ્લેક્શન 5wL⁴ / (384EI) હોય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200210,
+    "id": 348057,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "10. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "10. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
+    "subTopic": "Torsion of Circular Shafts",
+    "question": "For two shafts of equal length and same material with diameters 40 mm and 60 mm, find the ratio K₁ / K₂ of their torsional rigidities.",
+    "gujaratiQuestion": "સમાન લંબાઈ અને સમાન મટિરિયલ ધરાવતા બે શાફ્ટના વ્યાસ 40 mm અને 60 mm છે. તેમની ટોર્શનલ રિજિડિટીનો ગુણોત્તર K₁ / K₂ શોધો.",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "2 / 3",
+      "4 / 9",
+      "8 / 27",
+      "16 / 81"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Torsional rigidity K = GJ ∝ d⁴. Therefore, K₁/K₂ = (40/60)⁴ = (2/3)⁴ = 16/81.\n\nટોર્શનલ રિજિડિટી વ્યાસની 4 ઘાતના સમપ્રમાણમાં હોય છે: (40/60)⁴ = (2/3)⁴ = 16/81.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200211,
+    "id": 348058,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "11. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "11. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
+    "subTopic": "Stress & Strain",
+    "question": "In a Universal Testing Machine (UTM), crosshead displacement occurs along which axis?",
+    "gujaratiQuestion": "યુનિવર્સલ ટેસ્ટિંગ મશીન (UTM) માં ક્રોસહેડનું સ્થાનાંતરણ (displacement) કઈ અક્ષમાં થાય છે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Rotational axis (રોટેશનલ અક્ષમાં)",
+      "Side-to-side horizontal axis (આડી દિશામાં (ડાબે-જમણે))",
+      "Vertical (up and down) axis (ઊભી દિશામાં (ઉપર-નીચે))",
+      "It remains fixed (તે સ્થિર રહે છે)"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In a UTM, the crosshead moves vertically (up and down) to apply uniaxial tensile or compressive loads.\n\nUTM માં ટેન્સાઇલ કે કોમ્પ્રેસિવ લોડ લગાવવા માટે ક્રોસહેડ ઊભી (ઉપર-નીચે) દિશામાં ગતિ કરે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200212,
+    "id": 348059,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "12. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "12. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
+    "subTopic": "Columns & Struts - Euler Buckling",
+    "question": "What is the effective length factor for a column with one end fixed and the other end free?",
+    "gujaratiQuestion": "એક છેડો ફિક્સ્ડ અને બીજો છેડો મુક્ત (free) હોય તેવા કોલમ માટે ઇફેક્ટિવ લેન્થ ફેક્ટર (Effective length factor) કેટલો હોય છે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "0.5",
+      "0.707",
+      "1.0",
+      "2.0"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "For a column with one end fixed and the other free, L_eff = 2L, so the effective length factor is 2.0.\n\nએક છેડો ફિક્સ્ડ અને બીજો મુક્ત હોય ત્યારે અસરકારક લંબાઈ 2L થાય છે, તેથી ઇફેક્ટિવ લેન્થ ફેક્ટર 2.0 છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200213,
+    "id": 348060,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "13. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "13. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
+    "subTopic": "Stress & Strain",
+    "question": "The size of a Rockwell indentation is inversely related to:",
+    "gujaratiQuestion": "રોકવેલ ઇન્ડેન્ટેશનનું માપ (size) શાના વ્યસ્ત પ્રમાણમાં હોય છે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Hardness of the material (મટિરિયલની કઠિનતા (Hardness))",
+      "Ductility of the material (મટિરિયલની ડક્ટિલિટી)",
+      "Density of the material (મટિરિયલની ઘનતા)",
+      "Thermal conductivity of the material (મટિરિયલની ઉષ્મા વાહકતા)"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Harder materials resist penetration more strongly, producing a smaller/shallower indentation; thus indentation size is inversely related to hardness.\n\nમટિરિયલ જેટલું વધારે હાર્ડ હોય તેટલી ઇન્ડેન્ટેશનની છાપ નાની પડે છે, એટલે તે હાર્ડનેસના વ્યસ્ત પ્રમાણમાં હોય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200214,
+    "id": 2026001,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "14. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "14. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
+    "subTopic": "Stress & Strain",
+    "question": "A steel wire of 8 mm diameter and 100 m length is used to lift a weight of 1.5 kN. Considering both the applied load and the self-weight of the wire, the total elongation is approximately:",
+    "gujaratiQuestion": "8 mm વ્યાસ અને 100 મીટર લંબાઈના સ્ટીલના વાયરનો ઉપયોગ 1.5 kN વજન ઊંચકવા માટે થાય છે. લાગુ કરેલ ભાર અને વાયરના પોતાના વજન (self-weight) બંનેને ધ્યાનમાં લેતાં કુલ લંબાઈમાં વધારો (elongation) આશરે કેટલો થશે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "14.56 mm",
+      "16.47 mm",
+      "1.91 mm",
+      "12.65 mm"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Total elongation = (PL / AE) + (ρgL² / 2E) = 14.56 mm (due to point load) + 1.91 mm (due to self-weight) = 16.47 mm.\n\nકુલ લંબાઈમાં વધારો = પોઇન્ટ લોડના કારણે (14.56 mm) + પોતાના વજનના કારણે (1.91 mm) = 16.47 mm.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200215,
+    "id": 2026002,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Stress",
-    "question": "15. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "15. Mohr's Circle for Plane Stress ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
+    "subTopic": "Stress & Strain",
+    "question": "A steel bar of 20 mm diameter and 600 mm length is subjected to an axial tensile stress of 180 MPa. If E = 205 GPa and Poisson's ratio μ = 0.3, the change in volume of the bar is approximately:",
+    "gujaratiQuestion": "20 mm વ્યાસ અને 600 mm લંબાઈના સ્ટીલ બાર પર 180 MPa નો અક્ષીય ટેન્સાઇલ સ્ટ્રેસ લાગે છે. જો E = 205 GPa અને પોઇઝન રેશિયો μ = 0.3 હોય, તો બારના કદમાં થતો ફેરફાર આશરે કેટલો હશે?",
     "options": [
-      "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Stress માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Stress નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Stress માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "33 mm³",
+      "66 mm³",
+      "99 mm³",
+      "132 mm³"
     ],
-    "answer": "Mohr's Circle for Plane Stress નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Stress ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Volumetric strain ε_v = (σ/E)(1 − 2μ) = (180 / 205000)(1 − 0.6) = 3.512 × 10⁻⁴. Original volume V = (π/4)(20)²(600) = 188,495.5 mm³. ΔV = ε_v × V ≈ 66.2 mm³.\n\nવોલ્યુમેટ્રિક સ્ટ્રેઇન ε_v = (σ/E)(1 − 2μ). મૂળ કદ V = (π/4)d²L સાથે ગુણાકાર કરતાં ΔV ≈ 66 mm³ મળે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200216,
+    "id": 2026003,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "Which of the following relations between elastic constants (Young's modulus E, Shear modulus G, Bulk modulus K, and Poisson's ratio ν) are correct?\n1. G = E / [2(1 + ν)]\n2. E = 9KG / (3K + G)\n3. E = 3K(1 − 2ν)",
+    "gujaratiQuestion": "ઇલાસ્ટિક કોન્સ્ટન્ટ્સ (E, G, K અને ν) વચ્ચેના નીચેનામાંથી કયા સંબંધો સાચા છે?\n1. G = E / [2(1 + ν)]\n2. E = 9KG / (3K + G)\n3. E = 3K(1 − 2ν)",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "All three standard relations connecting E, G, K, and ν are valid for homogeneous, isotropic, linearly elastic materials.\n\nઆ ત્રણેય સમીકરણો ઇલાસ્ટિક કોન્સ્ટન્ટ્સ E, G, K અને ν વચ્ચેના પ્રમાણભૂત અને સાચા સંબંધો છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026004,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "Consider the following statements regarding principal planes:\n1. A principal plane is a plane on which shear stress is zero.\n2. The plane of maximum shear stress lies at 45° to the principal plane.\n3. Normal stress is always zero on the plane of maximum shear stress.\nWhich of the above statements are correct?",
+    "gujaratiQuestion": "પ્રિન્સિપલ પ્લેન વિશે નીચેના વિધાનો ધ્યાનમાં લો:\n1. પ્રિન્સિપલ પ્લેન પર શીયર સ્ટ્રેસ શૂન્ય હોય છે.\n2. મહત્તમ શીયર સ્ટ્રેસનું પ્લેન પ્રિન્સિપલ પ્લેનથી 45° ના ખૂણે હોય છે.\n3. મહત્તમ શીયર સ્ટ્રેસના પ્લેન પર નોર્મલ સ્ટ્રેસ હંમેશા શૂન્ય હોય છે.\nઉપરનામાંથી કયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Statements 1 and 2 are correct. On the plane of maximum shear stress, the normal stress is (σ₁ + σ₂)/2, which is generally non-zero.\n\nવિધાન 1 અને 2 સાચા છે. મહત્તમ શીયર સ્ટ્રેસના પ્લેન પર નોર્મલ સ્ટ્રેસ (σ₁ + σ₂)/2 હોય છે, જે શૂન્ય હોવું જરૂરી નથી.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026005,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "Consider the following statements regarding maximum bending moment:\n1. For a cantilever of length L carrying a UDL of intensity w, M_max = wL²/2.\n2. For a simply supported beam of length L carrying a central point load W, M_max = WL/4.\n3. For a simply supported beam of length L carrying a UDL of intensity w, M_max = wL²/8.\nWhich of the above statements are correct?",
+    "gujaratiQuestion": "મહત્તમ બેન્ડિંગ મોમેન્ટ વિશે નીચેના વિધાનો તપાસો:\n1. UDL (w) ધરાવતા L લંબાઈના કેન્ટીલિવર બીમ માટે M_max = wL²/2.\n2. મધ્યમાં પોઇન્ટ લોડ (W) ધરાવતા સિમ્પલી સપોર્ટેડ બીમ માટે M_max = WL/4.\n3. UDL (w) ધરાવતા સિમ્પલી સપોર્ટેડ બીમ માટે M_max = wL²/8.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "All three formulas are standard exact expressions for maximum bending moments in the respective beams.\n\nત્રણેય સૂત્રો સંબંધિત બીમ માટે મહત્તમ બેન્ડિંગ મોમેન્ટના પ્રમાણભૂત સાચા સૂત્રો છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026006,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "Consider the following two statements:\nStatement 1: A beam is said to be loaded in pure bending when shear force and bending moment are uniform throughout its length.\nStatement 2: The neutral axis in a beam carries zero bending stress.\nWhich of the following is correct?",
+    "gujaratiQuestion": "નીચેના બે વિધાનો ધ્યાનમાં લો:\nવિધાન 1: જ્યારે બીમની સમગ્ર લંબાઈ પર શીયર ફોર્સ અને બેન્ડિંગ મોમેન્ટ એકસમાન હોય ત્યારે તેને પ્યોર બેન્ડિંગ કહેવાય છે.\nવિધાન 2: બીમમાં ન્યુટ્રલ એક્સિસ પર બેન્ડિંગ સ્ટ્રેસ શૂન્ય હોય છે.\nનીચેનામાંથી શું સાચું છે?",
+    "options": [
+      "Both Statement 1 and Statement 2 are true (વિધાન 1 અને 2 બંને સાચા છે)",
+      "Both Statement 1 and Statement 2 are false (વિધાન 1 અને 2 બંને ખોટા છે)",
+      "Statement 1 is true, Statement 2 is false (વિધાન 1 સાચું છે, વિધાન 2 ખોટું છે)",
+      "Statement 1 is false, Statement 2 is true (વિધાન 1 ખોટું છે, વિધાન 2 સાચું છે)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "In pure bending, shear force is zero (not uniform non-zero) and bending moment is constant. At the neutral axis, bending stress is zero.\n\nપ્યોર બેન્ડિંગમાં શીયર ફોર્સ શૂન્ય હોય છે અને બેન્ડિંગ મોમેન્ટ અચળ હોય છે. ન્યુટ્રલ એક્સિસ પર બેન્ડિંગ સ્ટ્રેસ શૂન્ય હોય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026007,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "Consider the following statements regarding shear centre:\n1. Shear centre is the point through which applied shear force produces twisting of the member.\n2. For a beam with two axes of symmetry, the shear centre coincides with the centroid.\n3. For a section having one axis of symmetry, the shear centre does not coincide with the centroid though it lies on the axis of symmetry.\nWhich statements are correct?",
+    "gujaratiQuestion": "શીયર સેન્ટર વિશે નીચેના વિધાનો ધ્યાનમાં લો:\n1. શીયર સેન્ટર એવું બિંદુ છે જ્યાં શીયર ફોર્સ લગાવવાથી સભ્યમાં ટ્વિસ્ટિંગ થાય છે.\n2. બે સંમિતિ અક્ષ ધરાવતા બીમ માટે શીયર સેન્ટર અને સેન્ટ્રોઇડ એક જ બિંદુએ હોય છે.\n3. એક સંમિતિ અક્ષ ધરાવતા સેક્શનમાં શીયર સેન્ટર સેન્ટ્રોઇડ પર નથી હોતું પરંતુ સંમિતિ અક્ષ પર આવેલું હોય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A shear force passing through the shear centre produces bending WITHOUT twisting; hence Statement 1 is false while 2 and 3 are true.\n\nશીયર સેન્ટરમાંથી પસાર થતું બળ ટ્વિસ્ટિંગ વગર ફક્ત બેન્ડિંગ ઉત્પન્ન કરે છે, તેથી વિધાન 1 ખોટું અને 2 તથા 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026008,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "The slope and deflection at the free end of a cantilever beam of length L carrying a point load W at the free end are respectively:",
+    "gujaratiQuestion": "મુક્ત છેડે W પોઇન્ટ લોડ ધરાવતા L લંબાઈના કેન્ટીલિવર બીમના મુક્ત છેડે સ્લોપ અને ડિફ્લેક્શન અનુક્રમે કેટલા હોય છે?",
+    "options": [
+      "WL² / (3EI) and WL³ / (2EI) (WL² / (3EI) અને WL³ / (2EI))",
+      "WL² / (2EI) and WL³ / (3EI) (WL² / (2EI) અને WL³ / (3EI))",
+      "WL² / (6EI) and WL³ / (8EI) (WL² / (6EI) અને WL³ / (8EI))",
+      "WL² / (16EI) and WL³ / (48EI) (WL² / (16EI) અને WL³ / (48EI))"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "For a cantilever with end point load W, θ_max = WL²/(2EI) and δ_max = WL³/(3EI).\n\nમુક્ત છેડે પોઇન્ટ લોડ ધરાવતા કેન્ટીલિવર માટે મહત્તમ સ્લોપ WL²/(2EI) અને મહત્તમ ડિફ્લેક્શન WL³/(3EI) હોય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026009,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "For a solid circular shaft of diameter d and length L subjected to torque T, which of the following pairs is correctly matched?\n1. Torsional rigidity: GJ (or TL/θ)\n2. Angle of twist: TL / (GJ)\n3. Maximum shear stress: 16T / (πd³)",
+    "gujaratiQuestion": "d વ્યાસ અને L લંબાઈના સોલિડ સર્ક્યુલર શાફ્ટ પર T ટોર્ક લાગતો હોય ત્યારે નીચેનામાંથી કઈ જોડીઓ સાચી છે?\n1. ટોર્શનલ રિજિડિટી: GJ (અથવા TL/θ)\n2. એંગલ ઓફ ટ્વિસ્ટ: TL / (GJ)\n3. મહત્તમ શીયર સ્ટ્રેસ: 16T / (πd³)",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "From the torsion equation T/J = τ/R = Gθ/L, all three expressions are exact.\n\nટોર્શન સમીકરણ T/J = τ/R = Gθ/L મુજબ ત્રણેય સૂત્રો સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026010,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Columns & Struts - Euler Buckling",
+    "question": "Consider the following statements regarding columns:\n1. Euler's formula is valid for long slender columns failing by buckling, whereas Rankine's formula accounts for both crushing and buckling.\n2. Secant formula is used for columns subjected to eccentric loading.\nWhich of the above statements are correct?",
+    "gujaratiQuestion": "કોલમ વિશે નીચેના વિધાનો ધ્યાનમાં લો:\n1. યુલરનું સૂત્ર બકલિંગથી નિષ્ફળ જતા લાંબા કોલમ માટે અને રેન્કાઇનનું સૂત્ર ક્રશિંગ તથા બકલિંગ બંને માટે વપરાય છે.\n2. સિકન્ટ ફોર્મ્યુલા (Secant formula) એસેન્ટ્રિક લોડિંગ ધરાવતા કોલમ માટે વપરાય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 only (ફક્ત 1)",
+      "2 only (ફક્ત 2)",
+      "Both 1 and 2 (1 અને 2 બંને)",
+      "Neither 1 nor 2 (એકપણ નહીં)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Euler's theory applies to slender columns, Rankine's empirical formula covers short/intermediate/long columns, and Secant formula handles eccentric axial loading.\n\nયુલર લાંબા કોલમ માટે, રેન્કાઇન ક્રશિંગ+બકલિંગ માટે અને સિકન્ટ ફોર્મ્યુલા એસેન્ટ્રિક લોડિંગ માટે વપરાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026011,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "A tensile specimen of 12.7 mm initial diameter is loaded to 76 kN, at which its diameter reduces to 12 mm. What are the true stress and engineering strain respectively?",
+    "gujaratiQuestion": "12.7 mm મૂળ વ્યાસ ધરાવતા ટેન્સાઇલ સ્પેસિમેન પર 76 kN ભાર લગાવતા તેનો વ્યાસ ઘટીને 12 mm થાય છે. ટ્રુ સ્ટ્રેસ (True stress) અને એન્જિનિયરિંગ સ્ટ્રેઇન અનુક્રમે કેટલા હશે?",
+    "options": [
+      "672.33 MPa and 0.12 (672.33 MPa અને 0.12)",
+      "600.00 MPa and 0.055 (600.00 MPa અને 0.055)",
+      "540.25 MPa and 0.12 (540.25 MPa અને 0.12)",
+      "672.33 MPa and 0.055 (672.33 MPa અને 0.055)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "True stress = F / A_f = 76000 / [(π/4)×12²] ≈ 672.33 MPa. Assuming constant volume, L_f/L_0 = A_0/A_f = (12.7/12)² = 1.12, so engineering strain e = 1.12 − 1 = 0.12.\n\nટ્રુ સ્ટ્રેસ = 76000 / [(π/4)×12²] ≈ 672.33 MPa. અચળ કદ મુજબ એન્જિનિયરિંગ સ્ટ્રેઇન = (12.7/12)² − 1 ≈ 0.12.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024202,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "Assertion (A): During tensile testing of gold, the necking phenomenon occurs.\nReason (R): Gold is a brittle material.\nChoose the correct option:",
+    "gujaratiQuestion": "વિધાન (A): સોના (Gold) ના ટેન્સાઇલ ટેસ્ટિંગ દરમિયાન નેકિંગ (necking) જોવા મળે છે.\nકારણ (R): સોનું એક બ્રિટલ (બરડ) મટિરિયલ છે.\nસાચો વિકલ્પ પસંદ કરો:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A (A અને R બંને સાચા છે અને R એ A ની સાચી સમજૂતી છે)",
+      "Both A and R are true, but R is not the correct explanation of A (A અને R બંને સાચા છે પરંતુ R સાચી સમજૂતી નથી)",
+      "A is true, but R is false (A સાચું છે, પરંતુ R ખોટું છે)",
+      "A is false, but R is true (A ખોટું છે, પરંતુ R સાચું છે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Gold is a highly ductile metal, so it exhibits necking (cup-and-cone fracture) under tension. Thus A is true and R is false.\n\nસોનું અત્યંત ડક્ટાઇલ ધાતુ છે તેથી તેમાં નેકિંગ થાય છે; તે બ્રિટલ નથી. તેથી A સાચું અને R ખોટું છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025235,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "A material that undergoes a large amount of plastic deformation before fracture and absorbs high energy is said to have:",
+    "gujaratiQuestion": "જે મટિરિયલ તૂટતા પહેલાં મોટા પ્રમાણમાં પ્લાસ્ટિક ડિફોર્મેશન દર્શાવે છે અને વધુ ઊર્જા શોષે છે તેમાં શું વધારે હોય છે?",
+    "options": [
+      "High brittleness (ઊંચી બ્રિટલનેસ)",
+      "Low ductility (ઓછી ડક્ટિલિટી)",
+      "Zero resilience (શૂન્ય રેઝિલિયન્સ)",
+      "High toughness"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "High strength combined with large plastic deformation gives a large area under the stress-strain curve up to fracture, indicating high toughness.\n\nતૂટતા પહેલાં વધુ પ્લાસ્ટિક ડિફોર્મેશન અને ઊર્જા શોષણ ઊંચી ટફનેસ દર્શાવે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025236,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "Which end condition characterises a cantilever beam?",
+    "gujaratiQuestion": "કેન્ટીલિવર બીમની છેડાની શરત (end condition) કઈ છે?",
+    "options": [
+      "Fixed at one end and free at the other end (એક છેડે ફિક્સ્ડ અને બીજા છેડે મુક્ત (free))",
+      "Hinged at both ends (બંને છેડે હિન્જ્ડ)",
+      "Fixed at both ends (બંને છેડે ફિક્સ્ડ)",
+      "Supported on rollers at both ends (બંને છેડે રોલર સપોર્ટ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A cantilever beam is rigidly fixed at one end and completely free at the other end.\n\nકેન્ટીલિવર બીમ એક છેડે ફિક્સ્ડ અને બીજા છેડે મુક્ત હોય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025237,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "If the degree of the Shear Force Diagram (SFD) curve is n, then the degree of the Bending Moment Diagram (BMD) curve is:",
+    "gujaratiQuestion": "જો શીયર ફોર્સ ડાયાગ્રામ (SFD) ની ઘાત (degree) n હોય, તો બેન્ડિંગ મોમેન્ટ ડાયાગ્રામ (BMD) ની ઘાત કેટલી હશે?",
+    "options": [
+      "n − 1",
+      "n",
+      "n + 1",
+      "n + 2"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Since dM/dx = V, integrating shear force of degree n gives bending moment of degree n + 1.\n\ndM/dx = V હોવાથી SFD નું સંકલન કરતાં BMD ની ઘાત n + 1 થાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025238,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "If the area under the Shear Force Diagram between two points on a beam is equal to P, then the difference in bending moment between these two points is:",
+    "gujaratiQuestion": "બીમ પરના બે બિંદુઓ વચ્ચે શીયર ફોર્સ ડાયાગ્રામ નીચેનું ક્ષેત્રફળ P હોય, તો તે બે બિંદુઓ વચ્ચે બેન્ડિંગ મોમેન્ટનો તફાવત કેટલો હશે?",
+    "options": [
+      "Zero (શૂન્ય)",
+      "P / 2",
+      "2P",
+      "P"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Change in bending moment M₂ − M₁ = ∫ V dx = Area under SFD between the two points = P.\n\nબે બિંદુઓ વચ્ચે બેન્ડિંગ મોમેન્ટનો તફાવત SFD ના ક્ષેત્રફળ (P) જેટલો જ હોય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025239,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "Modulus of resilience is represented by the area under the stress-strain curve up to:",
+    "gujaratiQuestion": "મોડ્યુલસ ઓફ રેઝિલિયન્સ (Modulus of resilience) સ્ટ્રેસ-સ્ટ્રેઇન વક્ર નીચે ક્યાં સુધીના વિસ્તાર દ્વારા દર્શાવવામાં આવે છે?",
+    "options": [
+      "Ultimate tensile point (અલ્ટીમેટ ટેન્સાઇલ પોઇન્ટ)",
+      "Proportional / elastic limit (પ્રપોશનલ / ઇલાસ્ટિક લિમિટ)",
+      "Fracture point (ફ્રેક્ચર પોઇન્ટ)",
+      "Necking point (નેકિંગ પોઇન્ટ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Modulus of resilience is the maximum elastic strain energy absorbed per unit volume up to the elastic/proportional limit (= σ_e² / 2E).\n\nમોડ્યુલસ ઓફ રેઝિલિયન્સ ઇલાસ્ટિક/પ્રપોશનલ લિમિટ સુધીનો વિસ્તાર દર્શાવે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025240,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "A cantilever beam of length L is subjected to a uniform pure bending moment M applied at its free end. Which statement is correct?",
+    "gujaratiQuestion": "L લંબાઈના કેન્ટીલિવર બીમના મુક્ત છેડે અચળ પ્યોર બેન્ડિંગ મોમેન્ટ M લાગુ કરવામાં આવે છે. નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "Shear force throughout the length is M / L (સમગ્ર લંબાઈમાં શીયર ફોર્સ M / L છે)",
+      "Shear force throughout the length is M / (2L) (સમગ્ર લંબાઈમાં શીયર ફોર્સ M / (2L) છે)",
+      "Shear force throughout the entire length is zero (સમગ્ર લંબાઈમાં શીયર ફોર્સ શૂન્ય છે)",
+      "Bending moment is zero at the fixed end (ફિક્સ્ડ છેડે બેન્ડિંગ મોમેન્ટ શૂન્ય છે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "With only a pure moment M applied and no transverse forces, bending moment is constant (= M) and shear force V = dM/dx = 0 everywhere.\n\nપ્યોર બેન્ડિંગ મોમેન્ટ M માટે સમગ્ર બીમમાં બેન્ડિંગ મોમેન્ટ અચળ અને શીયર ફોર્સ શૂન્ય રહે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025241,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "Thermal stress induced in a fully restrained homogeneous bar does NOT depend upon:",
+    "gujaratiQuestion": "બંને છેડેથી સંપૂર્ણપણે જકડેલા સળિયામાં ઉત્પન્ન થતો થર્મલ સ્ટ્રેસ શાના પર આધાર રાખતો નથી?",
+    "options": [
+      "Coefficient of linear thermal expansion (α) (થર્મલ એક્સપાન્શન કોએફિશિયન્ટ (α))",
+      "Change in temperature (ΔT) (તાપમાનનો ફેરફાર (ΔT))",
+      "Modulus of elasticity (E) (મોડ્યુલસ ઓફ ઇલાસ્ટિસિટી (E))",
+      "Cross-sectional area (A) (આડછેદનું ક્ષેત્રફળ (A))"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Thermal stress σ_th = E α ΔT, which is independent of the bar's cross-sectional area A (and length L).\n\nથર્મલ સ્ટ્રેસ σ = E α ΔT હોવાથી તે આડછેદના ક્ષેત્રફળ (A) પર આધાર રાખતો નથી.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025242,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "At which location along a beam does the maximum bending moment generally occur?",
+    "gujaratiQuestion": "બીમ પર મહત્તમ બેન્ડિંગ મોમેન્ટ સામાન્ય રીતે કયા સ્થાને ઉદ્ભવે છે?",
+    "options": [
+      "Where shear force is maximum (જ્યાં શીયર ફોર્સ મહત્તમ હોય ત્યાં)",
+      "At the free end always (હંમેશા મુક્ત છેડે)",
+      "Where deflection is zero (જ્યાં ડિફ્લેક્શન શૂન્ય હોય ત્યાં)",
+      "Where shear force is zero or changes its sign (જ્યાં શીયર ફોર્સ શૂન્ય થાય અથવા તેની સંજ્ઞા બદલે ત્યાં)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Since dM/dx = V, local maximum bending moment occurs where V = 0 (changing sign from positive to negative or vice versa).\n\ndM/dx = V હોવાથી જ્યાં શીયર ફોર્સ શૂન્ય થાય કે સંજ્ઞા બદલે ત્યાં બેન્ડિંગ મોમેન્ટ મહત્તમ હોય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025243,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "A cantilever beam of length L carries a point load W at its free end. What is the resisting bending moment at the fixed end?",
+    "gujaratiQuestion": "L લંબાઈના કેન્ટીલિવર બીમના મુક્ત છેડે W પોઇન્ટ લોડ લાગે છે. ફિક્સ્ડ છેડે રેઝિસ્ટિંગ બેન્ડિંગ મોમેન્ટ કેટલી થશે?",
+    "options": [
+      "WL",
+      "WL / 2",
+      "WL / 4",
+      "WL² / 2"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Taking moments about the fixed end: M_fixed = W × L.\n\nફિક્સ્ડ છેડે બેન્ડિંગ મોમેન્ટ M = W × L થાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025244,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "In a thin cylindrical pressure vessel of internal radius r, wall thickness t, and internal pressure p, what is the longitudinal stress?",
+    "gujaratiQuestion": "r આંતરિક ત્રિજ્યા, t જાડાઈ અને p આંતરિક દબાણ ધરાવતા પાતળા નળાકાર પ્રેશર વેસલમાં લોન્ગિટ્યુડિનલ સ્ટ્રેસ કેટલો હોય છે?",
+    "options": [
+      "pr / t",
+      "pr / (2t)",
+      "pr / (4t)",
+      "2pr / t"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "For a thin cylinder, hoop stress = pr/t (or pd/2t) and longitudinal stress = pr/(2t) (or pd/4t).\n\nપાતળા સિલિન્ડરમાં લોન્ગિટ્યુડિનલ સ્ટ્રેસ pr / (2t) અને હૂપ સ્ટ્રેસ pr / t હોય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 707001,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Stress & Strain",
+    "question": "A steel rod of cross-sectional area 100 mm² and length 2 m (E = 200 GPa) carries an axial tensile load of 20 kN. What is its elongation?",
+    "gujaratiQuestion": "100 mm² આડછેદનું ક્ષેત્રફળ અને 2 m લંબાઈ ધરાવતા સ્ટીલના સળિયા (E = 200 GPa) પર 20 kN નો ટેન્સાઇલ ભાર લાગે છે. તેની લંબાઈમાં વધારો કેટલો થશે?",
+    "options": [
+      "1 mm",
+      "2 mm",
+      "4 mm",
+      "0.5 mm"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "δ = PL / (AE) = (20,000 × 2000) / (100 × 200,000) = 40,000,000 / 20,000,000 = 2 mm.\n\nδ = PL / (AE) = (20,000 × 2000) / (100 × 200,000) = 2 mm.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 707002,
+    "subject": "Mechanics of Materials",
+    "subTopic": "Mohr's Circle for Plane Stress",
+    "question": "What is the radius of Mohr's circle for a 2D state of plane stress with principal stresses σ₁ = 100 MPa and σ₂ = 40 MPa?",
+    "gujaratiQuestion": "પ્રિન્સિપલ સ્ટ્રેસ σ₁ = 100 MPa અને σ₂ = 40 MPa ધરાવતા 2D પ્લેન સ્ટ્રેસ માટે મોહર સર્કલની ત્રિજ્યા (radius) કેટલી થશે?",
+    "options": [
+      "70 MPa",
+      "60 MPa",
+      "30 MPa",
+      "140 MPa"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Radius of Mohr's circle = τ_max = (σ₁ − σ₂) / 2 = (100 − 40) / 2 = 30 MPa. (Centre is at (σ₁+σ₂)/2 = 70 MPa).\n\nમોહર સર્કલની ત્રિજ્યા = (σ₁ − σ₂)/2 = (100 − 40)/2 = 30 MPa.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 707003,
     "subject": "Mechanics of Materials",
     "subTopic": "Thin Cylinders",
-    "question": "12. Thin Cylinders ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "12. Thin Cylinders ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In a thin-walled cylindrical pressure vessel under internal pressure, the ratio of hoop (circumferential) stress to longitudinal stress is:",
+    "gujaratiQuestion": "આંતરિક દબાણ હેઠળ પાતળા નળાકાર પ્રેશર વેસલમાં હૂપ સ્ટ્રેસ અને લોન્ગિટ્યુડિનલ સ્ટ્રેસનો ગુણોત્તર કેટલો હોય છે?",
     "options": [
-      "Thin Cylinders નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Thin Cylinders માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Thin Cylinders નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Thin Cylinders માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "1 : 2",
+      "1 : 1",
+      "2 : 1",
+      "4 : 1"
     ],
-    "answer": "Thin Cylinders નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Thin Cylinders ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Hoop stress σ_h = pd/(2t) and longitudinal stress σ_l = pd/(4t), so σ_h / σ_l = 2 : 1.\n\nહૂપ સ્ટ્રેસ pd/(2t) અને લોન્ગિટ્યુડિનલ સ્ટ્રેસ pd/(4t) હોવાથી ગુણોત્તર 2 : 1 થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200217,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Thin Cylinders",
-    "question": "13. Thin Cylinders ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "13. Thin Cylinders ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Thin Cylinders નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Thin Cylinders માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Thin Cylinders નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Thin Cylinders માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Thin Cylinders નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Thin Cylinders ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200218,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Thin Cylinders",
-    "question": "14. Thin Cylinders ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "14. Thin Cylinders ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Thin Cylinders નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Thin Cylinders માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Thin Cylinders નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Thin Cylinders માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Thin Cylinders નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Thin Cylinders ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200219,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Thin Cylinders",
-    "question": "15. Thin Cylinders ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "15. Thin Cylinders ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Thin Cylinders નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Thin Cylinders માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Thin Cylinders નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Thin Cylinders માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Thin Cylinders નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Thin Cylinders ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200220,
+    "id": 707004,
     "subject": "Mechanics of Materials",
     "subTopic": "Bending & Shear Stresses",
-    "question": "09. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "09. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "For a rectangular cross-section beam subjected to transverse shear force, the ratio of maximum shear stress (at neutral axis) to average shear stress is:",
+    "gujaratiQuestion": "લંબચોરસ આડછેદ ધરાવતા બીમમાં મહત્તમ શીયર સ્ટ્રેસ (ન્યુટ્રલ એક્સિસ પર) અને સરેરાશ શીયર સ્ટ્રેસનો ગુણોત્તર કેટલો હોય છે?",
     "options": [
-      "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Bending & Shear Stresses માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Bending & Shear Stresses નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Bending & Shear Stresses માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "1.33 (4/3)",
+      "1.50 (3/2)",
+      "2.00",
+      "1.00"
     ],
-    "answer": "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Bending & Shear Stresses ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "For a rectangular section, τ_max = 1.5 τ_avg (for a solid circular section, τ_max = (4/3) τ_avg = 1.33 τ_avg).\n\nલંબચોરસ સેક્શન માટે τ_max / τ_avg = 3/2 = 1.5 (અને વર્તુળાકાર સેક્શન માટે 4/3 = 1.33).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200221,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Bending & Shear Stresses",
-    "question": "10. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "10. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Bending & Shear Stresses માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Bending & Shear Stresses નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Bending & Shear Stresses માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Bending & Shear Stresses ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200222,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Bending & Shear Stresses",
-    "question": "11. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "11. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Bending & Shear Stresses માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Bending & Shear Stresses નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Bending & Shear Stresses માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Bending & Shear Stresses ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200223,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Bending & Shear Stresses",
-    "question": "12. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "12. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Bending & Shear Stresses માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Bending & Shear Stresses નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Bending & Shear Stresses માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Bending & Shear Stresses ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200224,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Bending & Shear Stresses",
-    "question": "13. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "13. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Bending & Shear Stresses માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Bending & Shear Stresses નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Bending & Shear Stresses માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Bending & Shear Stresses ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200225,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Bending & Shear Stresses",
-    "question": "14. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "14. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Bending & Shear Stresses માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Bending & Shear Stresses નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Bending & Shear Stresses માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Bending & Shear Stresses ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200226,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Bending & Shear Stresses",
-    "question": "15. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "15. Bending & Shear Stresses ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Bending & Shear Stresses માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Bending & Shear Stresses નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Bending & Shear Stresses માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Bending & Shear Stresses નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Bending & Shear Stresses ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200227,
+    "id": 707005,
     "subject": "Mechanics of Materials",
     "subTopic": "Torsion of Circular Shafts",
-    "question": "11. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "11. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Why is a hollow circular shaft preferred over a solid circular shaft of the same weight and length for transmitting torque?",
+    "gujaratiQuestion": "સમાન વજન અને લંબાઈના સોલિડ શાફ્ટ કરતાં ટોર્ક ટ્રાન્સમિટ કરવા માટે હોલો (પોલો) સર્ક્યુલર શાફ્ટ કેમ વધુ પસંદ કરવામાં આવે છે?",
     "options": [
-      "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Torsion of Circular Shafts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Torsion of Circular Shafts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Torsion of Circular Shafts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "It has lower polar moment of inertia (તેની પોલર મોમેન્ટ ઓફ ઇનર્શિયા ઓછી હોય છે)",
+      "Material is distributed away from the centre, giving a higher polar section modulus and higher torque capacity (મટિરિયલ કેન્દ્રથી દૂર ગોઠવાયેલું હોવાથી પોલર સેક્શન મોડ્યુલસ અને ટોર્ક વહન ક્ષમતા વધુ મળે છે)",
+      "It is cheaper to machine (તેનું મશીનિંગ સસ્તું છે)",
+      "Shear stress is maximum at the centre of the shaft (શાફ્ટના કેન્દ્ર પર શીયર સ્ટ્રેસ મહત્તમ હોય છે)"
     ],
-    "answer": "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Torsion of Circular Shafts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In torsion, shear stress is zero at the centre and maximum at the outer radius; removing low-stressed core material and moving it outward increases J and Z_p for the same mass.\n\nટોર્શનમાં કેન્દ્ર પર સ્ટ્રેસ શૂન્ય અને બહારની સપાટી પર મહત્તમ હોય છે; તેથી હોલો શાફ્ટ સમાન વજનમાં વધુ ટોર્ક સહન કરી શકે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200228,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Torsion of Circular Shafts",
-    "question": "12. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "12. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Torsion of Circular Shafts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Torsion of Circular Shafts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Torsion of Circular Shafts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Torsion of Circular Shafts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200229,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Torsion of Circular Shafts",
-    "question": "13. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "13. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Torsion of Circular Shafts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Torsion of Circular Shafts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Torsion of Circular Shafts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Torsion of Circular Shafts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200230,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Torsion of Circular Shafts",
-    "question": "14. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "14. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Torsion of Circular Shafts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Torsion of Circular Shafts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Torsion of Circular Shafts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Torsion of Circular Shafts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200231,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Torsion of Circular Shafts",
-    "question": "15. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "15. Torsion of Circular Shafts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Torsion of Circular Shafts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Torsion of Circular Shafts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Torsion of Circular Shafts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Torsion of Circular Shafts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Torsion of Circular Shafts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200232,
+    "id": 707006,
     "subject": "Mechanics of Materials",
     "subTopic": "Energy Methods",
-    "question": "03. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "03. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "According to Castigliano's First Theorem, the partial derivative of total elastic strain energy (U) with respect to an applied load P gives:",
+    "gujaratiQuestion": "કાસ્ટિગ્લિયાનોના પ્રથમ પ્રમેય (Castigliano's theorem) મુજબ, કુલ ઇલાસ્ટિક સ્ટ્રેઇન એનર્જી (U) નું ભાર P ની સાપેક્ષે આંશિક વિકલન (∂U/∂P) શું આપે છે?",
     "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Bending moment at the support (સપોર્ટ પર બેન્ડિંગ મોમેન્ટ)",
+      "Deflection at the point of application of load P in the direction of P (ભાર P ના લાગુ પડવાના બિંદુએ P ની દિશામાં ડિફ્લેક્શન)",
+      "Shear force at mid-span (મધ્યમાં શીયર ફોર્સ)",
+      "Young's modulus of the beam (બીમનો યંગ્સ મોડ્યુલસ)"
     ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Castigliano's theorem states δ = ∂U / ∂P (and slope θ = ∂U / ∂M).\n\nકાસ્ટિગ્લિયાનોના પ્રમેય મુજબ ∂U/∂P ભાર P ની દિશામાં ડિફ્લેક્શન આપે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200233,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "04. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "04. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200234,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "05. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "05. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200235,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "06. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "06. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200236,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "07. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "07. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200237,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "08. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "08. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200238,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "09. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "09. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200239,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "10. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "10. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200240,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "11. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "11. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200241,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "12. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "12. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200242,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "13. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "13. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200243,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "14. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "14. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200244,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Energy Methods",
-    "question": "15. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "15. Energy Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "options": [
-      "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200245,
+    "id": 707007,
     "subject": "Mechanics of Materials",
     "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "06. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "06. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "What is the theoretical maximum possible value of Poisson's ratio (μ) for an isotropic, linearly elastic engineering material (incompressible rubber)?",
+    "gujaratiQuestion": "આઇસોટ્રોપિક ઇલાસ્ટિક એન્જિનિયરિંગ મટિરિયલ માટે પોઇઝન રેશિયો (μ) નું સૈદ્ધાંતિક મહત્તમ મૂલ્ય કેટલું હોઈ શકે?",
     "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "0.25",
+      "0.33",
+      "0.50",
+      "1.00"
     ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "For isotropic elastic materials, −1 ≤ μ ≤ 0.5; for engineering materials 0 ≤ μ ≤ 0.5 (cork ≈ 0, steel ≈ 0.3, incompressible rubber ≈ 0.5).\n\nએન્જિનિયરિંગ મટિરિયલ માટે પોઇઝન રેશિયો 0 થી 0.5 ની વચ્ચે હોય છે (રબર માટે મહત્તમ 0.5).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200246,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "07. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "07. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200247,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "08. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "08. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200248,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "09. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "09. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200249,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "10. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "10. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200250,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "11. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "11. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200251,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "12. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "12. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200252,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "13. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "13. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200253,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "14. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "14. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200254,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Elastic Constants & Poisson's Ratio",
-    "question": "15. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "15. Elastic Constants & Poisson's Ratio ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Elastic Constants & Poisson's Ratio માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Elastic Constants & Poisson's Ratio નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Elastic Constants & Poisson's Ratio માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Elastic Constants & Poisson's Ratio નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Elastic Constants & Poisson's Ratio ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200255,
+    "id": 707008,
     "subject": "Mechanics of Materials",
     "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "02. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "02. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In Mohr's circle for 2D plane strain, the vertical axis represents:",
+    "gujaratiQuestion": "2D પ્લેન સ્ટ્રેઇન માટેના મોહર સર્કલમાં ઊભી અક્ષ (vertical axis) શું દર્શાવે છે?",
     "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Normal strain (ε) (નોર્મલ સ્ટ્રેઇન (ε))",
+      "Half of engineering shear strain (γ_xy / 2) (એન્જિનિયરિંગ શીયર સ્ટ્રેઇનનું અડધું મૂલ્ય (γ_xy / 2))",
+      "Full engineering shear strain (γ_xy) (સંપૂર્ણ એન્જિનિયરિંગ શીયર સ્ટ્રેઇન (γ_xy))",
+      "Volumetric strain (વોલ્યુમેટ્રિક સ્ટ્રેઇન)"
     ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In strain Mohr's circle, the horizontal axis is normal strain ε and the vertical axis is tensorial shear strain ε_xy = γ_xy / 2.\n\nપ્લેન સ્ટ્રેઇન મોહર સર્કલમાં આડી અક્ષ પર ε અને ઊભી અક્ષ પર γ_xy / 2 દર્શાવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200256,
+    "id": 707009,
     "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "03. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "03. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Shear Force & Bending Moment Diagrams",
+    "question": "A point on a beam where the bending moment changes sign from positive (sagging) to negative (hogging) or vice versa is called:",
+    "gujaratiQuestion": "બીમ પરનું જે બિંદુ જ્યાં બેન્ડિંગ મોમેન્ટ પોતાની સંજ્ઞા (ધનથી ઋણ કે ઋણથી ધન) બદલે છે તેને શું કહેવાય છે?",
     "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Point of maximum shear (મહત્તમ શીયરનું બિંદુ)",
+      "Point of contraflexure (point of inflection) (પોઇન્ટ ઓફ કોન્ટ્રાફ્લેક્સર (Point of contraflexure))",
+      "Neutral point (ન્યુટ્રલ પોઇન્ટ)",
+      "Yield point (યીલ્ડ પોઇન્ટ)"
     ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Point of contraflexure is the location where bending moment is zero and changes sign (commonly seen in overhanging and fixed beams).\n\nજ્યાં બેન્ડિંગ મોમેન્ટ શૂન્ય થઈને સંજ્ઞા બદલે તે બિંદુને પોઇન્ટ ઓફ કોન્ટ્રાફ્લેક્સર કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200257,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "04. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "04. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200258,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "05. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "05. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200259,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "06. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "06. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200260,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "07. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "07. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200261,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "08. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "08. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200262,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "09. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "09. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200263,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "10. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "10. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200264,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "11. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "11. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200265,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "12. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "12. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200266,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "13. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "13. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200267,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "14. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "14. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200268,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Mohr's Circle for Plane Strain",
-    "question": "15. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 14)",
-    "gujaratiQuestion": "15. Mohr's Circle for Plane Strain ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 14)",
-    "options": [
-      "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Mohr's Circle for Plane Strain માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Mohr's Circle for Plane Strain નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Mohr's Circle for Plane Strain માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Mohr's Circle for Plane Strain નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Mohr's Circle for Plane Strain ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200269,
+    "id": 707010,
     "subject": "Mechanics of Materials",
     "subTopic": "Deflection of Beams",
-    "question": "11. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "11. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "What is the maximum deflection at the centre of a simply supported beam of length L carrying a central point load W?",
+    "gujaratiQuestion": "મધ્યમાં W પોઇન્ટ લોડ ધરાવતા L લંબાઈના સિમ્પલી સપોર્ટેડ બીમના કેન્દ્ર પર મહત્તમ ડિફ્લેક્શન કેટલું હોય છે?",
     "options": [
-      "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Deflection of Beams માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Deflection of Beams નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Deflection of Beams માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "WL³ / (3EI)",
+      "WL³ / (8EI)",
+      "WL³ / (48EI)",
+      "5 WL³ / (384EI)"
     ],
-    "answer": "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Deflection of Beams ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "For a simply supported beam with central point load W, δ_max = WL³ / (48EI) and end slope θ = WL² / (16EI).\n\nમધ્યમાં પોઇન્ટ લોડ ધરાવતા સિમ્પલી સપોર્ટેડ બીમ માટે મહત્તમ ડિફ્લેક્શન WL³ / (48EI) હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200270,
+    "id": 707011,
     "subject": "Mechanics of Materials",
-    "subTopic": "Deflection of Beams",
-    "question": "12. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "12. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Euler's Theory of Columns",
+    "question": "If both ends of a long column of length L are fixed, its Euler crippling load is how many times that of an identical column with both ends hinged?",
+    "gujaratiQuestion": "જો L લંબાઈના લાંબા કોલમના બંને છેડા ફિક્સ્ડ હોય, તો તેનો યુલર ક્રિપલિંગ લોડ બંને છેડા હિન્જ્ડ હોય તેવા સમાન કોલમ કરતાં કેટલા ગણો હશે?",
     "options": [
-      "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Deflection of Beams માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Deflection of Beams નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Deflection of Beams માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "2 times (2 ગણો)",
+      "4 times (4 ગણો)",
+      "0.25 times (0.25 ગણો)",
+      "8 times (8 ગણો)"
     ],
-    "answer": "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Deflection of Beams ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "P_cr = π²EI / L_eff². For both ends hinged, L_eff = L; for both ends fixed, L_eff = L/2 → P_cr becomes 4 times higher.\n\nબંને છેડા ફિક્સ્ડ હોય ત્યારે L_eff = L/2 હોવાથી ક્રિપલિંગ લોડ 4 ગણો થઈ જાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200271,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Deflection of Beams",
-    "question": "13. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "13. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Deflection of Beams માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Deflection of Beams નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Deflection of Beams માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Deflection of Beams ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200272,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Deflection of Beams",
-    "question": "14. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "14. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Deflection of Beams માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Deflection of Beams નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Deflection of Beams માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Deflection of Beams ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200273,
-    "subject": "Mechanics of Materials",
-    "subTopic": "Deflection of Beams",
-    "question": "15. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "15. Deflection of Beams ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Deflection of Beams માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Deflection of Beams નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Deflection of Beams માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Deflection of Beams નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Deflection of Beams ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200274,
+    "id": 707012,
     "subject": "Mechanics of Materials",
     "subTopic": "UTM, Hardness & Impact Testing",
-    "question": "08. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "08. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In a standard Izod impact test, how is the notched specimen supported and struck?",
+    "gujaratiQuestion": "પ્રમાણભૂત આઇઝોડ (Izod) ઇમ્પેક્ટ ટેસ્ટમાં નોચ ધરાવતા નમૂનાને કેવી રીતે ગોઠવીને ફટકો મારવામાં આવે છે?",
     "options": [
-      "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "UTM, Hardness & Impact Testing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "UTM, Hardness & Impact Testing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "UTM, Hardness & Impact Testing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Supported horizontally as a simply supported beam and struck at centre (સિમ્પલી સપોર્ટેડ બીમ તરીકે આડો રાખીને મધ્યમાં ફટકો મરાય છે)",
+      "Clamped vertically as a cantilever beam and struck at the free upper end (કેન્ટીલિવર બીમ તરીકે ઊભો જકડીને ઉપરના મુક્ત છેડે ફટકો મરાય છે)",
+      "Pulled axially in tension (અક્ષીય દિશામાં ખેંચવામાં આવે છે)",
+      "Twisted in pure torsion (પ્યોર ટોર્શનમાં ફેરવવામાં આવે છે)"
     ],
-    "answer": "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "UTM, Hardness & Impact Testing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200275,
-    "subject": "Mechanics of Materials",
-    "subTopic": "UTM, Hardness & Impact Testing",
-    "question": "09. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "09. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "UTM, Hardness & Impact Testing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "UTM, Hardness & Impact Testing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "UTM, Hardness & Impact Testing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "answer": "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "UTM, Hardness & Impact Testing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200276,
-    "subject": "Mechanics of Materials",
-    "subTopic": "UTM, Hardness & Impact Testing",
-    "question": "10. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "10. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "UTM, Hardness & Impact Testing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "UTM, Hardness & Impact Testing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "UTM, Hardness & Impact Testing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "UTM, Hardness & Impact Testing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200277,
-    "subject": "Mechanics of Materials",
-    "subTopic": "UTM, Hardness & Impact Testing",
-    "question": "11. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "11. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "UTM, Hardness & Impact Testing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "UTM, Hardness & Impact Testing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "UTM, Hardness & Impact Testing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "UTM, Hardness & Impact Testing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200278,
-    "subject": "Mechanics of Materials",
-    "subTopic": "UTM, Hardness & Impact Testing",
-    "question": "12. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "12. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "UTM, Hardness & Impact Testing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "UTM, Hardness & Impact Testing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "UTM, Hardness & Impact Testing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "UTM, Hardness & Impact Testing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200279,
-    "subject": "Mechanics of Materials",
-    "subTopic": "UTM, Hardness & Impact Testing",
-    "question": "13. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "13. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "UTM, Hardness & Impact Testing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "UTM, Hardness & Impact Testing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "UTM, Hardness & Impact Testing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "UTM, Hardness & Impact Testing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200280,
-    "subject": "Mechanics of Materials",
-    "subTopic": "UTM, Hardness & Impact Testing",
-    "question": "14. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "14. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "UTM, Hardness & Impact Testing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "UTM, Hardness & Impact Testing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "UTM, Hardness & Impact Testing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "UTM, Hardness & Impact Testing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200281,
-    "subject": "Mechanics of Materials",
-    "subTopic": "UTM, Hardness & Impact Testing",
-    "question": "15. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "15. UTM, Hardness & Impact Testing ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "UTM, Hardness & Impact Testing માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "UTM, Hardness & Impact Testing નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "UTM, Hardness & Impact Testing માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "UTM, Hardness & Impact Testing નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "UTM, Hardness & Impact Testing ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "isMSQ": false,
+    "explanation": "Izod test holds the specimen vertically as a cantilever (notch facing the striker), whereas Charpy test holds it horizontally as a simply supported beam.\n\nઆઇઝોડ ટેસ્ટમાં નમૂનાને ઊભા કેન્ટીલિવર તરીકે રાખવામાં આવે છે (જ્યારે ચાર્પી ટેસ્ટમાં આડા સિમ્પલી સપોર્ટેડ બીમ તરીકે).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

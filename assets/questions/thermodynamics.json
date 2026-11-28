@@ -5496,7 +5496,7 @@
   {
     "id": "20079",
     "subject": "Thermodynamics",
-    "topic": "Thermodynamic Cycles & Processes",
+    "topic": "Properties, Process & State",
     "question": "થ્રોટલિંગ પ્રોસેસ દરમિયાન:",
     "options": [
       "પ્રેશર બદલાતું નથી",
@@ -5518,14 +5518,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Thermodynamic Cycles & Processes",
+    "subTopic": "Properties, Process & State",
     "correctAnswer": 3,
     "gujaratiQuestion": "થ્રોટલિંગ પ્રોસેસ દરમિયાન:"
   },
   {
     "id": "20082",
     "subject": "Thermodynamics",
-    "topic": "Second Law - Entropy, Heat Engines & Carnot",
+    "topic": "Second Law - Heat Engines & COP",
     "question": "જો સોર્સનું ટેમ્પરેચર વધારવામાં આવે, તો કાર્નોટ એન્જિનની એફિશિયન્સી પર શું અસર થાય છે?",
     "options": [
       "વધે છે",
@@ -5549,43 +5549,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Second Law - Entropy, Heat Engines & Carnot",
+    "subTopic": "Second Law - Heat Engines & COP",
     "correctAnswer": 0,
     "gujaratiQuestion": "જો સોર્સનું ટેમ્પરેચર વધારવામાં આવે, તો કાર્નોટ એન્જિનની એફિશિયન્સી પર શું અસર થાય છે?"
   },
   {
-    "id": "20085",
-    "subject": "Thermodynamics",
-    "topic": "Second Law - Entropy, Heat Engines & Carnot",
-    "question": "એક કાર્નોટ એન્જિન 227°C અને 127°C ટેમ્પરેચર વચ્ચે વર્ક કરે છે. જો એન્જિનનું વર્ક આઉટપુટ 10⁴ J હોય, તો સિંકમાં રિજેક્ટ થતી હીટની માત્રા કેટલી હશે?",
-    "options": [
-      "1 × 10⁴ J",
-      "2 × 10⁴ J",
-      "4 × 10⁴ J",
-      "5 × 10⁴ J"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
-    ],
-    "correctAnswerIndex": 2,
-    "correctOptionLabel": "ક",
-    "answerText": "4 × 10⁴ J",
-    "explanation": "T1 = 500 K, T2 = 400 K. = 1 - ρ 400/500 = 0.2. Q1 = W / = 10 / 0.2 = 5 × 10⁴ J. Q2 = Q1 - ρ W = 5 × 10 - 10 = 4 × 10⁴ J.",
-    "sourceLabel": null,
-    "sourceType": "Source not specified",
-    "tags": [],
-    "verificationStatus": "Not independently verified",
-    "subTopic": "Second Law - Entropy, Heat Engines & Carnot",
-    "correctAnswer": 2,
-    "gujaratiQuestion": "એક કાર્નોટ એન્જિન 227°C અને 127°C ટેમ્પરેચર વચ્ચે વર્ક કરે છે. જો એન્જિનનું વર્ક આઉટપુટ 10⁴ J હોય, તો સિંકમાં રિજેક્ટ થતી હીટની માત્રા કેટલી હશે?"
-  },
-  {
     "id": "20093",
     "subject": "Thermodynamics",
-    "topic": "Thermodynamic Cycles & Processes",
+    "topic": "Properties, Process & State",
     "question": "આઈસેન્ટ્રોપિક પ્રોસેસ હંમેશા _____ હોય છે.",
     "options": [
       "ઇરરિવર્સિબલ અને એડિઆબેટિક",
@@ -5609,14 +5580,14 @@
       "Expected GSSSB AAE 2026 Question - High Probability"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Thermodynamic Cycles & Processes",
+    "subTopic": "Properties, Process & State",
     "correctAnswer": 3,
     "gujaratiQuestion": "આઈસેન્ટ્રોપિક પ્રોસેસ હંમેશા _____ હોય છે."
   },
   {
     "id": "20096",
     "subject": "Thermodynamics",
-    "topic": "Thermodynamic Cycles & Processes",
+    "topic": "Properties, Process & State",
     "question": "જો આઈસેન્ટ્રોપિક પ્રોસેસને અનુસરતા સ્ટીમ ટર્બાઈનમાં ડ્રાય સેચ્યુરેટેડ સ્ટીમ દાખલ કરવામાં આવે, તો ટર્બાઈનના એક્ઝિટ પર સ્ટીમ કેવી હશે?",
     "options": [
       "સુપરહીટેડ સ્ટીમ",
@@ -5638,7 +5609,7 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Thermodynamic Cycles & Processes",
+    "subTopic": "Properties, Process & State",
     "correctAnswer": 3,
     "gujaratiQuestion": "જો આઈસેન્ટ્રોપિક પ્રોસેસને અનુસરતા સ્ટીમ ટર્બાઈનમાં ડ્રાય સેચ્યુરેટેડ સ્ટીમ દાખલ કરવામાં આવે, તો ટર્બાઈનના એક્ઝિટ પર સ્ટીમ કેવી હશે?"
   },
@@ -5674,7 +5645,7 @@
   {
     "id": "20109",
     "subject": "Thermodynamics",
-    "topic": "Thermodynamic Cycles & Processes",
+    "topic": "Properties, Process & State",
     "question": "બે કોન્સ્ટન્ટ પ્રેશર અને બે આઈસેન્ટ્રોપિક પ્રોસેસ ધરાવતી સાયકલ કયા નામે ઓળખાય છે?",
     "options": [
       "કાર્નોટ સાયકલ",
@@ -5696,14 +5667,14 @@
     "sourceType": "PYQ label (unverified)",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Thermodynamic Cycles & Processes",
+    "subTopic": "Properties, Process & State",
     "correctAnswer": 3,
     "gujaratiQuestion": "બે કોન્સ્ટન્ટ પ્રેશર અને બે આઈસેન્ટ્રોપિક પ્રોસેસ ધરાવતી સાયકલ કયા નામે ઓળખાય છે?"
   },
   {
     "id": "20112",
     "subject": "Thermodynamics",
-    "topic": "Conduction, Convection & Radiation Heat Transfer",
+    "topic": "Thermodynamic Systems & Control Volume",
     "question": "ટેમ્પરેચર વધવા સાથે ઘન ધાતુઓની (solid metals) થર્મલ કન્ડક્ટિવિટી સામાન્ય રીતે:",
     "options": [
       "વધે છે",
@@ -5727,14 +5698,14 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Conduction, Convection & Radiation Heat Transfer",
+    "subTopic": "Thermodynamic Systems & Control Volume",
     "correctAnswer": 1,
     "gujaratiQuestion": "ટેમ્પરેચર વધવા સાથે ઘન ધાતુઓની (solid metals) થર્મલ કન્ડક્ટિવિટી સામાન્ય રીતે:"
   },
   {
     "id": "20126",
     "subject": "Thermodynamics",
-    "topic": "Conduction, Convection & Radiation Heat Transfer",
+    "topic": "Thermodynamic Systems & Control Volume",
     "question": "ફોરિયરનો હીટ કન્ડક્શનનો નિયમ શેના માટે લાગુ પડે છે?",
     "options": [
       "વન ડાયમેન્શનલ કેસ માટે",
@@ -5756,14 +5727,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Conduction, Convection & Radiation Heat Transfer",
+    "subTopic": "Thermodynamic Systems & Control Volume",
     "correctAnswer": 0,
     "gujaratiQuestion": "ફોરિયરનો હીટ કન્ડક્શનનો નિયમ શેના માટે લાગુ પડે છે?"
   },
   {
     "id": "20145",
     "subject": "Thermodynamics",
-    "topic": "Conduction, Convection & Radiation Heat Transfer",
+    "topic": "Thermodynamic Systems & Control Volume",
     "question": "પ્રારંભિક ટેમ્પરેચરના તફાવતના 63.2 ટકા મૂલ્ય સુધી પહોંચવા માટે થર્મોકપલને લાગતા સમયને શું કહેવાય છે?",
     "options": [
       "થર્મોકપલ જંક્શન",
@@ -5785,14 +5756,14 @@
     "sourceType": "Source not specified",
     "tags": [],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Conduction, Convection & Radiation Heat Transfer",
+    "subTopic": "Thermodynamic Systems & Control Volume",
     "correctAnswer": 3,
     "gujaratiQuestion": "પ્રારંભિક ટેમ્પરેચરના તફાવતના 63.2 ટકા મૂલ્ય સુધી પહોંચવા માટે થર્મોકપલને લાગતા સમયને શું કહેવાય છે?"
   },
   {
     "id": "20148",
     "subject": "Thermodynamics",
-    "topic": "Conduction, Convection & Radiation Heat Transfer",
+    "topic": "Thermodynamic Systems & Control Volume",
     "question": "સમાન મટિરિયલ, ગુણવત્તા અને વોલ્યુમ ધરાવતા એક ગોળો (sphere), એક સમઘન (cube) અને એક તકતીને (disc) 900 K સુધી ગરમ કરવામાં આવે છે અને હવામાં ખુલ્લા મૂકવામાં આવે છે. આમાંથી કોનો કૂલિંગ રેટ (ઠંડા પડવાનો દર) સૌથી ઓછો હશે?",
     "options": [
       "સમઘન",
@@ -5816,8 +5787,1020 @@
       "Most Likely Exam Question - Concept Trap"
     ],
     "verificationStatus": "Not independently verified",
-    "subTopic": "Conduction, Convection & Radiation Heat Transfer",
+    "subTopic": "Thermodynamic Systems & Control Volume",
     "correctAnswer": 2,
     "gujaratiQuestion": "સમાન મટિરિયલ, ગુણવત્તા અને વોલ્યુમ ધરાવતા એક ગોળો (sphere), એક સમઘન (cube) અને એક તકતીને (disc) 900 K સુધી ગરમ કરવામાં આવે છે અને હવામાં ખુલ્લા મૂકવામાં આવે છે. આમાંથી કોનો કૂલિંગ રેટ (ઠંડા પડવાનો દર) સૌથી ઓછો હશે?"
+  },
+  {
+    "id": 348001,
+    "subject": "Thermodynamics",
+    "subTopic": "Carnot Cycle & Reversibility",
+    "question": "The number of isothermal processes present in a Carnot cycle is:",
+    "gujaratiQuestion": "કાર્નોટ સાયકલમાં (Carnot cycle) કેટલી આઇસોથર્મલ (સમતાપી) પ્રક્રિયાઓ હોય છે?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A Carnot cycle consists of 4 reversible processes: 2 isothermal processes (heat addition and heat rejection) and 2 reversible adiabatic (isentropic) processes.\n\nકાર્નોટ સાયકલમાં કુલ 4 પ્રક્રિયાઓ હોય છે: 2 આઇસોથર્મલ (સમતાપી) પ્રક્રિયાઓ અને 2 રિવર્સિબલ એડિયાબેટિક (આઇસેન્ટ્રોપિક) પ્રક્રિયાઓ.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348002,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "On a P-V diagram, an isobaric process of an ideal gas appears as a:",
+    "gujaratiQuestion": "P-V ડાયાગ્રામ પર આદર્શ વાયુની આઇસોબેરિક (અચળ દબાણ) પ્રક્રિયા કેવી રીતે દેખાય છે?",
+    "options": [
+      "Vertical line parallel to the pressure axis (દબાણ અક્ષને સમાંતર ઊભી રેખા)",
+      "Inclined straight line (ત્રાંસી સીધી રેખા)",
+      "Horizontal line parallel to the volume axis (કદ અક્ષને સમાંતર આડી રેખા)",
+      "Hyperbolic curve (વક્ર રેખા)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In an isobaric process, pressure remains constant (P = constant), so on a P-V diagram it is a horizontal line parallel to the volume (V) axis.\n\nઆઇસોબેરિક પ્રક્રિયામાં દબાણ અચળ રહે છે, તેથી P-V ડાયાગ્રામ પર તે કદ (Volume) અક્ષને સમાંતર આડી રેખા (Horizontal line) તરીકે દેખાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348003,
+    "subject": "Thermodynamics",
+    "subTopic": "Thermodynamic Systems & Control Volume",
+    "question": "Which of the following is an example of a variable flow (unsteady flow) process in thermodynamics?",
+    "gujaratiQuestion": "થર્મોડાયનેમિક્સમાં નીચેનામાંથી કઈ પ્રક્રિયા વેરિયેબલ ફ્લો (અનસ્ટેડી ફ્લો) પ્રક્રિયાનું ઉદાહરણ છે?",
+    "options": [
+      "Filling up an empty gas cylinder (ખાલી ગેસ સિલિન્ડર ભરવાની પ્રક્રિયા)",
+      "Steady flow through a nozzle (નોઝલમાંથી સ્ટેડી ફ્લો)",
+      "Steady flow through a steam turbine (સ્ટીમ ટર્બાઇનમાંથી સ્ટેડી ફ્લો)",
+      "Gas expanding in a sealed piston-cylinder assembly (સીલ કરેલા પિસ્ટન-સિલિન્ડરમાં ગેસનું પ્રસરણ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Filling or emptying a tank/cylinder involves accumulation or depletion of mass inside the control volume over time, making it an unsteady (variable) flow process.\n\nખાલી ગેસ સિલિન્ડર ભરતી વખતે સમય સાથે કંટ્રોલ વોલ્યુમમાં દળ અને ઊર્જાનો સંગ્રહ બદલાય છે, તેથી તે અનસ્ટેડી (વેરિયેબલ) ફ્લો પ્રક્રિયા છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348004,
+    "subject": "Thermodynamics",
+    "subTopic": "Zeroth Law & Temperature",
+    "question": "Which of the following processes is a reversible process?",
+    "gujaratiQuestion": "નીચેનામાંથી કઈ પ્રક્રિયા રિવર્સિબલ (પ્રતિવર્તી) પ્રક્રિયા છે?",
+    "options": [
+      "Heat transfer through an infinitesimal temperature difference (અતિસૂક્ષ્મ તાપમાનના તફાવત દ્વારા થતું ઉષ્મા પ્રસરણ)",
+      "Throttling process in an expansion valve of a refrigerator (રેફ્રિજરેટરના એક્સપાન્શન વાલ્વમાં થ્રોટલિંગ પ્રક્રિયા)",
+      "Free expansion of gas inside an evacuated cylinder (ખાલી સિલિન્ડરમાં ગેસનું ફ્રી એક્સપાન્શન)",
+      "Bursting of an inflated rubber tyre of a vehicle (વાહનના હવા ભરેલા રબરના ટાયરનું ફાટવું)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Throttling, free expansion, and bursting of a tyre are irreversible. Heat transfer across an infinitesimal temperature difference is quasi-static and reversible.\n\nથ્રોટલિંગ, ફ્રી એક્સપાન્શન અને ટાયર ફાટવું ઇરરિવર્સિબલ પ્રક્રિયાઓ છે. અતિસૂક્ષ્મ તાપમાન તફાવત દ્વારા થતું ઉષ્મા પ્રસરણ રિવર્સિબલ માનવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348005,
+    "subject": "Thermodynamics",
+    "subTopic": "Rankine, Brayton & Vapor Compression Cycles",
+    "question": "If the thermal efficiency of a Rankine cycle is η, the heat rate required to produce a unit quantity of work in kJ/kWh is represented by:",
+    "gujaratiQuestion": "જો રેન્કાઇન સાયકલની કાર્યક્ષમતા (efficiency) η હોય, તો એક એકમ કાર્ય ઉત્પન્ન કરવા માટે જરૂરી હીટ રેટ (kJ/kWh માં) શાના દ્વારા દર્શાવવામાં આવે છે?",
+    "options": [
+      "1 / η",
+      "3600 / η",
+      "3600 × η",
+      "η / 3600"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Since 1 kWh = 3600 kJ and Heat Rate = Q_in / W_net = 1/η (dimensionless), in kJ/kWh it equals 3600 / η.\n\n1 kWh = 3600 kJ થાય છે અને હીટ રેટ = 1/η હોવાથી, kJ/kWh એકમમાં હીટ રેટ 3600 / η થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348006,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "Which of the following is called the Law of Conservation of Energy?",
+    "gujaratiQuestion": "નીચેનામાંથી કયા નિયમને ઊર્જા સંરક્ષણનો નિયમ (Law of Conservation of Energy) કહેવામાં આવે છે?",
+    "options": [
+      "Zeroth law of thermodynamics (થર્મોડાયનેમિક્સનો શૂન્યમો નિયમ)",
+      "First law of thermodynamics (થર્મોડાયનેમિક્સનો પ્રથમ નિયમ)",
+      "Second law of thermodynamics (થર્મોડાયનેમિક્સનો બીજો નિયમ)",
+      "Third law of thermodynamics (થર્મોડાયનેમિક્સનો ત્રીજો નિયમ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "The First Law of Thermodynamics states that energy can neither be created nor destroyed, only transformed from one form to another.\n\nથર્મોડાયનેમિક્સનો પ્રથમ નિયમ ઊર્જા સંરક્ષણના સિદ્ધાંત પર આધારિત છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348008,
+    "subject": "Thermodynamics",
+    "subTopic": "Thermodynamic Systems & Control Volume",
+    "question": "Which of the following statements is correct about a quasi-static process?",
+    "gujaratiQuestion": "ક્વાસી-સ્ટેટિક પ્રક્રિયા (Quasi-static process) વિશે નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "Irreversibility is dominant in a quasi-static process (ક્વાસી-સ્ટેટિક પ્રક્રિયામાં અપ્રતિવર્તીતા (Irreversibility) મુખ્ય હોય છે)",
+      "Irreversibility is not present in a quasi-static process (ક્વાસી-સ્ટેટિક પ્રક્રિયામાં અપ્રતિવર્તીતા હાજર હોતી નથી)",
+      "All spontaneous processes are quasi-static (બધી સ્વયંભૂ પ્રક્રિયાઓ ક્વાસી-સ્ટેટિક હોય છે)",
+      "System and surroundings are not in equilibrium in a quasi-static process (ક્વાસી-સ્ટેટિક પ્રક્રિયામાં સિસ્ટમ અને આસપાસનું વાતાવરણ સંતુલનમાં હોતા નથી)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A quasi-static process proceeds infinitely slowly so that the system remains in near-equilibrium at all times and irreversibility is absent.\n\nક્વાસી-સ્ટેટિક પ્રક્રિયા અત્યંત ધીમે ચાલે છે, જેમાં દરેક તબક્કે સંતુલન જળવાય છે અને અપ્રતિવર્તીતા હોતી નથી.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348024,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "Among the following thermodynamic processes, which one requires the absolute minimum theoretical work input to compress a gas between two specified pressures?",
+    "gujaratiQuestion": "બે નિશ્ચિત દબાણ વચ્ચે વાયુને સંકોચવા (compress) માટે નીચેનામાંથી કઈ પ્રક્રિયામાં સૌથી ઓછું સૈદ્ધાંતિક કાર્ય (minimum work input) જરૂરી છે?",
+    "options": [
+      "Adiabatic process (એડિયાબેટિક પ્રક્રિયા)",
+      "Polytropic process (પોલીટ્રોપિક પ્રક્રિયા)",
+      "Isochoric process (આઇસોકોરિક પ્રક્રિયા)",
+      "Isothermal process (આઇસોથર્મલ પ્રક્રિયા)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "On a P-V diagram, the area to the left of the compression curve (work input) is minimum for an isothermal process (PV = constant).\n\nP-V ડાયાગ્રામ પર કોમ્પ્રેશન માટે આઇસોથર્મલ પ્રક્રિયામાં જરૂરી કાર્ય સૌથી ઓછું હોય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026021,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "For an isothermal expansion of an ideal gas in a piston-cylinder system, the net heat supplied during the process is equal to the net work output. Which statement is correct?",
+    "gujaratiQuestion": "પિસ્ટન-સિલિન્ડર સિસ્ટમમાં આદર્શ વાયુના આઇસોથર્મલ એક્સપાન્શનમાં આપવામાં આવેલી કુલ ઉષ્મા કુલ કાર્ય જેટલી હોય છે. નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "The process is impossible as it violates the Second Law of Thermodynamics (પ્રક્રિયા અશક્ય છે કારણ કે તે બીજા નિયમનું ઉલ્લંઘન કરે છે)",
+      "The process is impossible as it violates the First Law of Thermodynamics (પ્રક્રિયા અશક્ય છે કારણ કે તે પ્રથમ નિયમનું ઉલ્લંઘન કરે છે)",
+      "The process is possible (પ્રક્રિયા શક્ય (possible) છે)",
+      "The process violates both First and Second Laws (પ્રક્રિયા બંને નિયમોનું ઉલ્લંઘન કરે છે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "For an ideal gas in an isothermal process, ΔT = 0 so ΔU = 0, giving Q = W. It is a single process (not a cycle), so it does not violate the Second Law.\n\nઆઇસોથર્મલ પ્રક્રિયામાં આદર્શ વાયુ માટે ΔU = 0 હોવાથી Q = W થાય છે. આ એક પ્રક્રિયા છે (સાયકલ નહીં), તેથી તે શક્ય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026022,
+    "subject": "Thermodynamics",
+    "subTopic": "Properties, Process & State",
+    "question": "Consider the following statements about point functions and path functions in thermodynamics:\n1. A property has an exact differential and is independent of the path followed.\n2. Heat and work are path functions and hence have inexact differentials.\n3. The cyclic integral of a point function is non-zero.\n4. A path function depends only on the initial and final states.\nWhich statements are correct?",
+    "gujaratiQuestion": "થર્મોડાયનેમિક્સમાં પોઇન્ટ ફંક્શન અને પાથ ફંક્શન વિશે નીચેના વિધાનો તપાસો:\n1. પ્રોપર્ટી એક્ઝેક્ટ ડિફરન્શિયલ ધરાવે છે અને પાથથી સ્વતંત્ર છે.\n2. ઉષ્મા અને કાર્ય પાથ ફંક્શન છે અને ઇનએક્ઝેક્ટ ડિફરન્શિયલ ધરાવે છે.\n3. પોઇન્ટ ફંક્શનનું સાયક્લિક ઇન્ટિગ્રલ શૂન્ય હોતું નથી.\n4. પાથ ફંક્શન ફક્ત પ્રારંભિક અને અંતિમ સ્થિતિ પર આધાર રાખે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 4 only (ફક્ત 1 અને 4)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Statements 1 and 2 are true. The cyclic integral of a point function is always zero, and point functions (not path functions) depend only on end states.\n\nવિધાન 1 અને 2 સાચા છે. પોઇન્ટ ફંક્શનનું સાયક્લિક ઇન્ટિગ્રલ શૂન્ય હોય છે અને તે ફક્ત પ્રારંભિક-અંતિમ સ્થિતિ પર આધાર રાખે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026023,
+    "subject": "Thermodynamics",
+    "subTopic": "Thermodynamic Systems & Control Volume",
+    "question": "Which of the following statements are true for an open thermodynamic system?\n1. Mass can cross the system boundary.\n2. Energy can cross the system boundary.\n3. The mass within the system always remains constant.\n4. Neither mass nor energy can cross the system boundary.",
+    "gujaratiQuestion": "ઓપન થર્મોડાયનેમિક સિસ્ટમ માટે નીચેનામાંથી કયા વિધાનો સાચા છે?\n1. દળ (Mass) સિસ્ટમની બાઉન્ડરી પાર કરી શકે છે.\n2. ઊર્જા (Energy) સિસ્ટમની બાઉન્ડરી પાર કરી શકે છે.\n3. સિસ્ટમની અંદર દળ હંમેશા અચળ રહે છે.\n4. દળ કે ઊર્જામાંથી કશું જ બાઉન્ડરી પાર કરી શકતું નથી.",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "3 and 4 only (ફક્ત 3 અને 4)",
+      "1 and 4 only (ફક્ત 1 અને 4)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "An open system (control volume) allows both mass and energy transfer across its boundary. Statement 3 describes a closed system and 4 describes an isolated system.\n\nઓપન સિસ્ટમમાં દળ અને ઊર્જા બંને બાઉન્ડરી પાર કરી શકે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026024,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "The contents of a well-insulated tank are heated by an electrical resistor carrying 10 A current with a resistance of 23 Ω. Taking the tank contents as the system, what are Q, W, and ΔU (rate)?",
+    "gujaratiQuestion": "સંપૂર્ણપણે ઇન્સ્યુલેટેડ ટાંકીની અંદરના પદાર્થને 23 Ω અવરોધ અને 10 A કરંટ ધરાવતા ઇલેક્ટ્રિકલ રેઝિસ્ટર દ્વારા ગરમ કરવામાં આવે છે. સિસ્ટમ માટે Q, W અને ΔU નો દર કેટલો હશે?",
+    "options": [
+      "Q = +2.3 kW, W = 0, ΔU = +2.3 kW",
+      "Q = 0, W = −2.3 kW, ΔU = +2.3 kW",
+      "Q = 0, W = +2.3 kW, ΔU = −2.3 kW",
+      "Q = −2.3 kW, W = −2.3 kW, ΔU = 0"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Well-insulated implies Q = 0. Electrical work input W = −I²R = −(10² × 23) = −2300 W = −2.3 kW. By First Law, ΔU = Q − W = 0 − (−2.3) = +2.3 kW.\n\nઇન્સ્યુલેટેડ હોવાથી Q = 0. ઇલેક્ટ્રિકલ વર્ક ઇનપુટ W = −I²R = −2.3 kW. પ્રથમ નિયમ મુજબ ΔU = Q − W = +2.3 kW.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026025,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "1.5 kg of water in a saturated liquid state (h₁ = 505 kJ/kg) is heated at constant pressure until its enthalpy becomes h₂ = 3277 kJ/kg. What is the heat added during the process?",
+    "gujaratiQuestion": "સેચ્યુરેટેડ લિક્વિડ અવસ્થામાં રહેલા 1.5 kg પાણીને (h₁ = 505 kJ/kg) અચળ દબાણે ત્યાં સુધી ગરમ કરવામાં આવે છે જ્યાં સુધી તેની એન્થાલ્પી h₂ = 3277 kJ/kg ન થાય. આ પ્રક્રિયામાં ઉમેરાયેલી ઉષ્મા કેટલી હશે?",
+    "options": [
+      "2772 kJ",
+      "4158 kJ",
+      "3782 kJ",
+      "4915 kJ"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "For a constant-pressure (isobaric) process, Q = m(h₂ − h₁) = 1.5 × (3277 − 505) = 1.5 × 2772 = 4158 kJ.\n\nઅચળ દબાણ પ્રક્રિયામાં Q = m(h₂ − h₁) = 1.5 × (3277 − 505) = 4158 kJ.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026026,
+    "subject": "Thermodynamics",
+    "subTopic": "Second Law - Heat Engines & COP",
+    "question": "Why does the Clausius inequality provide a quantitative criterion for irreversibility in thermodynamic cycles?",
+    "gujaratiQuestion": "ક્લોસિયસ ઇનઇક્વાલિટી (Clausius inequality) થર્મોડાયનેમિક સાયકલમાં ઇરરિવર્સિબિલિટી માટે જથ્થાત્મક માપદંડ કેમ પૂરો પાડે છે?",
+    "options": [
+      "Because work and heat are always directly proportional (કારણ કે કાર્ય અને ઉષ્મા હંમેશા સમપ્રમાણમાં હોય છે)",
+      "Because it always gives zero for all real cycles (કારણ કે તે બધી વાસ્તવિક સાયકલ માટે હંમેશા શૂન્ય આપે છે)",
+      "Because the inequality becomes strict (∮ δQ/T < 0) for irreversible cycles (કારણ કે ઇરરિવર્સિબલ સાયકલ માટે ઇનઇક્વાલિટી સ્ટ્રિક્ટ (∮ δQ/T < 0) બને છે)",
+      "Because it applies only to ideal gases (કારણ કે તે ફક્ત આદર્શ વાયુઓને લાગુ પડે છે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "For a reversible cycle ∮ δQ/T = 0, whereas for any irreversible cycle the inequality is strictly less than zero (∮ δQ/T < 0).\n\nરિવર્સિબલ સાયકલ માટે ∮ δQ/T = 0 અને ઇરરિવર્સિબલ સાયકલ માટે ∮ δQ/T < 0 (સ્ટ્રિક્ટલી ઋણ) થાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026027,
+    "subject": "Thermodynamics",
+    "subTopic": "Zeroth Law & Temperature",
+    "question": "Consider the following statements regarding ideal gas laws:\n1. In Charles's law, pressure is held constant.\n2. In Boyle's law, temperature is held constant.\n3. According to Charles's law, volume is inversely proportional to absolute temperature.\n4. According to Boyle's law, pressure is inversely proportional to volume.\nWhich statements are correct?",
+    "gujaratiQuestion": "આદર્શ વાયુના નિયમો વિશે નીચેના વિધાનો તપાસો:\n1. ચાર્લ્સના નિયમમાં દબાણ અચળ રહે છે.\n2. બોઇલના નિયમમાં તાપમાન અચળ રહે છે.\n3. ચાર્લ્સના નિયમ મુજબ કદ નિરપેક્ષ તાપમાનના વ્યસ્ત પ્રમાણમાં હોય છે.\n4. બોઇલના નિયમ મુજબ દબાણ કદના વ્યસ્ત પ્રમાણમાં હોય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1, 2 and 3 (1, 2 અને 3)",
+      "1, 2 and 4 (1, 2 અને 4)",
+      "2, 3 and 4 (2, 3 અને 4)",
+      "1, 3 and 4 (1, 3 અને 4)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Charles's law states V ∝ T at constant P (so statement 3 is false). Boyle's law states P ∝ 1/V at constant T.\n\nચાર્લ્સના નિયમમાં V ∝ T (સમપ્રમાણમાં) હોય છે, તેથી વિધાન 3 ખોટું અને 1, 2, 4 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026028,
+    "subject": "Thermodynamics",
+    "subTopic": "Properties, Process & State",
+    "question": "Air flows steadily at 1 kg/s through a compressor entering at P₁ = 100 kPa, v₁ = 1 m³/kg, V₁ = 10 m/s and leaving at P₂ = 800 kPa, v₂ = 0.2 m³/kg, V₂ = 6 m/s. The internal energy of leaving air is 100 kJ/kg greater than entering air, and cooling water absorbs 100 kW of heat. Neglecting small KE change, the power input required by the compressor is:",
+    "gujaratiQuestion": "1 kg/s ના દરે હવા કોમ્પ્રેસરમાં P₁ = 100 kPa, v₁ = 1 m³/kg થી દાખલ થઈ P₂ = 800 kPa, v₂ = 0.2 m³/kg પર બહાર નીકળે છે. બહાર નીકળતી હવાની આંતરિક ઊર્જા 100 kJ/kg વધુ છે અને કૂલિંગ વોટર 100 kW ઉષ્મા શોષે છે. કોમ્પ્રેસરને જરૂરી પાવર ઇનપુટ કેટલો હશે?",
+    "options": [
+      "160 kW",
+      "200 kW",
+      "260 kW",
+      "360 kW"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "By SFEE: q − w = (u₂ − u₁) + (P₂v₂ − P₁v₁). Here q = −100 kJ/kg, u₂ − u₁ = 100 kJ/kg, P₂v₂ − P₁v₁ = (800×0.2 − 100×1) = 60 kJ/kg. Thus −100 − w = 160 → w = −260 kJ/kg → Power input = 260 kW.\n\nSFEE મુજબ q − w = (u₂ − u₁) + (P₂v₂ − P₁v₁) → −100 − w = 100 + (160 − 100) → w = −260 kW (260 kW પાવર ઇનપુટ).",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024212,
+    "subject": "Thermodynamics",
+    "subTopic": "Thermodynamic Systems & Control Volume",
+    "question": "Assertion (A): Hot tea kept in a thermos flask remains hot for a long duration.\nReason (R): A thermos flask is an example of a closed system.\nChoose the correct option:",
+    "gujaratiQuestion": "વિધાન (A): થર્મોસ ફ્લાસ્કમાં રાખેલી ગરમ ચા લાંબા સમય સુધી ગરમ રહે છે.\nકારણ (R): થર્મોસ ફ્લાસ્ક એ ક્લોઝ્ડ સિસ્ટમનું ઉદાહરણ છે.\nસાચો વિકલ્પ પસંદ કરો:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A (A અને R બંને સાચા છે અને R સાચી સમજૂતી છે)",
+      "Both A and R are true, but R is not the correct explanation of A (A અને R બંને સાચા છે પરંતુ R સાચી સમજૂતી નથી)",
+      "A is true, but R is false (A સાચું છે, પરંતુ R ખોટું છે)",
+      "A is false, but R is true (A ખોટું છે, પરંતુ R સાચું છે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "An ideal thermos flask prevents both mass and heat (energy) transfer, making it an isolated system, not merely a closed system. Thus A is true and R is false.\n\nથર્મોસ ફ્લાસ્કમાંથી દળ અને ઊર્જા બંનેની આપ-લે થતી નથી, તેથી તે આઇસોલેટેડ સિસ્ટમ છે (ક્લોઝ્ડ નહીં). તેથી A સાચું અને R ખોટું છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024225,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "Which of the following matchings of laws of thermodynamics is CORRECT?\n1. Zeroth law — Thermal equilibrium & temperature measurement\n2. First law — Conservation of energy\n3. Second law — Concept of entropy & direction of processes",
+    "gujaratiQuestion": "થર્મોડાયનેમિક્સના નિયમોની નીચેનામાંથી કઈ જોડીઓ સાચી છે?\n1. શૂન્યમો નિયમ — થર્મલ ઇક્વિલિબ્રિયમ\n2. પ્રથમ નિયમ — ઊર્જા સંરક્ષણ\n3. બીજો નિયમ — એન્ટ્રોપીનો ખ્યાલ",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Zeroth law defines thermal equilibrium/temperature, First law defines energy conservation, and Second law introduces entropy.\n\nત્રણેય નિયમો તેમના સંબંધિત ખ્યાલો સાથે સાચી રીતે જોડાયેલા છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024226,
+    "subject": "Thermodynamics",
+    "subTopic": "Properties, Process & State",
+    "question": "The unique point on the P-T phase diagram of water where solid, liquid, and vapour phases coexist in equilibrium (at 273.16 K and 0.611 kPa) is called:",
+    "gujaratiQuestion": "પાણીના P-T ફેઝ ડાયાગ્રામ પર જે અનન્ય બિંદુએ ઘન, પ્રવાહી અને વાયુ ત્રણેય અવસ્થાઓ સંતુલનમાં સાથે હોય છે તેને શું કહેવાય છે?",
+    "options": [
+      "Critical point (ક્રિટિકલ પોઇન્ટ)",
+      "Boiling point (ઉત્કલનબિંદુ)",
+      "Triple point",
+      "Freezing point (ઠારબિંદુ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "At the triple point of water (273.16 K, 0.6112 kPa), ice, liquid water, and water vapour coexist with zero degrees of freedom.\n\nપાણીના ત્રિબિંદુ (273.16 K, 0.611 kPa) પર ઘન, પ્રવાહી અને વાયુ ત્રણેય અવસ્થાઓ એકસાથે સંતુલનમાં રહે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024229,
+    "subject": "Thermodynamics",
+    "subTopic": "Pure Substances & Ideal/Real Gases",
+    "question": "Consider the following statements regarding steam:\n1. At a given pressure, the capacity of superheated steam to do work is comparatively higher than wet steam.\n2. Dryness fraction is a term related to the quality of steam.\n3. Wet steam does not exist in practice.\nWhich statements are correct?",
+    "gujaratiQuestion": "વરાળ (Steam) વિશે નીચેના વિધાનો તપાસો:\n1. આપેલા દબાણે સુપરહીટેડ વરાળની કાર્ય કરવાની ક્ષમતા તુલનાત્મક રીતે વધુ હોય છે.\n2. ડ્રાયનેસ ફ્રેક્શન વરાળની ગુણવત્તા (quality) સાથે સંબંધિત છે.\n3. વેટ સ્ટીમ વ્યવહારમાં અસ્તિત્વ ધરાવતી નથી.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Statements 1 and 2 are true. Wet steam (two-phase liquid-vapour mixture) commonly exists in boilers and turbine exhausts.\n\nવિધાન 1 અને 2 સાચા છે; વેટ સ્ટીમ વ્યવહારમાં અસ્તિત્વ ધરાવે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024230,
+    "subject": "Thermodynamics",
+    "subTopic": "Carnot Cycle & Reversibility",
+    "question": "Which of the following processes does NOT constitute a Carnot cycle?",
+    "gujaratiQuestion": "નીચેનામાંથી કઈ પ્રક્રિયા કાર્નોટ સાયકલનો ભાગ નથી?",
+    "options": [
+      "Reversible isothermal heat addition (રિવર્સિબલ આઇસોથર્મલ ઉષ્મા ઉમેરણ)",
+      "Reversible adiabatic expansion (રિવર્સિબલ એડિયાબેટિક પ્રસરણ)",
+      "Reversible isothermal heat rejection (રિવર્સિબલ આઇસોથર્મલ ઉષ્મા નિકાલ)",
+      "Reversible isobaric condensation (રિવર્સિબલ આઇસોબેરિક કન્ડેન્સેશન)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Carnot cycle consists strictly of two reversible isothermal and two reversible adiabatic (isentropic) processes (isobaric heat transfer is in Rankine/Brayton cycles).\n\nકાર્નોટ સાયકલમાં 2 આઇસોથર્મલ અને 2 રિવર્સિબલ એડિયાબેટિક પ્રક્રિયાઓ હોય છે; આઇસોબેરિક કન્ડેન્સેશન તેમાં નથી.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024251,
+    "subject": "Thermodynamics",
+    "subTopic": "Thermodynamic Systems & Control Volume",
+    "question": "Consider the standard thermodynamic sign convention:\nStatement A: Work done by a system on its surroundings is treated as a negative quantity.\nStatement B: Heat transferred to a system from its surroundings is treated as a positive quantity.\nWhich is correct?",
+    "gujaratiQuestion": "થર્મોડાયનેમિક્સના પ્રમાણભૂત સંજ્ઞા નિયમ મુજબ:\nવિધાન A: સિસ્ટમ દ્વારા આસપાસના વાતાવરણ પર થતું કાર્ય ઋણ ગણાય છે.\nવિધાન B: આસપાસના વાતાવરણમાંથી સિસ્ટમને મળતી ઉષ્મા ધન ગણાય છે.\nસાચો વિકલ્પ પસંદ કરો:",
+    "options": [
+      "Both A and B are true (A અને B બંને સાચા છે)",
+      "Both A and B are false (A અને B બંને ખોટા છે)",
+      "A is true, B is false (A સાચું છે, B ખોટું છે)",
+      "A is false, B is true (A ખોટું છે, B સાચું છે)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "By standard convention, work done BY the system is positive (so A is false), and heat supplied TO the system is positive (so B is true).\n\nસિસ્ટમ દ્વારા થતું કાર્ય ધન ગણાય છે (A ખોટું) અને સિસ્ટમને મળતી ઉષ્મા ધન ગણાય છે (B સાચું).",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024261,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "The graphical representation of the transformation of 1 kg of ice into 1 kg of superheated steam at constant pressure is commonly plotted on a:",
+    "gujaratiQuestion": "અચળ દબાણે 1 kg બરફનું 1 kg સુપરહીટેડ વરાળમાં રૂપાંતર દર્શાવવા માટે સામાન્ય રીતે કયો ગ્રાફ દોરવામાં આવે છે?",
+    "options": [
+      "T-H (Temperature-Enthalpy) diagram (T-H (તાપમાન-એન્થાલ્પી) ડાયાગ્રામ)",
+      "P-V diagram only (ફક્ત P-V ડાયાગ્રામ)",
+      "V-T diagram only (ફક્ત V-T ડાયાગ્રામ)",
+      "P-H diagram only (ફક્ત P-H ડાયાગ્રામ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Constant-pressure heating from ice to superheated steam is classically represented on a Temperature-Enthalpy (T-H) or Temperature-Entropy (T-S) diagram.\n\nઅચળ દબાણે બરફથી સુપરહીટેડ વરાળ સુધીનું રૂપાંતર T-H (અથવા T-S) ડાયાગ્રામ પર દર્શાવવામાં આવે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025201,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "For a closed system undergoing a non-flow process, the First Law of Thermodynamics is expressed as:",
+    "gujaratiQuestion": "કોઈ પ્રક્રિયામાંથી પસાર થતી ક્લોઝ્ડ સિસ્ટમ માટે થર્મોડાયનેમિક્સનો પ્રથમ નિયમ કેવી રીતે લખાય છે?",
+    "options": [
+      "dU = δQ + δW",
+      "dU = δW − δQ",
+      "dU = δQ − δW",
+      "δQ = dU − δW"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "By First Law for a closed system, δQ = dU + δW, which rearranges to dU = δQ − δW.\n\nક્લોઝ્ડ સિસ્ટમ માટે δQ = dU + δW, તેથી dU = δQ − δW.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025202,
+    "subject": "Thermodynamics",
+    "subTopic": "Carnot Cycle & Reversibility",
+    "question": "The reversed Carnot cycle is used as the ideal basis for which of the following devices?",
+    "gujaratiQuestion": "રિવર્સ્ડ કાર્નોટ સાયકલનો ઉપયોગ નીચેનામાંથી કયા સાધનો માટે આદર્શ આધાર તરીકે થાય છે?",
+    "options": [
+      "Steam power plants (સ્ટીમ પાવર પ્લાન્ટ્સ)",
+      "Gas turbines (ગેસ ટર્બાઇન)",
+      "Internal combustion engines (આંતરિક દહન એન્જિન)",
+      "Refrigerators and heat pumps (રેફ્રિજરેટર અને હીટ પંપ)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "The reversed Carnot cycle absorbs heat at a lower temperature and rejects it at a higher temperature using work input, serving as the ideal cycle for refrigerators and heat pumps.\n\nરિવર્સ્ડ કાર્નોટ સાયકલ રેફ્રિજરેટર અને હીટ પંપ માટેની આદર્શ સાયકલ છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 701001,
+    "subject": "Thermodynamics",
+    "subTopic": "Thermodynamic Systems & Control Volume",
+    "question": "Which of the following is an example of an unsteady (variable) flow open system?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું અનસ્ટેડી (વેરિયેબલ) ફ્લો ઓપન સિસ્ટમનું ઉદાહરણ છે?",
+    "options": [
+      "Filling an evacuated gas cylinder from a supply line (સપ્લાય લાઇનમાંથી ખાલી ગેસ સિલિન્ડર ભરવું)",
+      "Steady flow through a steam nozzle (સ્ટીમ નોઝલમાંથી સ્ટેડી ફ્લો)",
+      "Flow through a gas turbine at constant load (અચળ લોડ પર ગેસ ટર્બાઇનમાંથી પ્રવાહ)",
+      "Heating gas in a sealed rigid tank (બંધ રિજિડ ટાંકીમાં ગેસ ગરમ કરવો)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "During tank filling, mass and energy inside the control volume accumulate with time, making it an unsteady-flow open system.\n\nખાલી સિલિન્ડર ભરતી વખતે સમય સાથે કંટ્રોલ વોલ્યુમમાં દળ અને ઊર્જા બદલાય છે, તેથી તે અનસ્ટેડી ઓપન સિસ્ટમ છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701002,
+    "subject": "Thermodynamics",
+    "subTopic": "Thermodynamic Systems & Control Volume",
+    "question": "In a closed thermodynamic system, which of the following can cross the system boundary?",
+    "gujaratiQuestion": "ક્લોઝ્ડ થર્મોડાયનેમિક સિસ્ટમમાં નીચેનામાંથી શું સિસ્ટમની બાઉન્ડરી પાર કરી શકે છે?",
+    "options": [
+      "Mass only (ફક્ત દળ (Mass))",
+      "Energy only (heat and work) (ફક્ત ઊર્જા (ઉષ્મા અને કાર્ય))",
+      "Both mass and energy (દળ અને ઊર્જા બંને)",
+      "Neither mass nor energy (દળ કે ઊર્જામાંથી કશું જ નહીં)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A closed system (control mass) allows energy transfer across its boundary but prohibits mass transfer.\n\nક્લોઝ્ડ સિસ્ટમમાં ફક્ત ઊર્જાની આપ-લે થઈ શકે છે, દળની નહીં.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701003,
+    "subject": "Thermodynamics",
+    "subTopic": "Zeroth Law & Temperature",
+    "question": "Which law of thermodynamics forms the basis of temperature measurement (thermometry)?",
+    "gujaratiQuestion": "થર્મોડાયનેમિક્સનો કયો નિયમ તાપમાન માપન (થર્મોમેટ્રી) નો આધાર પૂરો પાડે છે?",
+    "options": [
+      "Zeroth law",
+      "First law (પ્રથમ નિયમ)",
+      "Second law (બીજો નિયમ)",
+      "Third law (ત્રીજો નિયમ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "The Zeroth Law defines thermal equilibrium and establishes the concept of temperature and thermometry.\n\nશૂન્યમો નિયમ થર્મલ ઇક્વિલિબ્રિયમ અને તાપમાન માપનનો સિદ્ધાંત આપે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701004,
+    "subject": "Thermodynamics",
+    "subTopic": "Zeroth Law & Temperature",
+    "question": "At what temperature do the Celsius and Fahrenheit scales show the exact same numerical reading?",
+    "gujaratiQuestion": "કયા તાપમાને સેલ્સિયસ અને ફેરનહીટ સ્કેલ બંને એકસરખું આંકડાકીય મૂલ્ય દર્શાવે છે?",
+    "options": [
+      "0°",
+      "−32°",
+      "−40°",
+      "−273°"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Using F = (9/5)C + 32, setting F = C gives (4/5)C = −32 → C = F = −40°.\n\nF = (9/5)C + 32 માં F = C મૂકતાં −40° તાપમાને બંને સ્કેલ સરખા થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701005,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "Why does heat transfer equal the change in enthalpy (Q = ΔH) during a reversible constant-pressure (isobaric) process?",
+    "gujaratiQuestion": "રિવર્સિબલ અચળ દબાણ (આઇસોબેરિક) પ્રક્રિયામાં ઉષ્મા પ્રસરણ એન્થાલ્પીના ફેરફાર (Q = ΔH) બરાબર કેમ થાય છે?",
+    "options": [
+      "Because internal energy is zero (કારણ કે આંતરિક ઊર્જા શૂન્ય હોય છે)",
+      "Because boundary work W = PΔV combines with ΔU to form Δ(U + PV) = ΔH (કારણ કે બાઉન્ડરી કાર્ય W = PΔV અને ΔU મળીને Δ(U + PV) = ΔH બને છે)",
+      "Because volume remains constant (કારણ કે કદ અચળ રહે છે)",
+      "Because entropy remains constant (કારણ કે એન્ટ્રોપી અચળ રહે છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "For a constant-pressure closed process, Q = ΔU + PΔV = Δ(U + PV) = ΔH.\n\nઅચળ દબાણે Q = ΔU + PΔV = Δ(U + PV) = ΔH થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701006,
+    "subject": "Thermodynamics",
+    "subTopic": "First Law - Energy & Enthalpy",
+    "question": "A Perpetual Motion Machine of the First Kind (PMM-1) is impossible because it violates:",
+    "gujaratiQuestion": "પ્રથમ પ્રકારનું પર્પેચ્યુઅલ મોશન મશીન (PMM-1) અશક્ય છે કારણ કે તે શાનું ઉલ્લંઘન કરે છે?",
+    "options": [
+      "Zeroth law of thermodynamics (શૂન્યમા નિયમનું)",
+      "First law of thermodynamics (Conservation of Energy) (થર્મોડાયનેમિક્સના પ્રથમ નિયમનું (ઊર્જા સંરક્ષણ))",
+      "Second law of thermodynamics (બીજા નિયમનું)",
+      "Third law of thermodynamics (ત્રીજા નિયમનું)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A PMM-1 continuously produces work without consuming any energy input, directly violating the First Law of Thermodynamics.\n\nPMM-1 ઊર્જા લીધા વગર સતત કાર્ય ઉત્પન્ન કરવાનો દાવો કરે છે, જે પ્રથમ નિયમનું ઉલ્લંઘન છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701007,
+    "subject": "Thermodynamics",
+    "subTopic": "Kelvin-Planck & Clausius Statements",
+    "question": "A heat engine that operates in a cycle, absorbs heat from a single thermal reservoir, and converts 100% of it into work violates:",
+    "gujaratiQuestion": "એક જ થર્મલ રિઝર્વોયરમાંથી ઉષ્મા લઈને તેનું 100% કાર્યમાં રૂપાંતર કરતું હીટ એન્જિન શાનું ઉલ્લંઘન કરે છે?",
+    "options": [
+      "Zeroth law (શૂન્યમા નિયમનું)",
+      "First law (પ્રથમ નિયમનું)",
+      "Kelvin-Planck statement of Second law (PMM-2) (બીજા નિયમના કેલ્વિન-પ્લાન્ક વિધાનનું (PMM-2))",
+      "Boyle's law (બોઇલના નિયમનું)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "The Kelvin-Planck statement forbids a cyclic heat engine from converting all absorbed heat into work without rejecting some heat to a sink (PMM-2).\n\nકેલ્વિન-પ્લાન્ક વિધાન મુજબ સિંકમાં ઉષ્મા છોડ્યા વગર 100% કાર્યક્ષમતા ધરાવતું એન્જિન (PMM-2) અશક્ય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701008,
+    "subject": "Thermodynamics",
+    "subTopic": "Kelvin-Planck & Clausius Statements",
+    "question": "The Clausius statement of the Second Law of Thermodynamics directly governs the operation of:",
+    "gujaratiQuestion": "થર્મોડાયનેમિક્સના બીજા નિયમનું ક્લોસિયસ વિધાન સીધું શાના સંચાલન સાથે સંબંધિત છે?",
+    "options": [
+      "Heat engines only (ફક્ત હીટ એન્જિન)",
+      "Refrigerators and heat pumps (રેફ્રિજરેટર અને હીટ પંપ)",
+      "Nozzles and diffusers (નોઝલ અને ડિફ્યુઝર)",
+      "Boilers (બોઇલર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Clausius statement states that heat cannot flow spontaneously from a colder body to a hotter body without external work input.\n\nક્લોસિયસ વિધાન મુજબ બાહ્ય કાર્ય વગર ઠંડા પદાર્થમાંથી ગરમ પદાર્થ તરફ ઉષ્મા વહી શકતી નથી (રેફ્રિજરેટર/હીટ પંપ).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701009,
+    "subject": "Thermodynamics",
+    "subTopic": "Entropy & Clausius Inequality",
+    "question": "According to the Clausius inequality, for an irreversible thermodynamic cycle:",
+    "gujaratiQuestion": "ક્લોસિયસ ઇનઇક્વાલિટી મુજબ, ઇરરિવર્સિબલ થર્મોડાયનેમિક સાયકલ માટે શું સાચું છે?",
+    "options": [
+      "∮ (δQ / T) = 0",
+      "∮ (δQ / T) < 0",
+      "∮ (δQ / T) > 0",
+      "∮ (δQ / T) = ∞"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "∮(δQ/T) = 0 for reversible cycles, < 0 for irreversible (real) cycles, and > 0 is impossible.\n\nરિવર્સિબલ સાયકલ માટે 0, ઇરરિવર્સિબલ સાયકલ માટે < 0, અને > 0 અશક્ય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701010,
+    "subject": "Thermodynamics",
+    "subTopic": "Entropy & Clausius Inequality",
+    "question": "For an isolated system undergoing any real (irreversible) process, the entropy of the system:",
+    "gujaratiQuestion": "કોઈપણ વાસ્તવિક (ઇરરિવર્સિબલ) પ્રક્રિયા દરમિયાન આઇસોલેટેડ સિસ્ટમની એન્ટ્રોપી:",
+    "options": [
+      "Always increases (હંમેશા વધે છે)",
+      "Always decreases (હંમેશા ઘટે છે)",
+      "Remains zero (શૂન્ય રહે છે)",
+      "Becomes negative (ઋણ બને છે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "By the principle of increase of entropy, ΔS_isolated ≥ 0 (strictly > 0 for irreversible processes).\n\nએન્ટ્રોપી વધારાના સિદ્ધાંત મુજબ આઇસોલેટેડ સિસ્ટમમાં વાસ્તવિક પ્રક્રિયા માટે એન્ટ્રોપી હંમેશા વધે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701011,
+    "subject": "Thermodynamics",
+    "subTopic": "Properties, Process & State",
+    "question": "Which of the following is an INTENSIVE thermodynamic property?",
+    "gujaratiQuestion": "નીચેનામાંથી કયો ઇન્ટેન્સિવ (Intensive) થર્મોડાયનેમિક ગુણધર્મ છે?",
+    "options": [
+      "Volume",
+      "Total enthalpy (કુલ એન્થાલ્પી)",
+      "Specific volume",
+      "Total entropy (કુલ એન્ટ્રોપી)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Intensive properties (pressure, temperature, density, and all specific properties) are independent of mass/size of the system.\n\nઇન્ટેન્સિવ ગુણધર્મો (તાપમાન, દબાણ, ઘનતા અને તમામ વિશિષ્ટ ગુણધર્મો) દળથી સ્વતંત્ર હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701012,
+    "subject": "Thermodynamics",
+    "subTopic": "Properties, Process & State",
+    "question": "In a throttling process (such as through an expansion valve), which thermodynamic property remains constant between inlet and exit?",
+    "gujaratiQuestion": "થ્રોટલિંગ પ્રક્રિયામાં (જેમ કે એક્સપાન્શન વાલ્વમાં) ઇનલેટ અને એક્ઝિટ વચ્ચે કયો ગુણધર્મ અચળ રહે છે?",
+    "options": [
+      "Entropy (એન્ટ્રોપી)",
+      "Enthalpy",
+      "Pressure (દબાણ)",
+      "Internal energy (આંતરિક ઊર્જા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Throttling is an adiabatic, zero-work, irreversible isenthalpic process (h₁ = h₂) in which pressure drops and entropy increases.\n\nથ્રોટલિંગ એ આઇસેન્થાલ્પિક (h₁ = h₂) પ્રક્રિયા છે જેમાં એન્થાલ્પી અચળ રહે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701013,
+    "subject": "Thermodynamics",
+    "subTopic": "Pure Substances & Ideal/Real Gases",
+    "question": "At the critical point of water (22.06 MPa, 374 °C), the latent heat of vaporisation is:",
+    "gujaratiQuestion": "પાણીના ક્રિટિકલ પોઇન્ટ (22.06 MPa, 374 °C) પર બાષ્પીભવનની ગુપ્ત ઉષ્મા (latent heat of vaporisation) કેટલી હોય છે?",
+    "options": [
+      "Maximum (મહત્તમ)",
+      "Zero",
+      "2257 kJ/kg",
+      "Infinite (અનંત)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "At the critical point, saturated liquid and saturated vapour states become identical (h_f = h_g), so latent heat h_fg = 0.\n\nક્રિટિકલ પોઇન્ટ પર પ્રવાહી અને વરાળ અવસ્થા એક થઈ જાય છે, તેથી ગુપ્ત ઉષ્મા h_fg = 0 થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701014,
+    "subject": "Thermodynamics",
+    "subTopic": "Pure Substances & Ideal/Real Gases",
+    "question": "For an ideal gas, internal energy (u) and enthalpy (h) are functions of:",
+    "gujaratiQuestion": "આદર્શ વાયુ (Ideal gas) માટે આંતરિક ઊર્જા (u) અને એન્થાલ્પી (h) ફક્ત શાનું વિધેય છે?",
+    "options": [
+      "Pressure only (ફક્ત દબાણનું)",
+      "Temperature only",
+      "Volume only (ફક્ત કદનું)",
+      "Both pressure and volume (દબાણ અને કદ બંનેનું)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By Joule's law, internal energy and enthalpy of an ideal gas depend solely on absolute temperature (du = C_v dT, dh = C_p dT).\n\nજૂલના નિયમ મુજબ આદર્શ વાયુની આંતરિક ઊર્જા અને એન્થાલ્પી ફક્ત તાપમાન પર આધાર રાખે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701015,
+    "subject": "Thermodynamics",
+    "subTopic": "Second Law - Heat Engines & COP",
+    "question": "If a reversible refrigerator has a COP of 4, what will be the COP of a heat pump operating between the same temperature limits?",
+    "gujaratiQuestion": "જો રિવર્સિબલ રેફ્રિજરેટરનો COP 4 હોય, તો સમાન તાપમાન મર્યાદા વચ્ચે કામ કરતા હીટ પંપનો COP કેટલો હશે?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "0.25"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "COP_HP = COP_Ref + 1 = 4 + 1 = 5.\n\nસમાન તાપમાન મર્યાદા માટે COP_HP = COP_Ref + 1 = 4 + 1 = 5.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701016,
+    "subject": "Thermodynamics",
+    "subTopic": "Second Law - Heat Engines & COP",
+    "question": "A Carnot heat engine operates between 600 K and 300 K. What is its thermal efficiency?",
+    "gujaratiQuestion": "એક કાર્નોટ હીટ એન્જિન 600 K અને 300 K વચ્ચે કાર્ય કરે છે. તેની થર્મલ કાર્યક્ષમતા કેટલી હશે?",
+    "options": [
+      "25%",
+      "50%",
+      "66.7%",
+      "75%"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "η_Carnot = 1 − (T_L / T_H) = 1 − (300 / 600) = 0.5 = 50%.\n\nη_Carnot = 1 − (300/600) = 0.5 = 50%.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701017,
+    "subject": "Thermodynamics",
+    "subTopic": "Carnot Cycle & Reversibility",
+    "question": "Why is the efficiency of a Carnot engine independent of the working substance?",
+    "gujaratiQuestion": "કાર્નોટ એન્જિનની કાર્યક્ષમતા કાર્યકારી પદાર્થ (working substance) થી સ્વતંત્ર કેમ હોય છે?",
+    "options": [
+      "Because it uses only ideal air (કારણ કે તેમાં ફક્ત આદર્શ હવા વપરાય છે)",
+      "Because it consists solely of reversible processes operating between two fixed temperatures T_H and T_L (કારણ કે તે બે નિશ્ચિત તાપમાન T_H અને T_L વચ્ચે ફક્ત રિવર્સિબલ પ્રક્રિયાઓ પર કાર્ય કરે છે)",
+      "Because it has zero heat rejection (કારણ કે તેમાં ઉષ્મા નિકાલ શૂન્ય છે)",
+      "Because its compression ratio is infinite (કારણ કે તેનો કોમ્પ્રેશન રેશિયો અનંત છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By Carnot's theorem, all reversible engines operating between the same two temperature limits have the exact same efficiency η = 1 − T_L/T_H.\n\nકાર્નોટના પ્રમેય મુજબ સમાન બે તાપમાન વચ્ચે કામ કરતા બધા રિવર્સિબલ એન્જિનની કાર્યક્ષમતા 1 − T_L/T_H સરખી જ હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701018,
+    "subject": "Thermodynamics",
+    "subTopic": "Rankine, Brayton & Vapor Compression Cycles",
+    "question": "In a Brayton (gas turbine) cycle, heat addition and heat rejection take place at:",
+    "gujaratiQuestion": "બ્રેટન (ગેસ ટર્બાઇન) સાયકલમાં ઉષ્મા ઉમેરણ અને ઉષ્મા નિકાલ કઈ પ્રક્રિયા દ્વારા થાય છે?",
+    "options": [
+      "Constant volume (અચળ કદે)",
+      "Constant pressure",
+      "Constant temperature (અચળ તાપમાને)",
+      "Constant entropy (અચળ એન્ટ્રોપીએ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "An ideal Brayton cycle consists of two isentropic processes (compression & expansion) and two constant-pressure (isobaric) heat transfer processes.\n\nબ્રેટન સાયકલમાં ઉષ્મા ઉમેરણ અને નિકાલ બંને અચળ દબાણે (Constant pressure) થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 701019,
+    "subject": "Thermodynamics",
+    "subTopic": "Rankine, Brayton & Vapor Compression Cycles",
+    "question": "Why is a Rankine cycle preferred over a Carnot cycle for steam power plants?",
+    "gujaratiQuestion": "સ્ટીમ પાવર પ્લાન્ટ માટે કાર્નોટ સાયકલ કરતાં રેન્કાઇન સાયકલ કેમ વધુ પસંદ કરવામાં આવે છે?",
+    "options": [
+      "Rankine cycle has higher efficiency than Carnot cycle (રેન્કાઇન સાયકલની કાર્યક્ષમતા કાર્નોટ કરતાં વધુ છે)",
+      "In Rankine cycle, complete condensation allows pumping saturated liquid instead of compressing a wet vapour mixture (રેન્કાઇન સાયકલમાં સંપૂર્ણ કન્ડેન્સેશન થવાથી વેટ વેપરને બદલે પ્રવાહીને સરળતાથી પંપ કરી શકાય છે)",
+      "Rankine cycle eliminates the boiler (રેન્કાઇન સાયકલમાં બોઇલર હોતું નથી)",
+      "Rankine cycle has no condenser (રેન્કાઇન સાયકલમાં કન્ડેન્સર હોતું નથી)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Pumping saturated liquid in a Rankine cycle requires very little work and avoids the practical difficulties of compressing a two-phase liquid-vapour mixture.\n\nરેન્કાઇન સાયકલમાં વરાળને સંપૂર્ણ પાણીમાં ફેરવીને પંપ કરવાથી પંપ કાર્ય ખૂબ ઓછું લાગે છે અને વ્યવહારિક મુશ્કેલીઓ ટળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

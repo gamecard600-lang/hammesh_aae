@@ -6974,366 +6974,6 @@
     "gujaratiQuestion": "પેટ્રોલની ઝડપથી બાષ્પીભવન થવાની ક્ષમતાને શું કહે છે?"
   },
   {
-    "id": 200097,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion in SI & CI Engines",
-    "question": "08. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "08. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion in SI & CI Engines માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion in SI & CI Engines નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion in SI & CI Engines માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion in SI & CI Engines ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200098,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion in SI & CI Engines",
-    "question": "09. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "09. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion in SI & CI Engines માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion in SI & CI Engines નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion in SI & CI Engines માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion in SI & CI Engines ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200099,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion in SI & CI Engines",
-    "question": "10. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "10. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion in SI & CI Engines માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion in SI & CI Engines નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion in SI & CI Engines માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion in SI & CI Engines ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200100,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion in SI & CI Engines",
-    "question": "11. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "11. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion in SI & CI Engines માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion in SI & CI Engines નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion in SI & CI Engines માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion in SI & CI Engines ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200101,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion in SI & CI Engines",
-    "question": "12. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "12. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion in SI & CI Engines માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion in SI & CI Engines નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion in SI & CI Engines માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion in SI & CI Engines ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200102,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion in SI & CI Engines",
-    "question": "13. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "13. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion in SI & CI Engines માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion in SI & CI Engines નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion in SI & CI Engines માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion in SI & CI Engines ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200103,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion in SI & CI Engines",
-    "question": "14. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "14. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion in SI & CI Engines માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion in SI & CI Engines નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion in SI & CI Engines માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion in SI & CI Engines ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200104,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion in SI & CI Engines",
-    "question": "15. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "15. Combustion in SI & CI Engines ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion in SI & CI Engines માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion in SI & CI Engines નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion in SI & CI Engines માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion in SI & CI Engines નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion in SI & CI Engines ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200105,
-    "subject": "I.C. Engines",
-    "subTopic": "Advanced IC Engine Concepts",
-    "question": "14. Advanced IC Engine Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "14. Advanced IC Engine Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Advanced IC Engine Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Advanced IC Engine Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Advanced IC Engine Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Advanced IC Engine Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Advanced IC Engine Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Advanced IC Engine Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200106,
-    "subject": "I.C. Engines",
-    "subTopic": "Advanced IC Engine Concepts",
-    "question": "15. Advanced IC Engine Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "15. Advanced IC Engine Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Advanced IC Engine Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Advanced IC Engine Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Advanced IC Engine Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Advanced IC Engine Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Advanced IC Engine Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Advanced IC Engine Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200107,
-    "subject": "I.C. Engines",
-    "subTopic": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.)",
-    "question": "11. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "11. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200108,
-    "subject": "I.C. Engines",
-    "subTopic": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.)",
-    "question": "12. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "12. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200109,
-    "subject": "I.C. Engines",
-    "subTopic": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.)",
-    "question": "13. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "13. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200110,
-    "subject": "I.C. Engines",
-    "subTopic": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.)",
-    "question": "14. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "14. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200111,
-    "subject": "I.C. Engines",
-    "subTopic": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.)",
-    "question": "15. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "15. Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200112,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion Stages & Combustion Chambers",
-    "question": "11. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "11. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion Stages & Combustion Chambers માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion Stages & Combustion Chambers નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion Stages & Combustion Chambers માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion Stages & Combustion Chambers ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200113,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion Stages & Combustion Chambers",
-    "question": "12. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "12. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion Stages & Combustion Chambers માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion Stages & Combustion Chambers નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion Stages & Combustion Chambers માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion Stages & Combustion Chambers ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200114,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion Stages & Combustion Chambers",
-    "question": "13. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "13. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion Stages & Combustion Chambers માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion Stages & Combustion Chambers નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion Stages & Combustion Chambers માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion Stages & Combustion Chambers ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200115,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion Stages & Combustion Chambers",
-    "question": "14. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "14. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion Stages & Combustion Chambers માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion Stages & Combustion Chambers નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion Stages & Combustion Chambers માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion Stages & Combustion Chambers ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200116,
-    "subject": "I.C. Engines",
-    "subTopic": "Combustion Stages & Combustion Chambers",
-    "question": "15. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "15. Combustion Stages & Combustion Chambers ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Combustion Stages & Combustion Chambers માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Combustion Stages & Combustion Chambers નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Combustion Stages & Combustion Chambers માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Combustion Stages & Combustion Chambers નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Combustion Stages & Combustion Chambers ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
     "id": 200117,
     "subject": "I.C. Engines",
     "subTopic": "Fuel Supply Systems in SI & CI Engines",
@@ -7352,435 +6992,1084 @@
     "correctAnswer": 0
   },
   {
-    "id": 200121,
+    "id": 348025,
+    "subject": "I.C. Engines",
+    "subTopic": "Carburettor, Port Fuel Injection & Direct Injection",
+    "question": "Constant choke carburettor includes which of the following types?",
+    "gujaratiQuestion": "કોન્સ્ટન્ટ ચોક કાર્બ્યુરેટરમાં નીચેનામાંથી કયા પ્રકારનો સમાવેશ થાય છે?",
+    "options": [
+      "Solex, Zenith and Carter carburettors (સોલેક્સ, ઝેનિથ અને કાર્ટર કાર્બ્યુરેટર)",
+      "S.U. carburettor (એસ.યુ. (S.U.) કાર્બ્યુરેટર)",
+      "Multiple venturi carburettor (મલ્ટીપલ વેન્ચ્યુરી કાર્બ્યુરેટર)",
+      "Variable jet carburettor (વેરિયેબલ જેટ કાર્બ્યુરેટર)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Solex, Zenith, and Carter are constant choke carburettors, whereas S.U. is a constant vacuum (variable choke) carburettor.\n\nસોલેક્સ, ઝેનિથ અને કાર્ટર કોન્સ્ટન્ટ ચોક પ્રકારના કાર્બ્યુરેટર છે, જ્યારે S.U. કોન્સ્ટન્ટ વેક્યુમ પ્રકારનું છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348026,
+    "subject": "I.C. Engines",
+    "subTopic": "Ignition, Lubrication & Cooling Systems",
+    "question": "The starting system of an automobile mainly has how many circuits?",
+    "gujaratiQuestion": "ઓટોમોબાઇલની સ્ટાર્ટિંગ સિસ્ટમમાં મુખ્યત્વે કેટલી સર્કિટ હોય છે?",
+    "options": [
+      "One circuit (એક સર્કિટ)",
+      "Two circuits (starter circuit and control circuit) (બે સર્કિટ (સ્ટાર્ટર સર્કિટ અને કંટ્રોલ સર્કિટ))",
+      "Three circuits (ત્રણ સર્કિટ)",
+      "Four circuits (ચાર સર્કિટ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "An automotive starting system consists of two main circuits: the heavy-current starter motor circuit and the low-current control (ignition/solenoid) circuit.\n\nઓટોમોબાઇલ સ્ટાર્ટિંગ સિસ્ટમમાં બે મુખ્ય સર્કિટ હોય છે: સ્ટાર્ટર સર્કિટ અને કંટ્રોલ સર્કિટ.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348027,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "Which of the following vehicles typically uses an air cooling system to dissipate excess heat?",
+    "gujaratiQuestion": "નીચેનામાંથી કયા વાહનોમાં વધારાની ગરમી દૂર કરવા માટે સામાન્ય રીતે એર કૂલિંગ સિસ્ટમ વપરાય છે?",
+    "options": [
+      "Small scooters and motorcycles (નાના સ્કૂટર અને મોટરસાયકલ)",
+      "Heavy commercial trucks (ભારે ટ્રક)",
+      "Passenger cars (પેસેન્જર કાર)",
+      "Diesel locomotives (ડીઝલ લોકોમોટિવ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Small scooters and motorcycles use air-cooled engines with cooling fins on the cylinder block.\n\nનાના સ્કૂટર અને મોટરસાયકલમાં એન્જિન પર ફિન્સ (fins) દ્વારા એર કૂલિંગ સિસ્ટમનો ઉપયોગ થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348028,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "The cetane number of a diesel fuel is a measure of:",
+    "gujaratiQuestion": "ડીઝલ બળતણનો સિટેન નંબર (Cetane number) શેનું માપ છે?",
+    "options": [
+      "Resistance of the fuel to knocking in petrol engines (પેટ્રોલ એન્જિનમાં નોકિંગ સામેનો પ્રતિકાર)",
+      "Tendency of the fuel to auto-ignite (ignition quality) (બળતણના સ્વયં-પ્રજ્વલન (Auto-ignition) ની વૃત્તિ)",
+      "Calorific value of the fuel (બળતણનું કેલોરીફિક મૂલ્ય)",
+      "Viscosity of the fuel (બળતણની સ્નિગ્ધતા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Cetane number indicates the ignition quality (auto-ignition tendency / shorter ignition delay) of diesel fuel, whereas octane number is for petrol.\n\nસિટેન નંબર ડીઝલ બળતણની સ્વયં-પ્રજ્વલન (auto-ignition) ક્ષમતા અને ઇગ્નિશન ગુણવત્તા દર્શાવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348029,
+    "subject": "I.C. Engines",
+    "subTopic": "Carburettor, Port Fuel Injection & Direct Injection",
+    "question": "Fuel filters in modern fuel injection systems are typically made of:",
+    "gujaratiQuestion": "આધુનિક ફ્યુઅલ ઇન્જેક્શન સિસ્ટમમાં ફ્યુઅલ ફિલ્ટર સામાન્ય રીતે શેના બનેલા હોય છે?",
+    "options": [
+      "Coarse metal mesh (જાડી ધાતુની જાળી)",
+      "Cotton wool",
+      "Ceramic block (સિરામિક બ્લોક)",
+      "Fine nylon mesh or pleated paper (બારીક નાયલોન મેશ અથવા પ્લીટેડ પેપર)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Modern fuel injection systems use fine nylon mesh or pleated paper elements to filter microscopic contaminants.\n\nઆધુનિક ફ્યુઅલ ઇન્જેક્શન સિસ્ટમમાં સૂક્ષ્મ કચરો રોકવા માટે બારીક નાયલોન મેશ અથવા પ્લીટેડ પેપરનો ઉપયોગ થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348030,
+    "subject": "I.C. Engines",
+    "subTopic": "Carburettor, Port Fuel Injection & Direct Injection",
+    "question": "Why is the injector spray directed onto the back of the intake valve?",
+    "gujaratiQuestion": "ઇન્જેક્ટર સ્પ્રેને ઇન્ટેક વાલ્વની પાછળની બાજુએ શા માટે નિર્દેશિત કરવામાં આવે છે?",
+    "options": [
+      "To lubricate the valve (વાલ્વને લુબ્રિકેટ કરવા માટે)",
+      "To enhance fuel evaporation and help cool the valve (બળતણનું બાષ્પીભવન વધારવા અને વાલ્વને ઠંડો રાખવામાં મદદ કરવા માટે)",
+      "To reduce engine noise (એન્જિનનો અવાજ ઘટાડવા માટે)",
+      "To prevent valve carbonisation (વાલ્વમાં કાર્બન જમા થતું અટકાવવા માટે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Spraying fuel onto the hot back of the intake valve promotes rapid atomisation/evaporation while absorbing heat to cool the valve.\n\nગરમ ઇન્ટેક વાલ્વની પાછળ ફ્યુઅલ સ્પ્રે થવાથી બળતણનું બાષ્પીભવન ઝડપી થાય છે અને વાલ્વ ઠંડો રહે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348031,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "In a two-stroke engine, one power stroke is obtained in:",
+    "gujaratiQuestion": "ટુ-સ્ટ્રોક એન્જિનમાં એક પાવર સ્ટ્રોક ક્રેન્કશાફ્ટના કેટલા પરિભ્રમણમાં મળે છે?",
+    "options": [
+      "Half revolution of the crankshaft (ક્રેન્કશાફ્ટના અડધા પરિભ્રમણમાં)",
+      "One revolution of the crankshaft (ક્રેન્કશાફ્ટના એક પરિભ્રમણમાં)",
+      "Two revolutions of the crankshaft (ક્રેન્કશાફ્ટના બે પરિભ્રમણમાં)",
+      "Four revolutions of the crankshaft (ક્રેન્કશાફ્ટના ચાર પરિભ્રમણમાં)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A two-stroke engine completes one cycle (including one power stroke) in every single revolution (360°) of the crankshaft.\n\nટુ-સ્ટ્રોક એન્જિનમાં ક્રેન્કશાફ્ટના દરેક એક પરિભ્રમણ (360°) માં એક પાવર સ્ટ્રોક મળે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348032,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "In an air-standard Diesel cycle, heat addition takes place at:",
+    "gujaratiQuestion": "એર-સ્ટાન્ડર્ડ ડીઝલ સાયકલમાં ઉષ્મા ઉમેરણ (Heat addition) કઈ પ્રક્રિયા દ્વારા થાય છે?",
+    "options": [
+      "Constant volume",
+      "Constant temperature",
+      "Constant entropy",
+      "Constant pressure"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "In a Diesel cycle, heat addition occurs at constant pressure (isobaric) and heat rejection occurs at constant volume (isochoric).\n\nડીઝલ સાયકલમાં ઉષ્મા ઉમેરણ અચળ દબાણે (Constant pressure) અને ઉષ્મા નિકાલ અચળ કદે થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348033,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "Which statement about the Common Rail Direct Injection (CRDI) system is correct?",
+    "gujaratiQuestion": "કોમન રેલ સિસ્ટમ (CRDI) વિશે નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "Each injector has a dedicated fuel pump (દરેક ઇન્જેક્ટર માટે અલગ ફ્યુઅલ પંપ હોય છે)",
+      "A high-pressure pump delivers fuel to a common header (rail) (હાઇ-પ્રેશર પંપ બળતણને એક કોમન હેડર (રેલ) માં પહોંચાડે છે)",
+      "Fuel is injected at atmospheric pressure (બળતણ વાતાવરણીય દબાણે ઇન્જેક્ટ થાય છે)",
+      "It is used exclusively in two-stroke petrol engines (તે ફક્ત ટુ-સ્ટ્રોક પેટ્રોલ એન્જિનમાં વપરાય છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In CRDI diesel engines, a high-pressure pump feeds pressurised fuel into a single common rail supplying all electronically controlled injectors.\n\nCRDI સિસ્ટમમાં એક હાઇ-પ્રેશર પંપ ઊંચા દબાણે બળતણને કોમન હેડર (રેલ) માં પહોંચાડે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348034,
+    "subject": "I.C. Engines",
+    "subTopic": "Engine Cycles & Performance",
+    "question": "What is the main difference between a dumper and a dump truck?",
+    "gujaratiQuestion": "ડમ્પર અને ડમ્પ ટ્રક વચ્ચે મુખ્ય તફાવત શું છે?",
+    "options": [
+      "Dumpers have a shorter wheelbase and are used off-road on construction sites, whereas dump trucks are heavy vehicles for road transport (ડમ્પરનો વ્હીલબેઝ નાનો હોય છે અને તે બાંધકામ સાઇટ પર ઓફ-રોડ વપરાય છે, જ્યારે ડમ્પ ટ્રક લાંબા અંતરના રોડ પરિવહન માટે વપરાય છે)",
+      "Dumpers transport only liquids (ડમ્પર ફક્ત પ્રવાહીનું પરિવહન કરે છે)",
+      "Dump trucks cannot tilt their cargo body (ડમ્પ ટ્રકની બોડી નમી શકતી નથી)",
+      "Dumpers are used only on highways (ડમ્પર ફક્ત હાઇવે પર વપરાય છે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Dumpers are compact off-road vehicles with a shorter wheelbase designed for carrying bulk material on construction sites, while dump trucks are larger road-going trucks.\n\nડમ્પરનો વ્હીલબેઝ ટૂંકો હોય છે અને તે સાઇટ પર ઓફ-રોડ કામ માટે વપરાય છે, જ્યારે ડમ્પ ટ્રક લાંબા અંતરના રોડ ટ્રાન્સપોર્ટ માટે વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026126,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "In an air-standard Otto cycle with compression ratio r = 10, inlet conditions are 100 kPa and 27 °C (R = 0.287 kJ/kg·K). Heat added is 1500 kJ/kg and heat rejected is 700 kJ/kg. What is the Mean Effective Pressure (MEP)?",
+    "gujaratiQuestion": "10 નો કોમ્પ્રેશન રેશિયો ધરાવતી ઓટો સાયકલમાં પ્રારંભિક દબાણ 100 kPa અને તાપમાન 27 °C છે. ઉષ્મા ઉમેરણ 1500 kJ/kg અને ઉષ્મા નિકાલ 700 kJ/kg છે. મીન ઇફેક્ટિવ પ્રેશર (MEP) કેટલું હશે?",
+    "options": [
+      "800 kPa",
+      "929 kPa",
+      "1032 kPa",
+      "1150 kPa"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "v₁ = RT₁/P₁ = (0.287 × 300)/100 = 0.861 m³/kg. Swept volume v_s = v₁(1 − 1/r) = 0.861 × 0.9 = 0.7749 m³/kg. W_net = 1500 − 700 = 800 kJ/kg. MEP = W_net / v_s = 800 / 0.7749 ≈ 1032.4 kPa.\n\nv₁ = 0.861 m³/kg, સ્વેપ્ટ વોલ્યુમ v_s = 0.7749 m³/kg. MEP = (1500 − 700) / 0.7749 ≈ 1032 kPa.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026127,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "An air-standard Diesel cycle consists of:",
+    "gujaratiQuestion": "એર-સ્ટાન્ડર્ડ ડીઝલ સાયકલમાં કઈ પ્રક્રિયાઓનો સમાવેશ થાય છે?",
+    "options": [
+      "One constant pressure, one constant volume, and two isentropic processes (એક અચળ દબાણ, એક અચળ કદ અને બે આઇસેન્ટ્રોપિક પ્રક્રિયાઓ)",
+      "Two constant volume and two isentropic processes (બે અચળ કદ અને બે આઇસેન્ટ્રોપિક પ્રક્રિયાઓ)",
+      "One constant pressure, one constant volume, and two isothermal processes (એક અચળ દબાણ, એક અચળ કદ અને બે આઇસોથર્મલ પ્રક્રિયાઓ)",
+      "Two constant pressure and two isothermal processes (બે અચળ દબાણ અને બે આઇસોથર્મલ પ્રક્રિયાઓ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Diesel cycle comprises isentropic compression, constant-pressure heat addition, isentropic expansion, and constant-volume heat rejection.\n\nડીઝલ સાયકલમાં 1 અચળ દબાણ (ઉષ્મા ઉમેરણ), 1 અચળ કદ (ઉષ્મા નિકાલ) અને 2 આઇસેન્ટ્રોપિક પ્રક્રિયાઓ હોય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026128,
+    "subject": "I.C. Engines",
+    "subTopic": "Engine Cycles & Performance",
+    "question": "The primary function of a muffler (silencer) in an automobile is to:",
+    "gujaratiQuestion": "વાહનમાં મફલર (સાઇલેન્સર) નું મુખ્ય કાર્ય શું છે?",
+    "options": [
+      "Increase engine power (એન્જિનનો પાવર વધારવો)",
+      "Reduce loud exhaust noise (એક્ઝોસ્ટનો મોટો અવાજ ઘટાડવો)",
+      "Filter intake air (ઇન્ટેક હવાને ફિલ્ટર કરવી)",
+      "Cool the engine oil (એન્જિન ઓઇલને ઠંડું કરવું)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A muffler dampens acoustic pressure pulsations in exhaust gases to reduce exhaust noise.\n\nમફલરનું મુખ્ય કાર્ય એક્ઝોસ્ટ વાયુઓના કારણે થતો મોટો અવાજ ઘટાડવાનું છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026129,
+    "subject": "I.C. Engines",
+    "subTopic": "Engine Cycles & Performance",
+    "question": "Consider the following statements regarding toe-in and toe-out:\n1. Toe-in and toe-out are related to engine alignment.\n2. Toe-in ensures parallel rolling of front wheels during straight-ahead motion.\n3. While moving on a curve, the inner wheel turns (toes out) more than the outer wheel.\nWhich statements are correct?",
+    "gujaratiQuestion": "ટો-ઇન અને ટો-આઉટ વિશે નીચેના વિધાનો તપાસો:\n1. ટો-ઇન અને ટો-આઉટ એન્જિન એલાઇનમેન્ટ સાથે સંબંધિત છે.\n2. ટો-ઇન સીધી ગતિ દરમિયાન આગળના પૈડાંનું સમાંતર રોલિંગ સુનિશ્ચિત કરે છે.\n3. વળાંક પર અંદરનું પૈડું બહારના પૈડાં કરતાં વધુ વળે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Toe-in and toe-out belong to wheel/steering alignment (not engine alignment); statements 2 and 3 are correct.\n\nટો-ઇન અને ટો-આઉટ વ્હીલ એલાઇનમેન્ટ સાથે સંબંધિત છે (એન્જિન સાથે નહીં); તેથી વિધાન 2 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026130,
+    "subject": "I.C. Engines",
+    "subTopic": "Combustion Stages & Combustion Chambers",
+    "question": "Consider the following statements regarding emission measuring instruments:\n1. Non-Dispersive Infrared (NDIR) analyser is used for measuring fuel consumption in IC engines.\n2. NDIR analyser is used for measuring exhaust emissions (like CO, CO₂) in IC engines.\n3. Flame Ionisation Detector (FID) is used for measuring unburnt hydrocarbon exhaust emissions.\nWhich statements are correct?",
+    "gujaratiQuestion": "એમિશન માપવાના સાધનો વિશે નીચેના વિધાનો તપાસો:\n1. NDIR એનાલાઇઝર IC એન્જિનમાં બળતણનો વપરાશ માપવા વપરાય છે.\n2. NDIR એનાલાઇઝર IC એન્જિનના એક્ઝોસ્ટ એમિશન માપવા વપરાય છે.\n3. ફ્લેમ આયોનાઇઝેશન ડિટેક્ટર (FID) એક્ઝોસ્ટ એમિશન (હાઇડ્રોકાર્બન) માપવા વપરાય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "NDIR measures CO/CO₂ and FID measures unburnt hydrocarbons (HC) in engine exhaust; NDIR does not measure fuel consumption.\n\nNDIR અને FID બંને એક્ઝોસ્ટ એમિશન માપવા વપરાય છે; તેથી વિધાન 2 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026131,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "What is the air-standard thermal efficiency of a Diesel cycle having a compression ratio r = 11, cut-off ratio ρ = 1.6, and γ = 1.4?",
+    "gujaratiQuestion": "કોમ્પ્રેશન રેશિયો r = 11, કટ-ઓફ રેશિયો ρ = 1.6 અને γ = 1.4 ધરાવતી ડીઝલ સાયકલની એર-સ્ટાન્ડર્ડ થર્મલ કાર્યક્ષમતા કેટલી હશે?",
+    "options": [
+      "50%",
+      "57%",
+      "62%",
+      "68%"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "η_diesel = 1 − [1 / r^(γ−1)] × [(ρ^γ − 1) / (γ(ρ − 1))] = 1 − [1 / 11^0.4] × [(1.6^1.4 − 1) / (1.4 × 0.6)] ≈ 57.4% (≈ 57%).\n\nડીઝલ સાયકલના સૂત્રમાં r = 11, ρ = 1.6 અને γ = 1.4 મૂકતાં કાર્યક્ષમતા આશરે 57% મળે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026132,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "A 6-cylinder, 4-stroke diesel engine develops 89 kW at 2500 rpm with a brake specific fuel consumption (BSFC) of 245 g/kWh. What is the fuel consumption per cycle per cylinder?",
+    "gujaratiQuestion": "6-સિલિન્ડર, 4-સ્ટ્રોક ડીઝલ એન્જિન 2500 rpm પર 89 kW પાવર ઉત્પન્ન કરે છે અને તેનું BSFC 245 g/kWh છે. પ્રતિ સાયકલ પ્રતિ સિલિન્ડર બળતણનો વપરાશ કેટલો હશે?",
+    "options": [
+      "0.0242 g",
+      "0.0485 g",
+      "0.0970 g",
+      "0.2910 g"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Fuel per min = (245 × 89) / 60 = 363.42 g/min. Cycles per min for 6 cylinders (4-stroke) = 6 × (2500/2) = 7500. Fuel per cycle per cylinder = 363.42 / 7500 ≈ 0.0485 g.\n\nપ્રતિ મિનિટ બળતણ = (245×89)/60 = 363.42 g/min. કુલ સાયકલ/મિનિટ = 6 × (2500/2) = 7500. વપરાશ = 363.42 / 7500 ≈ 0.0485 g.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026133,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "Consider the following statements regarding the Morse test:\n1. Morse test is used to determine the friction power (and indicated power) of an engine.\n2. Morse test is applicable only to diesel engines.\n3. Morse test is applicable to multi-cylinder engines.\nWhich statements are correct?",
+    "gujaratiQuestion": "મોર્સ ટેસ્ટ (Morse test) વિશે નીચેના વિધાનો તપાસો:\n1. મોર્સ ટેસ્ટ એન્જિનનો ફ્રિક્શન પાવર શોધવા માટે વપરાય છે.\n2. મોર્સ ટેસ્ટ ફક્ત ડીઝલ એન્જિન માટે જ લાગુ પડે છે.\n3. મોર્સ ટેસ્ટ મલ્ટી-સિલિન્ડર એન્જિન માટે લાગુ પડે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Morse test determines indicated/friction power of multi-cylinder SI (petrol) and CI (diesel) engines by cutting off one cylinder at a time.\n\nમોર્સ ટેસ્ટ મલ્ટી-સિલિન્ડર પેટ્રોલ અને ડીઝલ બંને એન્જિનના ફ્રિક્શન પાવર માપવા વપરાય છે; તેથી 1 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026134,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "Consider the following statements regarding Octane number:\n1. Octane number is a measure of anti-knock quality of diesel fuel in CI engines.\n2. Iso-octane and n-heptane are the two reference fuels used to define octane number.\n3. Iso-octane is assigned an octane number of 100.\n4. n-heptane is assigned an octane number of 0.\n5. A fuel with octane number 90 behaves like a mixture of 10% iso-octane and 90% n-heptane.\nWhich statements are correct?",
+    "gujaratiQuestion": "ઓક્ટેન નંબર વિશે નીચેના વિધાનો તપાસો:\n1. ઓક્ટેન નંબર CI એન્જિનમાં ડીઝલ બળતણની એન્ટિ-નોક ગુણવત્તાનું માપ છે.\n2. આઇસો-ઓક્ટેન અને n-હેપ્ટેન બે રેફરન્સ બળતણ છે.\n3. આઇસો-ઓક્ટેનનો ઓક્ટેન નંબર 100 ગણવામાં આવે છે.\n4. n-હેપ્ટેનનો ઓક્ટેન નંબર 0 ગણવામાં આવે છે.\n5. 90 ઓક્ટેન નંબર એટલે 10% આઇસો-ઓક્ટેન અને 90% n-હેપ્ટેનનું મિશ્રણ.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1, 2 and 3 (1, 2 અને 3)",
+      "2, 3 and 4 (2, 3 અને 4)",
+      "2, 3, 4 and 5 (2, 3, 4 અને 5)",
+      "1, 3 and 4 (1, 3 અને 4)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Octane number measures anti-knock quality of petrol (SI engines), not diesel. A 90 octane fuel matches 90% iso-octane and 10% n-heptane. Thus 2, 3, and 4 are correct.\n\nઓક્ટેન નંબર પેટ્રોલ (SI એન્જિન) માટે હોય છે અને 90 ઓક્ટેન એટલે 90% આઇસો-ઓક્ટેન; તેથી ફક્ત 2, 3 અને 4 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024211,
+    "subject": "I.C. Engines",
+    "subTopic": "Ignition, Lubrication & Cooling Systems",
+    "question": "The two common types of radiator cores used in IC engine water-cooling systems are:",
+    "gujaratiQuestion": "IC એન્જિનની વોટર-કૂલિંગ સિસ્ટમમાં વપરાતા રેડિયેટર કોરના બે મુખ્ય પ્રકારો કયા છે?",
+    "options": [
+      "Rotating core and cellular core (રોટેટિંગ કોર અને સેલ્યુલર કોર)",
+      "Tubular core and reciprocating core (ટ્યુબ્યુલર કોર અને રેસીપ્રોકેટિંગ કોર)",
+      "Reciprocating core and rotating core (રેસીપ્રોકેટિંગ કોર અને રોટેટિંગ કોર)",
+      "Tubular core and cellular core (ટ્યુબ્યુલર કોર અને સેલ્યુલર કોર)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Automotive radiators are mainly constructed with either a tubular core or a cellular (honeycomb) core.\n\nIC એન્જિનના રેડિયેટરમાં મુખ્યત્વે ટ્યુબ્યુલર કોર અને સેલ્યુલર કોર વપરાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024218,
+    "subject": "I.C. Engines",
+    "subTopic": "Ignition, Lubrication & Cooling Systems",
+    "question": "In a thermo-syphon water cooling system of an IC engine, water circulation occurs due to:",
+    "gujaratiQuestion": "IC એન્જિનની થર્મો-સાયફન વોટર કૂલિંગ સિસ્ટમમાં પાણીનું પરિભ્રમણ શાના કારણે થાય છે?",
+    "options": [
+      "Centrifugal water pump (સેન્ટ્રીફ્યુગલ વોટર પંપ દ્વારા)",
+      "Density difference between hot and cold water (no pump is used) (ગરમ અને ઠંડા પાણીની ઘનતાના તફાવતના કારણે (પંપ વગર))",
+      "Air blower pressure (એર બ્લોઅરના દબાણથી)",
+      "Gear pump (ગિયર પંપ દ્વારા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Thermo-syphon cooling relies purely on natural convection (buoyancy due to density difference between heated water in the jacket and cooled water in the radiator), without any pump.\n\nથર્મો-સાયફન સિસ્ટમમાં કોઈ પંપ હોતો નથી; ગરમ અને ઠંડા પાણીની ઘનતાના તફાવતથી કુદરતી પરિભ્રમણ થાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024236,
+    "subject": "I.C. Engines",
+    "subTopic": "Engine Cycles & Performance",
+    "question": "Which of the following fuel/lubricant property definitions is CORRECT?\n1. Flash point — Lowest temperature at which oil gives off ignitable vapours\n2. Pour point — Lowest temperature at which lubricant is still able to flow\n3. Fire point — Lowest temperature at which oil vapours catch fire and continue burning",
+    "gujaratiQuestion": "બળતણ/લુબ્રિકન્ટના ગુણધર્મોની નીચેનામાંથી કઈ વ્યાખ્યાઓ સાચી છે?\n1. ફ્લેશ પોઇન્ટ — લઘુતમ તાપમાન જ્યાં તેલમાંથી જ્વલનશીલ વરાળ નીકળે છે\n2. પોર પોઇન્ટ — લઘુતમ તાપમાન જ્યાં સુધી લુબ્રિકન્ટ વહી શકે છે\n3. ફાયર પોઇન્ટ — તાપમાન જ્યાં વરાળ સળગી ઊઠે છે અને સતત બળે છે",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "All three definitions of flash point, pour point, and fire point are standard and accurate.\n\nફ્લેશ પોઇન્ટ, પોર પોઇન્ટ અને ફાયર પોઇન્ટની ત્રણેય વ્યાખ્યાઓ સાચી છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024252,
+    "subject": "I.C. Engines",
+    "subTopic": "Testing & Performance of IC Engines",
+    "question": "In an actual four-stroke petrol engine valve timing diagram, which sequence is CORRECT?\n1. Exhaust valve opens — Before BDC\n2. Exhaust valve closes — After TDC\n3. Inlet valve opens — Before TDC",
+    "gujaratiQuestion": "વાસ્તવિક ફોર-સ્ટ્રોક પેટ્રોલ એન્જિનના વાલ્વ ટાઇમિંગ ડાયાગ્રામ મુજબ કઈ જોડીઓ સાચી છે?\n1. એક્ઝોસ્ટ વાલ્વ ખુલે છે — BDC પહેલાં\n2. એક્ઝોસ્ટ વાલ્વ બંધ થાય છે — TDC પછી\n3. ઇનલેટ વાલ્વ ખુલે છે — TDC પહેલાં",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "To minimise pumping loss and improve scavenging and volumetric efficiency, EVO occurs before BDC, EVC after TDC, and IVO before TDC.\n\nપમ્પિંગ લોસ ઘટાડવા અને સ્કેવેન્જિંગ સુધારવા ત્રણેય વાલ્વ ટાઇમિંગ સાચા છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024254,
+    "subject": "I.C. Engines",
+    "subTopic": "Testing & Performance of IC Engines",
+    "question": "Which of the following is the correct relation between Brake Power (BP), Indicated Power (IP), and Friction Power (FP) of an IC engine?",
+    "gujaratiQuestion": "IC એન્જિનના બ્રેક પાવર (BP), ઇન્ડિકેટેડ પાવર (IP) અને ફ્રિક્શન પાવર (FP) વચ્ચેનો સાચો સંબંધ કયો છે?",
+    "options": [
+      "BP = IP + FP",
+      "IP = BP − FP",
+      "BP = IP − FP",
+      "FP = BP + IP"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Brake power available at the crankshaft equals Indicated power developed in the cylinder minus Friction power lost: BP = IP − FP.\n\nક્રેન્કશાફ્ટ પર મળતો બ્રેક પાવર = ઇન્ડિકેટેડ પાવર − ફ્રિક્શન પાવર (BP = IP − FP).",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025214,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "What does Mean Effective Pressure (MEP) indicate in IC engine performance?",
+    "gujaratiQuestion": "IC એન્જિનના પ્રદર્શનમાં મીન ઇફેક્ટિવ પ્રેશર (MEP) શું દર્શાવે છે?",
+    "options": [
+      "Peak injection pressure of fuel (બળતણનું મહત્તમ ઇન્જેક્શન દબાણ)",
+      "The hypothetical constant average pressure acting on the piston during the power stroke that would produce the same net work output (પિસ્ટન પર લાગતું કાલ્પનિક સરેરાશ અચળ દબાણ જે સમાન નેટ વર્ક આઉટપુટ ઉત્પન્ન કરે)",
+      "Atmospheric intake pressure (વાતાવરણીય ઇન્ટેક દબાણ)",
+      "Exhaust manifold back pressure (એક્ઝોસ્ટ મેનીફોલ્ડનું બેક પ્રેશર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "MEP = Net work output per cycle / Swept volume, representing an equivalent constant average pressure on the piston.\n\nMEP = પ્રતિ સાયકલ નેટ વર્ક / સ્વેપ્ટ વોલ્યુમ, જે પિસ્ટન પર લાગતું સરેરાશ અસરકારક દબાણ દર્શાવે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025215,
+    "subject": "I.C. Engines",
+    "subTopic": "Carburettor, Port Fuel Injection & Direct Injection",
+    "question": "Classifying IC engines into 'carburettor engines' and 'fuel-injection engines' is based on:",
+    "gujaratiQuestion": "IC એન્જિનનું 'કાર્બ્યુરેટર એન્જિન' અને 'ફ્યુઅલ-ઇન્જેક્શન એન્જિન' માં વર્ગીકરણ શાના આધારે કરવામાં આવે છે?",
+    "options": [
+      "Engine speed (એન્જિનની ઝડપ)",
+      "Cooling system (કૂલિંગ સિસ્ટમ)",
+      "Number of cylinders (સિલિન્ડરની સંખ્યા)",
+      "Method of fuel supply / injection (બળતણ પુરવઠા / ઇન્જેક્શનની પદ્ધતિ)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Carburettor vs. injection classification is based on how fuel is metered and supplied into the engine.\n\nઆ વર્ગીકરણ એન્જિનમાં બળતણ પૂરું પાડવાની પદ્ધતિ (method of fuel injection/supply) પર આધારિત છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025216,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "The air-standard thermal efficiency of an Otto cycle is a function of:",
+    "gujaratiQuestion": "ઓટો સાયકલની એર-સ્ટાન્ડર્ડ થર્મલ કાર્યક્ષમતા શાનું વિધેય (function) છે?",
+    "options": [
+      "Compression ratio only (ફક્ત કોમ્પ્રેશન રેશિયો)",
+      "Cut-off ratio only (ફક્ત કટ-ઓફ રેશિયો)",
+      "Inlet pressure and temperature (ઇનલેટ દબાણ અને તાપમાન)",
+      "Compression ratio and ratio of specific heats (γ) (કોમ્પ્રેશન રેશિયો અને વિશિષ્ટ ઉષ્માઓનો ગુણોત્તર (γ))"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "η_otto = 1 − 1 / r^(γ−1), which depends only on compression ratio (r) and specific heat ratio (γ).\n\nη_otto = 1 − 1/r^(γ−1), જે ફક્ત કોમ્પ્રેશન રેશિયો (r) અને γ પર આધાર રાખે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025217,
+    "subject": "I.C. Engines",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "What is the effect of increasing compression ratio (r) on the air-standard efficiency of Otto and Diesel cycles?",
+    "gujaratiQuestion": "કોમ્પ્રેશન રેશિયો (r) વધારવાથી ઓટો અને ડીઝલ સાયકલની એર-સ્ટાન્ડર્ડ કાર્યક્ષમતા પર શું અસર થાય છે?",
+    "options": [
+      "No effect on efficiency (કાર્યક્ષમતા પર કોઈ અસર થતી નથી)",
+      "Increases in Otto cycle but decreases in Diesel cycle (ઓટો સાયકલમાં વધે અને ડીઝલમાં ઘટે)",
+      "Higher compression ratio leads to higher thermal efficiency in both cycles (વધુ કોમ્પ્રેશન રેશિયોથી બંને સાયકલમાં થર્મલ કાર્યક્ષમતા વધે છે)",
+      "Decreases in both cycles (બંને સાયકલમાં ઘટે છે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In both Otto and Diesel cycles (for fixed cut-off ratio), increasing compression ratio increases the air-standard thermal efficiency.\n\nઓટો અને ડીઝલ બંને સાયકલમાં કોમ્પ્રેશન રેશિયો વધારવાથી થર્મલ કાર્યક્ષમતા વધે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025218,
+    "subject": "I.C. Engines",
+    "subTopic": "Engine Cycles & Performance",
+    "question": "In a two-stroke petrol engine, the inlet port is normally opened by the piston:",
+    "gujaratiQuestion": "ટુ-સ્ટ્રોક પેટ્રોલ એન્જિનમાં પિસ્ટન દ્વારા ઇનલેટ પોર્ટ સામાન્ય રીતે ક્યારે ખુલે છે?",
+    "options": [
+      "45° to 55° before TDC (TDC થી 45° થી 55° પહેલાં)",
+      "At BDC exactly (બરાબર BDC પર)",
+      "45° to 55° after BDC (BDC થી 45° થી 55° પછી)",
+      "90° after TDC (TDC થી 90° પછી)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "In a standard two-stroke port timing diagram (R.K. Rajput), the inlet port into the crankcase opens about 45°–55° before TDC as the piston moves upward.\n\nટુ-સ્ટ્રોક પોર્ટ ટાઇમિંગ ડાયાગ્રામ મુજબ પિસ્ટન ઉપર જતી વખતે ઇનલેટ પોર્ટ TDC થી આશરે 45°–55° પહેલાં ખુલે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025219,
+    "subject": "I.C. Engines",
+    "subTopic": "Carburettor, Port Fuel Injection & Direct Injection",
+    "question": "Which of the following best describes the primary function of a carburettor?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું કાર્બ્યુરેટરના મુખ્ય કાર્યનું સાચું વર્ણન કરે છે?",
+    "options": [
+      "To electronically inject diesel into the cylinder (સિલિન્ડરમાં ઇલેક્ટ્રોનિકલી ડીઝલ ઇન્જેક્ટ કરવું)",
+      "To compress the air-fuel mixture (હવા-બળતણ મિશ્રણને દબાવવું)",
+      "To atomise and mix petrol with air in the proper ratio (પેટ્રોલનું એટમાઇઝેશન કરી હવા સાથે યોગ્ય પ્રમાણમાં મિશ્રણ બનાવવું)",
+      "To ignite the air-fuel mixture (મિશ્રણને સળગાવવું)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "A carburettor meters, atomises, and mixes petrol with incoming air in the required air-fuel ratio for SI engines.\n\nકાર્બ્યુરેટરનું મુખ્ય કાર્ય પેટ્રોલનું એટમાઇઝેશન કરી હવા સાથે યોગ્ય પ્રમાણમાં મિશ્રણ તૈયાર કરવાનું છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025220,
+    "subject": "I.C. Engines",
+    "subTopic": "Engine Cycles & Performance",
+    "question": "In a four-stroke engine, why does the exhaust valve open before the piston reaches BDC?",
+    "gujaratiQuestion": "ફોર-સ્ટ્રોક એન્જિનમાં પિસ્ટન BDC પર પહોંચે તે પહેલાં એક્ઝોસ્ટ વાલ્વ કેમ ખુલી જાય છે?",
+    "options": [
+      "To atomise fuel (બળતણનું એટમાઇઝેશન કરવા)",
+      "To allow blowdown of exhaust gases and reduce pumping loss during the exhaust stroke (એક્ઝોસ્ટ વાયુઓનો બ્લોડાઉન થવા દેવા અને એક્ઝોસ્ટ સ્ટ્રોક દરમિયાન પમ્પિંગ લોસ ઘટાડવા)",
+      "To increase compression ratio (કોમ્પ્રેશન રેશિયો વધારવા)",
+      "To cool the spark plug (સ્પાર્ક પ્લગને ઠંડો કરવા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Opening the exhaust valve 40°–50° before BDC lets high-pressure exhaust gases escape rapidly, lowering cylinder pressure near BDC and reducing pumping work (V. Ganesan).\n\nBDC પહેલાં એક્ઝોસ્ટ વાલ્વ ખુલવાથી ઊંચા દબાણના વાયુઓ ઝડપથી બહાર નીકળી જાય છે અને પમ્પિંગ લોસ ઘટે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025221,
+    "subject": "I.C. Engines",
+    "subTopic": "Carburettor, Port Fuel Injection & Direct Injection",
+    "question": "Which of the following is NOT a requirement of an ignition system in a Spark Ignition (SI) engine?",
+    "gujaratiQuestion": "સ્પાર્ક ઇગ્નિશન (SI) એન્જિનમાં ઇગ્નિશન સિસ્ટમની નીચેનામાંથી કઈ જરૂરિયાત નથી?",
+    "options": [
+      "Generating sufficient high voltage to jump the spark plug gap (સ્પાર્ક પ્લગ ગેપમાં તણખો કરવા પૂરતો ઊંચો વોલ્ટેજ ઉત્પન્ન કરવો)",
+      "Timing the spark accurately near the end of compression stroke (કોમ્પ્રેશન સ્ટ્રોકના અંતે ચોક્કસ સમયે સ્પાર્ક આપવો)",
+      "Maintaining consistent spark across engine speeds (બધી ઝડપે સુસંગત સ્પાર્ક જાળવવો)",
+      "Mixing air and fuel in the intake manifold (ઇન્ટેક મેનીફોલ્ડમાં હવા અને બળતણનું મિશ્રણ કરવું)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Air-fuel mixing is the job of the fuel induction system (carburettor/MPFI), not the ignition system.\n\nહવા અને બળતણનું મિશ્રણ કરવું એ કાર્બ્યુરેટર/ફ્યુઅલ સિસ્ટમનું કામ છે, ઇગ્નિશન સિસ્ટમનું નહીં.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025222,
+    "subject": "I.C. Engines",
+    "subTopic": "Testing & Performance of IC Engines",
+    "question": "How does Indicated Power (IP) differ from Brake Power (BP) in an IC engine?",
+    "gujaratiQuestion": "IC એન્જિનમાં ઇન્ડિકેટેડ પાવર (IP) અને બ્રેક પાવર (BP) વચ્ચે શું તફાવત છે?",
+    "options": [
+      "IP is measured at the output shaft while BP is inside the cylinder (IP આઉટપુટ શાફ્ટ પર અને BP સિલિન્ડરની અંદર મપાય છે)",
+      "IP is developed inside the combustion chamber from gas pressure, whereas BP is the net power available at the crankshaft after friction losses (IP કમ્બશન ચેમ્બરમાં ગેસના દબાણથી ઉત્પન્ન થાય છે, જ્યારે BP ઘર્ષણ નુકસાન બાદ ક્રેન્કશાફ્ટ પર મળતો નેટ પાવર છે)",
+      "BP is always greater than IP (BP હંમેશા IP કરતાં વધુ હોય છે)",
+      "IP and BP are identical in all real engines (બધા વાસ્તવિક એન્જિનમાં IP અને BP સરખા હોય છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Indicated power is total power generated inside the cylinder; Brake power is useful shaft power after subtracting mechanical/friction losses (BP = IP − FP).\n\nIP સિલિન્ડરમાં ઉત્પન્ન થતો કુલ પાવર છે, જ્યારે ઘર્ષણ નુકસાન બાદ ક્રેન્કશાફ્ટ પર મળતો ઉપયોગી પાવર BP છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 704001,
+    "subject": "I.C. Engines",
+    "subTopic": "Combustion in SI & CI Engines",
+    "question": "Why does a CI (diesel) engine operate with an overall lean air-fuel mixture even at full load?",
+    "gujaratiQuestion": "CI (ડીઝલ) એન્જિન પૂર્ણ લોડ (full load) પર પણ હંમેશા લીન (lean) એર-ફ્યુઅલ મિશ્રણ પર કેમ ચાલે છે?",
+    "options": [
+      "To prevent spark plug fouling (સ્પાર્ક પ્લગ ખરાબ થતો અટકાવવા)",
+      "Because fuel is injected directly into compressed air and excess air is needed for complete smoke-free combustion (કારણ કે બળતણ સીધું દબાયેલી હવામાં ઇન્જેક્ટ થાય છે અને ધુમાડા રહિત સંપૂર્ણ દહન માટે વધારાની હવા જરૂરી છે)",
+      "Because diesel cannot burn in stoichiometric air (કારણ કે ડીઝલ સ્ટોઇકિયોમેટ્રિક હવામાં બળી શકતું નથી)",
+      "To reduce compression ratio (કોમ્પ્રેશન રેશિયો ઘટાડવા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "CI engines have heterogeneous combustion; excess air (A/F ~ 18:1 to 70:1) is required to ensure every fuel droplet finds oxygen and burns without black smoke.\n\nCI એન્જિનમાં હેટરોજીનિયસ દહન હોવાથી દરેક બળતણના કણને ઓક્સિજન મળી રહે અને કાળો ધુમાડો ન થાય તે માટે વધારાની હવા જરૂરી છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704002,
+    "subject": "I.C. Engines",
+    "subTopic": "Abnormal Combustion (Knocking & Detonation)",
+    "question": "Which of the following changes will REDUCE knocking in an SI (petrol) engine?",
+    "gujaratiQuestion": "નીચેનામાંથી કયો ફેરફાર SI (પેટ્રોલ) એન્જિનમાં નોકિંગ (Knocking) ઘટાડશે?",
+    "options": [
+      "Increasing compression ratio (કોમ્પ્રેશન રેશિયો વધારવો)",
+      "Advancing spark timing excessively (સ્પાર્ક ટાઇમિંગ વધુ પડતું એડવાન્સ કરવું)",
+      "Using a fuel with higher octane number and shortening flame travel distance (ઊંચા ઓક્ટેન નંબરવાળું બળતણ વાપરવું અને ફ્લેમ ટ્રાવેલનું અંતર ઘટાડવું)",
+      "Increasing intake air temperature (ઇન્ટેક હવાનું તાપમાન વધારવું)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Higher octane fuel resists auto-ignition, and shorter flame travel (central spark plug, smaller bore) prevents end-gas from auto-igniting before the flame front arrives.\n\nઊંચો ઓક્ટેન નંબર સ્વયં-પ્રજ્વલન અટકાવે છે અને ટૂંકું ફ્લેમ ટ્રાવેલ અંતર એન્ડ-ગેસને નોકિંગ થતાં પહેલાં બાળી નાખે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704003,
+    "subject": "I.C. Engines",
+    "subTopic": "Abnormal Combustion (Knocking & Detonation)",
+    "question": "In a CI (diesel) engine, knocking is primarily caused by:",
+    "gujaratiQuestion": "CI (ડીઝલ) એન્જિનમાં નોકિંગ મુખ્યત્વે શાના કારણે થાય છે?",
+    "options": [
+      "Very short ignition delay (ખૂબ ટૂંકા ઇગ્નિશન ડિલેના કારણે)",
+      "Long ignition delay causing sudden uncontrolled burning of accumulated fuel (લાંબા ઇગ્નિશન ડિલેના કારણે જમા થયેલા બળતણનું અચાનક અનિયંત્રિત દહન થવાથી)",
+      "High cetane number fuel (ઊંચા સિટેન નંબરના બળતણથી)",
+      "High compression ratio (ઊંચા કોમ્પ્રેશન રેશિયોથી)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Unlike SI engines, diesel knock occurs at the start of combustion due to a long ignition delay allowing too much fuel to accumulate before igniting all at once.\n\nડીઝલ એન્જિનમાં લાંબા ઇગ્નિશન ડિલેના કારણે વધુ બળતણ જમા થઈને એકસાથે સળગે છે, જેનાથી નોકિંગ થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704004,
+    "subject": "I.C. Engines",
+    "subTopic": "Carburettor, Port Fuel Injection & Direct Injection",
+    "question": "What is the main purpose of the choke valve in a simple carburettor?",
+    "gujaratiQuestion": "સાદા કાર્બ્યુરેટરમાં ચોક વાલ્વ (Choke valve) નો મુખ્ય ઉદ્દેશ્ય શું છે?",
+    "options": [
+      "To supply a lean mixture during cruising (ક્રૂઝિંગ દરમિયાન લીન મિશ્રણ આપવા)",
+      "To supply a rich air-fuel mixture during cold starting (કોલ્ડ સ્ટાર્ટિંગ (ઠંડા એન્જિનને ચાલુ કરવા) વખતે રિચ એર-ફ્યુઅલ મિશ્રણ પૂરું પાડવા)",
+      "To cut off fuel during idling (આઇડલિંગ દરમિયાન બળતણ બંધ કરવા)",
+      "To increase engine speed at full throttle (ફુલ થ્રોટલ પર ઝડપ વધારવા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Closing the choke restricts air entry, creating high vacuum at the venturi to draw extra fuel (rich mixture ~ 3:1 to 9:1) for cold starting.\n\nચોક વાલ્વ હવાનો પ્રવાહ ઘટાડીને વધુ બળતણ ખેંચે છે, જેનાથી ઠંડા એન્જિનને ચાલુ કરવા રિચ મિશ્રણ મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704005,
+    "subject": "I.C. Engines",
+    "subTopic": "Ignition, Lubrication & Cooling Systems",
+    "question": "In a battery ignition system of an SI engine, what is the main function of the condenser (capacitor) connected across the contact breaker points?",
+    "gujaratiQuestion": "SI એન્જિનની બેટરી ઇગ્નિશન સિસ્ટમમાં કોન્ટેક્ટ બ્રેકર પોઇન્ટ્સની સમાંતર જોડેલા કન્ડેન્સર (કેપેસિટર) નું મુખ્ય કાર્ય શું છે?",
+    "options": [
+      "To store fuel (બળતણ સંગ્રહવા)",
+      "To prevent arcing/pitting across breaker points and aid rapid collapse of magnetic field (બ્રેકર પોઇન્ટ્સ પર તણખા (arcing) અટકાવવા અને ચુંબકીય ક્ષેત્રને ઝડપથી ઘટાડવામાં મદદ કરવા)",
+      "To charge the battery (બેટરી ચાર્જ કરવા)",
+      "To cool the ignition coil (ઇગ્નિશન કોઈલ ઠંડી કરવા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "The condenser absorbs self-induced current when breaker points open, preventing arcing/burning of points and causing a sharp magnetic collapse for high secondary voltage.\n\nકન્ડેન્સર બ્રેકર પોઇન્ટ્સ પર થતા આર્કિંગને રોકે છે અને સેકન્ડરી કોઈલમાં ઊંચો વોલ્ટેજ ઉત્પન્ન કરવામાં મદદ કરે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704006,
+    "subject": "I.C. Engines",
+    "subTopic": "Engine Emissions & Emission Control",
+    "question": "A three-way catalytic converter in a petrol vehicle simultaneously reduces which three major exhaust pollutants?",
+    "gujaratiQuestion": "પેટ્રોલ વાહનમાં થ્રી-વે કેટાલિટિક કન્વર્ટર એકસાથે કયા ત્રણ મુખ્ય પ્રદૂષકોને ઘટાડે છે?",
+    "options": [
+      "CO, unburnt HC, and NOx (CO, અનબર્ન્ટ HC અને NOx)",
+      "CO₂, H₂O, and N₂ (CO₂, H₂O અને N₂)",
+      "SO₂, smoke, and lead (SO₂, ધુમાડો અને લેડ)",
+      "O₂, CO₂, and particulate matter (O₂, CO₂ અને રજકણો)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A three-way catalytic converter oxidises CO to CO₂ and HC to H₂O/CO₂, while reducing NOx to N₂ and O₂.\n\nથ્રી-વે કેટાલિટિક કન્વર્ટર CO, અનબર્ન્ટ હાઇડ્રોકાર્બન (HC) અને નાઇટ્રોજન ઓક્સાઇડ (NOx) ને ઘટાડે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704007,
+    "subject": "I.C. Engines",
+    "subTopic": "Advanced IC Engine Concepts",
+    "question": "What is the primary purpose of Exhaust Gas Recirculation (EGR) in modern IC engines?",
+    "gujaratiQuestion": "આધુનિક IC એન્જિનોમાં એક્ઝોસ્ટ ગેસ રિસર્ક્યુલેશન (EGR) નો મુખ્ય ઉદ્દેશ્ય શું છે?",
+    "options": [
+      "To increase peak combustion temperature (દહનનું મહત્તમ તાપમાન વધારવું)",
+      "To reduce NOx emissions by lowering peak combustion temperature (દહનનું મહત્તમ તાપમાન ઘટાડીને NOx ઉત્સર્જન ઘટાડવું)",
+      "To increase engine power at full load (ફુલ લોડ પર પાવર વધારવો)",
+      "To eliminate the turbocharger (ટર્બોચાર્જર દૂર કરવું)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Recirculating inert exhaust gas into the intake dilutes the charge, lowering peak combustion temperature and sharply reducing thermal NOx formation.\n\nEGR દ્વારા એક્ઝોસ્ટ ગેસને ફરી ઇન્ટેકમાં મોકલવાથી દહનનું તાપમાન ઘટે છે અને NOx ઉત્સર્જનમાં મોટો ઘટાડો થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704008,
+    "subject": "I.C. Engines",
+    "subTopic": "Excavators, Dumpers, Draggers, Cranes & Drilling Rigs (D.R. & D.T.H.)",
+    "question": "In a Down-The-Hole (DTH) drilling rig, where is the pneumatic hammer located?",
+    "gujaratiQuestion": "ડાઉન-ધ-હોલ (DTH) ડ્રિલિંગ રિગમાં ન્યુમેટિક હેમર ક્યાં આવેલું હોય છે?",
+    "options": [
+      "At the top of the drill string above ground (જમીનની ઉપર ડ્રિલ સ્ટ્રિંગની ટોચ પર)",
+      "Directly behind the drill bit at the bottom of the borehole (બોરહોલના તળિયે સીધા ડ્રિલ બિટની પાછળ)",
+      "Inside the operator cabin (ઓપરેટર કેબિનની અંદર)",
+      "Mounted on the crane boom (ક્રેન બૂમ પર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In DTH drilling, the air-driven hammer sits directly behind the bit down inside the hole, eliminating energy loss through long drill rods.\n\nDTH ડ્રિલિંગમાં હેમર સીધું બોરહોલના તળિયે ડ્રિલ બિટની પાછળ હોય છે, જેનાથી ઊર્જાનો વ્યય અટકે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704009,
+    "subject": "I.C. Engines",
+    "subTopic": "Combustion Stages & Combustion Chambers",
+    "question": "In a CI engine, the combustion process is divided into four stages. Which stage immediately follows the ignition delay period?",
+    "gujaratiQuestion": "CI એન્જિનમાં દહન પ્રક્રિયાના ચાર તબક્કામાંથી ઇગ્નિશન ડિલે (ignition delay) પછી તરત જ કયો તબક્કો આવે છે?",
+    "options": [
+      "After-burning (આફ્ટર-બર્નિંગ)",
+      "Period of uncontrolled (rapid) combustion (અનિયંત્રિત (ઝડપી) દહનનો તબક્કો (Uncontrolled combustion))",
+      "Period of controlled combustion (નિયંત્રિત દહનનો તબક્કો)",
+      "Exhaust blowdown (એક્ઝોસ્ટ બ્લોડાઉન)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "The four CI combustion stages are: (1) Ignition delay, (2) Uncontrolled/rapid combustion, (3) Controlled combustion, and (4) After-burning.\n\nCI દહનના ચાર ક્રમિક તબક્કા: (1) ઇગ્નિશન ડિલે, (2) અનિયંત્રિત દહન, (3) નિયંત્રિત દહન અને (4) આફ્ટર-બર્નિંગ.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704010,
+    "subject": "I.C. Engines",
+    "subTopic": "Fuel Supply Systems in SI & CI Engines",
+    "question": "What is the main function of a fuel injection pump (FIP) in a conventional diesel engine?",
+    "gujaratiQuestion": "પરંપરાગત ડીઝલ એન્જિનમાં ફ્યુઅલ ઇન્જેક્શન પંપ (FIP) નું મુખ્ય કાર્ય શું છે?",
+    "options": [
+      "To mix air and diesel in the intake manifold (ઇન્ટેક મેનીફોલ્ડમાં હવા અને ડીઝલ ભેળવવા)",
+      "To meter and deliver diesel at high pressure to the injectors at the exact timing (ચોક્કસ સમયે અને ઊંચા દબાણે માપેલું ડીઝલ ઇન્જેક્ટર સુધી પહોંચાડવું)",
+      "To cool the engine block (એન્જિન બ્લોક ઠંડો કરવો)",
+      "To filter exhaust smoke (એક્ઝોસ્ટ ધુમાડો ગાળવો)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "The FIP accurately meters the fuel quantity according to load and pressurises it for atomised injection at the right crank angle.\n\nFIP લોડ મુજબ ડીઝલનો જથ્થો માપીને ચોક્કસ સમયે ઊંચા દબાણે ઇન્જેક્ટરને પૂરો પાડે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 704011,
     "subject": "I.C. Engines",
     "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "06. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "06. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "What is the key advantage of a CRDI system over a conventional mechanical diesel injection system?",
+    "gujaratiQuestion": "પરંપરાગત મિકેનિકલ ડીઝલ ઇન્જેક્શન સિસ્ટમની સરખામણીમાં CRDI સિસ્ટમનો મુખ્ય ફાયદો કયો છે?",
     "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Injection pressure is independent of engine speed and load, allowing precise ECU-controlled multi-stage injection (ઇન્જેક્શન દબાણ એન્જિનની ઝડપથી સ્વતંત્ર રહે છે અને ECU દ્વારા ચોક્કસ મલ્ટી-સ્ટેજ ઇન્જેક્શન શક્ય બને છે)",
+      "It eliminates the need for a high-pressure pump (તેમાં હાઇ-પ્રેશર પંપની જરૂર નથી)",
+      "It works without electricity (તે વીજળી વગર ચાલે છે)",
+      "It uses a carburettor instead of injectors (તેમાં ઇન્જેક્ટરને બદલે કાર્બ્યુરેટર હોય છે)"
     ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "CRDI maintains constant high rail pressure independent of RPM, enabling ECU-controlled pilot/main/post injections for lower noise, better mileage, and cleaner emissions.\n\nCRDI માં રેલનું દબાણ RPM થી સ્વતંત્ર રહે છે અને ECU દ્વારા ચોક્કસ ઇન્જેક્શન થવાથી અવાજ અને પ્રદૂષણ ઘટે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200122,
+    "id": 704012,
     "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "07. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "07. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Testing & Performance of IC Engines",
+    "question": "If an IC engine develops 40 kW indicated power and 32 kW brake power, what is its mechanical efficiency?",
+    "gujaratiQuestion": "જો એક IC એન્જિન 40 kW ઇન્ડિકેટેડ પાવર અને 32 kW બ્રેક પાવર ઉત્પન્ન કરે છે, તો તેની મિકેનિકલ એફિશિયન્સી કેટલી હશે?",
     "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "70%",
+      "75%",
+      "80%",
+      "85%"
     ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Mechanical efficiency η_mech = (BP / IP) × 100 = (32 / 40) × 100 = 80%.\n\nમિકેનિકલ એફિશિયન્સી = (32 / 40) × 100 = 80%.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200123,
+    "id": 704013,
     "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "08. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "08. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Air-Standard Otto, Diesel & Dual Cycles",
+    "question": "For the same compression ratio and same heat input, which air-standard cycle has the HIGHEST thermal efficiency?",
+    "gujaratiQuestion": "સમાન કોમ્પ્રેશન રેશિયો અને સમાન ઉષ્મા ઉમેરણ માટે કઈ એર-સ્ટાન્ડર્ડ સાયકલની થર્મલ કાર્યક્ષમતા સૌથી વધુ હોય છે?",
     "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Diesel cycle (ડીઝલ સાયકલ)",
+      "Dual cycle (ડ્યુઅલ સાયકલ)",
+      "Otto cycle",
+      "All have equal efficiency (બધી સાયકલની કાર્યક્ષમતા સરખી હોય છે)"
     ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "For the same compression ratio and heat input: η_Otto > η_Dual > η_Diesel. (For same max pressure and heat input, the order reverses: η_Diesel > η_Dual > η_Otto).\n\nસમાન કોમ્પ્રેશન રેશિયો અને ઉષ્મા ઉમેરણ માટે η_Otto > η_Dual > η_Diesel હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200124,
-    "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "09. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "09. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200125,
-    "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "10. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "10. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200126,
-    "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "11. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "11. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200127,
-    "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "12. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "12. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200128,
-    "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "13. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "13. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200129,
-    "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "14. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "14. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200130,
-    "subject": "I.C. Engines",
-    "subTopic": "Common Rail Direct Injection (CRDI)",
-    "question": "15. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "15. Common Rail Direct Injection (CRDI) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Common Rail Direct Injection (CRDI) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Common Rail Direct Injection (CRDI) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Common Rail Direct Injection (CRDI) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Common Rail Direct Injection (CRDI) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Common Rail Direct Injection (CRDI) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200131,
+    "id": 704014,
     "subject": "I.C. Engines",
     "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "02. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "02. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Which type of construction equipment is specifically designed for excavating material below ground level and loading it into dump trucks?",
+    "gujaratiQuestion": "જમીનની સપાટીથી નીચે ખોદકામ કરવા અને માટીને ડમ્પ ટ્રકમાં ભરવા માટે ખાસ કયું બાંધકામ સાધન વપરાય છે?",
     "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Road roller (રોડ રોલર)",
+      "Backhoe / Hydraulic excavator (બેકહો / હાઇડ્રોલિક એક્સકેવેટર)",
+      "Motor grader (મોટર ગ્રેડર)",
+      "Asphalt paver (આસ્ફાલ્ટ પેવર)"
     ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200132,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "03. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "03. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200133,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "04. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "04. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200134,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "05. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "05. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200135,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "06. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "06. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200136,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "07. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "07. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200137,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "08. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "08. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200138,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "09. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "09. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200139,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "10. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "10. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200140,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "11. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "11. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200141,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "12. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "12. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200142,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "13. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "13. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200143,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "14. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "14. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200144,
-    "subject": "I.C. Engines",
-    "subTopic": "Heavy Earth Movers & Construction Equipment",
-    "question": "15. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 14)",
-    "gujaratiQuestion": "15. Heavy Earth Movers & Construction Equipment ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 14)",
-    "options": [
-      "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heavy Earth Movers & Construction Equipment માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heavy Earth Movers & Construction Equipment નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heavy Earth Movers & Construction Equipment માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Heavy Earth Movers & Construction Equipment નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heavy Earth Movers & Construction Equipment ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "isMSQ": false,
+    "explanation": "Hydraulic excavators (backhoes) dig efficiently below the machine's track/ground level and swing to load dumpers/trucks.\n\nહાઇડ્રોલિક એક્સકેવેટર (બેકહો) જમીનની સપાટીથી નીચે ખોદકામ કરીને ટ્રકમાં લોડિંગ કરવા માટે વપરાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

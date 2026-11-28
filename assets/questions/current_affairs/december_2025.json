@@ -1,0 +1,24 @@
+[
+  {
+    "id": 210207,
+    "subject": "Current Affairs",
+    "subTopic": "વિજ્ઞાન અને ટેકનોલોજી",
+    "question": "ડિસેમ્બર 2025 માં ISRO એ તેના સૌથી ભારે રોકેટ LVM3-M6 દ્વારા કયો કોમર્શિયલ કોમ્યુનિકેશન સેટેલાઇટ લોન્ચ કર્યો હતો?",
+    "gujaratiQuestion": "ડિસેમ્બર 2025 માં ISRO એ તેના સૌથી ભારે રોકેટ LVM3-M6 દ્વારા કયો કોમર્શિયલ કોમ્યુનિકેશન સેટેલાઇટ લોન્ચ કર્યો હતો?",
+    "options": [
+      "Proba-3",
+      "OneWeb India-2",
+      "GSAT-24",
+      "BlueBird Block-2"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: 24 ડિસેમ્બર 2025 ના રોજ ISRO એ LVM3-M6 દ્વારા BlueBird Block-2 કોમર્શિયલ સેટેલાઇટ લોન્ચ કર્યો હતો.\n[મહિનો: ડિસેમ્બર ૨૦૨૫ | વિષય: વિજ્ઞાન અને ટેકનોલોજી | સ્રોત: https://www.isro.gov.in/LaunchMissions.html]",
+    "examSource": "Current Affairs - December 2025 (Expected)",
+    "monthYear": "December 2025",
+    "primaryCategory": "Science and Technology"
+  }
+]

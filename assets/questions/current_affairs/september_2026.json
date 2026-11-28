@@ -3,127 +3,72 @@
     "id": 210091,
     "subject": "Current Affairs",
     "subTopic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "topic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
     "question": "૧૪મો ખેલ મહાકુંભ ૨૦૨૬ લોન્ચિંગ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "૧૪મો ખેલ મહાકુંભ ૨૦૨૬ લોન્ચિંગ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "૧૪મો",
       "૧૨મો",
       "૧૩મો",
+      "૧૪મો",
       "૧૫મો"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૧૪મો",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: મુખ્યમંત્રી ભૂપેન્દ્ર પટેલ દ્વારા ૧૪મા ખેલ મહાકુંભનો પ્રારંભ કરાવાયો.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: ગુજરાત રાજ્યના વર્તમાન પ્રવાહો | સ્રોત: https://sports.gujarat.gov.in/]",
-    "source": "sports.gujarat.gov.in",
-    "sourceLabel": "sports.gujarat.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Gujarat Current Affairs",
-    "primaryCategoryGujarati": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "sports.gujarat.gov.in",
-    "officialSourceUrl": "https://sports.gujarat.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Gujarat Current Affairs"
   },
   {
     "id": 210092,
     "subject": "Current Affairs",
     "subTopic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "topic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
     "question": "અમદાવાદ-ગાંધીનગર મેટ્રો ફેઝ-૨ GIFT સિટી વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "અમદાવાદ-ગાંધીનગર મેટ્રો ફેઝ-૨ GIFT સિટી વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "GIFT સિટી & સેક્ટર-૧",
-      "સાનંદ",
+      "કડી",
       "બાવળા",
-      "કડી"
+      "GIFT સિટી & સેક્ટર-૧",
+      "સાનંદ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "GIFT સિટી & સેક્ટર-૧",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: મોટેરાથી GIFT સિટી અને સેક્ટર-૧ સુધી મેટ્રો લાઇન કોમર્શિયલ ચાલુ થઈ.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: ગુજરાત રાજ્યના વર્તમાન પ્રવાહો | સ્રોત: https://www.gujaratmetrorail.com/]",
-    "source": "www.gujaratmetrorail.com",
-    "sourceLabel": "www.gujaratmetrorail.com",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Gujarat Current Affairs",
-    "primaryCategoryGujarati": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "www.gujaratmetrorail.com",
-    "officialSourceUrl": "https://www.gujaratmetrorail.com/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Gujarat Current Affairs"
   },
   {
     "id": 210093,
     "subject": "Current Affairs",
     "subTopic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "ભારત 6G એલાયન્સ સ્વદેશી ટેસ્ટબેડ C-DOT વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ભારત 6G એલાયન્સ સ્વદેશી ટેસ્ટબેડ C-DOT વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "C-DOT",
+      "DRDO",
       "C-DAC",
       "ISRO",
-      "DRDO"
+      "C-DOT"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "C-DOT",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ભારતના પ્રથમ સ્વદેશી ૬જી ટેરાહર્ટઝ ટેસ્ટબેડનું સફળતાપૂર્વક લોન્ચિંગ કરાયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://dot.gov.in/]",
-    "source": "dot.gov.in",
-    "sourceLabel": "dot.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "dot.gov.in",
-    "officialSourceUrl": "https://dot.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210094,
     "subject": "Current Affairs",
     "subTopic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "UN General Assembly ૮૧મી સેશન ન્યૂ યોર્ક વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "UN General Assembly ૮૧મી સેશન ન્યૂ યોર્ક વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
@@ -132,478 +77,262 @@
       "૮૦મી સેશન",
       "૮૨મી સેશન"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
-    ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૮૧મી સેશન",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ન્યૂ યોર્ક ખાતે UNGA ની ૮૧મી સામાન્ય સભામાં ક્લાઇમેટ એક્શન પર ચર્ચા થઈ.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://un.org/]",
-    "source": "un.org",
-    "sourceLabel": "un.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "un.org",
-    "officialSourceUrl": "https://un.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210095,
     "subject": "Current Affairs",
     "subTopic": "સરકારી યોજનાઓ અને નીતિઓ",
-    "topic": "સરકારી યોજનાઓ અને નીતિઓ",
     "question": "આયુષ્માન ભારત PM-JAY ૭૦+ વરિષ્ઠ નાગરિક વિસ્તરણ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "આયુષ્માન ભારત PM-JAY ૭૦+ વરિષ્ઠ નાગરિક વિસ્તરણ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "૭૦ વર્ષ અને તેથી વધુ",
       "૬૦ વર્ષ",
-      "૬૫ વર્ષ",
-      "૭૫ વર્ષ"
+      "૭૫ વર્ષ",
+      "૭૦ વર્ષ અને તેથી વધુ",
+      "૬૫ વર્ષ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૭૦ વર્ષ અને તેથી વધુ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ૭૦ વર્ષ કે તેથી વધુ વયના તમામ વરિષ્ઠ નાગરિકો માટે આયુષ્માન કાર્ડ મંજૂર કરાયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: સરકારી યોજનાઓ અને નીતિઓ | સ્રોત: https://nha.gov.in/]",
-    "source": "nha.gov.in",
-    "sourceLabel": "nha.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Government Schemes",
-    "primaryCategoryGujarati": "સરકારી યોજનાઓ અને નીતિઓ",
-    "secondaryCategory": "સરકારી યોજનાઓ અને નીતિઓ",
-    "officialSourceTitle": "nha.gov.in",
-    "officialSourceUrl": "https://nha.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Government Schemes"
   },
   {
     "id": 210096,
     "subject": "Current Affairs",
     "subTopic": "અર્થતંત્ર અને બજેટ",
-    "topic": "અર્થતંત્ર અને બજેટ",
     "question": "ભારતનું વિદેશી હૂંડિયામણ $૭૦૦ બિલિયન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ભારતનું વિદેશી હૂંડિયામણ $૭૦૦ બિલિયન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
+      "$૬૦૦ બિલિયન",
       "$૭૦૦ બિલિયન",
       "$૫૦૦ બિલિયન",
-      "$૬૦૦ બિલિયન",
       "$૮૦૦ બિલિયન"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "$૭૦૦ બિલિયન",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ભારતનું વિદેશી ચલણ અનામત પ્રથમ વખત $૭૦૦ બિલિયનની ઊંચાઈ વટાવી ગયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: અર્થતંત્ર અને બજેટ | સ્રોત: https://rbi.org.in/]",
-    "source": "rbi.org.in",
-    "sourceLabel": "rbi.org.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Economy and Budget",
-    "primaryCategoryGujarati": "અર્થતંત્ર અને બજેટ",
-    "secondaryCategory": "અર્થતંત્ર અને બજેટ",
-    "officialSourceTitle": "rbi.org.in",
-    "officialSourceUrl": "https://rbi.org.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Economy and Budget"
   },
   {
     "id": 210097,
     "subject": "Current Affairs",
     "subTopic": "વિજ્ઞાન અને ટેકનોલોજી",
-    "topic": "વિજ્ઞાન અને ટેકનોલોજી",
     "question": "Param Rudra સુપરકમ્પ્યુટર્સ લોન્ચ C-DAC વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "Param Rudra સુપરકમ્પ્યુટર્સ લોન્ચ C-DAC વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "Param Rudra",
       "Param Siddhi",
+      "Param Rudra",
       "Param Shakti",
       "Param Ananta"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "Param Rudra",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ૩ નવા 'Param Rudra' સુપરકમ્પ્યુટર્સ રાષ્ટ્રને સમર્પિત કરાયા.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: વિજ્ઞાન અને ટેકનોલોજી | સ્રોત: https://dst.gov.in/]",
-    "source": "dst.gov.in",
-    "sourceLabel": "dst.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Science and Technology",
-    "primaryCategoryGujarati": "વિજ્ઞાન અને ટેકનોલોજી",
-    "secondaryCategory": "વિજ્ઞાન અને ટેકનોલોજી",
-    "officialSourceTitle": "dst.gov.in",
-    "officialSourceUrl": "https://dst.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Science and Technology"
   },
   {
     "id": 210098,
     "subject": "Current Affairs",
     "subTopic": "રમતગમત અને ટુર્નામેન્ટ",
-    "topic": "રમતગમત અને ટુર્નામેન્ટ",
     "question": "US ઓપન ટેનિસ ૨૦૨૬ જેનિક સિનર વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "US ઓપન ટેનિસ ૨૦૨૬ જેનિક સિનર વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "જેનિક સિનર",
+      "નોવાક જોકોવિચ",
       "ટેલર ફ્રિટ્ઝ",
-      "કાર્લોસ અલ્કારાઝ",
-      "નોવાક જોકોવિચ"
+      "જેનિક સિનર",
+      "કાર્લોસ અલ્કારાઝ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "જેનિક સિનર",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: જેનિક સિનરે US ઓપન ૨૦૨૬ મેન્સ સિંગલ્સ ખિતાબ જીત્યો.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: રમતગમત અને ટુર્નામેન્ટ | સ્રોત: https://usopen.org/]",
-    "source": "usopen.org",
-    "sourceLabel": "usopen.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Sports",
-    "primaryCategoryGujarati": "રમતગમત અને ટુર્નામેન્ટ",
-    "secondaryCategory": "રમતગમત અને ટુર્નામેન્ટ",
-    "officialSourceTitle": "usopen.org",
-    "officialSourceUrl": "https://usopen.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Sports"
   },
   {
     "id": 210099,
     "subject": "Current Affairs",
     "subTopic": "પુરસ્કારો અને સન્માન",
-    "topic": "પુરસ્કારો અને સન્માન",
     "question": "શાંતિ સ્વરૂપ ભટનાગર પુરસ્કાર ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "શાંતિ સ્વરૂપ ભટનાગર પુરસ્કાર ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "શાંતિ સ્વરૂપ ભટનાગર પુરસ્કાર",
       "હોમી ભાભા એવોર્ડ",
       "વિક્રમ સારાભાઈ એવોર્ડ",
+      "શાંતિ સ્વરૂપ ભટનાગર પુરસ્કાર",
       "રાષ્ટ્રીય વિજ્ઞાન રત્ન"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "શાંતિ સ્વરૂપ ભટનાગર પુરસ્કાર",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: CSIR ના સ્થાપના દિવસે ૭ ક્ષેત્રોમાં ભટનાગર પુરસ્કારો અપાયા.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: પુરસ્કારો અને સન્માન | સ્રોત: https://csir.res.in/]",
-    "source": "csir.res.in",
-    "sourceLabel": "csir.res.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Awards and Honours",
-    "primaryCategoryGujarati": "પુરસ્કારો અને સન્માન",
-    "secondaryCategory": "પુરસ્કારો અને સન્માન",
-    "officialSourceTitle": "csir.res.in",
-    "officialSourceUrl": "https://csir.res.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Awards and Honours"
   },
   {
     "id": 210100,
     "subject": "Current Affairs",
     "subTopic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "topic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
     "question": "રાષ્ટ્રીય શિક્ષક પુરસ્કાર ૨૦૨૬ (૫૦ શિક્ષકો) વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "રાષ્ટ્રીય શિક્ષક પુરસ્કાર ૨૦૨૬ (૫૦ શિક્ષકો) વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "૫૦ શિક્ષકો",
       "૨૫ શિક્ષકો",
+      "૫૦ શિક્ષકો",
       "૭૫ શિક્ષકો",
       "૧૦૦ શિક્ષકો"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૫૦ શિક્ષકો",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: શિક્ષક દિવસે ૫૦ ઉત્કૃષ્ટ શિક્ષકોને નેશનલ ટીચર એવોર્ડ અપાયા.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: મહત્વની નિમણૂકો અને હોદ્દાઓ | સ્રોત: https://education.gov.in/]",
-    "source": "education.gov.in",
-    "sourceLabel": "education.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Important Appointments",
-    "primaryCategoryGujarati": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "secondaryCategory": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "officialSourceTitle": "education.gov.in",
-    "officialSourceUrl": "https://education.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Important Appointments"
   },
   {
     "id": 210101,
     "subject": "Current Affairs",
     "subTopic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "topic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
     "question": "ગુજરાત 'NaturUshma' પ્રાકૃતિક ખેતી પોર્ટલ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ગુજરાત 'NaturUshma' પ્રાકૃતિક ખેતી પોર્ટલ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "NaturUshma",
-      "i-Khedut 2.0",
       "OrganicGujarat",
-      "KrishiSeva"
+      "KrishiSeva",
+      "i-Khedut 2.0",
+      "NaturUshma"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "NaturUshma",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: પ્રાકૃતિક ખેડૂતોના સર્ટિફિકેશન માટે 'NaturUshma' ડિજિટલ પોર્ટલ લોન્ચ કરાયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: ગુજરાત રાજ્યના વર્તમાન પ્રવાહો | સ્રોત: https://dag.gujarat.gov.in/]",
-    "source": "dag.gujarat.gov.in",
-    "sourceLabel": "dag.gujarat.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Gujarat Current Affairs",
-    "primaryCategoryGujarati": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "dag.gujarat.gov.in",
-    "officialSourceUrl": "https://dag.gujarat.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Gujarat Current Affairs"
   },
   {
     "id": 210102,
     "subject": "Current Affairs",
     "subTopic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "PM વિશ્વકર્મા યોજના ૧લી વર્ષગાંઠ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "PM વિશ્વકર્મા યોજના ૧લી વર્ષગાંઠ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "૨૫ લાખ",
+      "૫૦ લાખ",
       "૧૦ લાખ",
       "૧૫ લાખ",
-      "૫૦ લાખ"
+      "૨૫ લાખ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૨૫ લાખ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ૧૮ પરંપરાગત કૌશલ્યો ધરાવતા ૨૫ લાખ વિશ્વકર્માઓને સહાય મળી.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://pmvishwakarma.gov.in/]",
-    "source": "pmvishwakarma.gov.in",
-    "sourceLabel": "pmvishwakarma.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "pmvishwakarma.gov.in",
-    "officialSourceUrl": "https://pmvishwakarma.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210103,
     "subject": "Current Affairs",
     "subTopic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "ASEAN-ઇન્ડિયા સમિટ વિયેંતિયાને (લાઓસ) વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ASEAN-ઇન્ડિયા સમિટ વિયેંતિયાને (લાઓસ) વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "વિયેંતિયાને (લાઓસ)",
+      "બેંગકોક",
       "જકાર્તા",
-      "મનિલા",
-      "બેંગકોક"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "મનિલા"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "વિયેંતિયાને (લાઓસ)",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: આસિયાન-ઇન્ડિયા પરિષદમાં ડિજિટલ પબ્લિક ઇન્ફ્રાસ્ટ્રક્ચર પર ઘોષણાપત્ર રજૂ કરાયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://asean.org/]",
-    "source": "asean.org",
-    "sourceLabel": "asean.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "asean.org",
-    "officialSourceUrl": "https://asean.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210104,
     "subject": "Current Affairs",
     "subTopic": "સરકારી યોજનાઓ અને નીતિઓ",
-    "topic": "સરકારી યોજનાઓ અને નીતિઓ",
     "question": "જલ જીવન મિશન (JJM) ૭૮% નળ કનેક્શન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "જલ જીવન મિશન (JJM) ૭૮% નળ કનેક્શન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
+      "૯૦%",
       "૭૮%",
       "૬૦%",
-      "૭૦%",
-      "૯૦%"
+      "૭૦%"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૭૮%",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: દેશના ૭૮% થી વધુ ગ્રામીણ ઘરોમાં પીવાનું શુદ્ધ નળથી જળ પહોંચાડવાનું લક્ષ્ય સિદ્ધ થયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: સરકારી યોજનાઓ અને નીતિઓ | સ્રોત: https://ejalshakti.gov.in/]",
-    "source": "ejalshakti.gov.in",
-    "sourceLabel": "ejalshakti.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Government Schemes",
-    "primaryCategoryGujarati": "સરકારી યોજનાઓ અને નીતિઓ",
-    "secondaryCategory": "સરકારી યોજનાઓ અને નીતિઓ",
-    "officialSourceTitle": "ejalshakti.gov.in",
-    "officialSourceUrl": "https://ejalshakti.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Government Schemes"
   },
   {
     "id": 210105,
     "subject": "Current Affairs",
     "subTopic": "અર્થતંત્ર અને બજેટ",
-    "topic": "અર્થતંત્ર અને બજેટ",
     "question": "SEBI T+0 સેટલમેન્ટ સિસ્ટમ વિસ્તરણ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "SEBI T+0 સેટલમેન્ટ સિસ્ટમ વિસ્તરણ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "T+0 સેટલમેન્ટ",
-      "T+1 સેટલમેન્ટ",
+      "T+3 સેટલમેન્ટ",
       "T+2 સેટલમેન્ટ",
-      "T+3 સેટલમેન્ટ"
+      "T+0 સેટલમેન્ટ",
+      "T+1 સેટલમેન્ટ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "T+0 સેટલમેન્ટ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ટોચના ૫૦૦ લિસ્ટેડ શેરો માટે ટ્રેડિંગના દિવસે જ સેટલમેન્ટ (T+0) વિસ્તારાયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: અર્થતંત્ર અને બજેટ | સ્રોત: https://sebi.gov.in/]",
-    "source": "sebi.gov.in",
-    "sourceLabel": "sebi.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Economy and Budget",
-    "primaryCategoryGujarati": "અર્થતંત્ર અને બજેટ",
-    "secondaryCategory": "અર્થતંત્ર અને બજેટ",
-    "officialSourceTitle": "sebi.gov.in",
-    "officialSourceUrl": "https://sebi.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Economy and Budget"
   },
   {
     "id": 210106,
     "subject": "Current Affairs",
     "subTopic": "વિજ્ઞાન અને ટેકનોલોજી",
-    "topic": "વિજ્ઞાન અને ટેકનોલોજી",
     "question": "AIRAWAT ૨.૦ પ્લેટફોર્મ એક્સાસ્કેલ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "AIRAWAT ૨.૦ પ્લેટફોર્મ એક્સાસ્કેલ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
@@ -612,591 +341,454 @@
       "MEGHA",
       "SHAKTI"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
-    ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "AIRAWAT ૨.૦",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: એઆઈ સુપરકમ્પ્યુટિંગ ક્લાઉડ 'એરાવત' નું પ્રોસેસિંગ હાઇ-સ્પીડ એક્સાસ્કેલમાં અપગ્રેડ કરાયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: વિજ્ઞાન અને ટેકનોલોજી | સ્રોત: https://cdac.in/]",
-    "source": "cdac.in",
-    "sourceLabel": "cdac.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Science and Technology",
-    "primaryCategoryGujarati": "વિજ્ઞાન અને ટેકનોલોજી",
-    "secondaryCategory": "વિજ્ઞાન અને ટેકનોલોજી",
-    "officialSourceTitle": "cdac.in",
-    "officialSourceUrl": "https://cdac.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Science and Technology"
   },
   {
     "id": 210107,
     "subject": "Current Affairs",
     "subTopic": "રમતગમત અને ટુર્નામેન્ટ",
-    "topic": "રમતગમત અને ટુર્નામેન્ટ",
     "question": "એક્સરસાઇઝ મલાબાર ૨૦૨૬ બંગાળની ખાડી વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "એક્સરસાઇઝ મલાબાર ૨૦૨૬ બંગાળની ખાડી વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "મલાબાર ૨૦૨૬",
-      "સિમ્બેક્સ",
+      "ઇન્દ્ર",
       "વરુણ",
-      "ઇન્દ્ર"
+      "સિમ્બેક્સ",
+      "મલાબાર ૨૦૨૬"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "મલાબાર ૨૦૨૬",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: બંગાળની ખાડીમાં ક્વોડ દેશોની નૌકાદળનો મલાબાર ૨૦૨૬ યુદ્ધાભ્યાસ યોજાયો.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: રમતગમત અને ટુર્નામેન્ટ | સ્રોત: https://indiannavy.nic.in/]",
-    "source": "indiannavy.nic.in",
-    "sourceLabel": "indiannavy.nic.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Sports",
-    "primaryCategoryGujarati": "રમતગમત અને ટુર્નામેન્ટ",
-    "secondaryCategory": "રમતગમત અને ટુર્નામેન્ટ",
-    "officialSourceTitle": "indiannavy.nic.in",
-    "officialSourceUrl": "https://indiannavy.nic.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Sports"
   },
   {
     "id": 210108,
     "subject": "Current Affairs",
     "subTopic": "પુરસ્કારો અને સન્માન",
-    "topic": "પુરસ્કારો અને સન્માન",
     "question": "દાદાસાહેબ ફાળકે લાઇફટાઇમ એવોર્ડ ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "દાદાસાહેબ ફાળકે લાઇફટાઇમ એવોર્ડ ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
+      "રાષ્ટ્રીય રત્ન",
       "દાદાસાહેબ ફાળકે એવોર્ડ",
-      "ફિલ્મફેર",
       "આઇફા",
-      "રાષ્ટ્રીય રત્ન"
+      "ફિલ્મફેર"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "દાદાસાહેબ ફાળકે એવોર્ડ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: સિનેમામાં ઉત્કૃષ્ટ યોગદાન માટે ૫૬મો દાદાસાહેબ ફાળકે એવોર્ડ એનાયત કરાયો.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: પુરસ્કારો અને સન્માન | સ્રોત: https://mib.gov.in/]",
-    "source": "mib.gov.in",
-    "sourceLabel": "mib.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Awards and Honours",
-    "primaryCategoryGujarati": "પુરસ્કારો અને સન્માન",
-    "secondaryCategory": "પુરસ્કારો અને સન્માન",
-    "officialSourceTitle": "mib.gov.in",
-    "officialSourceUrl": "https://mib.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Awards and Honours"
   },
   {
     "id": 210109,
     "subject": "Current Affairs",
     "subTopic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "topic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
     "question": "એક્સરસાઇઝ યુદ્ધ અભ્યાસ ૨૦૨૬ રાજસ્થાન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "એક્સરસાઇઝ યુદ્ધ અભ્યાસ ૨૦૨૬ રાજસ્થાન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "યુદ્ધ અભ્યાસ",
-      "વજ્ર પ્રહાર",
+      "સૂર્ય કિરણ",
       "નોમેડિક એલિફન્ટ",
-      "સૂર્ય કિરણ"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "વજ્ર પ્રહાર"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "યુદ્ધ અભ્યાસ",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ભારત અને અમેરિકાની ભૂમિસેના વચ્ચે ૨૦મો 'યુદ્ધ અભ્યાસ' યોજાયો.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: મહત્વની નિમણૂકો અને હોદ્દાઓ | સ્રોત: https://pib.gov.in/]",
-    "source": "pib.gov.in",
-    "sourceLabel": "pib.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Important Appointments",
-    "primaryCategoryGujarati": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "secondaryCategory": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "officialSourceTitle": "pib.gov.in",
-    "officialSourceUrl": "https://pib.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Important Appointments"
   },
   {
     "id": 210110,
     "subject": "Current Affairs",
     "subTopic": "અહેવાલો અને સૂચકાંક",
-    "topic": "અહેવાલો અને સૂચકાંક",
     "question": "ઇન્ડિયા સ્માર્ટ સિટીઝ ઇન્ડેક્સ ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ઇન્ડિયા સ્માર્ટ સિટીઝ ઇન્ડેક્સ ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "MoHUA",
-      "NITI Aayog",
       "Town Planning",
-      "HUDCO"
+      "HUDCO",
+      "MoHUA",
+      "NITI Aayog"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "MoHUA",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: સ્માર્ટ સિટી મિશન હેઠળ શ્રેષ્ઠ પ્રદર્શન કરનાર શહેરોની રેન્કિંગ જાહેર કરાઈ.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: અહેવાલો અને સૂચકાંક | સ્રોત: https://smartcities.gov.in/]",
-    "source": "smartcities.gov.in",
-    "sourceLabel": "smartcities.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Reports and Indexes",
-    "primaryCategoryGujarati": "અહેવાલો અને સૂચકાંક",
-    "secondaryCategory": "અહેવાલો અને સૂચકાંક",
-    "officialSourceTitle": "smartcities.gov.in",
-    "officialSourceUrl": "https://smartcities.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Reports and Indexes"
   },
   {
     "id": 210111,
     "subject": "Current Affairs",
     "subTopic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "topic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
     "question": "વડોદરા C-295 લશ્કરી વિમાન પ્રથમ ફ્યુઝલેજ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "વડોદરા C-295 લશ્કરી વિમાન પ્રથમ ફ્યુઝલેજ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "વડોદરા",
-      "અમદાવાદ",
       "રાજકોટ",
-      "સુરત"
+      "સુરત",
+      "વડોદરા",
+      "અમદાવાદ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "વડોદરા",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: વડોદરા પ્લાન્ટમાં C-295 વિમાનનું પ્રથમ સ્વદેશી ફ્યુઝલેજ તૈયાર થયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: ગુજરાત રાજ્યના વર્તમાન પ્રવાહો | સ્રોત: https://pib.gov.in/]",
-    "source": "pib.gov.in",
-    "sourceLabel": "pib.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Gujarat Current Affairs",
-    "primaryCategoryGujarati": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "pib.gov.in",
-    "officialSourceUrl": "https://pib.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Gujarat Current Affairs"
   },
   {
     "id": 210112,
     "subject": "Current Affairs",
     "subTopic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "એક દેશ એક ચૂંટણી રામનાથ કોવિંદ સમિતિ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "એક દેશ એક ચૂંટણી રામનાથ કોવિંદ સમિતિ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "રામનાથ કોવિંદ સમિતિ",
-      "કે.એમ. મુનશી સમિતિ",
       "એસ. કે. ધાર સમિતિ",
+      "કે.એમ. મુનશી સમિતિ",
+      "રામનાથ કોવિંદ સમિતિ",
       "વર્મા સમિતિ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "રામનાથ કોવિંદ સમિતિ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ઉચ્ચ સ્તરીય સમિતિએ તમામ ચૂંટણીઓ સાથે યોજવાની ભલામણ આખરી કરી.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://lawmin.gov.in/]",
-    "source": "lawmin.gov.in",
-    "sourceLabel": "lawmin.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "lawmin.gov.in",
-    "officialSourceUrl": "https://lawmin.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210113,
     "subject": "Current Affairs",
     "subTopic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "IAEA ૭૦મી જનરલ કોન્ફરન્સ વિયેના વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "IAEA ૭૦મી જનરલ કોન્ફરન્સ વિયેના વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "વિયેના (ઓસ્ટ્રિયા)",
-      "જીનીવા",
+      "ન્યૂ યોર્ક",
       "પેરિસ",
-      "ન્યૂ યોર્ક"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "જીનીવા"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "વિયેના (ઓસ્ટ્રિયા)",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: સ્મોલ મોડ્યુલર રિએક્ટર્સ (SMRs) ની પરમાણુ સુરક્ષા પર ૭૦મી કોન્ફરન્સ યોજાઈ.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://iaea.org/]",
-    "source": "iaea.org",
-    "sourceLabel": "iaea.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "iaea.org",
-    "officialSourceUrl": "https://iaea.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210114,
     "subject": "Current Affairs",
     "subTopic": "સરકારી યોજનાઓ અને નીતિઓ",
-    "topic": "સરકારી યોજનાઓ અને નીતિઓ",
     "question": "PM મત્સ્ય સંપદા યોજના (PMMSY) ૪થી વર્ષગાંઠ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "PM મત્સ્ય સંપદા યોજના (PMMSY) ૪થી વર્ષગાંઠ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "PMMSY",
-      "PMMS",
       "PM-FISH",
+      "PMMS",
+      "PMMSY",
       "PM-OCEAN"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "PMMSY",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: મત્સ્ય ઉત્પાદન વધારવા નવી ૨,૦૦૦ ડીપ સી ફિશિંગ યુનિટ મંજૂર કરાઈ.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: સરકારી યોજનાઓ અને નીતિઓ | સ્રોત: https://dof.gov.in/]",
-    "source": "dof.gov.in",
-    "sourceLabel": "dof.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Government Schemes",
-    "primaryCategoryGujarati": "સરકારી યોજનાઓ અને નીતિઓ",
-    "secondaryCategory": "સરકારી યોજનાઓ અને નીતિઓ",
-    "officialSourceTitle": "dof.gov.in",
-    "officialSourceUrl": "https://dof.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Government Schemes"
   },
   {
     "id": 210115,
     "subject": "Current Affairs",
     "subTopic": "અર્થતંત્ર અને બજેટ",
-    "topic": "અર્થતંત્ર અને બજેટ",
     "question": "UPI માસિક ડિજિટલ ટ્રાન્ઝેક્શન્સ ૧૫.૮ બિલિયન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "UPI માસિક ડિજિટલ ટ્રાન્ઝેક્શન્સ ૧૫.૮ બિલિયન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
+      "૨૦.૦ બિલિયન",
       "૧૫.૮ બિલિયન",
-      "૧૦.૦ બિલિયન",
       "૧૨.૫ બિલિયન",
-      "૨૦.૦ બિલિયન"
+      "૧૦.૦ બિલિયન"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૧૫.૮ બિલિયન",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: UPI એ સપ્ટેમ્બર ૨૦૨૬માં ૧૫.૮ અબજ ટ્રાન્ઝેક્શન પ્રોસેસ કર્યા.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: અર્થતંત્ર અને બજેટ | સ્રોત: https://npci.org.in/]",
-    "source": "npci.org.in",
-    "sourceLabel": "npci.org.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Economy and Budget",
-    "primaryCategoryGujarati": "અર્થતંત્ર અને બજેટ",
-    "secondaryCategory": "અર્થતંત્ર અને બજેટ",
-    "officialSourceTitle": "npci.org.in",
-    "officialSourceUrl": "https://npci.org.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Economy and Budget"
   },
   {
     "id": 210116,
     "subject": "Current Affairs",
     "subTopic": "વિજ્ઞાન અને ટેકનોલોજી",
-    "topic": "વિજ્ઞાન અને ટેકનોલોજી",
     "question": "ISRO & DBT સ્પેસ બાયોલોજી પેલોડ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ISRO & DBT સ્પેસ બાયોલોજી પેલોડ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
+      "Space Agri",
       "Space Biology Payload",
       "Space Pharma",
-      "Space Agri",
       "Space Botany"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "Space Biology Payload",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ગગનયાન મિશન પર માઇક્રોગ્રેવિટીમાં પ્રયોગો માટે પેલોડ સ્વીકારાયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: વિજ્ઞાન અને ટેકનોલોજી | સ્રોત: https://isro.gov.in/]",
-    "source": "isro.gov.in",
-    "sourceLabel": "isro.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Science and Technology",
-    "primaryCategoryGujarati": "વિજ્ઞાન અને ટેકનોલોજી",
-    "secondaryCategory": "વિજ્ઞાન અને ટેકનોલોજી",
-    "officialSourceTitle": "isro.gov.in",
-    "officialSourceUrl": "https://isro.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Science and Technology"
   },
   {
     "id": 210117,
     "subject": "Current Affairs",
     "subTopic": "રમતગમત અને ટુર્નામેન્ટ",
-    "topic": "રમતગમત અને ટુર્નામેન્ટ",
     "question": "વિશ્વ કુસ્તી (Wrestling) ચેમ્પિયનશિપ મેડલ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "વિશ્વ કુસ્તી (Wrestling) ચેમ્પિયનશિપ મેડલ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "અંતિમ પંઘાલ",
+      "અંશુ મલિક",
       "વિનેશ ફોગાટ",
-      "સાક્ષી મલિક",
-      "અંશુ મલિક"
+      "અંતિમ પંઘાલ",
+      "સાક્ષી મલિક"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "અંતિમ પંઘાલ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: અંતિમ પંઘાલે વર્લ્ડ રેસલિંગ ચૅમ્પિયનશિપમાં બ્રોન્ઝ મેડલ જીત્યો.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: રમતગમત અને ટુર્નામેન્ટ | સ્રોત: https://uww.org/]",
-    "source": "uww.org",
-    "sourceLabel": "uww.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Sports",
-    "primaryCategoryGujarati": "રમતગમત અને ટુર્નામેન્ટ",
-    "secondaryCategory": "રમતગમત અને ટુર્નામેન્ટ",
-    "officialSourceTitle": "uww.org",
-    "officialSourceUrl": "https://uww.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Sports"
   },
   {
     "id": 210118,
     "subject": "Current Affairs",
     "subTopic": "પુરસ્કારો અને સન્માન",
-    "topic": "પુરસ્કારો અને સન્માન",
     "question": "આંતરરાષ્ટ્રીય ગાંધી શાંતિ પુરસ્કાર ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "આંતરરાષ્ટ્રીય ગાંધી શાંતિ પુરસ્કાર ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
+      "૩૦ જાન્યુઆરી",
       "૨ ઓક્ટોબર",
       "૧૫ ઓગસ્ટ",
-      "૨૬ જાન્યુઆરી",
-      "૩૦ જાન્યુઆરી"
+      "૨૬ જાન્યુઆરી"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૨ ઓક્ટોબર",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ગાંધી જયંતીના રોજ અહિંસા માટે આંતરરાષ્ટ્રીય ગાંધી શાંતિ એવોર્ડ જાહેર થયો.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: પુરસ્કારો અને સન્માન | સ્રોત: https://moca.gov.in/]",
-    "source": "moca.gov.in",
-    "sourceLabel": "moca.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Awards and Honours",
-    "primaryCategoryGujarati": "પુરસ્કારો અને સન્માન",
-    "secondaryCategory": "પુરસ્કારો અને સન્માન",
-    "officialSourceTitle": "moca.gov.in",
-    "officialSourceUrl": "https://moca.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Awards and Honours"
   },
   {
     "id": 210119,
     "subject": "Current Affairs",
     "subTopic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "topic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
     "question": "ગુજરાત પૂરક બજેટ ૨૦૨૬-૨૭ ફાળવણી વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ગુજરાત પૂરક બજેટ ૨૦૨૬-૨૭ ફાળવણી વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "ગુજરાત પૂરક બજેટ",
-      "કેન્દ્રીય બજેટ",
+      "શહેરી બજેટ",
       "રેલ્વે બજેટ",
-      "શહેરી બજેટ"
+      "ગુજરાત પૂરક બજેટ",
+      "કેન્દ્રીય બજેટ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "ગુજરાત પૂરક બજેટ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: રાજ્યની રિન્યૂએબલ એનર્જી નીતિ માટે પૂરક ગ્રાન્ટ મંજૂર થઈ.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: મહત્વની નિમણૂકો અને હોદ્દાઓ | સ્રોત: https://finance.gujarat.gov.in/]",
-    "source": "finance.gujarat.gov.in",
-    "sourceLabel": "finance.gujarat.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - September",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Important Appointments",
-    "primaryCategoryGujarati": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "secondaryCategory": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "officialSourceTitle": "finance.gujarat.gov.in",
-    "officialSourceUrl": "https://finance.gujarat.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Important Appointments"
   },
   {
     "id": 210120,
     "subject": "Current Affairs",
     "subTopic": "અહેવાલો અને સૂચકાંક",
-    "topic": "અહેવાલો અને સૂચકાંક",
     "question": "લોજિસ્ટિક્સ પરફોર્મન્સ ઇન્ડેક્સ (LPI) ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "લોજિસ્ટિક્સ પરફોર્મન્સ ઇન્ડેક્સ (LPI) ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "World Bank",
       "WTO",
+      "WEF",
       "IMF",
-      "WEF"
+      "World Bank"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: વર્લ્ડ બેંક દ્વારા જારી કરાયેલા લોજિસ્ટિક્સ પરફોર્મન્સ ઇન્ડેક્સમાં ભારતનું સ્થાન રજૂ થયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: અહેવાલો અને સૂચકાંક | સ્રોત: https://worldbank.org/]",
+    "examSource": "Current Affairs - September",
+    "monthYear": "September 2026",
+    "primaryCategory": "Reports and Indexes"
+  },
+  {
+    "id": 210184,
+    "subject": "Current Affairs",
+    "subTopic": "સરકારી યોજનાઓ અને નીતિઓ",
+    "question": "ગુજરાત સરકારની 'નમો લક્ષ્મી' અને 'નમો સરસ્વતી' યોજનાઓ મુખ્યત્વે કયા વિભાગ અને ઉદ્દેશ્ય સાથે સંબંધિત છે?",
+    "gujaratiQuestion": "ગુજરાત સરકારની 'નમો લક્ષ્મી' અને 'નમો સરસ્વતી' યોજનાઓ મુખ્યત્વે કયા વિભાગ અને ઉદ્દેશ્ય સાથે સંબંધિત છે?",
+    "options": [
+      "શિક્ષણ વિભાગ — કન્યા શિક્ષણ અને વિજ્ઞાન પ્રવાહના વિદ્યાર્થીઓને શિષ્યવૃત્તિ",
+      "આરોગ્ય વિભાગ — મફત સારવાર",
+      "કૃષિ વિભાગ — ખેડૂત સહાય",
+      "ઉદ્યોગ વિભાગ — સ્ટાર્ટઅપ લોન"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "World Bank",
-    "explanation": "સ્પષ્ટીકરણ: વર્લ્ડ બેંક દ્વારા જારી કરાયેલા લોજિસ્ટિક્સ પરફોર્મન્સ ઇન્ડેક્સમાં ભારતનું સ્થાન રજૂ થયું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: અહેવાલો અને સૂચકાંક | સ્રોત: https://worldbank.org/]",
-    "source": "worldbank.org",
-    "sourceLabel": "worldbank.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - September 2026",
-    "verificationStatus": "VERIFIED",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: નમો લક્ષ્મી (ધોરણ 9 થી 12 ની વિદ્યાર્થિનીઓ માટે) અને નમો સરસ્વતી (વિજ્ઞાન પ્રવાહના વિદ્યાર્થીઓ માટે) ગુજરાત સરકારના શિક્ષણ વિભાગની મુખ્ય યોજનાઓ છે.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: સરકારી યોજનાઓ અને નીતિઓ | સ્રોત: https://gujaratindia.gov.in/]",
+    "examSource": "Current Affairs - September 2026 (Expected)",
     "monthYear": "September 2026",
-    "monthGujarati": "સપ્ટેમ્બર ૨૦૨૬",
-    "eventDate": "2026-sep-15",
-    "publicationDate": "2026-sep-16",
-    "primaryCategory": "Reports and Indexes",
-    "primaryCategoryGujarati": "અહેવાલો અને સૂચકાંક",
-    "secondaryCategory": "અહેવાલો અને સૂચકાંક",
-    "officialSourceTitle": "worldbank.org",
-    "officialSourceUrl": "https://worldbank.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Government Schemes"
+  },
+  {
+    "id": 210185,
+    "subject": "Current Affairs",
+    "subTopic": "સરકારી યોજનાઓ અને નીતિઓ",
+    "question": "ગુજરાત સરકારની 'કિસાન સૂર્યોદય યોજના (KSY)' નો મુખ્ય ઉદ્દેશ્ય શું છે?",
+    "gujaratiQuestion": "ગુજરાત સરકારની 'કિસાન સૂર્યોદય યોજના (KSY)' નો મુખ્ય ઉદ્દેશ્ય શું છે?",
+    "options": [
+      "પ્રાકૃતિક ખાતર વિતરણ કરવું",
+      "ખેડૂતોને સિંચાઈ માટે દિવસે વીજળી પૂરી પાડવી",
+      "ખેડૂતોને મફત ટ્રેક્ટર આપવા",
+      "સૌરાષ્ટ્રમાં નર્મદાનું પાણી પહોંચાડવું"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: કિસાન સૂર્યોદય યોજના (KSY) હેઠળ ગુજરાતના ખેડૂતોને સિંચાઈ માટે દિવસના સમયે (સવારે 5 થી રાત્રે 9) વીજળી પૂરી પાડવામાં આવે છે (જ્યારે SAUNI યોજના સૌરાષ્ટ્રના ડેમો ભરવા માટે છે).\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: સરકારી યોજનાઓ અને નીતિઓ | સ્રોત: https://gujaratindia.gov.in/]",
+    "examSource": "Current Affairs - September 2026 (Expected)",
+    "monthYear": "September 2026",
+    "primaryCategory": "Government Schemes"
+  },
+  {
+    "id": 210186,
+    "subject": "Current Affairs",
+    "subTopic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
+    "question": "ગુજરાતમાં આદિવાસી વિસ્તારોના સર્વાંગી વિકાસ માટે કઈ ફ્લેગશિપ યોજના હેઠળ બજેટ 2026-27 માં વિશેષ જોગવાઈ કરાઈ છે?",
+    "gujaratiQuestion": "ગુજરાતમાં આદિવાસી વિસ્તારોના સર્વાંગી વિકાસ માટે કઈ ફ્લેગશિપ યોજના હેઠળ બજેટ 2026-27 માં વિશેષ જોગવાઈ કરાઈ છે?",
+    "options": [
+      "વનબંધુ કલ્યાણ યોજના-II (VKY-II)",
+      "સુજલામ સુફલામ યોજના",
+      "સૌની યોજના",
+      "સાગરખેડૂ યોજના"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: વનબંધુ કલ્યાણ યોજના-II (VKY-II) એ ગુજરાતના આદિજાતિ વિકાસ વિભાગની મુખ્ય યોજના છે.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: ગુજરાત રાજ્યના વર્તમાન પ્રવાહો | સ્રોત: https://tribal.gujarat.gov.in/]",
+    "examSource": "Current Affairs - September 2026 (Expected)",
+    "monthYear": "September 2026",
+    "primaryCategory": "Gujarat Current Affairs"
+  },
+  {
+    "id": 210193,
+    "subject": "Current Affairs",
+    "subTopic": "રમતગમત અને ટુર્નામેન્ટ",
+    "question": "20મી એશિયન ગેમ્સ 2026 ના ઉદ્ઘાટન સમારોહમાં ભારતીય દળના ધ્વજવાહક (Opening Flag Bearers) કોણ હતા?",
+    "gujaratiQuestion": "20મી એશિયન ગેમ્સ 2026 ના ઉદ્ઘાટન સમારોહમાં ભારતીય દળના ધ્વજવાહક (Opening Flag Bearers) કોણ હતા?",
+    "options": [
+      "અમન સેહરાવત અને નિખત ઝરીન",
+      "લવલીના બોર્ગોહેન અને હરમનપ્રીત સિંહ",
+      "મનુ ભાકર અને પવન સેહરાવત",
+      "નીરજ ચોપરા અને પી. વી. સિંધુ"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: એશિયન ગેમ્સ 2026 ના ઉદ્ઘાટન સમારોહમાં મનુ ભાકર (શૂટિંગ) અને પવન સેહરાવત (કબડ્ડી) ધ્વજવાહક હતા, જ્યારે સમાપન સમારોહમાં નીરુ ધાંડા (શૂટિંગ) ધ્વજવાહક હતા.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: રમતગમત અને ટુર્નામેન્ટ | સ્રોત: https://olympic.ind.in/asian-games-2026/]",
+    "examSource": "Current Affairs - September 2026 (Expected)",
+    "monthYear": "September 2026",
+    "primaryCategory": "Sports"
+  },
+  {
+    "id": 210195,
+    "subject": "Current Affairs",
+    "subTopic": "રમતગમત અને ટુર્નામેન્ટ",
+    "question": "સપ્ટેમ્બર 2026 માં દુબઈ ખાતે રમાયેલા 'મહિલા T20 એશિયા કપ 2026' ની ફાઇનલમાં ભારતે કઈ ટીમને હરાવીને ટાઇટલ જીત્યું?",
+    "gujaratiQuestion": "સપ્ટેમ્બર 2026 માં દુબઈ ખાતે રમાયેલા 'મહિલા T20 એશિયા કપ 2026' ની ફાઇનલમાં ભારતે કઈ ટીમને હરાવીને ટાઇટલ જીત્યું?",
+    "options": [
+      "બાંગ્લાદેશ",
+      "થાઇલેન્ડ",
+      "શ્રીલંકા",
+      "પાકિસ્તાન"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: 13 સપ્ટેમ્બર 2026 ના રોજ દુબઈમાં ભારતીય મહિલા ટીમે શ્રીલંકાને 72 રનથી હરાવીને મહિલા T20 એશિયા કપ 2026 જીત્યો (પ્લેયર ઓફ ધ મેચ: શેફાલી વર્મા).\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: રમતગમત અને ટુર્નામેન્ટ | સ્રોત: https://www.bcci.tv/]",
+    "examSource": "Current Affairs - September 2026 (Expected)",
+    "monthYear": "September 2026",
+    "primaryCategory": "Sports"
+  },
+  {
+    "id": 210205,
+    "subject": "Current Affairs",
+    "subTopic": "વિજ્ઞાન અને ટેકનોલોજી",
+    "question": "4 સપ્ટેમ્બર 2026 ના રોજ ISRO એ GSLV-F17 રોકેટ દ્વારા કયો પૃથ્વી નિરીક્ષણ ઉપગ્રહ (Earth Observation Satellite) લોન્ચ કર્યો?",
+    "gujaratiQuestion": "4 સપ્ટેમ્બર 2026 ના રોજ ISRO એ GSLV-F17 રોકેટ દ્વારા કયો પૃથ્વી નિરીક્ષણ ઉપગ્રહ (Earth Observation Satellite) લોન્ચ કર્યો?",
+    "options": [
+      "NISAR",
+      "EOS-05",
+      "EOS-N1",
+      "EOS-08"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: 4 સપ્ટેમ્બર 2026 ના રોજ ISRO એ GSLV-F17 દ્વારા EOS-05 મિશન લોન્ચ કર્યું હતું.\n[મહિનો: સપ્ટેમ્બર ૨૦૨૬ | વિષય: વિજ્ઞાન અને ટેકનોલોજી | સ્રોત: https://www.isro.gov.in/LaunchMissions.html]",
+    "examSource": "Current Affairs - September 2026 (Expected)",
+    "monthYear": "September 2026",
+    "primaryCategory": "Science and Technology"
   }
 ]

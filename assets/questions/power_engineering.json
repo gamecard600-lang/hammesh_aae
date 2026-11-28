@@ -3971,399 +3971,808 @@
     "correctAnswer": 0
   },
   {
-    "id": 200056,
+    "id": 348007,
+    "subject": "Power Engineering",
+    "subTopic": "Compounding of Steam Turbines",
+    "question": "In a Rankine cycle, the work done by the turbine is 1000 kJ/kg and the work input to the pump is 50 kJ/kg. Find the work ratio.",
+    "gujaratiQuestion": "રેન્કાઇન સાયકલમાં ટર્બાઇન દ્વારા થતું કાર્ય 1000 kJ/kg અને પંપને આપવામાં આવતું કાર્ય 50 kJ/kg છે. વર્ક રેશિયો (Work ratio) શોધો.",
+    "options": [
+      "0.05",
+      "0.50",
+      "0.95",
+      "1.05"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Work Ratio = W_net / W_turbine = (1000 - 50) / 1000 = 950 / 1000 = 0.95.\n\nવર્ક રેશિયો = (ટર્બાઇન કાર્ય - પંપ કાર્ય) / ટર્બાઇન કાર્ય = (1000 - 50) / 1000 = 0.95.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348023,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "In a regenerative Rankine cycle, the steam extracted from the steam turbine is used to:",
+    "gujaratiQuestion": "રીજનરેટિવ રેન્કાઇન સાયકલમાં સ્ટીમ ટર્બાઇનમાંથી બહાર કાઢવામાં આવેલી વરાળનો ઉપયોગ શા માટે થાય છે?",
+    "options": [
+      "Preheat the fuel (બળતણને પહેલાથી ગરમ કરવા)",
+      "Power the feed pump (ફીડ પંપ ચલાવવા)",
+      "Preheat the feed water before it enters the boiler (બોઇલરમાં દાખલ થાય તે પહેલાં ફીડ વોટરને પ્રી-હીટ કરવા)",
+      "Cool the condenser (કન્ડેન્સરને ઠંડું કરવા)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Regeneration uses bled steam from the turbine in feedwater heaters to preheat the feed water entering the boiler, increasing mean temperature of heat addition and cycle efficiency.\n\nટર્બાઇનમાંથી થોડી વરાળ કાઢીને ફીડ વોટર હીટરમાં બોઇલરના પાણીને પહેલાથી ગરમ કરવા માટે વાપરવામાં આવે છે, જેનાથી કાર્યક્ષમતા વધે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026073,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Which method is adopted to bring down the rotational speed of an impulse steam turbine to practical limits?",
+    "gujaratiQuestion": "ઇમ્પલ્સ સ્ટીમ ટર્બાઇનની અત્યંત ઊંચી ઝડપને વ્યવહારિક મર્યાદામાં લાવવા માટે કઈ પદ્ધતિ અપનાવવામાં આવે છે?",
+    "options": [
+      "Use of flywheel (ફ્લાયવ્હીલનો ઉપયોગ)",
+      "Use of governor (ગવર્નરનો ઉપયોગ)",
+      "Compounding",
+      "Increasing boiler pressure (બોઇલર દબાણ વધારવું)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Compounding (pressure, velocity, or pressure-velocity compounding) splits enthalpy/pressure drop across multiple stages to reduce rotor speed.\n\nઇમ્પલ્સ સ્ટીમ ટર્બાઇનની ઝડપ ઘટાડવા માટે પ્રેશર અથવા વેલોસિટી કમ્પાઉન્ડિંગનો ઉપયોગ થાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026074,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Consider the following statements regarding steam turbines:\n1. In a reaction turbine, steam pressure drops in both fixed blades (nozzles) and moving blades.\n2. In an impulse turbine, the entire pressure drop of steam occurs in the nozzles (fixed blades).\nWhich of the above statements are correct?",
+    "gujaratiQuestion": "સ્ટીમ ટર્બાઇન વિશે નીચેના વિધાનો તપાસો:\n1. રિએક્શન ટર્બાઇનમાં વરાળનું દબાણ ફિક્સ્ડ બ્લેડ અને મુવિંગ બ્લેડ બંનેમાં ઘટે છે.\n2. ઇમ્પલ્સ ટર્બાઇનમાં વરાળનું સમગ્ર દબાણ ફક્ત નોઝલ (ફિક્સ્ડ બ્લેડ) માં જ ઘટે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 only (ફક્ત 1)",
+      "2 only (ફક્ત 2)",
+      "Both 1 and 2 (1 અને 2 બંને)",
+      "Neither 1 nor 2 (એકપણ નહીં)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Both statements accurately describe the fundamental pressure-drop distinction between impulse and reaction steam turbines.\n\nઇમ્પલ્સ ટર્બાઇનમાં દબાણ ફક્ત નોઝલમાં ઘટે છે, જ્યારે રિએક્શન ટર્બાઇનમાં ફિક્સ્ડ અને મુવિંગ બંને બ્લેડમાં ઘટે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026075,
+    "subject": "Power Engineering",
+    "subTopic": "Compounding of Steam Turbines",
+    "question": "In a gas turbine power plant, reheating between high-pressure and low-pressure turbines primarily:",
+    "gujaratiQuestion": "ગેસ ટર્બાઇન પાવર પ્લાન્ટમાં હાઇ-પ્રેશર અને લો-પ્રેશર ટર્બાઇન વચ્ચે રીહીટિંગ (reheating) કરવાથી મુખ્યત્વે શું થાય છે?",
+    "options": [
+      "Increases net work output (નેટ વર્ક આઉટપુટ વધે છે)",
+      "Reduces compressor work (કોમ્પ્રેસરનું કાર્ય ઘટે છે)",
+      "Always increases thermal efficiency without regeneration (રીજનરેશન વગર પણ હંમેશા થર્મલ કાર્યક્ષમતા વધે છે)",
+      "Eliminates the combustion chamber (કમ્બશન ચેમ્બરની જરૂર રહેતી નથી)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Reheating increases the specific net work output of a gas turbine cycle (though thermal efficiency typically decreases unless combined with regeneration).\n\nરીહીટિંગથી ગેસ ટર્બાઇનનું નેટ વર્ક આઉટપુટ વધે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026076,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "In a steam power plant, the turbine develops 1206 kW and the feed pump requires 6 kW. Heat supplied in the boiler is 3500 kJ/kg and heat rejected in the condenser is 2900 kJ/kg. What is the mass flow rate of steam?",
+    "gujaratiQuestion": "સ્ટીમ પાવર પ્લાન્ટમાં ટર્બાઇન 1206 kW પાવર ઉત્પન્ન કરે છે અને પંપ 6 kW વાપરે છે. બોઇલરમાં ઉષ્મા ઉમેરણ 3500 kJ/kg અને કન્ડેન્સરમાં ઉષ્મા નિકાલ 2900 kJ/kg છે. વરાળનો માસ ફ્લો રેટ કેટલો હશે?",
+    "options": [
+      "2 kg/s",
+      "1.5 kg/s",
+      "2.5 kg/s",
+      "3 kg/s"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "W_net = 1206 − 6 = 1200 kW. Net heat per kg = 3500 − 2900 = 600 kJ/kg. Mass flow rate m = 1200 / 600 = 2 kg/s.\n\nનેટ પાવર = 1206 − 6 = 1200 kW; નેટ ઉષ્મા = 3500 − 2900 = 600 kJ/kg. માસ ફ્લો રેટ = 1200 / 600 = 2 kg/s.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026077,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Consider the following statements regarding a steam power plant:\n1. Rankine cycle is the ideal thermodynamic cycle for a steam power plant.\n2. A steam turbine converts mechanical energy into heat energy.\n3. Condensation process occurs at constant pressure.\nWhich statements are correct?",
+    "gujaratiQuestion": "સ્ટીમ પાવર પ્લાન્ટ વિશે નીચેના વિધાનો તપાસો:\n1. રેન્કાઇન સાયકલ સ્ટીમ પાવર પ્લાન્ટ માટે આદર્શ સાયકલ છે.\n2. સ્ટીમ ટર્બાઇન યાંત્રિક ઊર્જાનું ઉષ્મા ઊર્જામાં રૂપાંતર કરે છે.\n3. કન્ડેન્સેશન પ્રક્રિયા અચળ દબાણે થાય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "A turbine converts heat/thermal energy into mechanical work (not vice versa), so only statements 1 and 3 are correct.\n\nટર્બાઇન ઉષ્મા ઊર્જાનું યાંત્રિક ઊર્જામાં રૂપાંતર કરે છે, તેથી વિધાન 2 ખોટું અને 1 તથા 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026078,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Consider the following statements regarding reheating in a steam power plant:\n1. Reheating reduces the moisture content of steam at the turbine exit.\n2. Steam after partial expansion in the turbine is sent to the condenser and then to the boiler for reheating.\n3. Reheating of steam is done by combustion gases and then sent back to the turbine for further expansion.\nWhich statements are correct?",
+    "gujaratiQuestion": "સ્ટીમ પાવર પ્લાન્ટમાં રીહીટિંગ વિશે નીચેના વિધાનો તપાસો:\n1. રીહીટિંગથી ટર્બાઇનના એક્ઝિટ પર વરાળમાં ભેજનું પ્રમાણ ઘટે છે.\n2. ટર્બાઇનમાં આંશિક પ્રસરણ પછી વરાળને કન્ડેન્સરમાં અને પછી બોઇલરમાં રીહીટ માટે મોકલાય છે.\n3. વરાળને કમ્બશન ગેસ દ્વારા ફરી ગરમ કરીને લો-પ્રેશર ટર્બાઇનમાં વધુ પ્રસરણ માટે મોકલાય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In reheating, steam leaving the HP turbine goes directly to the reheater in the boiler (never to the condenser) and then to the LP turbine, increasing dryness fraction at exit.\n\nરીહીટિંગમાં HP ટર્બાઇનમાંથી વરાળ સીધી બોઇલરના રીહીટરમાં જઈને LP ટર્બાઇનમાં જાય છે, જેનાથી એક્ઝિટ પર ભેજ ઘટે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026079,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Consider the following statements regarding fire-tube boilers:\n1. Fire-tube boilers are suitable for very high boiler pressures.\n2. In a fire-tube boiler, products of combustion pass through tubes surrounded by water.\n3. Lancashire boiler is an example of a fire-tube boiler.\nWhich statements are correct?",
+    "gujaratiQuestion": "ફાયર-ટ્યુબ બોઇલર વિશે નીચેના વિધાનો તપાસો:\n1. ફાયર-ટ્યુબ બોઇલર અત્યંત ઊંચા દબાણ માટે યોગ્ય છે.\n2. ફાયર-ટ્યુબ બોઇલરમાં ગરમ વાયુઓ ટ્યુબમાંથી પસાર થાય છે અને આજુબાજુ પાણી હોય છે.\n3. લેન્કેશાયર બોઇલર ફાયર-ટ્યુબ બોઇલરનું ઉદાહરણ છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Fire-tube boilers (like Lancashire, Cochran, Locomotive) are limited to low/medium pressures (~25 bar); water-tube boilers are used for high pressures.\n\nફાયર-ટ્યુબ બોઇલર નીચા દબાણ (~25 બાર) સુધી મર્યાદિત હોય છે; લેન્કેશાયર બોઇલર ફાયર-ટ્યુબ બોઇલર છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026080,
+    "subject": "Power Engineering",
+    "subTopic": "Thermal Efficiency Concepts",
+    "question": "Consider the following statements regarding cooling towers in power plants:\n1. Cooling towers cool warm water from the condenser and return cooled water back to the condenser.\n2. In a wet cooling tower, the minimum temperature to which water can be cooled is the wet-bulb temperature of ambient air.\n3. The capital cost of a natural draft cooling tower is very low.\nWhich statements are correct?",
+    "gujaratiQuestion": "પાવર પ્લાન્ટમાં કૂલિંગ ટાવર વિશે નીચેના વિધાનો તપાસો:\n1. કૂલિંગ ટાવર કન્ડેન્સરમાંથી આવતા ગરમ પાણીને ઠંડું કરી પાછું મોકલે છે.\n2. વેટ કૂલિંગ ટાવરમાં પાણીને લઘુતમ વેટ-બલ્બ તાપમાન સુધી ઠંડું કરી શકાય છે.\n3. નેચરલ ડ્રાફ્ટ કૂલિંગ ટાવરનો પ્રારંભિક ખર્ચ (capital cost) ખૂબ ઓછો હોય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Statements 1 and 2 are true. Natural draft hyperbolic cooling towers are huge structures with high initial capital cost.\n\nવિધાન 1 અને 2 સાચા છે. નેચરલ ડ્રાફ્ટ કૂલિંગ ટાવરનું બાંધકામ મોટું હોવાથી તેનો કેપિટલ ખર્ચ ઊંચો હોય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026081,
+    "subject": "Power Engineering",
+    "subTopic": "Thermal Efficiency Concepts",
+    "question": "During a test on a surface condenser, mean condenser temperature is 35 °C (saturation pressure = 4.2 cm Hg), condenser vacuum is 69 cm Hg, barometric reading is 76 cm Hg, and cooling water enters at 20 °C and leaves at 32.5 °C. What are the vacuum efficiency and condenser efficiency respectively?",
+    "gujaratiQuestion": "સરફેસ કન્ડેન્સર ટેસ્ટમાં તાપમાન 35 °C (P_sat = 4.2 cm Hg), વેક્યુમ 69 cm Hg, બેરોમેટ્રિક રીડિંગ 76 cm Hg અને કૂલિંગ વોટર 20 °C થી 32.5 °C થાય છે. વેક્યુમ એફિશિયન્સી અને કન્ડેન્સર એફિશિયન્સી અનુક્રમે કેટલી હશે?",
+    "options": [
+      "96.1% and 83.3% (96.1% અને 83.3%)",
+      "90.8% and 83.3% (90.8% અને 83.3%)",
+      "96.1% and 75.0% (96.1% અને 75.0%)",
+      "85.0% and 92.5% (85.0% અને 92.5%)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Vacuum efficiency = 69 / (76 − 4.2) = 69 / 71.8 ≈ 96.1%. Condenser efficiency = (32.5 − 20) / (35 − 20) = 12.5 / 15 ≈ 83.3%.\n\nવેક્યુમ એફિશિયન્સી = 69/(76−4.2) ≈ 96.1% અને કન્ડેન્સર એફિશિયન્સી = (32.5−20)/(35−20) ≈ 83.3%.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026082,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Consider the following statements regarding nuclear power reactors:\n1. In a Boiling Water Reactor (BWR), steam flowing to the turbine is produced directly in the reactor vessel.\n2. A Pressurised Water Reactor (PWR) power plant is composed of two loops in series.\n3. In a PWR, steam is produced in the secondary loop via a steam generator.\nWhich statements are correct?",
+    "gujaratiQuestion": "ન્યુક્લિયર રિએક્ટર વિશે નીચેના વિધાનો તપાસો:\n1. BWR માં ટર્બાઇન માટેની વરાળ સીધી રિએક્ટર વેસલમાં જ બને છે.\n2. PWR પાવર પ્લાન્ટમાં શ્રેણીમાં બે લૂપ હોય છે.\n3. PWR માં વરાળ સેકન્ડરી લૂપમાં સ્ટીમ જનરેટર દ્વારા બને છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "BWR is a direct-cycle single-loop reactor, whereas PWR uses a pressurised primary water loop and a secondary steam-generating loop.\n\nBWR માં સીધી વરાળ બને છે, જ્યારે PWR માં પ્રાથમિક અને દ્વિતીયક એમ બે લૂપ હોય છે; ત્રણેય વિધાનો સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026083,
+    "subject": "Power Engineering",
+    "subTopic": "Compounding of Steam Turbines",
+    "question": "Consider the following statements regarding gas turbine regeneration:\n1. Heat of exhaust gases from the gas turbine can be utilised to preheat compressed air before entering the combustion chamber.\n2. This regeneration process is the same as reheating.\n3. Regenerator effectiveness is defined as the ratio of actual temperature rise to the maximum possible temperature rise.\nWhich statements are correct?",
+    "gujaratiQuestion": "ગેસ ટર્બાઇનમાં રીજનરેશન વિશે નીચેના વિધાનો તપાસો:\n1. ટર્બાઇનના એક્ઝોસ્ટ ગેસની ગરમીનો ઉપયોગ કમ્બશન ચેમ્બરમાં જતી હવાને પહેલાથી ગરમ કરવા થાય છે.\n2. આ રીજનરેશન પ્રક્રિયા રીહીટિંગ જેવી જ છે.\n3. રીજનરેટર ઇફેક્ટિવનેસ એટલે વાસ્તવિક તાપમાન વધારો અને મહત્તમ શક્ય તાપમાન વધારાનો ગુણોત્તર.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Regeneration uses exhaust heat to preheat air before combustion (reducing fuel input), which is distinct from reheating between turbine stages.\n\nરીજનરેશન અને રીહીટિંગ અલગ પ્રક્રિયાઓ છે, તેથી વિધાન 2 ખોટું અને 1 તથા 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026084,
+    "subject": "Power Engineering",
+    "subTopic": "Compounding of Steam Turbines",
+    "question": "Consider the following statements regarding combustion intensity in a gas turbine plant:\n1. Combustion intensity is used to compare combustion chambers operating under different ambient conditions.\n2. It is defined as the rate of heat release divided by the product of combustion chamber volume and pressure.\n3. Combustion intensity is generally higher in aircraft gas turbines than in industrial gas turbines.\nWhich statements are correct?",
+    "gujaratiQuestion": "ગેસ ટર્બાઇનમાં કમ્બશન ઇન્ટેન્સિટી વિશે નીચેના વિધાનો તપાસો:\n1. તેનો ઉપયોગ અલગ-અલગ પરિસ્થિતિમાં કામ કરતા કમ્બશન ચેમ્બરની સરખામણી માટે થાય છે.\n2. તે ઉષ્મા મુક્તિ દર ભાગ્યા (ચેમ્બરનું કદ × દબાણ) તરીકે વ્યાખ્યાયિત થાય છે.\n3. ઔદ્યોગિક ગેસ ટર્બાઇન કરતાં એરક્રાફ્ટ ગેસ ટર્બાઇનમાં કમ્બશન ઇન્ટેન્સિટી વધુ હોય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Aircraft engines require compact, lightweight combustors with much higher combustion intensity than stationary industrial gas turbines.\n\nએરક્રાફ્ટ ગેસ ટર્બાઇનમાં કદ નાનું રાખવું પડતું હોવાથી કમ્બશન ઇન્ટેન્સિટી વધુ હોય છે; ત્રણેય વિધાનો સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024205,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Which of the following boiler pressure classifications (relative among the three) is correctly matched?\n1. Cochran boiler — Low pressure boiler\n2. Locomotive boiler — Medium pressure boiler\n3. Babcock & Wilcox boiler — High pressure water-tube boiler",
+    "gujaratiQuestion": "નીચેનામાંથી બોઇલરના વર્ગીકરણની કઈ જોડીઓ સાચી છે?\n1. કોકરાન બોઇલર — લો પ્રેશર બોઇલર\n2. લોકોમોટિવ બોઇલર — મીડિયમ પ્રેશર બોઇલર\n3. બેબકોક અને વિલ્કોક્સ બોઇલર — હાઇ પ્રેશર વોટર-ટ્યુબ બોઇલર",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Among these three, Cochran is a low-pressure vertical fire-tube boiler, Locomotive operates at higher (medium) pressure, and Babcock & Wilcox is a high-pressure water-tube boiler.\n\nકોકરાન લો-પ્રેશર, લોકોમોટિવ મીડિયમ-પ્રેશર અને બેબકોક-વિલ્કોક્સ હાઇ-પ્રેશર વોટર-ટ્યુબ બોઇલર છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024210,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Which device is provided to remove condensed water from a steam-water mixture in steam pipelines/boilers?",
+    "gujaratiQuestion": "સ્ટીમ પાઇપલાઇન અથવા બોઇલરમાં વરાળ-પાણીના મિશ્રણમાંથી પાણી દૂર કરવા માટે કયું સાધન લગાવવામાં આવે છે?",
+    "options": [
+      "Fusible plug (ફ્યુઝિબલ પ્લગ)",
+      "Pinch cock (પિન્ચ કોક)",
+      "Steam trap",
+      "Lever safety valve (લીવર સેફ્ટી વાલ્વ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "A steam trap automatically drains condensate (water) from steam lines without letting live steam escape.\n\nસ્ટીમ ટ્રેપ વરાળને બહાર જવા દીધા વગર તેમાં રહેલા કન્ડેન્સેટ (પાણી) ને દૂર કરે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024213,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Which of the following is NOT a type of safety valve used in a steam boiler?",
+    "gujaratiQuestion": "નીચેનામાંથી કયો સ્ટીમ બોઇલરમાં વપરાતો સેફ્ટી વાલ્વનો પ્રકાર નથી?",
+    "options": [
+      "Lever safety valve (લીવર સેફ્ટી વાલ્વ)",
+      "Dead-weight safety valve (ડેડ-વેઇટ સેફ્ટી વાલ્વ)",
+      "Spring-loaded safety valve (સ્પ્રિંગ-લોડેડ સેફ્ટી વાલ્વ)",
+      "Pin safety valve"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Standard boiler safety valves are dead-weight, lever, spring-loaded, and high-steam low-water safety valves; 'pin safety valve' is not a boiler safety valve.\n\nબોઇલરમાં લીવર, ડેડ-વેઇટ અને સ્પ્રિંગ-લોડેડ સેફ્ટી વાલ્વ વપરાય છે; 'પિન સેફ્ટી વાલ્વ' બોઇલરનો પ્રકાર નથી.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024223,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "The stage efficiency (η_stage) of a steam turbine is equal to:",
+    "gujaratiQuestion": "સ્ટીમ ટર્બાઇનની સ્ટેજ એફિશિયન્સી (η_stage) શાના બરાબર હોય છે?",
+    "options": [
+      "Nozzle efficiency + Blade efficiency (નોઝલ એફિશિયન્સી + બ્લેડ એફિશિયન્સી)",
+      "Nozzle efficiency / Blade efficiency (નોઝલ એફિશિયન્સી / બ્લેડ એફિશિયન્સી)",
+      "Blade efficiency / Nozzle efficiency (બ્લેડ એફિશિયન્સી / નોઝલ એફિશિયન્સી)",
+      "Nozzle efficiency × Blade (diagram) efficiency (નોઝલ એફિશિયન્સી × બ્લેડ એફિશિયન્સી)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Stage efficiency = η_nozzle × η_blade (diagram efficiency).\n\nસ્ટેજ એફિશિયન્સી = નોઝલ એફિશિયન્સી × બ્લેડ (ડાયાગ્રામ) એફિશિયન્સી.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024233,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Which of the following is NOT a valid classification of a steam boiler based on its axis position?",
+    "gujaratiQuestion": "બોઇલરની અક્ષની સ્થિતિના આધારે નીચેનામાંથી કયો બોઇલરનો માન્ય પ્રકાર નથી?",
+    "options": [
+      "Horizontal boiler (હોરિઝોન્ટલ બોઇલર)",
+      "Prone-position boiler",
+      "Vertical boiler (વર્ટિકલ બોઇલર)",
+      "Inclined boiler (ઇન્ક્લાઇન્ડ બોઇલર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Boilers are classified by axis orientation as horizontal, vertical, or inclined; 'prone-position boiler' does not exist.\n\nબોઇલરની સ્થિતિ મુજબ હોરિઝોન્ટલ, વર્ટિકલ અને ઇન્ક્લાઇન્ડ પ્રકારો હોય છે; 'પ્રોન-પોઝિશન' નામનો કોઈ પ્રકાર નથી.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024235,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "While deaerating boiler feedwater when water is heated to 100 °C, additional steam introduced to strip dissolved gases and maintain pressure is known as:",
+    "gujaratiQuestion": "બોઇલર ફીડવોટરના ડી-એરેશન (deaeration) દરમિયાન ઓગળેલા વાયુઓને દૂર કરવા અને દબાણ જાળવવા માટે દાખલ કરાતી વધારાની વરાળને શું કહેવાય છે?",
+    "options": [
+      "Wet steam (વેટ સ્ટીમ)",
+      "Superheated steam (સુપરહીટેડ સ્ટીમ)",
+      "Pegging steam",
+      "Exhaust steam (એક્ઝોસ્ટ સ્ટીમ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Pegging steam is supplied to a deaerator to maintain constant operating pressure and scrub out dissolved O₂ and CO₂.\n\nડી-એરેટરમાં દબાણ જાળવવા અને ઓગળેલા વાયુઓ (O₂, CO₂) દૂર કરવા દાખલ કરાતી વરાળને પેગિંગ સ્ટીમ કહેવાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024237,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "An air preheater in a steam power plant is essentially a:",
+    "gujaratiQuestion": "સ્ટીમ પાવર પ્લાન્ટમાં એર પ્રીહીટર (Air preheater) મૂળભૂત રીતે શું છે?",
+    "options": [
+      "Cooler (કૂલર)",
+      "Chiller (ચિલર)",
+      "Expander (એક્સપાન્ડર)",
+      "Heat exchanger"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "An air preheater is a heat exchanger that recovers waste heat from flue gases to preheat combustion air before it enters the boiler furnace.\n\nએર પ્રીહીટર એ હીટ એક્સચેન્જર છે જે ફ્લુ ગેસની ગરમીથી ફર્નેસમાં જતી હવાને પહેલાથી ગરમ કરે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024240,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Which of the following statements is TRUE regarding a Cochran boiler?",
+    "gujaratiQuestion": "કોકરાન બોઇલર (Cochran boiler) વિશે નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "It is a horizontal water-tube boiler (તે હોરિઝોન્ટલ વોટર-ટ્યુબ બોઇલર છે)",
+      "It is a supercritical boiler (તે સુપરક્રિટિકલ બોઇલર છે)",
+      "It is a vertical, multi-tubular, fire-tube boiler requiring high room headroom (તે વર્ટિકલ, મલ્ટી-ટ્યુબ્યુલર, ફાયર-ટ્યુબ બોઇલર છે જેને ઊંચા રૂમની જરૂર પડે છે)",
+      "It uses forced circulation only (તેમાં ફક્ત ફોર્સ્ડ સર્ક્યુલેશન વપરાય છે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Cochran boiler is a compact vertical multi-tubular fire-tube boiler requiring smaller floor space but higher room headroom.\n\nકોકરાન બોઇલર વર્ટિકલ મલ્ટી-ટ્યુબ્યુલર ફાયર-ટ્યુબ બોઇલર છે જેને ઓછી જમીન પણ વધુ ઊંચાઈ (headroom) જોઈએ છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024246,
+    "subject": "Power Engineering",
+    "subTopic": "Compounding of Steam Turbines",
+    "question": "Which component is part of a gas turbine fuel injector used to atomise and mix fuel with air?",
+    "gujaratiQuestion": "ગેસ ટર્બાઇન ફ્યુઅલ ઇન્જેક્ટરમાં બળતણનું એટમાઇઝેશન કરી હવા સાથે મિશ્રિત કરવા માટે કયો ભાગ વપરાય છે?",
+    "options": [
+      "Economiser (ઇકોનોમાઇઝર)",
+      "Superheater (સુપરહીટર)",
+      "Vaporiser",
+      "Condenser (કન્ડેન્સર)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "A vaporiser in a gas turbine fuel injector atomises/vaporises liquid fuel for uniform air-fuel mixing and clean combustion.\n\nગેસ ટર્બાઇન ફ્યુઅલ ઇન્જેક્ટરમાં વેપોરાઇઝર બળતણને હવા સાથે સમાન રીતે ભેળવવા વપરાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024250,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Which of the following is a 100% reaction steam turbine?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું 100% રિએક્શન સ્ટીમ ટર્બાઇન છે?",
+    "options": [
+      "De-Laval turbine (ડી-લાવલ ટર્બાઇન)",
+      "Curtis turbine (કર્ટિસ ટર્બાઇન)",
+      "Rateau turbine (રેટો ટર્બાઇન)",
+      "Hero's turbine"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Hero's turbine has degree of reaction R = 1 (100% reaction). Parsons turbine is 50% reaction, while De-Laval, Curtis, and Rateau are impulse turbines.\n\nહીરોઝ ટર્બાઇન 100% રિએક્શન ટર્બાઇન છે (પાર્સન્સ 50% રિએક્શન અને ડી-લાવલ, કર્ટિસ, રેટો ઇમ્પલ્સ ટર્બાઇન છે).",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024253,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Consider the following statements regarding steam turbine governing:\n1. A steam turbine operates at fairly constant speed regardless of load variations due to governing.\n2. Throttle governing is often used for small steam turbines.\nWhich statements are correct?",
+    "gujaratiQuestion": "સ્ટીમ ટર્બાઇન ગવર્નિંગ વિશે નીચેના વિધાનો તપાસો:\n1. ગવર્નિંગને કારણે લોડ બદલાવા છતાં સ્ટીમ ટર્બાઇન લગભગ સમાન ઝડપે ચાલે છે.\n2. થ્રોટલ ગવર્નિંગ સામાન્ય રીતે નાના સ્ટીમ ટર્બાઇન માટે વપરાય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 only (ફક્ત 1)",
+      "2 only (ફક્ત 2)",
+      "Both 1 and 2 (1 અને 2 બંને)",
+      "Neither 1 nor 2 (એકપણ નહીં)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Both statements are correct; throttle governing is simple and economical for small steam turbines.\n\nગવર્નિંગથી ટર્બાઇનની ઝડપ સ્થિર રહે છે અને નાના ટર્બાઇન માટે થ્રોટલ ગવર્નિંગ વપરાય છે; બંને વિધાનો સાચા છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024256,
+    "subject": "Power Engineering",
+    "subTopic": "Steam Turbines & Boilers",
+    "question": "Natural draught in a steam boiler is produced by:",
+    "gujaratiQuestion": "સ્ટીમ બોઇલરમાં નેચરલ ડ્રાફ્ટ (Natural draught) શાના દ્વારા ઉત્પન્ન થાય છે?",
+    "options": [
+      "Steam jet (સ્ટીમ જેટ)",
+      "Forced draught fan (ફોર્સ્ડ ડ્રાફ્ટ ફેન)",
+      "Chimney",
+      "Induced draught fan (ઇન્ડ્યુસ્ડ ડ્રાફ્ટ ફેન)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Natural draught is created solely by a tall chimney due to the density difference between hot flue gases inside and cold atmospheric air outside.\n\nનેચરલ ડ્રાફ્ટ કોઈપણ પંખા વગર ફક્ત ઊંચી ચિમની દ્વારા ગરમ અને ઠંડી હવાની ઘનતાના તફાવતથી ઉત્પન્ન થાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 703001,
+    "subject": "Power Engineering",
+    "subTopic": "Air Compressors",
+    "question": "Why is multistage compression with intercooling used in reciprocating air compressors?",
+    "gujaratiQuestion": "રેસીપ્રોકેટિંગ એર કોમ્પ્રેસરમાં ઇન્ટરકૂલિંગ સાથે મલ્ટીસ્ટેજ કોમ્પ્રેશન કેમ વપરાય છે?",
+    "options": [
+      "To increase compressor work input (કોમ્પ્રેસરનું કાર્ય વધારવા)",
+      "To approach isothermal compression, reducing work input and improving volumetric efficiency (આઇસોથર્મલ કોમ્પ્રેશનની નજીક જઈને કાર્ય ઇનપુટ ઘટાડવા અને વોલ્યુમેટ્રિક કાર્યક્ષમતા વધારવા)",
+      "To increase discharge air temperature (ડિસ્ચાર્જ હવાનું તાપમાન વધારવા)",
+      "To eliminate the receiver tank (રિસીવર ટાંકી દૂર કરવા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Intercooling cools air between stages back toward initial temperature, reducing specific volume and total compression work while improving volumetric efficiency.\n\nઇન્ટરકૂલિંગથી સ્ટેજ વચ્ચે હવા ઠંડી પડતાં કોમ્પ્રેશન કાર્ય ઘટે છે અને વોલ્યુમેટ્રિક કાર્યક્ષમતા વધે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 703002,
+    "subject": "Power Engineering",
+    "subTopic": "Air Compressors",
+    "question": "For a two-stage air compressor with perfect intercooling between suction pressure P₁ and delivery pressure P₃, the optimum intermediate pressure P₂ for minimum work is:",
+    "gujaratiQuestion": "P₁ સક્શન દબાણ અને P₃ ડિલિવરી દબાણ વચ્ચે પરફેક્ટ ઇન્ટરકૂલિંગ ધરાવતા ટુ-સ્ટૅજ કોમ્પ્રેસરમાં લઘુતમ કાર્ય માટે શ્રેષ્ઠ મધ્યવર્તી દબાણ P₂ કેટલું હોય છે?",
+    "options": [
+      "(P₁ + P₃) / 2",
+      "√(P₁ × P₃)",
+      "P₃ / P₁",
+      "2 P₁ P₃ / (P₁ + P₃)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Minimum work in two-stage compression with perfect intercooling occurs when pressure ratios are equal: P₂/P₁ = P₃/P₂ → P₂ = √(P₁P₃).\n\nલઘુતમ કાર્ય માટે બંને સ્ટેજનો પ્રેશર રેશિયો સરખો હોવો જોઈએ, તેથી P₂ = √(P₁ × P₃).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 703003,
     "subject": "Power Engineering",
     "subTopic": "Vapor Power Cycles",
-    "question": "12. Vapor Power Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "12. Vapor Power Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In a Rankine cycle, decreasing the condenser pressure (while keeping boiler pressure constant) results in:",
+    "gujaratiQuestion": "રેન્કાઇન સાયકલમાં બોઇલર દબાણ અચળ રાખીને કન્ડેન્સરનું દબાણ ઘટાડવાથી શું થાય છે?",
     "options": [
-      "Vapor Power Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Vapor Power Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Vapor Power Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Vapor Power Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Higher thermal efficiency and higher net work output, but slightly higher moisture at turbine exit (ઊંચી થર્મલ કાર્યક્ષમતા અને વધુ નેટ વર્ક, પરંતુ ટર્બાઇન એક્ઝિટ પર ભેજનું પ્રમાણ થોડું વધે છે)",
+      "Lower thermal efficiency (ઓછી થર્મલ કાર્યક્ષમતા)",
+      "Lower net work output (ઓછું નેટ વર્ક)",
+      "Dryer steam at turbine exit (ટર્બાઇન એક્ઝિટ પર વધુ સૂકી વરાળ)"
     ],
-    "answer": "Vapor Power Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Vapor Power Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Lowering condenser pressure lowers the heat rejection temperature, increasing network output and efficiency, though the expansion line moves deeper into the wet region.\n\nકન્ડેન્સર દબાણ ઘટાડવાથી કાર્યક્ષમતા અને નેટ વર્ક વધે છે, પરંતુ એક્ઝિટ પર વરાળમાં ભેજ થોડો વધે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200057,
-    "subject": "Power Engineering",
-    "subTopic": "Vapor Power Cycles",
-    "question": "13. Vapor Power Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "13. Vapor Power Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Vapor Power Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Vapor Power Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Vapor Power Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Vapor Power Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Vapor Power Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Vapor Power Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200058,
-    "subject": "Power Engineering",
-    "subTopic": "Vapor Power Cycles",
-    "question": "14. Vapor Power Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "14. Vapor Power Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Vapor Power Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Vapor Power Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Vapor Power Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Vapor Power Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Vapor Power Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Vapor Power Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200059,
-    "subject": "Power Engineering",
-    "subTopic": "Vapor Power Cycles",
-    "question": "15. Vapor Power Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "15. Vapor Power Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Vapor Power Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Vapor Power Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Vapor Power Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Vapor Power Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Vapor Power Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Vapor Power Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200060,
+    "id": 703004,
     "subject": "Power Engineering",
     "subTopic": "Regeneration",
-    "question": "08. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "08. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "How does regeneration improve the thermal efficiency of a Rankine steam power cycle?",
+    "gujaratiQuestion": "રીજનરેશન (Regeneration) રેન્કાઇન સ્ટીમ પાવર સાયકલની થર્મલ કાર્યક્ષમતા કેવી રીતે વધારે છે?",
     "options": [
-      "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Regeneration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Regeneration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Regeneration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "By increasing condenser temperature (કન્ડેન્સરનું તાપમાન વધારીને)",
+      "By raising the mean temperature of heat addition in the boiler using bled steam to preheat feedwater (ટર્બાઇનમાંથી લીધેલી વરાળ વડે ફીડવોટરને પ્રી-હીટ કરીને બોઇલરમાં ઉષ્મા ઉમેરણનું સરેરાશ તાપમાન વધારીને)",
+      "By increasing turbine work output (ટર્બાઇનનું કાર્ય વધારીને)",
+      "By eliminating the feed pump (ફીડ પંપ દૂર કરીને)"
     ],
-    "answer": "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Regeneration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Preheating boiler feedwater with bled steam raises the mean temperature of heat addition, improving cycle thermal efficiency (though net work per kg of boiler steam slightly decreases).\n\nબ્લેડ સ્ટીમથી ફીડવોટર ગરમ કરવાથી બોઇલરમાં ઉષ્મા ઉમેરણનું સરેરાશ તાપમાન વધે છે અને કાર્યક્ષમતા સુધરે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200061,
+    "id": 703005,
     "subject": "Power Engineering",
-    "subTopic": "Regeneration",
-    "question": "09. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "09. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Compressor Classification",
+    "question": "Which of the following is a dynamic (non-positive displacement) compressor?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું ડાયનેમિક (નોન-પોઝિટિવ ડિસ્પ્લેસમેન્ટ) કોમ્પ્રેસર છે?",
     "options": [
-      "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Regeneration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Regeneration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Regeneration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Reciprocating piston compressor (રેસીપ્રોકેટિંગ પિસ્ટન કોમ્પ્રેસર)",
+      "Roots blower (રૂટ્સ બ્લોઅર)",
+      "Centrifugal compressor (સેન્ટ્રીફ્યુગલ કોમ્પ્રેસર)",
+      "Screw compressor (સ્ક્રુ કોમ્પ્રેસર)"
     ],
-    "answer": "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Regeneration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Centrifugal and axial-flow compressors are dynamic compressors (imparting kinetic energy then diffusing to pressure); reciprocating, screw, vane, and Roots are positive displacement.\n\nસેન્ટ્રીફ્યુગલ અને એક્સિયલ કોમ્પ્રેસર ડાયનેમિક કોમ્પ્રેસર છે, જ્યારે બાકીના પોઝિટિવ ડિસ્પ્લેસમેન્ટ છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200062,
+    "id": 703006,
     "subject": "Power Engineering",
-    "subTopic": "Regeneration",
-    "question": "10. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "10. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Gas Compressors",
+    "question": "What is 'surging' in a centrifugal or axial gas compressor?",
+    "gujaratiQuestion": "સેન્ટ્રીફ્યુગલ અથવા એક્સિયલ ગેસ કોમ્પ્રેસરમાં 'સર્જિંગ' (Surging) એટલે શું?",
     "options": [
-      "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Regeneration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Regeneration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Regeneration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Smooth maximum efficiency flow (મહત્તમ કાર્યક્ષમતાવાળો સરળ પ્રવાહ)",
+      "Unsteady, periodic reversal of airflow at low mass flow rates causing severe vibration (ઓછા માસ ફ્લો રેટ પર હવાના પ્રવાહનું અસ્થિર અને વારંવાર ઊંધું વહેવું જેનાથી ભારે વાઇબ્રેશન થાય)",
+      "Increase in compressor speed (કોમ્પ્રેસરની ઝડપમાં વધારો)",
+      "Condensation of moisture inside casing (કેસિંગમાં ભેજનું સંઘનન)"
     ],
-    "answer": "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Regeneration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Surging is an unstable aerodynamic phenomenon at low flow rates where delivery pressure momentarily exceeds compressor capability, causing flow reversal and violent vibrations.\n\nઓછા ફ્લો રેટ પર હવાનો પ્રવાહ ઊંધી દિશામાં ધકેલાય છે અને ભારે વાઇબ્રેશન થાય છે, તેને સર્જિંગ કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200063,
+    "id": 703007,
     "subject": "Power Engineering",
-    "subTopic": "Regeneration",
-    "question": "11. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "11. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
+    "subTopic": "Gas Power Cycles",
+    "question": "In an ideal Brayton cycle with pressure ratio r_p, the air-standard thermal efficiency depends on:",
+    "gujaratiQuestion": "આદર્શ બ્રેટન સાયકલની થર્મલ કાર્યક્ષમતા શાના પર આધાર રાખે છે?",
     "options": [
-      "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Regeneration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Regeneration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Regeneration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Pressure ratio (r_p) and specific heat ratio (γ) only (ફક્ત પ્રેશર રેશિયો (r_p) અને γ પર)",
+      "Maximum temperature only (ફક્ત મહત્તમ તાપમાન પર)",
+      "Mass flow rate of air (હવાના માસ ફ્લો રેટ પર)",
+      "Calorific value of fuel (બળતણના કેલોરીફિક મૂલ્ય પર)"
     ],
-    "answer": "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Regeneration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "η_Brayton = 1 − 1 / r_p^((γ−1)/γ), which depends only on pressure ratio and γ.\n\nη_Brayton = 1 − 1 / r_p^((γ−1)/γ), જે ફક્ત પ્રેશર રેશિયો અને γ પર આધાર રાખે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200064,
-    "subject": "Power Engineering",
-    "subTopic": "Regeneration",
-    "question": "12. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "12. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Regeneration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Regeneration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Regeneration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Regeneration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200065,
-    "subject": "Power Engineering",
-    "subTopic": "Regeneration",
-    "question": "13. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "13. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Regeneration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Regeneration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Regeneration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Regeneration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200066,
-    "subject": "Power Engineering",
-    "subTopic": "Regeneration",
-    "question": "14. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "14. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Regeneration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Regeneration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Regeneration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Regeneration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200067,
-    "subject": "Power Engineering",
-    "subTopic": "Regeneration",
-    "question": "15. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "15. Regeneration ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Regeneration માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Regeneration નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Regeneration માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Regeneration નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Regeneration ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200087,
+    "id": 703008,
     "subject": "Power Engineering",
     "subTopic": "Reheat",
-    "question": "06. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "06. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "What is the primary purpose of reheating steam between high-pressure and low-pressure turbines in a steam power plant?",
+    "gujaratiQuestion": "સ્ટીમ પાવર પ્લાન્ટમાં હાઇ-પ્રેશર અને લો-પ્રેશર ટર્બાઇન વચ્ચે વરાળના રીહીટિંગનો મુખ્ય ઉદ્દેશ્ય શું છે?",
     "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "To reduce turbine blade erosion by increasing dryness fraction at turbine exhaust (ટર્બાઇન એક્ઝોસ્ટ પર ડ્રાયનેસ ફ્રેક્શન વધારીને બ્લેડનું ઘસારો/ઇરોઝન ઘટાડવું)",
+      "To reduce boiler size (બોઇલરનું કદ ઘટાડવું)",
+      "To eliminate the condenser (કન્ડેન્સર દૂર કરવું)",
+      "To lower turbine work output (ટર્બાઇનનું કાર્ય ઘટાડવું)"
     ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Reheating prevents excessive moisture (>10–12%) in the last stages of the LP turbine, preventing blade erosion while also increasing specific work output.\n\nરીહીટિંગથી LP ટર્બાઇનના અંતિમ સ્ટેજમાં ભેજનું પ્રમાણ ઘટે છે અને બ્લેડનું ઇરોઝન અટકે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200088,
+    "id": 703009,
     "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "07. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "07. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Thermal Efficiency Concepts",
+    "question": "In a gas turbine plant, the ratio of compressor work to turbine work (W_c / W_t) is known as:",
+    "gujaratiQuestion": "ગેસ ટર્બાઇન પ્લાન્ટમાં કોમ્પ્રેસર કાર્ય અને ટર્બાઇન કાર્યના ગુણોત્તર (W_c / W_t) ને શું કહેવામાં આવે છે?",
     "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Work ratio (વર્ક રેશિયો)",
+      "Back work ratio",
+      "Thermal efficiency (થર્મલ એફિશિયન્સી)",
+      "Pressure ratio (પ્રેશર રેશિયો)"
     ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200089,
-    "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "08. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "08. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200090,
-    "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "09. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "09. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200091,
-    "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "10. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "10. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200092,
-    "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "11. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "11. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200093,
-    "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "12. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "12. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200094,
-    "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "13. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "13. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200095,
-    "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "14. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "14. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200096,
-    "subject": "Power Engineering",
-    "subTopic": "Reheat",
-    "question": "15. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "15. Reheat ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Reheat માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Reheat નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Reheat માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Reheat નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Reheat ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "isMSQ": false,
+    "explanation": "Back work ratio = W_c / W_t (typically 40–60% in gas turbines, whereas work ratio = W_net / W_t = 1 − BWR).\n\nબેક વર્ક રેશિયો = W_c / W_t (અને વર્ક રેશિયો = W_net / W_t).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

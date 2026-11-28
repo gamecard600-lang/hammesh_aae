@@ -5041,7 +5041,7 @@
     ],
     "answer": "કોન્વેક્સ સેટ (Convex Set)",
     "explanation": "કોન્વેક્સ સેટ વ્યાખ્યાયિત કરે છે કે સેટના કોઈપણ બે બિંદુઓને જોડતી સીધી રેખાનો દરેક બિંદુ તે જ સેટમાં આવેલો હોય છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5059,7 +5059,7 @@
     ],
     "answer": "લોકલ ઓપ્ટિમા (Local Optima)",
     "explanation": "લોકલ ઓપ્ટિમા એ તેના નજીકના પાડોશી બિંદુઓની સરખામણીમાં શ્રેષ્ઠ મૂલ્ય દર્શાવે છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5077,7 +5077,7 @@
     ],
     "answer": "ગ્રેડિયન્ટ ડિસેન્ટ મેથડ (Gradient Descent)",
     "explanation": "ગ્રેડિયન્ટ ડિસેન્ટ એ નોન-લીનિયર ફંક્શનના મિનિમમ પોઈન્ટ તરફ ક્રમિક રીતે પહોંચવાની ફર્સ્ટ-ઓર્ડર ઇટરેટિવ પદ્ધતિ છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5095,7 +5095,7 @@
     ],
     "answer": "અનકન્સ્ટ્રેઇન્ડ ઓપ્ટિમાઇઝેશન (Unconstrained)",
     "explanation": "કોઈપણ પ્રતિબંધ કે કન્સ્ટ્રેઇન્ટ વિના ઓબ્જેક્ટિવ ફંક્શનને મહત્તમ કે ન્યૂનતમ બનાવવાની પ્રક્રિયા અનકન્સ્ટ્રેઇન્ડ ઓપ્ટિમાઇઝેશન છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5113,7 +5113,7 @@
     ],
     "answer": "ગ્લોબલ ઓપ્ટિમા (Global Optima)",
     "explanation": "ગ્લોબલ ઓપ્ટિમા સમગ્ર ફિઝિબલ રીજનમાં સૌથી ઉચ્ચતમ (મહત્તમ) અથવા ન્યૂનતમ મૂલ્ય આપે છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5131,7 +5131,7 @@
     ],
     "answer": "રિસોર્સ લેવલિંગ (Resource Leveling)",
     "explanation": "રિસોર્સ લેવલિંગનો ઉપયોગ સંસાધનોની મર્યાદા ધ્યાનમાં રાખીને દૈનિક વપરાશના પીક (ઝોક) ને ઘટાડવા માટે થાય છે, જેમાં પ્રોજેક્ટ સમયગાળો વધી શકે છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5149,7 +5149,7 @@
     ],
     "answer": "રિસોર્સ સ્મૂધિંગ (Resource Smoothing)",
     "explanation": "રિસોર્સ સ્મૂધિંગમાં નોન-ક્રિટીકલ એક્ટિવિટીઝના ફ્લોટનો ઉપયોગ કરી પ્રોજેક્ટ સમયગાળો બદલ્યા વગર સંસાધનો સમતુલ્ય કરાય છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5167,7 +5167,7 @@
     ],
     "answer": "રિસોર્સ કન્સ્ટ્રેઇન્ડ શિડ્યુલિંગ (Resource Constrained Scheduling)",
     "explanation": "ઉપલબ્ધ મહત્તમ સંસાધનની મર્યાદામાં પ્રોજેક્ટ પ્રવૃત્તિઓનું આયોજન કરવું તેને રિસોર્સ કન્સ્ટ્રેઇન્ડ શિડ્યુલિંગ કહે છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5185,7 +5185,7 @@
     ],
     "answer": "ટોટલ ફ્લોટ (Total Float)",
     "explanation": "ટોટલ ફ્લોટ એ દર્શાવે છે કે પ્રોજેક્ટના કુલ સમયને અસર કર્યા વિના પ્રવૃત્તિ કેટલો સમય પાછી ઠેલી શકાય છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5203,7 +5203,7 @@
     ],
     "answer": "લિનિયર પ્રોગ્રામિંગ અને કેપિટલ બજેટિંગ",
     "explanation": "મર્યાદિત સંસાધનોમાંથી મહત્તમ નફો કે લઘુત્તમ ખર્ચ મેળવવા માટે લિનિયર પ્રોગ્રામિંગ અને કેપિટલ બજેટિંગ મોડેલ્સ વપરાય છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5221,7 +5221,7 @@
     ],
     "answer": "સેડલ પોઈન્ટ (Saddle Point)",
     "explanation": "જ્યારે Maximin = Minimax થાય ત્યારે ગેમમાં સેડલ પોઈન્ટ અસ્તિત્વ ધરાવે છે અને તે શુદ્ધ વ્યૂહરચના (Pure Strategy) દર્શાવે છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5239,7 +5239,7 @@
     ],
     "answer": "ડિસિઝન ટ્રી (Decision Tree)",
     "explanation": "ડિસિઝન ટ્રી અનિશ્ચિતતા હેઠળ ક્રમબદ્ધ નિર્ણયો અને તેના નાણાકીય પરિણામોનું વૃક્ષ આકારમાં મૂલ્યાંકન કરે છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5257,7 +5257,7 @@
     ],
     "answer": "વર્ક બ્રેકડાઉન સ્ટ્રક્ચર (WBS)",
     "explanation": "WBS એ પ્રોજેક્ટના તમામ કાર્યોને હાઇરાઇકલ (તબક્કાવાર) નાના ઘટકોમાં વિભાજીત કરવાની પ્રમાણિત પદ્ધતિ છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5275,7 +5275,7 @@
     ],
     "answer": "ગાન ચાર્ટ (Gantt Chart)",
     "explanation": "હેનરી ગાન દ્વારા વિકસાવેલ ગાન ચાર્ટ એ પ્રોજેક્ટ શિડ્યુલિંગ અને પ્રગતિ દર્શાવતો હોરિઝોન્ટલ બાર ચાર્ટ છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5293,7 +5293,7 @@
     ],
     "answer": "ઇકોનોમિક ઓર્ડર ક્વોન્ટિટી (EOQ)",
     "explanation": "EOQ એ એવી ખરીદ જથ્થાની સાઈઝ છે જે કુલ ઈન્વેન્ટરી ખર્ચ (ઓર્ડરિંગ કોસ્ટ + હોલ્ડિંગ કોસ્ટ) ને ન્યૂનતમ બનાવે છે.",
-    "examSource": "GSSSB AAE Model Question Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -5311,907 +5311,7 @@
     ],
     "answer": "થર્બલિગ્સ (Therbligs)",
     "explanation": "ગિલબ્રેથે મોશન સ્ટડી માટે માનવ હાથના ૧૭ મૂળભૂત હલનચલનને 'થર્બલિગ્સ' (Therbligs) નામ આપ્યું હતું.",
-    "examSource": "GSSSB AAE Model Question Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200698,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "06. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "06. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200699,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "07. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "07. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200700,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "08. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "08. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200701,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "09. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "09. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200702,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "10. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "10. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200703,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "11. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "11. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200704,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "12. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "12. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200705,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "13. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "13. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200706,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "14. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "14. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200707,
-    "subject": "Operations Research",
-    "subTopic": "Optimization Concepts",
-    "question": "15. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "15. Optimization Concepts ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Optimization Concepts માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Optimization Concepts નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Optimization Concepts માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Optimization Concepts નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Optimization Concepts ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200708,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "06. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "06. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200709,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "07. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "07. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200710,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "08. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "08. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200711,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "09. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "09. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200712,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "10. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "10. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200713,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "11. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "11. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200714,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "12. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "12. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200715,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "13. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "13. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200716,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "14. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "14. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200717,
-    "subject": "Operations Research",
-    "subTopic": "Resource Allocation",
-    "question": "15. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "15. Resource Allocation ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Resource Allocation માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Resource Allocation નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Resource Allocation માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Resource Allocation નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Resource Allocation ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200718,
-    "subject": "Operations Research",
-    "subTopic": "Assignment Model",
-    "question": "11. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "11. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Assignment Model માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Assignment Model નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Assignment Model માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Assignment Model ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200719,
-    "subject": "Operations Research",
-    "subTopic": "Assignment Model",
-    "question": "12. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "12. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Assignment Model માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Assignment Model નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Assignment Model માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Assignment Model ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200720,
-    "subject": "Operations Research",
-    "subTopic": "Assignment Model",
-    "question": "13. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "13. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Assignment Model માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Assignment Model નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Assignment Model માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Assignment Model ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200721,
-    "subject": "Operations Research",
-    "subTopic": "Assignment Model",
-    "question": "14. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "14. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Assignment Model માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Assignment Model નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Assignment Model માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Assignment Model ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200722,
-    "subject": "Operations Research",
-    "subTopic": "Assignment Model",
-    "question": "15. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "15. Assignment Model ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Assignment Model માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Assignment Model નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Assignment Model માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Assignment Model નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Assignment Model ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200723,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "07. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "07. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200724,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "08. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "08. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200725,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "09. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "09. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200726,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "10. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "10. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200727,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "11. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "11. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200728,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "12. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "12. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200729,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "13. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "13. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200730,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "14. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "14. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200731,
-    "subject": "Operations Research",
-    "subTopic": "Decision-Making Tools",
-    "question": "15. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "15. Decision-Making Tools ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Decision-Making Tools માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Decision-Making Tools નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Decision-Making Tools માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Decision-Making Tools નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Decision-Making Tools ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200732,
-    "subject": "Operations Research",
-    "subTopic": "Project Planning",
-    "question": "08. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "08. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Project Planning માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Project Planning નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Project Planning માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Project Planning ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200733,
-    "subject": "Operations Research",
-    "subTopic": "Project Planning",
-    "question": "09. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "09. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Project Planning માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Project Planning નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Project Planning માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Project Planning ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200734,
-    "subject": "Operations Research",
-    "subTopic": "Project Planning",
-    "question": "10. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "10. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Project Planning માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Project Planning નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Project Planning માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Project Planning ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200735,
-    "subject": "Operations Research",
-    "subTopic": "Project Planning",
-    "question": "11. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "11. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Project Planning માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Project Planning નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Project Planning માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Project Planning ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200736,
-    "subject": "Operations Research",
-    "subTopic": "Project Planning",
-    "question": "12. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "12. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Project Planning માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Project Planning નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Project Planning માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Project Planning ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200737,
-    "subject": "Operations Research",
-    "subTopic": "Project Planning",
-    "question": "13. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "13. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Project Planning માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Project Planning નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Project Planning માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Project Planning ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200738,
-    "subject": "Operations Research",
-    "subTopic": "Project Planning",
-    "question": "14. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "14. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Project Planning માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Project Planning નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Project Planning માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Project Planning ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200739,
-    "subject": "Operations Research",
-    "subTopic": "Project Planning",
-    "question": "15. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "15. Project Planning ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Project Planning માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Project Planning નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Project Planning માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Project Planning નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Project Planning ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200740,
-    "subject": "Operations Research",
-    "subTopic": "Industrial Engineering & Production Planning (PPC)",
-    "question": "08. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "08. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Engineering & Production Planning (PPC) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Engineering & Production Planning (PPC) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Engineering & Production Planning (PPC) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Engineering & Production Planning (PPC) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200741,
-    "subject": "Operations Research",
-    "subTopic": "Industrial Engineering & Production Planning (PPC)",
-    "question": "09. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "09. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Engineering & Production Planning (PPC) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Engineering & Production Planning (PPC) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Engineering & Production Planning (PPC) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Engineering & Production Planning (PPC) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200742,
-    "subject": "Operations Research",
-    "subTopic": "Industrial Engineering & Production Planning (PPC)",
-    "question": "10. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "10. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Engineering & Production Planning (PPC) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Engineering & Production Planning (PPC) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Engineering & Production Planning (PPC) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Engineering & Production Planning (PPC) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200743,
-    "subject": "Operations Research",
-    "subTopic": "Industrial Engineering & Production Planning (PPC)",
-    "question": "11. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "11. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Engineering & Production Planning (PPC) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Engineering & Production Planning (PPC) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Engineering & Production Planning (PPC) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Engineering & Production Planning (PPC) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200744,
-    "subject": "Operations Research",
-    "subTopic": "Industrial Engineering & Production Planning (PPC)",
-    "question": "12. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "12. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Engineering & Production Planning (PPC) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Engineering & Production Planning (PPC) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Engineering & Production Planning (PPC) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Engineering & Production Planning (PPC) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200745,
-    "subject": "Operations Research",
-    "subTopic": "Industrial Engineering & Production Planning (PPC)",
-    "question": "13. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "13. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Engineering & Production Planning (PPC) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Engineering & Production Planning (PPC) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Engineering & Production Planning (PPC) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Engineering & Production Planning (PPC) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200746,
-    "subject": "Operations Research",
-    "subTopic": "Industrial Engineering & Production Planning (PPC)",
-    "question": "14. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "14. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Engineering & Production Planning (PPC) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Engineering & Production Planning (PPC) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Engineering & Production Planning (PPC) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Engineering & Production Planning (PPC) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200747,
-    "subject": "Operations Research",
-    "subTopic": "Industrial Engineering & Production Planning (PPC)",
-    "question": "15. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "15. Industrial Engineering & Production Planning (PPC) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Industrial Engineering & Production Planning (PPC) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Industrial Engineering & Production Planning (PPC) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Industrial Engineering & Production Planning (PPC) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Industrial Engineering & Production Planning (PPC) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Industrial Engineering & Production Planning (PPC) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
+    "examSource": "GSSSB AAE Official Question Bank",
     "correctAnswerIndex": 0,
     "correctAnswer": 0
   },
@@ -6243,5 +5343,994 @@
     "subTopic": "Linear Programming",
     "correctAnswer": 1,
     "gujaratiQuestion": "કોઈ ચોક્કસ વર્ષમાં પ્રોડક્ટના ઉત્પાદન માટેનું ફિક્સ્ડ ઇન્વેસ્ટમેન્ટ રૂ. 80,000/- છે. આ સમયગાળા માટે અંદાજિત વેચાણ રૂ. 2,00,000/- છે. આ પ્રોડક્ટ માટે યુનિટ દીઠ વેરીએબલ કોસ્ટ રૂ. 4/- છે. જો દરેક યુનિટ રૂ. 20/- માં વેચવામાં આવે, તો બ્રેક-ઇવન (breakeven) કેટલું હશે?"
+  },
+  {
+    "id": 348105,
+    "subject": "Operations Research",
+    "subTopic": "Linear Programming",
+    "question": "What is the first step in formulating a Linear Programming Problem (LPP)?",
+    "gujaratiQuestion": "લીનિયર પ્રોગ્રામિંગ પ્રોબ્લેમ (LPP) બનાવવાનું પ્રથમ પગલું કયું છે?",
+    "options": [
+      "Identify the decision variables (ડિસીઝન વેરિયેબલ્સ (Decision variables) ઓળખવા)",
+      "Define the objective function (ઓબ્જેક્ટિવ ફંક્શન વ્યાખ્યાયિત કરવું)",
+      "Determine the constraints (મર્યાદાઓ (Constraints) નક્કી કરવી)",
+      "Specify the feasible region (ફિઝિબલ રીજન દર્શાવવો)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Before writing the objective function or constraints, you must first identify the decision variables (e.g., x₁, x₂).\n\nLPP માં સૌથી પહેલાં ડિસીઝન વેરિયેબલ્સ (x₁, x₂ વગેરે) ઓળખવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348106,
+    "subject": "Operations Research",
+    "subTopic": "Linear Programming",
+    "question": "What is the primary purpose of the graphical method in Linear Programming?",
+    "gujaratiQuestion": "લીનિયર પ્રોગ્રામિંગમાં ગ્રાફિકલ મેથડનો મુખ્ય ઉદ્દેશ્ય શું છે?",
+    "options": [
+      "To find the optimum solution for two-variable problems (બે વેરિયેબલ ધરાવતી સમસ્યાઓનો શ્રેષ્ઠ ઉકેલ (optimum solution) શોધવા માટે)",
+      "To solve problems with more than three variables (ત્રણથી વધુ વેરિયેબલની સમસ્યાઓ ઉકેલવા માટે)",
+      "To perform sensitivity analysis only (ફક્ત સેન્સિટિવિટી એનાલિસિસ માટે)",
+      "To solve quadratic equations (દ્વિઘાત સમીકરણો ઉકેલવા માટે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "The graphical method plots constraints on a 2D (X-Y) plane and is therefore used for two-variable LPP problems.\n\nગ્રાફિકલ મેથડ 2D ગ્રાફ પર બે વેરિયેબલ ધરાવતી LPP સમસ્યાનો શ્રેષ્ઠ ઉકેલ શોધવા માટે વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348107,
+    "subject": "Operations Research",
+    "subTopic": "Linear Programming",
+    "question": "In the Simplex method, the pivot operation:",
+    "gujaratiQuestion": "સિમ્પ્લેક્સ મેથડમાં (Simplex method) પિવોટ ઓપરેશન શું કરે છે?",
+    "options": [
+      "Replaces a variable in the basis",
+      "Changes the objective function (ઓબ્જેક્ટિવ ફંક્શન બદલે છે)",
+      "Eliminates all constraints (બધી મર્યાદાઓ દૂર કરે છે)",
+      "Converts an LPP into a graphical plot (LPP ને ગ્રાફમાં ફેરવે છે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Each pivot operation in the simplex tableau brings an entering non-basic variable into the basis and removes a leaving basic variable.\n\nસિમ્પ્લેક્સ મેથડમાં પિવોટ ઓપરેશન બેઝિસમાં એક વેરિયેબલને બીજા વેરિયેબલથી બદલે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348108,
+    "subject": "Operations Research",
+    "subTopic": "Transportation Model",
+    "question": "The North-West Corner (NWC) method in transportation problems is used for:",
+    "gujaratiQuestion": "ટ્રાન્સપોર્ટેશન પ્રોબ્લેમમાં નોર્થ-વેસ્ટ કોર્નર (NWC) મેથડનો ઉપયોગ શા માટે થાય છે?",
+    "options": [
+      "Finding the exact optimal solution directly (સીધો જ શ્રેષ્ઠ ઉકેલ (optimal solution) શોધવા માટે)",
+      "Finding an Initial Basic Feasible Solution (IBFS) (ઇનિશિયલ બેઝિક ફિઝિબલ સોલ્યુશન (IBFS) શોધવા માટે)",
+      "Solving assignment problems (અસાઇનમેન્ટ પ્રોબ્લેમ ઉકેલવા માટે)",
+      "Project network scheduling (પ્રોજેક્ટ નેટવર્ક શેડ્યુલિંગ માટે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "NWC, Least Cost Method, and VAM find an Initial Basic Feasible Solution (IBFS); MODI (u-v) method is then used for optimality.\n\nનોર્થ-વેસ્ટ કોર્નર મેથડ ઇનિશિયલ બેઝિક ફિઝિબલ સોલ્યુશન (IBFS) મેળવવા માટે વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348109,
+    "subject": "Operations Research",
+    "subTopic": "PERT and CPM Network Analysis",
+    "question": "Which algorithm is commonly used to compute the maximum flow in a network?",
+    "gujaratiQuestion": "નેટવર્કમાં મહત્તમ પ્રવાહ (maximum flow) ની ગણતરી કરવા માટે કયો અલ્ગોરિધમ સામાન્ય રીતે વપરાય છે?",
+    "options": [
+      "Dijkstra's algorithm (ડિજક્સ્ટ્રા અલ્ગોરિધમ)",
+      "Kruskal's algorithm (ક્રુસ્કલ અલ્ગોરિધમ)",
+      "Ford-Fulkerson algorithm (ફોર્ડ-ફુલ્કરસન (Ford-Fulkerson) અલ્ગોરિધમ)",
+      "Prim's algorithm (પ્રિમ અલ્ગોરિધમ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "The Ford-Fulkerson algorithm computes the maximum possible flow from a source to a sink in a flow network.\n\nનેટવર્કમાં મહત્તમ પ્રવાહ શોધવા માટે ફોર્ડ-ફુલ્કરસન અલ્ગોરિધમ વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348110,
+    "subject": "Operations Research",
+    "subTopic": "Linear Programming",
+    "question": "Which of the following is a characteristic of a Linear Programming model?",
+    "gujaratiQuestion": "નીચેનામાંથી કઈ લીનિયર પ્રોગ્રામિંગ મોડલની લાક્ષણિકતા છે?",
+    "options": [
+      "Objective function and constraints are non-linear (ઓબ્જેક્ટિવ ફંક્શન અને મર્યાદાઓ નોન-લીનિયર હોય છે)",
+      "Decision variables are continuous (ડિસીઝન વેરિયેબલ્સ સતત (continuous) હોય છે)",
+      "Decision variables are strictly discrete (ડિસીઝન વેરિયેબલ્સ ફક્ત ડિસ્ક્રીટ હોય છે)",
+      "Objective function is quadratic (ઓબ્જેક્ટિવ ફંક્શન દ્વિઘાત હોય છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In standard LPP, the objective function and constraints are linear, and decision variables are continuous (divisibility assumption).\n\nલીનિયર પ્રોગ્રામિંગ મોડલમાં ડિસીઝન વેરિયેબલ્સ સતત (continuous) હોય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348111,
+    "subject": "Operations Research",
+    "subTopic": "Transportation Model",
+    "question": "Vogel's Approximation Method (VAM) used in transportation problems is considered a:",
+    "gujaratiQuestion": "ટ્રાન્સપોર્ટેશન પ્રોબ્લેમમાં વપરાતી વોગેલ્સ એપ્રોક્સિમેશન મેથડ (VAM) કયા પ્રકારની પદ્ધતિ ગણાય છે?",
+    "options": [
+      "Exact optimisation algorithm (એક્ઝેક્ટ ઓપ્ટિમાઇઝેશન અલ્ગોરિધમ)",
+      "Heuristic / approximation method (હ્યુરિસ્ટિક / એપ્રોક્સિમેશન પદ્ધતિ)",
+      "Graphical method (ગ્રાફિકલ પદ્ધતિ)",
+      "Dynamic programming method (ડાયનેમિક પ્રોગ્રામિંગ પદ્ધતિ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "VAM is a penalty-based heuristic/approximation method that yields a very good Initial Basic Feasible Solution close to the optimum.\n\nVAM એ એક હ્યુરિસ્ટિક (એપ્રોક્સિમેશન) પદ્ધતિ છે જે શ્રેષ્ઠ ઉકેલની ખૂબ નજીકનું પ્રારંભિક સોલ્યુશન આપે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348112,
+    "subject": "Operations Research",
+    "subTopic": "Queuing Models",
+    "question": "In an M/M/1 queue, if the arrival rate λ = 10 customers/hour and service rate μ = 12 customers/hour, the average waiting time in the queue (Wq) is closest to:",
+    "gujaratiQuestion": "M/M/1 ક્યુઇંગ મોડલમાં જો આગમન દર λ = 10 ગ્રાહક/કલાક અને સેવા દર μ = 12 ગ્રાહક/કલાક હોય, તો કતારમાં સરેરાશ રાહ જોવાનો સમય (Wq) કોની સૌથી નજીક હશે?",
+    "options": [
+      "0.5 hours (0.5 કલાક)",
+      "1.0 hour (1.0 કલાક)",
+      "1.5 hours (1.5 કલાક)",
+      "2.0 hours (2.0 કલાક)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Wq = λ / [μ(μ − λ)] = 10 / [12 × (12 − 10)] = 10 / 24 ≈ 0.417 hours, which is closest to 0.5 hours among the given options.\n\nWq = λ / [μ(μ − λ)] = 10 / (12 × 2) = 0.417 કલાક, જે આપેલા વિકલ્પોમાં 0.5 કલાકની સૌથી નજીક છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026110,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "Four jobs M, N, O, P are on order in a factory as on day 20. Their (due date, work remaining) in days are: M(26, 5), N(24, 10), O(28, 10), P(31, 5). Which jobs have a Critical Ratio (CR) less than unity?",
+    "gujaratiQuestion": "ફેક્ટરીમાં 20 મા દિવસે ચાર જોબ M, N, O, P ના (ડ્યુ ડેટ, બાકી કામ) દિવસો અનુક્રમે M(26, 5), N(24, 10), O(28, 10), P(31, 5) છે. કયા જોબનો ક્રિટિકલ રેશિયો (CR) 1 કરતાં ઓછો છે?",
+    "options": [
+      "M and P (M અને P)",
+      "N and O (N અને O)",
+      "M and N (M અને N)",
+      "O and P (O અને P)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "CR = (Due Date − Current Date) / Remaining Work. M: 6/5=1.2; N: 4/10=0.4; O: 8/10=0.8; P: 11/5=2.2. Thus N and O have CR < 1.\n\nCR = (ડ્યુ ડેટ − ચાલુ દિવસ) / બાકી કામ. N માટે 4/10 = 0.4 અને O માટે 8/10 = 0.8 (બંને 1 કરતાં ઓછા).",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026111,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "Actual demands for January and February are 500 and 635 units respectively. Forecast for January was 250 units. Using exponential smoothing with α = 0.7, what is the forecast for March?",
+    "gujaratiQuestion": "જાન્યુઆરી અને ફેબ્રુઆરીની વાસ્તવિક માંગ અનુક્રમે 500 અને 635 યુનિટ છે. જાન્યુઆરીનું ફોરકાસ્ટ 250 યુનિટ હતું. α = 0.7 સાથે એક્સપોનેન્શિયલ સ્મૂધિંગ દ્વારા માર્ચનું ફોરકાસ્ટ કેટલું થશે?",
+    "options": [
+      "425 units (425 યુનિટ)",
+      "520 units (520 યુનિટ)",
+      "572 units (572 યુનિટ)",
+      "610 units (610 યુનિટ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "F_Feb = 250 + 0.7(500 − 250) = 425. F_Mar = 425 + 0.7(635 − 425) = 425 + 147 = 572 units.\n\nF_Feb = 250 + 0.7(500 − 250) = 425. F_Mar = 425 + 0.7(635 − 425) = 572 યુનિટ.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026112,
+    "subject": "Operations Research",
+    "subTopic": "Inventory Control & EOQ Model",
+    "question": "For an item with annual demand D = 10,000 units, ordering cost C_o = ₹550 per order, and holding cost C_h = ₹0.50 per unit per month, what is the Economic Order Quantity (EOQ)?",
+    "gujaratiQuestion": "વાર્ષિક માંગ D = 10,000 યુનિટ, ઓર્ડરિંગ ખર્ચ ₹550/ઓર્ડર અને હોલ્ડિંગ ખર્ચ ₹0.50/યુનિટ/મહિનો હોય, તો ઇકોનોમિક ઓર્ડર ક્વોન્ટિટી (EOQ) કેટલી થશે?",
+    "options": [
+      "1050 units (1050 યુનિટ)",
+      "1354 units (1354 યુનિટ)",
+      "1833 units (1833 યુનિટ)",
+      "4690 units (4690 યુનિટ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Annual holding cost C_h = 0.50 × 12 = ₹6/unit/year. EOQ = √(2 D C_o / C_h) = √(2 × 10000 × 550 / 6) = √1,833,333 ≈ 1354 units.\n\nવાર્ષિક હોલ્ડિંગ ખર્ચ = 0.50 × 12 = ₹6. EOQ = √(2 × 10000 × 550 / 6) ≈ 1354 યુનિટ.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026113,
+    "subject": "Operations Research",
+    "subTopic": "PERT and CPM Network Analysis",
+    "question": "In PERT project scheduling, the expected time (t_e) of an activity given optimistic (t_o), most likely (t_m), and pessimistic (t_p) times is calculated as:",
+    "gujaratiQuestion": "PERT પ્રોજેક્ટ શેડ્યુલિંગમાં ઓપ્ટિમિસ્ટિક (t_o), મોસ્ટ લાઇકલી (t_m) અને પેસિમિસ્ટિક (t_p) સમય આપેલ હોય ત્યારે અપેક્ષિત સમય (t_e) નું સૂત્ર શું છે?",
+    "options": [
+      "(t_o + t_m + t_p) / 3",
+      "(t_o + 4t_m + t_p) / 6",
+      "(t_o + 2t_m + t_p) / 4",
+      "(t_p − t_o) / 6"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Based on Beta distribution in PERT, expected activity duration t_e = (t_o + 4t_m + t_p) / 6.\n\nPERT માં બીટા ડિસ્ટ્રિબ્યુશન મુજબ અપેક્ષિત સમય t_e = (t_o + 4t_m + t_p) / 6 હોય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026114,
+    "subject": "Operations Research",
+    "subTopic": "Linear Programming",
+    "question": "During the Simplex method, when does degeneracy occur and what is its implication?",
+    "gujaratiQuestion": "સિમ્પ્લેક્સ મેથડમાં ડિજનરેસી (degeneracy) ક્યારે થાય છે અને તેની અસર શું છે?",
+    "options": [
+      "When there are no constraints, leading to unboundedness (જ્યારે કોઈ મર્યાદા ન હોય ત્યારે)",
+      "When all objective function coefficients are negative (જ્યારે ઓબ્જેક્ટિવ ફંક્શનના બધા ગુણાંક ઋણ હોય ત્યારે)",
+      "When a pivot element cannot be found, leading to infeasibility (જ્યારે પિવોટ એલિમેન્ટ ન મળે ત્યારે)",
+      "When a basic variable becomes zero, possibly leading to cycling (જ્યારે બેઝિક વેરિયેબલ શૂન્ય બને છે, જેનાથી સાયક્લિંગ (cycling) થઈ શકે છે)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Degeneracy occurs when one or more basic variables take the value zero (usually due to a tie in minimum ratio test), which may cause cycling.\n\nબેઝિક વેરિયેબલ શૂન્ય થવાથી ડિજનરેસી સર્જાય છે અને તેનાથી સાયક્લિંગની શક્યતા રહે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026115,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "Consider the following statements regarding process layout:\n1. Machines performing the same function are arranged at one place.\n2. It is suitable for batch / job-shop production.\n3. Machines of different functions are arranged according to processing sequence.\n4. It is suitable for mass production.\nWhich statements are correct?",
+    "gujaratiQuestion": "પ્રોસેસ લેઆઉટ (Process layout) વિશે નીચેના વિધાનો તપાસો:\n1. સમાન કાર્ય કરતા મશીનોને એક જ જગ્યાએ ગોઠવવામાં આવે છે.\n2. તે બેચ / જોબ-શોપ ઉત્પાદન માટે યોગ્ય છે.\n3. અલગ-અલગ મશીનોને પ્રોસેસના ક્રમ મુજબ ગોઠવવામાં આવે છે.\n4. તે માસ પ્રોડક્શન માટે યોગ્ય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "3 and 4 only (ફક્ત 3 અને 4)",
+      "1 and 4 only (ફક્ત 1 અને 4)",
+      "2 and 3 only (ફક્ત 2 અને 3)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Process (functional) layout groups similar machines together and suits batch/job production; statements 3 and 4 describe product (line) layout.\n\nપ્રોસેસ લેઆઉટમાં સરખા મશીનો એક જગ્યાએ હોય છે અને તે બેચ પ્રોડક્શન માટે વપરાય છે (3 અને 4 પ્રોડક્ટ લેઆઉટના લક્ષણ છે).",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026116,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "Which of the following activities are part of a Master Production Schedule (MPS)?\n1. Sizing and timing of specific item production lots\n2. Sequencing of individual orders/jobs\n3. Short-term allocation of resources to individual operations\n4. Product conceptual design",
+    "gujaratiQuestion": "નીચેનામાંથી કઈ પ્રવૃત્તિઓ માસ્ટર પ્રોડક્શન શેડ્યુલ (MPS) નો ભાગ છે?\n1. ઉત્પાદન લોટનું કદ અને સમય નક્કી કરવો\n2. વ્યક્તિગત ઓર્ડર/જોબનો ક્રમ નક્કી કરવો\n3. ટૂંકા ગાળાના સંસાધનોની ફાળવણી\n4. પ્રોડક્ટની ડિઝાઇન કરવી",
+    "options": [
+      "1, 2 and 3 only (ફક્ત 1, 2 અને 3)",
+      "2, 3 and 4 only (ફક્ત 2, 3 અને 4)",
+      "1 and 4 only (ફક્ત 1 અને 4)",
+      "1, 2, 3 and 4 (1, 2, 3 અને 4)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "MPS deals with lot sizing, timing, sequencing, and resource allocation; product design happens upstream before production scheduling.\n\nપ્રોડક્ટ ડિઝાઇન MPS નો ભાગ નથી, બાકીની ત્રણ પ્રવૃત્તિઓ (1, 2 અને 3) MPS માં આવે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026117,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "Which of the following are objectives of production scheduling?\n1. Reducing average waiting time\n2. Meeting order fulfilment deadlines\n3. Improving intrinsic design quality of the product\n4. Increasing facility/machine utilisation",
+    "gujaratiQuestion": "પ્રોડક્શન શેડ્યુલિંગના ઉદ્દેશ્યો કયા છે?\n1. સરેરાશ રાહ જોવાનો સમય ઘટાડવો\n2. ઓર્ડરની ડેડલાઇન પૂરી કરવી\n3. પ્રોડક્ટની ગુણવત્તા સુધારવી\n4. મશીન/સુવિધાનો મહત્તમ ઉપયોગ કરવો",
+    "options": [
+      "1, 2 and 3 (1, 2 અને 3)",
+      "1, 2 and 4 (1, 2 અને 4)",
+      "2, 3 and 4 (2, 3 અને 4)",
+      "1, 3 and 4 (1, 3 અને 4)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Scheduling targets reducing flow/waiting time, meeting due dates, and maximising machine utilisation, not altering product quality.\n\nશેડ્યુલિંગનો હેતુ સમય બચાવવાનો, ડેડલાઇન પૂરી કરવાનો અને મશીનનો મહત્તમ ઉપયોગ કરવાનો છે (1, 2 અને 4).",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026118,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "The Kilbridge and Wester method is used to solve which of the following problems in a manufacturing unit?",
+    "gujaratiQuestion": "મેન્યુફેક્ચરિંગ યુનિટમાં કિલબ્રિજ અને વેસ્ટર મેથડ (Kilbridge and Wester method) નો ઉપયોગ કઈ સમસ્યા ઉકેલવા માટે થાય છે?",
+    "options": [
+      "Inventory control (ઇન્વેન્ટરી કંટ્રોલ)",
+      "Economic Order Quantity (ઇકોનોમિક ઓર્ડર ક્વોન્ટિટી)",
+      "Break-even analysis (બ્રેક-ઇવન એનાલિસિસ)",
+      "Assembly line balancing (લાઇન બેલેન્સિંગ (Line balancing))"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Kilbridge and Wester heuristic method is a classic technique for assembly line balancing.\n\nકિલબ્રિજ અને વેસ્ટર મેથડ એસેમ્બલી લાઇન બેલેન્સિંગ માટે વપરાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026119,
+    "subject": "Operations Research",
+    "subTopic": "PERT and CPM Network Analysis",
+    "question": "Queueing theory is commonly applied to which of the following problems?\n1. Deterministic EOQ inventory problem\n2. Traffic flow / congestion analysis\n3. Job-shop scheduling",
+    "gujaratiQuestion": "ક્યુઇંગ થીયરી (Queueing theory) સામાન્ય રીતે કઈ સમસ્યાઓમાં લાગુ પડે છે?\n1. ડિટરમિનિસ્ટિક EOQ ઇન્વેન્ટરી સમસ્યા\n2. ટ્રાફિક ફ્લો વિશ્લેષણ\n3. જોબ-શોપ શેડ્યુલિંગ",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Queueing theory models waiting lines in traffic networks, service counters, and job-shop queues.\n\nક્યુઇંગ થીયરી ટ્રાફિક ફ્લો અને જોબ-શોપ શેડ્યુલિંગ જેવી રાહ જોવાની સમસ્યાઓમાં વપરાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026120,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "Which document keeps a running balance record of stock items in a store?",
+    "gujaratiQuestion": "સ્ટોરમાં રહેલી વસ્તુઓના સ્ટોકનો ચાલુ હિસાબ (running balance record) રાખવા માટે શું વપરાય છે?",
+    "options": [
+      "Bin card",
+      "Route sheet (રૂટ શીટ)",
+      "Gantt chart (ગેન્ટ ચાર્ટ)",
+      "Process chart (પ્રોસેસ ચાર્ટ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A bin card is attached to each storage bin to record receipts, issues, and running stock balance.\n\nસ્ટોરમાં સ્ટોકની આવક-જાવક અને બાકી જથ્થાની નોંધ રાખવા બિન કાર્ડ (Bin card) વપરાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026121,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "The Just-In-Time (JIT) manufacturing concept was pioneered by:",
+    "gujaratiQuestion": "જસ્ટ-ઇન-ટાઇમ (JIT) મેન્યુફેક્ચરિંગનો કોન્સેપ્ટ કોણે વિકસાવ્યો હતો?",
+    "options": [
+      "F. W. Taylor (એફ. ડબલ્યુ. ટેલર)",
+      "Taiichi Ohno",
+      "Henry Gantt (હેનરી ગેન્ટ)",
+      "Frank Gilbreth (ફ્રેન્ક ગિલબ્રેથ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Taiichi Ohno developed the Toyota Production System (TPS) and pioneered the Just-In-Time (JIT) philosophy.\n\nતાઇચી ઓહનો (Toyota) દ્વારા જસ્ટ-ઇન-ટાઇમ (JIT) પદ્ધતિ વિકસાવવામાં આવી હતી.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026122,
+    "subject": "Operations Research",
+    "subTopic": "Linear Programming",
+    "question": "In the Simplex method, if all entries in the pivot column are negative or zero when selecting the leaving variable, it indicates:",
+    "gujaratiQuestion": "સિમ્પ્લેક્સ મેથડમાં લિવિંગ વેરિયેબલ પસંદ કરતી વખતે જો પિવોટ કોલમની બધી કિંમતો ઋણ અથવા શૂન્ય હોય, તો તે શું દર્શાવે છે?",
+    "options": [
+      "Unique optimal solution (અનન્ય શ્રેષ્ઠ ઉકેલ)",
+      "Infeasible solution (અશક્ય ઉકેલ (Infeasible))",
+      "Multiple optimal solutions (એકથી વધુ શ્રેષ્ઠ ઉકેલો)",
+      "Unbounded solution"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "When no positive entry exists in the pivot column, the entering variable can increase indefinitely without violating constraints, giving an unbounded solution.\n\nપિવોટ કોલમમાં બધી કિંમતો 0 કે ઋણ હોય તો તે અનબાઉન્ડેડ સોલ્યુશન દર્શાવે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026123,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "Total Quality Management (TQM) primarily focuses on:",
+    "gujaratiQuestion": "ટોટલ ક્વોલિટી મેનેજમેન્ટ (TQM) મુખ્યત્વે શાના પર ધ્યાન કેન્દ્રિત કરે છે?",
+    "options": [
+      "Scrapping defective items only (ફક્ત ખામીયુક્ત વસ્તુઓ કાઢી નાખવા પર)",
+      "Customer satisfaction and continuous improvement (ગ્રાહક સંતોષ અને સતત સુધારણા (Continuous improvement) પર)",
+      "Rework after final inspection (ફાઇનલ ઇન્સ્પેક્શન પછી રિવર્ક પર)",
+      "Time management only (ફક્ત સમય વ્યવસ્થાપન પર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "TQM is an organisation-wide philosophy centred on customer satisfaction and continuous quality improvement.\n\nTQM નો મુખ્ય ઉદ્દેશ્ય ગ્રાહક સંતોષ અને ઉત્પાદનમાં સતત સુધારણા (continuous improvement) લાવવાનો છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026124,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "Control charts for attributes (such as p-chart and c-chart) are concerned with:",
+    "gujaratiQuestion": "એટ્રિબ્યુટ્સ માટેના કંટ્રોલ ચાર્ટ્સ (જેમ કે p-chart, c-chart) શાની સાથે સંબંધિત છે?",
+    "options": [
+      "Continuous dimensional measurements (સતત માપન (Continuous measurements))",
+      "Qualitative checking of defects (defective/non-defective) (ખામીઓની ગુણાત્મક તપાસ (Qualitative checking of defects))",
+      "Machine tool vibration only (ફક્ત મશીન વાઇબ્રેશન)",
+      "Inventory reorder levels (ઇન્વેન્ટરી રીઓર્ડર લેવલ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Attribute control charts monitor qualitative count data (conforming vs. non-conforming or number of defects).\n\nએટ્રિબ્યુટ કંટ્રોલ ચાર્ટ ખામીઓની ગુણાત્મક તપાસ (ખામીયુક્ત કે ખામીરહિત) માટે વપરાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026125,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "When a defective part or equipment malfunction is discovered and the machine automatically stops operations until the problem is corrected, this lean manufacturing principle is known as:",
+    "gujaratiQuestion": "જ્યારે કોઈ ખામીયુક્ત ભાગ કે મશીનમાં ખરાબી જણાય ત્યારે સમસ્યા ઉકેલાય નહીં ત્યાં સુધી મશીન આપમેળે બંધ થઈ જાય છે — આ સિદ્ધાંતને શું કહેવાય છે?",
+    "options": [
+      "Kaizen",
+      "Jidoka",
+      "TPM",
+      "5S"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Jidoka (autonomation) builds quality into the process by enabling machines to detect abnormalities and stop automatically.\n\nખામી જણાય ત્યારે મશીન આપમેળે બંધ થઈ જવાની જાપાનીઝ પદ્ધતિને જિડોકા (Jidoka) કહેવાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025223,
+    "subject": "Operations Research",
+    "subTopic": "Inventory Control & EOQ Model",
+    "question": "Which inventory control concept is directly derived from Pareto's 80/20 rule?",
+    "gujaratiQuestion": "કયો ઇન્વેન્ટરી કંટ્રોલ ખ્યાલ પેરેટોના 80/20 નિયમ (Pareto's 80/20 rule) પરથી મેળવવામાં આવ્યો છે?",
+    "options": [
+      "ABC analysis (ABC એનાલિસિસ)",
+      "VED analysis (VED એનાલિસિસ)",
+      "FSN analysis (FSN એનાલિસિસ)",
+      "HML analysis (HML એનાલિસિસ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "ABC analysis applies Pareto's 80/20 principle: roughly 10–20% of items (Class A) account for 70–80% of total inventory value.\n\nABC એનાલિસિસ પેરેટોના 80/20 નિયમ પર આધારિત છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025224,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "What is the primary purpose of scheduling in Production Planning and Control (PPC)?",
+    "gujaratiQuestion": "પ્રોડક્શન પ્લાનિંગ એન્ડ કંટ્રોલ (PPC) માં શેડ્યુલિંગનો મુખ્ય ઉદ્દેશ્ય શું છે?",
+    "options": [
+      "To determine raw material market price (કાચા માલની બજાર કિંમત નક્કી કરવી)",
+      "To hire new employees (નવા કર્મચારીઓની ભરતી કરવી)",
+      "To design new product aesthetics (પ્રોડક્ટની નવી ડિઝાઇન બનાવવી)",
+      "To ensure products/orders are completed on time by fixing start and finish times (શરૂઆત અને સમાપ્તિનો સમય નક્કી કરી ઉત્પાદન સમયસર પૂર્ણ થાય તે સુનિશ્ચિત કરવું)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Scheduling establishes start and completion dates/times for operations to meet delivery deadlines.\n\nશેડ્યુલિંગ ઓપરેશનના સમય નક્કી કરીને ઉત્પાદન સમયસર પૂર્ણ થાય તે સુનિશ્ચિત કરે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025225,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "In a graphical break-even chart, the point where the total revenue line intersects the total cost line is called:",
+    "gujaratiQuestion": "બ્રેક-ઇવન ચાર્ટમાં જ્યાં કુલ આવકની રેખા (Total revenue line) અને કુલ ખર્ચની રેખા (Total cost line) એકબીજાને છેદે તે બિંદુને શું કહેવાય છે?",
+    "options": [
+      "Profit point (નફાનું બિંદુ)",
+      "Break-even point",
+      "Safety margin point (સેફ્ટી માર્જિન પોઇન્ટ)",
+      "Reorder point (રીઓર્ડર પોઇન્ટ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "At the Break-Even Point (BEP), Total Revenue = Total Cost (no profit, no loss).\n\nબ્રેક-ઇવન પોઇન્ટ પર કુલ આવક અને કુલ ખર્ચ સરખા હોય છે (નફો નહીં, નુકસાન નહીં).",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025226,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "On a break-even chart, the area between the total revenue line and total cost line to the RIGHT of the break-even point represents:",
+    "gujaratiQuestion": "બ્રેક-ઇવન ચાર્ટમાં બ્રેક-ઇવન પોઇન્ટની જમણી બાજુ કુલ આવક અને કુલ ખર્ચની રેખા વચ્ચેનો વિસ્તાર શું દર્શાવે છે?",
+    "options": [
+      "Loss zone",
+      "Profit zone",
+      "Fixed cost zone (સ્થિર ખર્ચનો વિસ્તાર)",
+      "Idle capacity zone (આઇડલ કેપેસિટી વિસ્તાર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "To the right of BEP, total revenue exceeds total cost, representing the profit zone; to the left is the loss zone.\n\nબ્રેક-ઇવન પોઇન્ટની જમણી બાજુ આવક ખર્ચ કરતાં વધુ હોવાથી તે નફાનો વિસ્તાર (Profit zone) દર્શાવે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025227,
+    "subject": "Operations Research",
+    "subTopic": "Inventory Control & EOQ Model",
+    "question": "In inventory management, EOQ stands for:",
+    "gujaratiQuestion": "ઇન્વેન્ટરી મેનેજમેન્ટમાં EOQ નું પૂરું નામ શું છે?",
+    "options": [
+      "Estimated Order Quality (એસ્ટિમેટેડ ઓર્ડર ક્વોલિટી)",
+      "Economic Order Quantity",
+      "Equal Output Quantity (ઇક્વલ આઉટપુટ ક્વોન્ટિટી)",
+      "Effective Operation Quota (ઇફેક્ટિવ ઓપરેશન ક્વોટા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "EOQ (Economic Order Quantity) is the optimal order lot size that minimises total ordering and holding costs.\n\nEOQ એટલે ઇકોનોમિક ઓર્ડર ક્વોન્ટિટી, જે કુલ ઓર્ડરિંગ અને હોલ્ડિંગ ખર્ચ લઘુતમ રાખે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 713001,
+    "subject": "Operations Research",
+    "subTopic": "Linear Programming",
+    "question": "In a Linear Programming Problem (LPP), if an optimal solution exists, it always lies at:",
+    "gujaratiQuestion": "લીનિયર પ્રોગ્રામિંગ પ્રોબ્લેમ (LPP) માં જો શ્રેષ્ઠ ઉકેલ (optimal solution) અસ્તિત્વ ધરાવતો હોય, તો તે હંમેશા ક્યાં આવેલો હોય છે?",
+    "options": [
+      "The origin only (ફક્ત મૂળબિંદુ (origin) પર)",
+      "An interior point of the feasible region (ફિઝિબલ રીજનની અંદરના બિંદુ પર)",
+      "At least one extreme (corner) point of the convex feasible region (કોન્વેક્સ ફિઝિબલ રીજનના ઓછામાં ઓછા એક ખૂણાના બિંદુ (extreme/corner point) પર)",
+      "Outside the feasible region (ફિઝિબલ રીજનની બહાર)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "The Fundamental Theorem of Linear Programming guarantees that the optimal value of a linear objective function occurs at an extreme (corner) point of the feasible region.\n\nLPP ના મૂળભૂત પ્રમેય મુજબ શ્રેષ્ઠ ઉકેલ હંમેશા ફિઝિબલ રીજનના ખૂણાના બિંદુ (corner point) પર જ મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713002,
+    "subject": "Operations Research",
+    "subTopic": "Transportation Model",
+    "question": "Which initial basic feasible solution method in a transportation problem generally gives a solution closest to the optimal solution?",
+    "gujaratiQuestion": "ટ્રાન્સપોર્ટેશન પ્રોબ્લેમમાં પ્રારંભિક ઉકેલ શોધવાની કઈ પદ્ધતિ સામાન્ય રીતે શ્રેષ્ઠ (optimal) ઉકેલની સૌથી નજીકનો ઉકેલ આપે છે?",
+    "options": [
+      "North-West Corner Rule (NWCR) (નોર્થ-વેસ્ટ કોર્નર રૂલ (NWCR))",
+      "Least Cost Method (LCM) (લિસ્ટ કોસ્ટ મેથડ (LCM))",
+      "Vogel's Approximation Method (VAM) (વોગેલ્સ એપ્રોક્સિમેશન મેથડ (VAM))",
+      "Random allocation (રેન્ડમ એલોકેશન)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "VAM uses row/column penalty costs (difference between two smallest costs) and typically yields the best initial feasible solution, closest to optimal.\n\nવોગેલ્સ એપ્રોક્સિમેશન મેથડ (VAM) પેનલ્ટી કોસ્ટનો ઉપયોગ કરતી હોવાથી શ્રેષ્ઠ ઉકેલની સૌથી નજીકનો પ્રારંભિક ઉકેલ આપે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713003,
+    "subject": "Operations Research",
+    "subTopic": "Transportation Model",
+    "question": "For a transportation problem with m sources (rows) and n destinations (columns), a basic feasible solution is said to be non-degenerate if the number of occupied (allocated) cells equals:",
+    "gujaratiQuestion": "m સ્ત્રોતો અને n ગંતવ્યો ધરાવતા ટ્રાન્સપોર્ટેશન પ્રોબ્લેમમાં નોન-ડીજનરેટ (non-degenerate) ઉકેલ માટે ફાળવેલા સેલની સંખ્યા કેટલી હોવી જોઈએ?",
+    "options": [
+      "m × n",
+      "m + n",
+      "m + n − 1",
+      "m + n + 1"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "A transportation solution requires exactly (m + n − 1) independent occupied cells; if fewer than (m + n − 1), degeneracy occurs.\n\nનોન-ડીજનરેટ ઉકેલ માટે ફાળવેલા સેલની સંખ્યા બરાબર (m + n − 1) હોવી જોઈએ.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713004,
+    "subject": "Operations Research",
+    "subTopic": "Network Flow Models",
+    "question": "Which classic algorithm is used to find the maximum possible flow from a source node to a sink node in a capacitated network?",
+    "gujaratiQuestion": "નેટવર્ક ફ્લો મોડેલમાં સોર્સ નોડથી સિંક નોડ સુધીનો મહત્તમ પ્રવાહ (maximum flow) શોધવા માટે કયો પ્રખ્યાત અલ્ગોરિધમ વપરાય છે?",
+    "options": [
+      "Ford-Fulkerson algorithm (ફોર્ડ-ફુલકર્સન અલ્ગોરિધમ (Ford-Fulkerson))",
+      "Hungarian method (હંગેરિયન મેથડ)",
+      "Johnson's rule (જોહ્ન્સનનો નિયમ)",
+      "Simplex method only (ફક્ત સિમ્પ્લેક્સ મેથડ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Ford-Fulkerson algorithm solves the Maximum Flow problem (Max-Flow Min-Cut theorem); Dijkstra's algorithm solves the Shortest Path problem.\n\nમહત્તમ પ્રવાહ (Maximum flow) શોધવા ફોર્ડ-ફુલકર્સન અલ્ગોરિધમ (અને શોર્ટેસ્ટ પાથ માટે ડાયક્સ્ટ્રા અલ્ગોરિધમ) વપરાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713005,
+    "subject": "Operations Research",
+    "subTopic": "PERT",
+    "question": "In PERT (Program Evaluation and Review Technique), the expected activity time (t_e) from optimistic (t_o), most likely (t_m), and pessimistic (t_p) times is calculated as:",
+    "gujaratiQuestion": "PERT માં ઓપ્ટિમિસ્ટિક (t_o), મોસ્ટ લાઇકલી (t_m) અને પેસિમિસ્ટિક (t_p) સમય પરથી અપેક્ષિત સમય (t_e) કેવી રીતે ગણવામાં આવે છે?",
+    "options": [
+      "(t_o + t_m + t_p) / 3",
+      "(t_o + 4 t_m + t_p) / 6",
+      "(t_p − t_o) / 6",
+      "(t_o + 2 t_m + t_p) / 4"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "PERT assumes a Beta distribution for activity times: t_e = (t_o + 4t_m + t_p) / 6, and standard deviation σ = (t_p − t_o) / 6.\n\nPERT માં બીટા ડિસ્ટ્રિબ્યુશન મુજબ t_e = (t_o + 4t_m + t_p) / 6 અને σ = (t_p − t_o) / 6 હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713006,
+    "subject": "Operations Research",
+    "subTopic": "Optimization Concepts",
+    "question": "In Linear Programming duality, if the primal problem is a maximisation problem with '≤' constraints, then the dual problem will be:",
+    "gujaratiQuestion": "લીનિયર પ્રોગ્રામિંગ ડ્યુઆલિટી (duality) માં જો પ્રાઇમલ પ્રોબ્લેમ '≤' શરતો સાથે મહત્તમીકરણ (maximisation) નો હોય, તો ડ્યુઅલ પ્રોબ્લેમ કેવો હશે?",
+    "options": [
+      "A minimisation problem with '≥' constraints ('≥' શરતો સાથે લઘુતમીકરણ (minimisation) નો પ્રોબ્લેમ)",
+      "A maximisation problem with '≥' constraints ('≥' શરતો સાથે મહત્તમીકરણનો પ્રોબ્લેમ)",
+      "A minimisation problem with '≤' constraints ('≤' શરતો સાથે લઘુતમીકરણનો પ્રોબ્લેમ)",
+      "An infeasible problem (ઇનફિઝિબલ પ્રોબ્લેમ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Duality switches Maximise ↔ Minimise, switches ≤ ↔ ≥ constraints, and transposes the constraint coefficient matrix.\n\nડ્યુઆલિટીમાં મહત્તમીકરણનું લઘુતમીકરણ થાય છે અને '≤' શરતો '≥' માં ફેરવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713007,
+    "subject": "Operations Research",
+    "subTopic": "Resource Allocation",
+    "question": "In project management, the process of smoothing out peaks and valleys in manpower/resource demand without delaying the total project completion time is called:",
+    "gujaratiQuestion": "પ્રોજેક્ટ પૂર્ણ થવાનો કુલ સમય વધાર્યા વગર માનવબળ/સંસાધનોની માંગના ચઢાવ-ઉતારને સંતુલિત કરવાની પ્રક્રિયાને શું કહેવાય છે?",
+    "options": [
+      "Resource levelling (smoothing) (રિસોર્સ લેવલિંગ / સ્મૂધિંગ (Resource levelling))",
+      "Project crashing (પ્રોજેક્ટ ક્રેશિંગ)",
+      "Linear programming (લીનિયર પ્રોગ્રામિંગ)",
+      "ABC analysis (ABC એનાલિસિસ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Resource smoothing/levelling uses activity floats (slacks) of non-critical activities to even out resource usage without extending the critical path duration.\n\nનોન-ક્રિટિકલ પ્રવૃત્તિઓના ફ્લોટનો ઉપયોગ કરી પ્રોજેક્ટ સમય વધાર્યા વગર સંસાધનો સંતુલિત કરવાને રિસોર્સ લેવલિંગ/સ્મૂધિંગ કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713008,
+    "subject": "Operations Research",
+    "subTopic": "Simplex Method",
+    "question": "In the Simplex method for solving an LPP, what type of variable is added to convert a 'less than or equal to' (≤) inequality constraint into an equality (=)?",
+    "gujaratiQuestion": "સિમ્પ્લેક્સ પદ્ધતિમાં '≤' અસમતાને સમતા (=) માં ફેરવવા માટે કયો વેરિયેબલ ઉમેરવામાં આવે છે?",
+    "options": [
+      "Slack variable",
+      "Surplus variable (સરપ્લસ વેરિયેબલ)",
+      "Artificial variable only (ફક્ત આર્ટિફિશિયલ વેરિયેબલ)",
+      "Decision variable (ડિસિઝન વેરિયેબલ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "For '≤' constraints, add a slack variable (+s); for '≥' constraints, subtract a surplus variable (−s) and add an artificial variable (+A).\n\n'≤' શરત માટે સ્લેક વેરિયેબલ (+s) ઉમેરાય છે (જ્યારે '≥' માટે સરપ્લસ વેરિયેબલ બાદ કરી આર્ટિફિશિયલ વેરિયેબલ ઉમેરાય છે).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713009,
+    "subject": "Operations Research",
+    "subTopic": "Assignment Model",
+    "question": "Which standard algorithm is used to solve the Assignment Problem (assigning n jobs to n machines at minimum total cost)?",
+    "gujaratiQuestion": "એસાઇનમેન્ટ પ્રોબ્લેમ (n કામને n મશીનોને લઘુતમ ખર્ચે સોંપવા) ઉકેલવા માટે કઈ પ્રમાણભૂત પદ્ધતિ વપરાય છે?",
+    "options": [
+      "Hungarian method",
+      "Vogel's approximation method (વોગેલ્સ એપ્રોક્સિમેશન મેથડ)",
+      "Dijkstra's algorithm (ડાયક્સ્ટ્રા અલ્ગોરિધમ)",
+      "Newton-Raphson method (ન્યૂટન-રાફ્સન મેથડ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "The Hungarian method (row reduction, column reduction, and optimal zero-assignment) solves the n × n Assignment problem efficiently.\n\nએસાઇનમેન્ટ પ્રોબ્લેમ ઉકેલવા માટે હંગેરિયન મેથડ (Hungarian method) વપરાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713010,
+    "subject": "Operations Research",
+    "subTopic": "Queuing Models",
+    "question": "In an M/M/1 queuing model with Poisson arrival rate λ = 4 customers/hr and exponential service rate μ = 6 customers/hr, what is the traffic intensity (utilisation factor ρ) and average number of customers in the system (L_s)?",
+    "gujaratiQuestion": "M/M/1 ક્યુઇંગ મોડેલમાં આગમન દર λ = 4 ગ્રાહક/કલાક અને સેવા દર μ = 6 ગ્રાહક/કલાક હોય, તો યુટિલાઇઝેશન ફેક્ટર (ρ) અને સિસ્ટમમાં ગ્રાહકોની સરેરાશ સંખ્યા (L_s) કેટલી હશે?",
+    "options": [
+      "ρ = 2/3, L_s = 2",
+      "ρ = 3/2, L_s = 3",
+      "ρ = 1/3, L_s = 1",
+      "ρ = 2/3, L_s = 4"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "ρ = λ / μ = 4 / 6 = 2/3. Average number in system L_s = λ / (μ − λ) = 4 / (6 − 4) = 2 customers.\n\nρ = λ/μ = 4/6 = 2/3. સિસ્ટમમાં સરેરાશ સંખ્યા L_s = λ/(μ − λ) = 4/(6 − 4) = 2.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713011,
+    "subject": "Operations Research",
+    "subTopic": "CPM",
+    "question": "In the Critical Path Method (CPM), what is the total float (slack) of every activity lying on the critical path?",
+    "gujaratiQuestion": "ક્રિટિકલ પાથ મેથડ (CPM) માં ક્રિટિકલ પાથ પર આવેલી દરેક પ્રવૃત્તિનો ટોટલ ફ્લોટ (total float / slack) કેટલો હોય છે?",
+    "options": [
+      "Maximum (મહત્તમ)",
+      "Zero",
+      "Infinite (અનંત)",
+      "Always equal to activity duration (હંમેશા પ્રવૃત્તિના સમય જેટલો)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "The critical path is the longest time path through the network; every activity on it has zero total float, meaning any delay delays the entire project.\n\nક્રિટિકલ પાથ નેટવર્કનો સૌથી લાંબો સમય માર્ગ છે અને તેના પરની દરેક પ્રવૃત્તિનો ટોટલ ફ્લોટ શૂન્ય હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713012,
+    "subject": "Operations Research",
+    "subTopic": "Decision-Making Tools",
+    "question": "In decision theory under uncertainty, the 'Maximin' criterion (Wald's criterion) reflects which type of decision-maker?",
+    "gujaratiQuestion": "અનિશ્ચિતતા હેઠળ નિર્ણય સિદ્ધાંતમાં 'મેક્સિમિન' (Maximin) માપદંડ કેવા પ્રકારના નિર્ણયકર્તાને દર્શાવે છે?",
+    "options": [
+      "Purely optimistic decision-maker (સંપૂર્ણ આશાવાદી નિર્ણયકર્તા)",
+      "Pessimistic / conservative decision-maker (maximising the minimum possible payoff) (નિરાશાવાદી / સાવચેત નિર્ણયકર્તા (લઘુતમ સંભવિત લાભને મહત્તમ કરનાર))",
+      "Risk-seeking gambler (જોખમ લેનાર)",
+      "Decision-maker with known exact probabilities (ચોક્કસ સંભાવના જાણનાર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Maximin is pessimistic/conservative (best of the worst outcomes), whereas Maximax is optimistic (best of the best outcomes).\n\nમેક્સિમિન એ નિરાશાવાદી/સાવચેત અભિગમ (અને મેક્સિમેક્સ આશાવાદી અભિગમ) દર્શાવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713013,
+    "subject": "Operations Research",
+    "subTopic": "Project Planning",
+    "question": "In project crashing (time-cost trade-off), which critical activity should be crashed FIRST to reduce project duration at minimum extra cost?",
+    "gujaratiQuestion": "પ્રોજેક્ટ ક્રેશિંગમાં લઘુતમ વધારાના ખર્ચે પ્રોજેક્ટનો સમય ઘટાડવા માટે કઈ ક્રિટિકલ પ્રવૃત્તિને સૌપ્રથમ ક્રેશ કરવી જોઈએ?",
+    "options": [
+      "The critical activity with the highest cost slope (સૌથી વધુ કોસ્ટ સ્લોપ ધરાવતી ક્રિટિકલ પ્રવૃત્તિ)",
+      "The critical activity with the lowest cost slope (cost per unit time saved) (સૌથી ઓછો કોસ્ટ સ્લોપ (સમય બચાવવા દીઠ સૌથી ઓછો ખર્ચ) ધરાવતી ક્રિટિકલ પ્રવૃત્તિ)",
+      "Any non-critical activity (કોઈપણ નોન-ક્રિટિકલ પ્રવૃત્તિ)",
+      "The shortest non-critical activity (સૌથી ટૂંકી નોન-ક્રિટિકલ પ્રવૃત્તિ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Crashing always targets critical path activities starting with the minimum cost slope = (Crash Cost − Normal Cost) / (Normal Time − Crash Time).\n\nક્રેશિંગમાં સૌથી ઓછો કોસ્ટ સ્લોપ ધરાવતી ક્રિટિકલ પ્રવૃત્તિને પહેલા ક્રેશ કરવામાં આવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 713014,
+    "subject": "Operations Research",
+    "subTopic": "Industrial Engineering & Production Planning (PPC)",
+    "question": "What is the main difference between 'Routing' and 'Scheduling' in Production Planning and Control (PPC)?",
+    "gujaratiQuestion": "PPC માં 'રૂટિંગ' (Routing) અને 'શેડ્યુલિંગ' (Scheduling) વચ્ચે મુખ્ય તફાવત શું છે?",
+    "options": [
+      "Routing decides the sequence of operations and machines (WHERE & HOW); Scheduling decides the start and finish timetable (WHEN) (રૂટિંગ ઓપરેશનનો ક્રમ અને મશીનો (ક્યાં અને કેવી રીતે) નક્કી કરે છે; શેડ્યુલિંગ સમયપત્રક (ક્યારે) નક્કી કરે છે)",
+      "Routing decides WHEN; Scheduling decides WHERE (રૂટિંગ 'ક્યારે' અને શેડ્યુલિંગ 'ક્યાં' નક્કી કરે છે)",
+      "Both refer to dispatching materials (બંને ડિસ્પેચિંગ માટે છે)",
+      "Routing is done after inspection (રૂટિંગ ઇન્સ્પેક્શન પછી થાય છે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Routing defines the path/sequence of operations across machines; Scheduling fixes the time schedule; Dispatching authorises execution on the shop floor.\n\nરૂટિંગ પ્રક્રિયાનો ક્રમ અને મશીન નક્કી કરે છે, જ્યારે શેડ્યુલિંગ શરૂઆત અને સમાપ્તિનો સમય નક્કી કરે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

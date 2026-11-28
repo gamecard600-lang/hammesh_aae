@@ -2754,1731 +2754,785 @@
     "correctAnswer": 0
   },
   {
-    "id": 200500,
+    "id": 348089,
     "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "07. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "07. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "subTopic": "Limits, Fits & Tolerances",
+    "question": "If the Maximum Material Condition (MMC) of a shaft exceeds the Least Material Condition (LMC) of the mating hole, the resulting fit is:",
+    "gujaratiQuestion": "જો શાફ્ટની મેક્સિમમ મટિરિયલ કન્ડિશન (MMC) મેટિંગ હોલની લિસ્ટ મટિરિયલ કન્ડિશન (LMC) કરતાં વધુ હોય, તો કયો ફિટ મળે છે?",
     "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Clearance fit (ક્લિયરન્સ ફિટ)",
+      "Interference fit (ઇન્ટરફેરન્સ ફિટ)",
+      "Transition fit (ટ્રાન્ઝિશન ફિટ)",
+      "Running fit (રનિંગ ફિટ)"
     ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "When the shaft diameter is larger than the mating hole diameter, the parts interfere, resulting in an interference fit.\n\nજ્યારે શાફ્ટનો વ્યાસ હોલના વ્યાસ કરતાં મોટો હોય ત્યારે ઇન્ટરફેરન્સ ફિટ (Interference fit) બને છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200501,
+    "id": 348090,
     "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "08. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "08. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Measurement Standards",
+    "question": "Lead error in thread measurement is caused by:",
+    "gujaratiQuestion": "થ્રેડ માપનમાં લીડ એરર (Lead error) શાના કારણે થાય છે?",
     "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Worn-out micrometer spindle (ઘસાઈ ગયેલા માઇક્રોમીટર સ્પિન્ડલના કારણે)",
+      "Incorrect measurement of pitch diameter (પિચ વ્યાસના ખોટા માપનના કારણે)",
+      "Variation in axial advancement per revolution (દરેક પરિભ્રમણ દીઠ અક્ષીય અંતર (axial advancement) માં થતા ફેરફારના કારણે)",
+      "Room temperature variation only (ફક્ત તાપમાનના ફેરફારના કારણે)"
     ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Lead is the axial distance a nut advances in one complete revolution; any deviation from its nominal value is lead error.\n\nએક પરિભ્રમણમાં નટ દ્વારા કપાતા અક્ષીય અંતરને લીડ કહેવાય છે અને તેમાં થતી વિસંગતતાને લીડ એરર કહેવાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200502,
+    "id": 348091,
     "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "09. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "09. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Measurement Standards",
+    "question": "In a multi-gauging setup, inspection is:",
+    "gujaratiQuestion": "મલ્ટી-ગેજિંગ સેટઅપમાં નિરીક્ષણ (Inspection) કેવી રીતે કરવામાં આવે છે?",
     "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Performed randomly (રેન્ડમલી કરવામાં આવે છે)",
+      "Sequential for each dimension (દરેક માપ માટે ક્રમશઃ કરવામાં આવે છે)",
+      "Conducted for all critical dimensions at once (બધા ક્રિટિકલ ડાયમેન્શન માટે એકસાથે કરવામાં આવે છે)",
+      "Done only after final assembly (ફક્ત ફાઇનલ એસેમ્બલી પછી જ કરવામાં આવે છે)"
     ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Multi-gauging fixtures are designed for mass production to inspect multiple critical dimensions simultaneously in one setup.\n\nમાસ પ્રોડક્શનમાં મલ્ટી-ગેજિંગ સેટઅપ દ્વારા તમામ ક્રિટિકલ ડાયમેન્શન એકસાથે તપાસવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200503,
+    "id": 348092,
     "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "10. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "10. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
+    "subTopic": "Measurement Standards",
+    "question": "A clinometer (inclinometer) measures:",
+    "gujaratiQuestion": "ક્લિનોમીટર (ઇન્ક્લિનોમીટર) શું માપે છે?",
     "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Linear distance (રેખીય અંતર)",
+      "Slope or inclination relative to a horizontal plane (સમક્ષિતિજ સપાટીની સાપેક્ષે ઢાળ અથવા નમન કોણ (Slope or inclination))",
+      "Surface roughness (સપાટીની ખરબચડાપણું)",
+      "Thread pitch (થ્રેડની પિચ)"
     ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A clinometer measures angles of slope, tilt, or inclination relative to the horizontal plane.\n\nક્લિનોમીટર સમક્ષિતિજ સપાટીની સાપેક્ષે ઢાળ કે નમન કોણ માપવા માટે વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200504,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "11. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "11. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200505,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "12. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "12. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200506,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "13. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "13. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200507,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "14. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "14. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200508,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Comparators",
-    "question": "15. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "15. Comparators ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Comparators માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Comparators નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Comparators માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Comparators નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Comparators ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200509,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "04. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "04. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200510,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "05. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "05. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200511,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "06. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "06. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200512,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "07. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "07. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200513,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "08. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "08. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200514,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "09. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "09. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200515,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "10. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "10. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200516,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "11. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "11. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200517,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "12. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "12. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200518,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "13. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "13. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200519,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "14. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "14. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200520,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Interferometry",
-    "question": "15. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "15. Interferometry ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Interferometry માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Interferometry નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Interferometry માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Interferometry નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Interferometry ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200521,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "04. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "04. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200522,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "05. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "05. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200523,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "06. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "06. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200524,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "07. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "07. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200525,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "08. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "08. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200526,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "09. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "09. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200527,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "10. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "10. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200528,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "11. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "11. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200529,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "12. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "12. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200530,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "13. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "13. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200531,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "14. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "14. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200532,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Alignment & Testing Methods",
-    "question": "15. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "15. Alignment & Testing Methods ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Alignment & Testing Methods માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Alignment & Testing Methods નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Alignment & Testing Methods માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Alignment & Testing Methods નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Alignment & Testing Methods ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200533,
+    "id": 348093,
     "subject": "Metrology & Inspection",
     "subTopic": "Linear & Angular Measurements",
-    "question": "07. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "07. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Thread micrometers are classified based on:",
+    "gujaratiQuestion": "થ્રેડ માઇક્રોમીટરનું વર્ગીકરણ શાના આધારે કરવામાં આવે છે?",
     "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Spindle length (સ્પિન્ડલની લંબાઈ)",
+      "Thread angle",
+      "Material of anvil (એન્વિલનું મટિરિયલ)",
+      "Frame weight (ફ્રેમનું વજન)"
     ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Screw thread micrometers have shaped anvils matched to specific thread angles (such as 60° metric or 55° Whitworth).\n\nથ્રેડ માઇક્રોમીટરનું વર્ગીકરણ થ્રેડ એંગલ (જેમ કે 60° કે 55°) ના આધારે થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200534,
+    "id": 348094,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Comparators",
+    "question": "The output of an electrical comparator is usually:",
+    "gujaratiQuestion": "ઇલેક્ટ્રિકલ કોમ્પેરેટરનું આઉટપુટ સામાન્ય રીતે શું હોય છે?",
+    "options": [
+      "Direct reading in millimetres on a mechanical scale (મિકેનિકલ સ્કેલ પર સીધું મિલીમીટરમાં રીડિંગ)",
+      "Dial reading only (ફક્ત ડાયલ રીડિંગ)",
+      "An electrical signal that can be displayed or recorded (ઇલેક્ટ્રિકલ સિગ્નલ જેને ડિસ્પ્લે અથવા રેકોર્ડ કરી શકાય)",
+      "Pneumatic air pressure (ન્યુમેટિક હવાનું દબાણ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Electrical comparators convert small mechanical displacements into electrical signals that can be amplified, displayed, or recorded.\n\nઇલેક્ટ્રિકલ કોમ્પેરેટરમાં આઉટપુટ ઇલેક્ટ્રિકલ સિગ્નલ સ્વરૂપે મળે છે જેને ડિસ્પ્લે કે રેકોર્ડ કરી શકાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348095,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Comparators",
+    "question": "The accuracy of a profile projector depends primarily on:",
+    "gujaratiQuestion": "પ્રોફાઇલ પ્રોજેક્ટરની ચોકસાઈ (Accuracy) મુખ્યત્વે શાના પર આધાર રાખે છે?",
+    "options": [
+      "Operator's eyesight (ઓપરેટરની દૃષ્ટિ પર)",
+      "Size of the room (રૂમના કદ પર)",
+      "Magnification and optical clarity (મેગ્નિફિકેશન અને ઓપ્ટિકલ ક્લેરિટી પર)",
+      "Sound insulation (સાઉન્ડ ઇન્સ્યુલેશન પર)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "A profile projector's measuring accuracy is governed by the precision of its optical magnification system and image clarity.\n\nપ્રોફાઇલ પ્રોજેક્ટરની ચોકસાઈ તેના મેગ્નિફિકેશન અને ઓપ્ટિકલ ક્લેરિટી પર આધારિત છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348096,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Gauge Design",
+    "question": "For checking taper angles on cylindrical parts, which instrument is commonly used?",
+    "gujaratiQuestion": "નળાકાર (cylindrical) ભાગો પર ટેપર એંગલ તપાસવા માટે કયું સાધન સામાન્ય રીતે વપરાય છે?",
+    "options": [
+      "Feeler gauge (ફીલર ગેજ)",
+      "Radius gauge (રેડિયસ ગેજ)",
+      "Bevel protractor (બેવેલ પ્રોટ્રેક્ટર)",
+      "Sine bar with dial indicator (ડાયલ ઇન્ડિકેટર સાથે સાઇન બાર (Sine bar))"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "A sine bar used with slip gauges and a dial indicator provides high-precision taper angle measurement (θ = sin⁻¹(h/L)).\n\nટેપર એંગલની ચોક્કસ માપણી માટે સ્લિપ ગેજ અને ડાયલ ઇન્ડિકેટર સાથે સાઇન બારનો ઉપયોગ થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348097,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Measurement Standards",
+    "question": "The correction factor in the two-wire method of thread measurement accounts for:",
+    "gujaratiQuestion": "થ્રેડ માપનની ટુ-વાયર મેથડમાં કરેક્શન ફેક્ટર શાના માટે ધ્યાનમાં લેવામાં આવે છે?",
+    "options": [
+      "Pitch error only (ફક્ત પિચ એરર માટે)",
+      "Clearance between threads and wire (થ્રેડ અને વાયર વચ્ચેના ક્લિયરન્સ માટે)",
+      "Geometry of the thread and wire placement (થ્રેડની ભૂમિતિ (Geometry) અને વાયરની ગોઠવણી માટે)",
+      "Anvil flatness (એન્વિલની સપાટતા માટે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In the two-wire method, the correction factor accounts for the thread geometry (flank angle, pitch) and exact wire placement.\n\nટુ-વાયર મેથડમાં કરેક્શન ફેક્ટર થ્રેડની ભૂમિતિ અને વાયરની ગોઠવણીને ધ્યાનમાં લેવા માટે વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348098,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Comparators",
+    "question": "Which characteristic is NOT measurable using shadow projection (optical comparator)?",
+    "gujaratiQuestion": "શેડો પ્રોજેક્શન (Shadow projection) નો ઉપયોગ કરીને નીચેનામાંથી કઈ લાક્ષણિકતા માપી શકાતી નથી?",
+    "options": [
+      "External thread profile (બાહ્ય થ્રેડ પ્રોફાઇલ)",
+      "Gear tooth profile (ગિયરના દાંતાની પ્રોફાઇલ)",
+      "Internal cavity depth",
+      "Fillet radius (ફિલેટ રેડિયસ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Shadow projection projects external silhouettes/profiles; blind internal cavity depth cannot be seen or measured by transmitted shadow.\n\nશેડો પ્રોજેક્શનથી ફક્ત બાહ્ય પ્રોફાઇલ માપી શકાય છે, આંતરિક કેવિટીની ઊંડાઈ માપી શકાતી નથી.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026085,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Gauge Design",
+    "question": "Consider the following statements regarding the three-wire method:\n1. Three-wire method is used for measuring the effective (pitch) diameter of a screw thread.\n2. In the three-wire method, effective diameter is measured using a dial gauge.\n3. In the three-wire method, all three wires used are of equal diameter.\nWhich statements are correct?",
+    "gujaratiQuestion": "થ્રી-વાયર મેથડ વિશે નીચેના વિધાનો તપાસો:\n1. તેનો ઉપયોગ સ્ક્રુ થ્રેડનો ઇફેક્ટિવ (પિચ) વ્યાસ માપવા માટે થાય છે.\n2. તેમાં ઇફેક્ટિવ વ્યાસ ડાયલ ગેજ વડે માપવામાં આવે છે.\n3. તેમાં વપરાતા ત્રણેય વાયરનો વ્યાસ સમાન હોય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "The three-wire method uses three precision wires of equal diameter measured over the wires using a micrometer (not a dial gauge).\n\nથ્રી-વાયર મેથડમાં સમાન વ્યાસના ત્રણ વાયર અને માઇક્રોમીટર (ડાયલ ગેજ નહીં) વપરાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026086,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Limits, Fits & Tolerances",
+    "question": "For a shaft dimension specified as 10 (+0.004 / −0.005) mm, consider the following statements:\n1. Upper deviation is 0.005 mm and lower deviation is 0.004 mm.\n2. Tolerance is 0.009 mm.\n3. Maximum limit of size is 10.005 mm.\n4. Minimum limit of size is 9.995 mm.\nWhich statements are correct?",
+    "gujaratiQuestion": "10 (+0.004 / −0.005) mm માપ ધરાવતા શાફ્ટ માટે નીચેના વિધાનો તપાસો:\n1. અપર ડેવિએશન 0.005 mm અને લોઅર ડેવિએશન 0.004 mm છે.\n2. ટોલરન્સ 0.009 mm છે.\n3. મહત્તમ લિમિટ 10.005 mm છે.\n4. લઘુતમ લિમિટ 9.995 mm છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 4 only (ફક્ત 2 અને 4)",
+      "1, 2 and 4 (1, 2 અને 4)",
+      "2, 3 and 4 (2, 3 અને 4)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Upper deviation = +0.004 mm, lower deviation = −0.005 mm; Max limit = 10.004 mm, Min limit = 9.995 mm; Tolerance = 10.004 − 9.995 = 0.009 mm.\n\nમહત્તમ લિમિટ 10.004 mm, લઘુતમ લિમિટ 9.995 mm અને ટોલરન્સ 0.009 mm છે; તેથી વિધાન 2 અને 4 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026087,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Comparators",
+    "question": "Consider the following statements regarding comparators:\n1. A comparator works on the principle of relative measurement.\n2. It gives only the dimensional difference in relation to a basic dimension or master setting.\n3. Comparators are generally used for linear measurements.\nWhich statements are correct?",
+    "gujaratiQuestion": "કોમ્પેરેટર વિશે નીચેના વિધાનો તપાસો:\n1. કોમ્પેરેટર રિલેટિવ મેઝરમેન્ટના સિદ્ધાંત પર કામ કરે છે.\n2. તે માસ્ટર સેટિંગની સાપેક્ષે ફક્ત માપનો તફાવત દર્શાવે છે.\n3. તે સામાન્ય રીતે રેખીય માપન માટે વપરાય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Comparators compare workpiece dimensions against a standard (slip gauge/master) and display deviations in linear dimensions.\n\nકોમ્પેરેટર માસ્ટર સેટિંગની સાપેક્ષે રેખીય માપનો તફાવત માપે છે; ત્રણેય વિધાનો સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026088,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Limits, Fits & Tolerances",
+    "question": "Consider the following statements regarding interferometry:\n1. Interferometry works on the principle of diffraction of light.\n2. This technique is used for precise measurement of very small linear dimensions.\n3. A monochromatic light source is preferred in interferometry.\nWhich statements are correct?",
+    "gujaratiQuestion": "ઇન્ટરફેરોમેટ્રી વિશે નીચેના વિધાનો તપાસો:\n1. ઇન્ટરફેરોમેટ્રી પ્રકાશના વિવર્તન (diffraction) ના સિદ્ધાંત પર કાર્ય કરે છે.\n2. આ ટેકનિક ખૂબ નાના રેખીય માપોની ચોક્કસ માપણી માટે વપરાય છે.\n3. તેમાં મોનોક્રોમેટિક પ્રકાશ સ્ત્રોત પસંદ કરવામાં આવે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Interferometry works on the principle of interference of light waves (not diffraction), using monochromatic light for sub-micron linear measurements.\n\nઇન્ટરફેરોમેટ્રી પ્રકાશના વ્યતિકરણ (interference) પર કાર્ય કરે છે (વિવર્તન પર નહીં), તેથી વિધાન 2 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026089,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Surface Finish & Roughness",
+    "question": "Consider the following statements regarding Ronchi rulings:\n1. A Ronchi ruling consists of alternate opaque and transparent parallel lines.\n2. A Ronchi ruling changes the phase of light instead of blocking it.\nWhich statement is correct?",
+    "gujaratiQuestion": "રોન્ચી રૂલિંગ (Ronchi ruling) વિશે નીચેના વિધાનો તપાસો:\n1. તેમાં એકાંતરે અપારદર્શક અને પારદર્શક સમાંતર રેખાઓ હોય છે.\n2. તે પ્રકાશને રોકવાને બદલે તેનો ફેઝ બદલે છે.\nકયું વિધાન સાચું છે?",
+    "options": [
+      "1 only (ફક્ત 1)",
+      "2 only (ફક્ત 2)",
+      "Both 1 and 2 (1 અને 2 બંને)",
+      "Neither 1 nor 2 (એકપણ નહીં)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A standard Ronchi ruling is an amplitude grating consisting of alternating opaque (light-blocking) and transparent parallel lines.\n\nરોન્ચી રૂલિંગમાં એકાંતરે અપારદર્શક અને પારદર્શક સમાંતર રેખાઓ હોય છે; ફક્ત વિધાન 1 સાચું છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026090,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Limits, Fits & Tolerances",
+    "question": "Consider the following statements regarding clearance fits:\n1. A clearance fit is a type of fit between two mating parts in which there is always a positive clearance.\n2. A crankpin fitted into a crank web is an example of a clearance fit.\nWhich statement is correct?",
+    "gujaratiQuestion": "ક્લિયરન્સ ફિટ વિશે નીચેના વિધાનો તપાસો:\n1. ક્લિયરન્સ ફિટમાં બે મેટિંગ ભાગો વચ્ચે હંમેશા પોઝિટિવ ક્લિયરન્સ હોય છે.\n2. ક્રેન્ક વેબમાં ફિટ કરાયેલ ક્રેન્કપિન ક્લિયરન્સ ફિટનું ઉદાહરણ છે.\nકયું વિધાન સાચું છે?",
+    "options": [
+      "1 only (ફક્ત 1)",
+      "2 only (ફક્ત 2)",
+      "Both 1 and 2 (1 અને 2 બંને)",
+      "Neither 1 nor 2 (એકપણ નહીં)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A clearance fit always ensures positive clearance (hole > shaft). Crankpins in crank webs use interference/shrink fits, not clearance fits.\n\nક્લિયરન્સ ફિટમાં હંમેશા પોઝિટિવ ક્લિયરન્સ હોય છે. ક્રેન્કપિન ઇન્ટરફેરન્સ ફિટથી બેસાડવામાં આવે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025268,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Comparators",
+    "question": "Which of the following instruments is used for precise small angular measurements?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું સાધન નાના ખૂણાઓની ચોક્કસ માપણી માટે વપરાય છે?",
+    "options": [
+      "Slip gauge (સ્લિપ ગેજ)",
+      "Outside micrometer (આઉટસાઇડ માઇક્રોમીટર)",
+      "Autocollimator",
+      "Depth micrometer (ડેપ્થ માઇક્રોમીટર)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "An autocollimator is a high-precision optical instrument used to measure very small angular deviations (in arc-seconds).\n\nઓટોકોલિમેટર એ નાના ખૂણાઓની અત્યંત ચોક્કસ માપણી માટે વપરાતું ઓપ્ટિકલ સાધન છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025269,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Comparators",
+    "question": "Which of the following is NOT a feature of a pneumatic comparator?",
+    "gujaratiQuestion": "નીચેનામાંથી કઈ ન્યુમેટિક કોમ્પેરેટર (Pneumatic comparator) ની લાક્ષણિકતા નથી?",
+    "options": [
+      "No direct wearing contact with workpiece (non-contact inspection) (વર્કપીસ સાથે સીધો ઘર્ષણ સંપર્ક નહીં (નોન-કોન્ટેક્ટ))",
+      "High magnification / amplification (ઊંચું મેગ્નિફિકેશન)",
+      "Presence of magnetic hysteresis (ચુંબકીય હિસ્ટેરેસિસ (hysteresis) ની હાજરી)",
+      "Suitable for checking internal bore diameters (આંતરિક બોર વ્યાસ તપાસવા માટે યોગ્ય)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Pneumatic comparators use compressed air jets (no moving mechanical contacts or magnetic circuits), so they have no magnetic hysteresis.\n\nન્યુમેટિક કોમ્પેરેટર હવાના દબાણ પર કામ કરે છે, તેથી તેમાં ચુંબકીય હિસ્ટેરેસિસ હોતું નથી.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025270,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Limits, Fits & Tolerances",
+    "question": "What is the maximum angle that is generally recommended to be set accurately using a sine bar?",
+    "gujaratiQuestion": "સાઇન બાર (Sine bar) નો ઉપયોગ કરીને સામાન્ય રીતે ચોકસાઈપૂર્વક મહત્તમ કેટલો ખૂણો સેટ કરી શકાય છે?",
+    "options": [
+      "15°",
+      "30°",
+      "45°",
+      "90°"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Above 45°, small errors in slip gauge height or roller centre distance cause rapidly increasing angular errors (since dθ/dh ∝ sec θ), so sine bars are generally limited to 45°.\n\n45° થી વધુ ખૂણા માટે સાઇન બારમાં ભૂલની શક્યતા ઝડપથી વધે છે, તેથી સામાન્ય રીતે મહત્તમ 45° સુધી વપરાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025271,
     "subject": "Metrology & Inspection",
     "subTopic": "Linear & Angular Measurements",
-    "question": "08. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "08. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "question": "If the height difference between the two rollers of a sine bar is 30 mm and the centre-to-centre distance between the rollers is 60 mm, what is the angle of inclination?",
+    "gujaratiQuestion": "જો સાઇન બારના બે રોલર્સ વચ્ચેની ઊંચાઈનો તફાવત 30 mm અને બંને રોલર્સના કેન્દ્રો વચ્ચેનું અંતર 60 mm હોય, તો નમન કોણ (θ) કેટલો થશે?",
     "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "15°",
+      "45°",
+      "60°",
+      "30°"
     ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "sin θ = h / L = 30 / 60 = 0.5 → θ = sin⁻¹(0.5) = 30°.\n\nsin θ = h / L = 30 / 60 = 0.5 → θ = 30°.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200535,
+    "id": 2025272,
     "subject": "Metrology & Inspection",
     "subTopic": "Linear & Angular Measurements",
-    "question": "09. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "09. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "question": "What is the least count (accuracy) of a standard universal bevel protractor?",
+    "gujaratiQuestion": "પ્રમાણભૂત યુનિવર્સલ બેવેલ પ્રોટ્રેક્ટરની ચોકસાઈ (લીસ્ટ કાઉન્ટ) કેટલી હોય છે?",
     "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "1 degree (1 ડિગ્રી)",
+      "5 minutes (5') (5 મિનિટ (5'))",
+      "30 minutes (30') (30 મિનિટ (30'))",
+      "1 second (1\") (1 સેકન્ડ (1\"))"
     ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A universal bevel protractor has a least count of 5 minutes of arc (1/12th of a degree).\n\nયુનિવર્સલ બેવેલ પ્રોટ્રેક્ટરનો લીસ્ટ કાઉન્ટ 5 મિનિટ (5') હોય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200536,
+    "id": 711001,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Limits, Fits & Tolerances",
+    "question": "In a hole-basis system of fits, which deviation of the basic hole is always zero (represented by letter 'H')?",
+    "gujaratiQuestion": "હોલ-બેઝિસ સિસ્ટમ ઓફ ફિટ્સમાં બેઝિક હોલ (H) નું કયું ડેવિએશન હંમેશા શૂન્ય હોય છે?",
+    "options": [
+      "Upper deviation (અપર ડેવિએશન)",
+      "Lower deviation (fundamental deviation = 0) (લોઅર ડેવિએશન (ફંડામેન્ટલ ડેવિએશન = 0))",
+      "Mean deviation (મીન ડેવિએશન)",
+      "Total tolerance (કુલ ટોલરન્સ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In the hole-basis system (H), the lower deviation of the hole is zero (minimum hole size = basic size); in shaft-basis (h), upper deviation of shaft is zero.\n\nહોલ-બેઝિસ (H) માં હોલનું લોઅર ડેવિએશન શૂન્ય હોય છે (અને શાફ્ટ-બેઝિસ 'h' માં શાફ્ટનું અપર ડેવિએશન શૂન્ય હોય છે).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 711002,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Comparators",
+    "question": "Which mechanical comparator uses a twisted metal strip (taut band) to achieve frictionless high magnification?",
+    "gujaratiQuestion": "કયા મિકેનિકલ કોમ્પેરેટરમાં ઘર્ષણરહિત ઊંચું મેગ્નિફિકેશન મેળવવા માટે ટ્વિસ્ટેડ મેટલ સ્ટ્રિપનો ઉપયોગ થાય છે?",
+    "options": [
+      "Dial indicator (ડાયલ ઇન્ડિકેટર)",
+      "Johansson Mikrokator",
+      "Sigma comparator (સિગ્મા કોમ્પેરેટર)",
+      "Reed comparator (રીડ કોમ્પેરેટર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "The Johansson Mikrokator uses a twisted metal strip that rotates a light glass pointer as tension changes, eliminating gear backlash and friction.\n\nજોહાન્સન માઇક્રોકેટરમાં ટ્વિસ્ટેડ મેટલ સ્ટ્રિપ વપરાય છે જે ઘર્ષણ અને બેકલેશ વગર ઊંચું મેગ્નિફિકેશન આપે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 711003,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Interferometry",
+    "question": "An optical flat used with monochromatic light checks the flatness of precision surfaces by producing:",
+    "gujaratiQuestion": "મોનોક્રોમેટિક પ્રકાશ સાથે વપરાતું ઓપ્ટિકલ ફ્લેટ ચોકસાઈવાળી સપાટીની સપાટતા (flatness) શાના દ્વારા તપાસે છે?",
+    "options": [
+      "Magnetic flux lines (ચુંબકીય રેખાઓ)",
+      "Interference fringes (light and dark bands) (ઇન્ટરફેરન્સ ફ્રિન્જીસ (પ્રકાશિત અને અંધારા પટ્ટાઓ))",
+      "Ultrasonic echoes (અલ્ટ્રાસોનિક પડઘા)",
+      "X-ray shadows (X-રે પડછાયા)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Straight, parallel, equally spaced interference fringes indicate a perfectly flat surface; curved fringes indicate convexity/concavity.\n\nઓપ્ટિકલ ફ્લેટમાં સીધી અને સમાંતર ઇન્ટરફેરન્સ ફ્રિન્જીસ સપાટી સંપૂર્ણ સપાટ હોવાનું દર્શાવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 711004,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Alignment & Testing Methods",
+    "question": "Which instrument is commonly used to check the straightness and flatness of long machine tool guideways (beds)?",
+    "gujaratiQuestion": "લાંબા મશીન ટૂલ ગાઇડવેઝ (બેડ) ની સીધાઈ (straightness) અને સપાટતા તપાસવા માટે કયું સાધન સામાન્ય રીતે વપરાય છે?",
+    "options": [
+      "Autocollimator or precision spirit level (ઓટોકોલિમેટર અથવા પ્રિસિઝન સ્પિરિટ લેવલ)",
+      "Feeler gauge (ફીલર ગેજ)",
+      "Thread pitch gauge (થ્રેડ પિચ ગેજ)",
+      "Vernier calliper (વર્નિયર કેલિપર)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Autocollimators and sensitive spirit levels detect minute angular tilts along machine beds to plot straightness/flatness errors.\n\nમશીન બેડની સીધાઈ તપાસવા માટે ઓટોકોલિમેટર અથવા પ્રિસિઝન સ્પિરિટ લેવલ વપરાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 711005,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Surface Finish Concepts",
+    "question": "In surface roughness measurement, what does the parameter 'Ra' represent?",
+    "gujaratiQuestion": "સરફેસ રફનેસ માપનમાં 'Ra' પેરામીટર શું દર્શાવે છે?",
+    "options": [
+      "Maximum peak-to-valley height (મહત્તમ શિખરથી ખીણની ઊંચાઈ)",
+      "Centre Line Average (CLA) / Arithmetic mean roughness (સેન્ટર લાઇન એવરેજ (CLA) / અંકગણિતીય સરેરાશ રફનેસ)",
+      "Root Mean Square (RMS) roughness (રૂટ મીન સ્ક્વેર (RMS) રફનેસ)",
+      "Waviness spacing (વેવિનેસ સ્પેસિંગ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Ra is the arithmetic average of the absolute values of surface height deviations measured from the mean line (also called CLA).\n\nRa એ મીન લાઇનથી સપાટીની ઊંચાઈના વિચલનોની અંકગણિતીય સરેરાશ (CLA) છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 711006,
+    "subject": "Metrology & Inspection",
+    "subTopic": "Inspection Practices",
+    "question": "What is the main advantage of 'floor (patrolling) inspection' over 'centralised inspection' in a workshop?",
+    "gujaratiQuestion": "વર્કશોપમાં 'સેન્ટ્રલાઇઝ્ડ ઇન્સ્પેક્શન' કરતાં 'ફ્લોર (પેટ્રોલિંગ) ઇન્સ્પેક્શન' નો મુખ્ય ફાયદો કયો છે?",
+    "options": [
+      "Defects are caught immediately at the machine before large scrap batches are produced (મોટા જથ્થામાં સ્ક્રેપ બને તે પહેલાં જ મશીન પર તરત જ ખામી પકડાઈ જાય છે)",
+      "Requires moving heavy jobs to a distant lab (ભારે જોબને દૂરની લેબમાં લઈ જવો પડે છે)",
+      "Allows higher scrap rates (વધુ સ્ક્રેપ થવા દે છે)",
+      "Eliminates all measuring instruments (બધા માપવાના સાધનો દૂર કરે છે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "In floor inspection, the inspector checks parts right at the workstation, reducing material handling and catching process drift immediately.\n\nફ્લોર ઇન્સ્પેક્શનમાં ઇન્સ્પેક્ટર મશીન પર જ તપાસ કરે છે, જેનાથી ભૂલ તરત પકડાય છે અને હેન્ડલિંગ સમય બચે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 711007,
     "subject": "Metrology & Inspection",
     "subTopic": "Linear & Angular Measurements",
-    "question": "10. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "10. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
+    "question": "What is the process of joining slip gauges (gauge blocks) together by sliding and pressing them so they adhere strongly due to molecular attraction?",
+    "gujaratiQuestion": "સ્લિપ ગેજ (ગેજ બ્લોક્સ) ને એકબીજા પર સરકાવીને અને દબાવીને આણ્વિક આકર્ષણ દ્વારા મજબૂતીથી જોડવાની પ્રક્રિયાને શું કહેવાય છે?",
     "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Lapping (લેપિંગ)",
+      "Wringing",
+      "Honing (હોનિંગ)",
+      "Brazing (બ્રેઝિંગ)"
     ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Wringing expels air between ultra-flat slip gauge faces, holding them together via atmospheric pressure and molecular adhesion.\n\nસ્લિપ ગેજને દબાવીને અને સરકાવીને જોડવાની પ્રક્રિયાને રિંગિંગ (Wringing) કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200537,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Linear & Angular Measurements",
-    "question": "11. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "11. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200538,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Linear & Angular Measurements",
-    "question": "12. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "12. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200539,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Linear & Angular Measurements",
-    "question": "13. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "13. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200540,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Linear & Angular Measurements",
-    "question": "14. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "14. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200541,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Linear & Angular Measurements",
-    "question": "15. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "15. Linear & Angular Measurements ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Linear & Angular Measurements માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Linear & Angular Measurements નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Linear & Angular Measurements માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Linear & Angular Measurements નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Linear & Angular Measurements ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200542,
+    "id": 711008,
     "subject": "Metrology & Inspection",
     "subTopic": "Gauge Design",
-    "question": "07. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "07. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "According to Taylor's principle of limit gauge design:",
+    "gujaratiQuestion": "લિમિટ ગેજ ડિઝાઇનના ટેલરના સિદ્ધાંત (Taylor's principle) મુજબ:",
     "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "GO gauge checks the Maximum Material Limit (MML) and should be full-form; NO-GO gauge checks the Minimum Material Limit (LML) and checks only one feature at a time (GO ગેજ મેક્સિમમ મટિરિયલ લિમિટ (MML) તપાસે છે અને ફુલ-ફોર્મ હોય છે; NO-GO ગેજ લિસ્ટ મટિરિયલ લિમિટ તપાસે છે)",
+      "NO-GO gauge should be full-form (NO-GO ગેજ ફુલ-ફોર્મ હોવો જોઈએ)",
+      "GO gauge checks only minimum material limit (GO ગેજ ફક્ત મિનિમમ મટિરિયલ લિમિટ તપાસે છે)",
+      "Both GO and NO-GO gauges have identical dimensions (GO અને NO-GO ગેજના માપ સરખા હોય છે)"
     ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Taylor's principle: GO gauge checks MML (smallest hole / largest shaft) across full length/form; NO-GO gauge checks LML (largest hole / smallest shaft) at a single cross-section.\n\nટેલરના સિદ્ધાંત મુજબ GO ગેજ MML (ફુલ-ફોર્મ) અને NO-GO ગેજ LML (એક સમયે એક જ માપ) તપાસે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200543,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Gauge Design",
-    "question": "08. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "08. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200544,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Gauge Design",
-    "question": "09. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "09. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200545,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Gauge Design",
-    "question": "10. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "10. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200546,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Gauge Design",
-    "question": "11. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "11. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200547,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Gauge Design",
-    "question": "12. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "12. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200548,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Gauge Design",
-    "question": "13. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "13. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200549,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Gauge Design",
-    "question": "14. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "14. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200550,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Gauge Design",
-    "question": "15. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "15. Gauge Design ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gauge Design માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gauge Design નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gauge Design માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gauge Design નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gauge Design ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200551,
+    "id": 711009,
     "subject": "Metrology & Inspection",
     "subTopic": "Form & Finish Measurement",
-    "question": "02. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "02. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "What is the primary use of a Toolmaker's Microscope in metrology?",
+    "gujaratiQuestion": "મેટ્રોલોજીમાં ટૂલમેકર્સ માઇક્રોસ્કોપ (Toolmaker's Microscope) નો મુખ્ય ઉપયોગ શું છે?",
     "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Measuring large shaft lengths in metres (મીટરમાં લાંબા શાફ્ટ માપવા)",
+      "Measuring thread elements (pitch, flank angle, form) and small intricate profiles optically (થ્રેડના ઘટકો (પિચ, એંગલ, પ્રોફાઇલ) અને નાના જટિલ આકારોનું ઓપ્ટિકલ માપન કરવા)",
+      "Checking hardness of steel (સ્ટીલની કઠિનતા તપાસવા)",
+      "Measuring fluid flow rate (પ્રવાહીનો પ્રવાહ માપવા)"
     ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A toolmaker's microscope uses optical magnification and a precision X-Y micrometer stage to inspect screw threads, gear teeth, and small intricate profiles.\n\nટૂલમેકર્સ માઇક્રોસ્કોપનો ઉપયોગ સ્ક્રુ થ્રેડના માપ અને નાના જટિલ આકારોની ઓપ્ટિકલ તપાસ માટે થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200552,
+    "id": 711010,
     "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "03. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "03. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Tolerance Analysis in Assembly",
+    "question": "If an assembly consists of three components stacked in series with individual tolerances of ±0.02 mm, ±0.03 mm, and ±0.05 mm, what is the worst-case assembly tolerance?",
+    "gujaratiQuestion": "જો એક એસેમ્બલીમાં ત્રણ ભાગોના વ્યક્તિગત ટોલરન્સ ±0.02 mm, ±0.03 mm અને ±0.05 mm હોય, તો વર્સ્ટ-કેસ (worst-case) કુલ ટોલરન્સ કેટલો થશે?",
     "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "±0.05 mm",
+      "±0.10 mm",
+      "±0.033 mm",
+      "±0.06 mm"
     ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In worst-case tolerance stack-up, individual tolerances add arithmetically: ±(0.02 + 0.03 + 0.05) = ±0.10 mm.\n\nવર્સ્ટ-કેસ ટોલરન્સ એનાલિસિસમાં બધા ટોલરન્સનો સીધો સરવાળો થાય છે: ±(0.02 + 0.03 + 0.05) = ±0.10 mm.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200553,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "04. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "04. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200554,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "05. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "05. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200555,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "06. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "06. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200556,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "07. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "07. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200557,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "08. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "08. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200558,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "09. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "09. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200559,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "10. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "10. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200560,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "11. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "11. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200561,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "12. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "12. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200562,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "13. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "13. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200563,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "14. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "14. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200564,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Form & Finish Measurement",
-    "question": "15. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 14)",
-    "gujaratiQuestion": "15. Form & Finish Measurement ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 14)",
-    "options": [
-      "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Form & Finish Measurement માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Form & Finish Measurement નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Form & Finish Measurement માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Form & Finish Measurement નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Form & Finish Measurement ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200579,
+    "id": 711011,
     "subject": "Metrology & Inspection",
     "subTopic": "Measurement Standards",
-    "question": "03. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "03. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In metrology, a vernier calliper or standard ruler with engraved graduations is an example of a:",
+    "gujaratiQuestion": "મેટ્રોલોજીમાં અંકિત કાપા ધરાવતી સાદી ફૂટપટ્ટી અથવા વર્નિયર કેલિપર શેનું ઉદાહરણ છે?",
     "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "End standard (એન્ડ સ્ટાન્ડર્ડ)",
+      "Line standard",
+      "Wavelength standard (વેવલેન્થ સ્ટાન્ડર્ડ)",
+      "Optical standard (ઓપ્ટિકલ સ્ટાન્ડર્ડ)"
     ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Line standards measure distance between two engraved lines (rules, vernier); end standards measure distance between two parallel flat end faces (slip gauges, micrometer anvils).\n\nબે અંકિત રેખાઓ વચ્ચેનું અંતર માપતા સાધનો લાઇન સ્ટાન્ડર્ડ (અને બે સપાટ છેડા વચ્ચે માપતા સ્લિપ ગેજ એન્ડ સ્ટાન્ડર્ડ) કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200580,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "04. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "04. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200581,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "05. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "05. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200582,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "06. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "06. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200583,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "07. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "07. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200584,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "08. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "08. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200585,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "09. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "09. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200586,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "10. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "10. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200587,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "11. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "11. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200588,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "12. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "12. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200589,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "13. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "13. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200590,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "14. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "14. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200591,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Measurement Standards",
-    "question": "15. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "15. Measurement Standards ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "options": [
-      "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Measurement Standards માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Measurement Standards નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Measurement Standards માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Measurement Standards નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Measurement Standards ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200592,
+    "id": 711012,
     "subject": "Metrology & Inspection",
     "subTopic": "Accuracy & Precision",
-    "question": "05. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "05. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "What is the key difference between 'accuracy' and 'precision' in measurement?",
+    "gujaratiQuestion": "માપનમાં 'એક્યુરસી' (Accuracy) અને 'પ્રિસિઝન' (Precision) વચ્ચે મુખ્ય તફાવત શું છે?",
     "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Accuracy is closeness to the true value; precision is repeatability/consistency among repeated readings (એક્યુરસી એટલે સાચા મૂલ્યની નજીક હોવું; પ્રિસિઝન એટલે વારંવાર લીધેલા રીડિંગ્સમાં સુસંગતતા (repeatability))",
+      "Precision is closeness to the true value; accuracy is repeatability (પ્રિસિઝન એટલે સાચા મૂલ્યની નજીક હોવું)",
+      "Both terms mean the exact same thing (બંનેનો અર્થ એક જ છે)",
+      "Accuracy applies only to digital instruments (એક્યુરસી ફક્ત ડિજિટલ સાધનો માટે છે)"
     ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Accuracy reflects how close a measurement is to the true/accepted value, while precision reflects how closely repeated measurements agree with each other.\n\nએક્યુરસી એટલે સાચા મૂલ્યની નજીકતા અને પ્રિસિઝન એટલે વારંવારના માપનમાં એકસરખાપણું (repeatability).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200593,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "06. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "06. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200594,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "07. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "07. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200595,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "08. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "08. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200596,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "09. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "09. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200597,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "10. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "10. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200598,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "11. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "11. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200599,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "12. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "12. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200600,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "13. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "13. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200601,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "14. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "14. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200602,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Accuracy & Precision",
-    "question": "15. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "15. Accuracy & Precision ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Accuracy & Precision માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Accuracy & Precision નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Accuracy & Precision માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Accuracy & Precision નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Accuracy & Precision ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200603,
+    "id": 711013,
     "subject": "Metrology & Inspection",
     "subTopic": "Quality Control & Statistical Quality Control",
-    "question": "09. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "09. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In Statistical Quality Control (SQC), which control chart is used to monitor the NUMBER OF DEFECTS per unit (such as pinholes per square metre of sheet)?",
+    "gujaratiQuestion": "સ્ટેટિસ્ટિકલ ક્વોલિટી કંટ્રોલ (SQC) માં એકમ દીઠ ખામીઓની સંખ્યા (number of defects per unit) તપાસવા માટે કયો કંટ્રોલ ચાર્ટ વપરાય છે?",
     "options": [
-      "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Quality Control & Statistical Quality Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Quality Control & Statistical Quality Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Quality Control & Statistical Quality Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "X-bar chart (X-bar ચાર્ટ)",
+      "R-chart (R-ચાર્ટ)",
+      "c-chart",
+      "p-chart (p-ચાર્ટ)"
     ],
-    "answer": "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Quality Control & Statistical Quality Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200604,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Quality Control & Statistical Quality Control",
-    "question": "10. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "10. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Quality Control & Statistical Quality Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Quality Control & Statistical Quality Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Quality Control & Statistical Quality Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "answer": "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Quality Control & Statistical Quality Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200605,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Quality Control & Statistical Quality Control",
-    "question": "11. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "11. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Quality Control & Statistical Quality Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Quality Control & Statistical Quality Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Quality Control & Statistical Quality Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Quality Control & Statistical Quality Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200606,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Quality Control & Statistical Quality Control",
-    "question": "12. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "12. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Quality Control & Statistical Quality Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Quality Control & Statistical Quality Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Quality Control & Statistical Quality Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Quality Control & Statistical Quality Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200607,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Quality Control & Statistical Quality Control",
-    "question": "13. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "13. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Quality Control & Statistical Quality Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Quality Control & Statistical Quality Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Quality Control & Statistical Quality Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Quality Control & Statistical Quality Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200608,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Quality Control & Statistical Quality Control",
-    "question": "14. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "14. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Quality Control & Statistical Quality Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Quality Control & Statistical Quality Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Quality Control & Statistical Quality Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Quality Control & Statistical Quality Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200609,
-    "subject": "Metrology & Inspection",
-    "subTopic": "Quality Control & Statistical Quality Control",
-    "question": "15. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "15. Quality Control & Statistical Quality Control ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Quality Control & Statistical Quality Control માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Quality Control & Statistical Quality Control નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Quality Control & Statistical Quality Control માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Quality Control & Statistical Quality Control નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Quality Control & Statistical Quality Control ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "isMSQ": false,
+    "explanation": "X-bar & R charts are for variables; p-chart is for fraction defective; c-chart is for number of defects per unit (follows Poisson distribution).\n\nએકમ દીઠ ખામીઓની સંખ્યા માટે c-ચાર્ટ વપરાય છે (p-ચાર્ટ ખામીયુક્ત ભાગોના પ્રમાણ માટે અને X-bar/R વેરિયેબલ માપ માટે).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

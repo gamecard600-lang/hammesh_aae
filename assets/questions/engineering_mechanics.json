@@ -4366,831 +4366,716 @@
     "gujaratiQuestion": "એક બોડીની કાઈનેટિક એનર્જી 300 ટકા વધે છે. તો બોડીના મોમેન્ટમમાં થતો અનુરૂપ વધારો કેટલા % હશે?"
   },
   {
-    "id": 200158,
+    "id": 348043,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "03. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "03. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "The main difference between like and unlike parallel forces is:",
+    "gujaratiQuestion": "લાઇક (Like) અને અનલાઇક (Unlike) સમાંતર બળો વચ્ચે મુખ્ય તફાવત શું છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Magnitude of the forces (બળોનું મૂલ્ય)",
+      "Point of application (લાગુ પડવાનું બિંદુ)",
+      "Whether they are concurrent (તેઓ એકબિંદુગામી છે કે નહીં)",
+      "Direction of the forces (બળોની દિશા)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Like parallel forces act in the same direction, whereas unlike parallel forces act in opposite directions.\n\nલાઇક સમાંતર બળો એક જ દિશામાં અને અનલાઇક સમાંતર બળો વિરુદ્ધ દિશામાં લાગે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200159,
+    "id": 348044,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "04. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "04. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Kinematics of Particles",
+    "question": "Kinetic energy of a body is defined as:",
+    "gujaratiQuestion": "કોઈ પદાર્થની ગતિઊર્જા (Kinetic energy) ની વ્યાખ્યા શું છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Energy possessed due to its position (તેની સ્થિતિના કારણે રહેલી ઊર્જા)",
+      "Energy possessed due to its mass and velocity of motion (તેના દળ અને ગતિના વેગના કારણે રહેલી ઊર્જા)",
+      "Energy possessed due to temperature (તાપમાનના કારણે રહેલી ઊર્જા)",
+      "Energy lost due to friction (ઘર્ષણના કારણે ગુમાવેલી ઊર્જા)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Kinetic energy KE = ½ m v², which depends on the body's mass and velocity.\n\nગતિઊર્જા (KE = ½mv²) પદાર્થના દળ અને વેગના કારણે ઉત્પન્ન થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200160,
+    "id": 348045,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "05. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "05. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Trusses & Frames",
+    "question": "In the analysis of a perfect frame (truss), the external loads are assumed to be applied at:",
+    "gujaratiQuestion": "પરફેક્ટ ફ્રેમ (ટ્રસ) ના વિશ્લેષણમાં બાહ્ય ભાર (loads) ક્યાં લાગુ પડેલા માનવામાં આવે છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "The joints only (ફક્ત સાંધા (Joints) પર)",
+      "The midpoint of members (સભ્યોના મધ્યબિંદુ પર)",
+      "Uniformly along the members (સભ્યોની લંબાઈ પર સમાન રીતે)",
+      "The fixed support only (ફક્ત ફિક્સ્ડ સપોર્ટ પર)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A fundamental assumption in truss analysis is that all external loads act only at the pin joints.\n\nપરફેક્ટ ફ્રેમના વિશ્લેષણમાં બધા ભાર ફક્ત સાંધા (joints) પર જ લાગે છે તેમ ધારવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200161,
+    "id": 348046,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "06. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "06. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "A Free Body Diagram (FBD) in plane motion is used to:",
+    "gujaratiQuestion": "પ્લેન મોશનમાં ફ્રી બોડી ડાયાગ્રામ (FBD) નો ઉપયોગ શા માટે થાય છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Ignore all external forces (બધા બાહ્ય બળોને અવગણવા માટે)",
+      "Show all externally applied forces and their points of application (બાહ્ય રીતે લાગતા બળો અને તેમના લાગુ પડવાના બિંદુઓ દર્શાવવા માટે)",
+      "Measure temperature distribution (તાપમાનનું વિતરણ માપવા માટે)",
+      "Calculate only internal shear stress (ફક્ત આંતરિક શીયર સ્ટ્રેસ ગણવા માટે)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A free body diagram isolates a body and shows all external forces, reactions, and moments acting on it along with their points of application.\n\nફ્રી બોડી ડાયાગ્રામ પદાર્થ પર લાગતા તમામ બાહ્ય બળો, દિશા અને તેમના બિંદુઓ દર્શાવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200162,
+    "id": 348047,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "07. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "07. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "The Work-Energy theorem states that:",
+    "gujaratiQuestion": "વર્ક-એનર્જી થિયરમ (કાર્ય-ઊર્જા પ્રમેય) શું જણાવે છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Work done is always zero if the body moves in a circle (વર્તુળાકાર ગતિમાં કાર્ય હંમેશા શૂન્ય હોય છે)",
+      "Work done is equal to the mass of the moving body (કાર્ય પદાર્થના દળ જેટલું હોય છે)",
+      "Work done depends only on potential energy (કાર્ય ફક્ત સ્થિતિઊર્જા પર આધારિત છે)",
+      "Work done by all forces acting on a body equals the change in its kinetic energy (પદાર્થ પર લાગતા બધા બળો દ્વારા થયેલું કાર્ય તેની ગતિઊર્જાના ફેરફાર જેટલું હોય છે)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "By the work-energy theorem, net work done by all forces = ΔKE = ½mv₂² − ½mv₁².\n\nકાર્ય-ઊર્જા પ્રમેય મુજબ, બધા બળો દ્વારા થયેલું કુલ કાર્ય પદાર્થની ગતિઊર્જામાં થતા ફેરફાર (ΔKE) બરાબર હોય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200163,
+    "id": 348048,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "08. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "08. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "For two interacting particles A and B with no external forces acting on the system, the change in linear momentum of particle A is:",
+    "gujaratiQuestion": "કોઈ બાહ્ય બળ વગર એકબીજા સાથે આંતરક્રિયા કરતા બે કણો A અને B માટે, કણ A ના રેખીય વેગમાનમાં થતો ફેરફાર કેટલો હોય છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Equal and in the same direction to the change in momentum of B (કણ B ના વેગમાનના ફેરફાર જેટલો અને તે જ દિશામાં)",
+      "The negative of the change in momentum of particle B (કણ B ના વેગમાનના ફેરફારના ઋણ મૂલ્ય (વિરુદ્ધ દિશા) જેટલો)",
+      "Independent of particle B (કણ B થી સ્વતંત્ર)",
+      "Always zero (હંમેશા શૂન્ય)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By conservation of linear momentum, Δp_A + Δp_B = 0, so Δp_A = −Δp_B.\n\nવેગમાન સંરક્ષણના નિયમ મુજબ Δp_A + Δp_B = 0, તેથી Δp_A = −Δp_B થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200164,
+    "id": 348049,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "09. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "09. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
+    "subTopic": "Energy Formulations & Collisions",
+    "question": "The direction of angular momentum is determined by:",
+    "gujaratiQuestion": "કોણીય વેગમાન (Angular momentum) ની દિશા શાના દ્વારા નક્કી કરવામાં આવે છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Left-hand rule (ડાબા હાથના નિયમ દ્વારા)",
+      "Right-hand thumb rule (જમણા હાથના અંગૂઠાના નિયમ દ્વારા)",
+      "Fleming's left-hand rule (ફ્લેમિંગના ડાબા હાથના નિયમ દ્વારા)",
+      "Pascal's rule (પાસ્કલના નિયમ દ્વારા)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Angular momentum L = r × p is a cross product whose direction is given by the right-hand thumb rule.\n\nકોણીય વેગમાનની દિશા જમણા હાથના અંગૂઠાના નિયમ (Right-hand thumb rule) દ્વારા નક્કી થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200165,
+    "id": 348050,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "10. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "10. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
+    "subTopic": "Kinematics of Particles",
+    "question": "The quantity that measures the inertia of a body in linear motion is:",
+    "gujaratiQuestion": "રેખીય ગતિમાં પદાર્થનું જડત્વ (Inertia) માપતી રાશિ કઈ છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Mass",
+      "Velocity",
+      "Acceleration",
+      "Force"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "In linear (translational) motion, mass is the direct measure of a body's inertia.\n\nરેખીય ગતિમાં પદાર્થનું દળ (Mass) તેના જડત્વનું માપ છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200166,
+    "id": 2026029,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "11. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "11. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "For a rigid body/particle in plane equilibrium:\n1. Sum of all forces along the X-axis is zero.\n2. Sum of all forces along the Y-axis is zero.\n3. Sum of moments about any point in the plane is zero.\nWhich statements are correct?",
+    "gujaratiQuestion": "સમતલ સંતુલન (plane equilibrium) માટે:\n1. X-અક્ષ પરના બધા બળોનો સરવાળો શૂન્ય હોય છે.\n2. Y-અક્ષ પરના બધા બળોનો સરવાળો શૂન્ય હોય છે.\n3. સમતલના કોઈપણ બિંદુને અનુલક્ષીને બધી મોમેન્ટનો સરવાળો શૂન્ય હોય છે.\nકયા વિધાનો સાચા છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "The three scalar equations of static equilibrium in 2D are ΣFx = 0, ΣFy = 0, and ΣM = 0.\n\n2D સ્ટેટિક સંતુલન માટે ΣFx = 0, ΣFy = 0 અને ΣM = 0 ત્રણેય શરતો જરૂરી છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200167,
+    "id": 2026030,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "12. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "12. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "Which of the following completely represents a force vector?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું બળ (Force) ને સંપૂર્ણપણે દર્શાવે છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Magnitude and time (મૂલ્ય અને સમય)",
+      "Direction and time (દિશા અને સમય)",
+      "Magnitude, direction and point of application (મૂલ્ય, દિશા અને લાગુ પડવાનું બિંદુ)",
+      "Magnitude only (ફક્ત મૂલ્ય)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "A force is completely specified by its magnitude, direction (sense and line of action), and point of application.\n\nબળને સંપૂર્ણ દર્શાવવા માટે તેનું મૂલ્ય, દિશા અને લાગુ પડવાનું બિંદુ જરૂરી છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200168,
+    "id": 2026031,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "13. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "13. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
+    "subTopic": "Energy Formulations & Collisions",
+    "question": "A mass of 100 kg travelling at a uniform velocity of 5 m/s collides with a stationary mass of 1000 kg. After collision, both masses travel together with the same velocity. What is the coefficient of restitution (e)?",
+    "gujaratiQuestion": "5 m/s ના વેગથી ગતિ કરતું 100 kg દળ સ્થિર રહેલા 1000 kg દળ સાથે અથડાય છે અને અથડામણ પછી બંને સાથે સમાન વેગથી ગતિ કરે છે. કોએફિશિયન્ટ ઓફ રેસ્ટિટ્યુશન (e) કેટલો હશે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "0",
+      "0.5",
+      "1",
+      "0.1"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "e = (v₂ − v₁) / (u₁ − u₂). Since both move together after impact (v₂ = v₁), it is a perfectly plastic collision and e = 0.\n\nઅથડામણ પછી બંને પદાર્થો સાથે ગતિ કરતા હોવાથી (v₂ = v₁) તે સંપૂર્ણ પ્લાસ્ટિક અથડામણ છે અને e = 0 થાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200169,
+    "id": 2026032,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "14. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "14. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "A block weighing 20 kN rests on an inclined plane making an angle of 30° with the horizontal. What is the component of gravity force parallel to the inclined plane?",
+    "gujaratiQuestion": "સમક્ષિતિજ સાથે 30° નો ખૂણો બનાવતા ઢાળ પર 20 kN વજનનો બ્લોક મૂકેલો છે. ઢાળને સમાંતર ગુરુત્વાકર્ષણ બળનો ઘટક કેટલો હશે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "10 kN",
+      "17.32 kN",
+      "20 kN",
+      "5 kN"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Component parallel to the incline = W sin θ = 20 × sin 30° = 20 × 0.5 = 10 kN.\n\nઢાળને સમાંતર ઘટક = W sin 30° = 20 × 0.5 = 10 kN.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200170,
+    "id": 2026033,
     "subject": "Engineering Mechanics",
-    "subTopic": "Virtual Work",
-    "question": "15. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "15. Virtual Work ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
+    "subTopic": "Kinematics of Particles",
+    "question": "The distance covered by a car is given by s = t³ − t² + 2. Consider the following statements:\n1. Velocity of the car is v = 3t² − 2t.\n2. Acceleration of the car is a = 6t − 2.\n3. Extremum (stationary) velocity occurs at t = 1/3 s.\n4. The car travels 6 units starting from rest at t = 0 to t = 1.\nWhich statements are correct?",
+    "gujaratiQuestion": "એક કાર દ્વારા કપાયેલું અંતર s = t³ − t² + 2 છે. નીચેના વિધાનો તપાસો:\n1. કારનો વેગ v = 3t² − 2t છે.\n2. કારનો પ્રવેગ a = 6t − 2 છે.\n3. t = 1/3 સેકન્ડે વેગનું ચરમ મૂલ્ય (a = 0) મળે છે.\n4. સ્થિર અવસ્થાથી t = 1 સુધીમાં કાર 6 એકમ અંતર કાપે છે.\nકયા વિધાનો સાચા છે?",
     "options": [
-      "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Virtual Work માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Virtual Work નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Virtual Work માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "1, 2 and 3 only (ફક્ત 1, 2 અને 3)",
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2, 3 and 4 only (ફક્ત 2, 3 અને 4)",
+      "1, 2, 3 and 4 (1, 2, 3 અને 4)"
     ],
-    "answer": "Virtual Work નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Virtual Work ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "v = ds/dt = 3t² − 2t; a = dv/dt = 6t − 2; setting a = 0 gives t = 1/3. Statement 4 is false.\n\nv = ds/dt = 3t² − 2t, a = 6t − 2, અને a = 0 મૂકતાં t = 1/3 મળે છે. વિધાન 4 ખોટું છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200171,
+    "id": 2026034,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "A truck accelerates up a 10° inclined plane carrying a 100 kg crate on its flatbed. If the coefficient of static friction between the crate and truck bed is 0.3, what is the maximum acceleration of the truck so that the crate does not slide?",
+    "gujaratiQuestion": "એક ટ્રક 100 kg ના બોક્સને લઈને 10° ના ઢાળ પર ઉપર તરફ પ્રવેગિત થાય છે. જો બોક્સ અને ટ્રકની સપાટી વચ્ચે સ્થિત ઘર્ષણાંક μ = 0.3 હોય, તો બોક્સ લપસે નહીં તે માટે ટ્રકનો મહત્તમ પ્રવેગ કેટલો હોઈ શકે?",
+    "options": [
+      "1.19 m/s²",
+      "2.19 m/s²",
+      "2.94 m/s²",
+      "4.60 m/s²"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Balancing forces along incline: ma + mg sin 10° = μ mg cos 10° → a = g(0.3 cos 10° − sin 10°) = 9.81(0.2954 − 0.1736) ≈ 1.19 m/s².\n\na = g(μ cos 10° − sin 10°) = 9.81(0.3 × 0.9848 − 0.1736) ≈ 1.19 m/s².",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024206,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "What is the SI unit of a couple (moment of a couple)?",
+    "gujaratiQuestion": "કપલ (Couple) નો SI એકમ કયો છે?",
+    "options": [
+      "Newton-metre (N·m) (ન્યુટન-મીટર (N·m))",
+      "Newton per metre (N/m) (ન્યુટન પ્રતિ મીટર (N/m))",
+      "Pascal (Pa) (પાસ્કલ (Pa))",
+      "Watt (W) (વોટ (W))"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Moment of a couple = Force × perpendicular distance between the two equal and opposite parallel forces, so its SI unit is N·m.\n\nકપલ = બળ × બે બળો વચ્ચેનું લંબ અંતર, તેથી તેનો SI એકમ ન્યુટન-મીટર (N·m) છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024231,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Friction",
+    "question": "The coefficient of dry friction between two mating surfaces primarily depends upon:",
+    "gujaratiQuestion": "બે સંપર્કમાં રહેલી સપાટીઓ વચ્ચેનો ઘર્ષણાંક (Coefficient of friction) મુખ્યત્વે શાના પર આધાર રાખે છે?",
+    "options": [
+      "Area of contact (સંપર્ક ક્ષેત્રફળ પર)",
+      "Nature and roughness of the surfaces in contact (સંપર્કમાં રહેલી સપાટીઓની પ્રકૃતિ અને ખરબચડાપણા (surface roughness) પર)",
+      "Velocity of sliding only (ફક્ત સરકવાના વેગ પર)",
+      "Shape of the body (પદાર્થના આકાર પર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By Amontons' laws of dry friction, μ depends on the nature and roughness of the mating surfaces and is independent of apparent contact area.\n\nઘર્ષણાંક સંપર્કમાં રહેલી સપાટીઓના મટિરિયલ અને ખરબચડાપણા પર આધાર રાખે છે, ક્ષેત્રફળ પર નહીં.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025228,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Center of Gravity & Centroid",
+    "question": "What is the area moment of inertia of a circular area of radius r about a tangent lying in the plane of the circle?",
+    "gujaratiQuestion": "r ત્રિજ્યા ધરાવતા વર્તુળાકાર ક્ષેત્રફળની તેના સમતલમાં આવેલા સ્પર્શક (tangent) ને અનુલક્ષીને એરિયા મોમેન્ટ ઓફ ઇનર્શિયા કેટલી થાય?",
+    "options": [
+      "π r⁴ / 4",
+      "5 π r⁴ / 4",
+      "π r⁴ / 2",
+      "3 π r⁴ / 4"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By parallel axis theorem: I_tangent = I_c + A r² = (π r⁴ / 4) + (π r²)(r²) = (5/4) π r⁴.\n\nસમાંતર અક્ષના પ્રમેય મુજબ I_tangent = (πr⁴/4) + (πr²)r² = 5πr⁴ / 4.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025229,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "In the analytical method, how is the resultant force determined when all forces act along the same line and in the same direction?",
+    "gujaratiQuestion": "એનાલિટિકલ પદ્ધતિમાં જ્યારે બધા બળો એક જ રેખા પર અને એક જ દિશામાં લાગતા હોય, ત્યારે પરિણામી બળ કેવી રીતે શોધાય છે?",
+    "options": [
+      "By adding all the forces together (બધા બળોનો સીધો સરવાળો કરીને)",
+      "By subtracting the forces (બળોની બાદબાકી કરીને)",
+      "By multiplying all the forces (બધા બળોનો ગુણાકાર કરીને)",
+      "By dividing the largest force by the smallest (સૌથી મોટા બળને નાના વડે ભાગીને)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "For collinear forces in the same direction, R = F₁ + F₂ + ... + F_n.\n\nએક જ દિશામાં લાગતા સમરેખ બળોનો સીધો સરવાળો કરવાથી પરિણામી બળ મળે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025230,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Trusses & Frames",
+    "question": "A flange of an I-section is 100 mm wide and 10 mm thick, and its centroid is 50 mm from the X-axis of the I-section. What is the moment of inertia of this flange about the X-axis?",
+    "gujaratiQuestion": "I-સેક્શનનો ફ્લેન્જ 100 mm પહોળો અને 10 mm જાડો છે, અને તેનું કેન્દ્ર X-અક્ષથી 50 mm દૂર છે. X-અક્ષને અનુલક્ષીને આ ફ્લેન્જની મોમેન્ટ ઓફ ઇનર્શિયા કેટલી હશે?",
+    "options": [
+      "I_flange + 25 × 10⁵ mm⁴",
+      "I_flange + 5 × 10⁵ mm⁴",
+      "I_flange − 25 × 10⁵ mm⁴",
+      "25 × 10⁴ mm⁴"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "By parallel axis theorem: I_x = I_flange + A d² = I_flange + (100 × 10) × 50² = I_flange + 25 × 10⁵ mm⁴.\n\nI_x = I_flange + A d² = I_flange + (100 × 10) × 2500 = I_flange + 25 × 10⁵ mm⁴.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025231,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "In statics, what is the purpose of introducing two equal and opposite forces at a new point B when analysing a force acting at point A on a rigid body?",
+    "gujaratiQuestion": "સ્ટેટિક્સમાં રિજિડ બોડી પર બિંદુ A પર લાગતા બળના વિશ્લેષણ માટે નવા બિંદુ B પર બે સમાન અને વિરુદ્ધ બળો ઉમેરવાનો હેતુ શું છે?",
+    "options": [
+      "To eliminate the original force (મૂળ બળને નાબૂદ કરવા માટે)",
+      "To transfer the original force to the new location B (as an equivalent force-couple system) (મૂળ બળને નવા સ્થાને B પર (સમકક્ષ ફોર્સ-કપલ સિસ્ટમ તરીકે) ટ્રાન્સફર કરવા માટે)",
+      "To deform the rigid body (રિજિડ બોડીમાં વિરૂપણ લાવવા માટે)",
+      "To change the mass of the body (પદાર્થનું દળ બદલવા માટે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Adding +F and −F at point B allows replacing force F at A with an equivalent force F at B plus a couple M = F × d.\n\nનવા બિંદુ B પર બે સમાન અને વિરુદ્ધ બળો ઉમેરીને મૂળ બળને ફોર્સ-કપલ સિસ્ટમ તરીકે નવા સ્થાને ટ્રાન્સફર કરી શકાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025232,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "In resolution of a force in plane mechanics, along which two directions is a force generally resolved?",
+    "gujaratiQuestion": "પ્લેન મિકેનિક્સમાં બળનું વિભાજન (resolution) સામાન્ય રીતે કઈ બે દિશાઓમાં કરવામાં આવે છે?",
+    "options": [
+      "Two mutually perpendicular directions (X and Y axes) (પરસ્પર લંબ બે દિશાઓમાં (X અને Y અક્ષો))",
+      "Two parallel directions (બે સમાંતર દિશાઓમાં)",
+      "Three collinear directions (ત્રણ સમરેખ દિશાઓમાં)",
+      "Random curved paths (અનિયમિત વક્ર માર્ગો પર)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Forces are generally resolved into two mutually perpendicular (orthogonal) components F cos θ and F sin θ.\n\nબળને સામાન્ય રીતે પરસ્પર લંબ (mutually perpendicular) X અને Y દિશાના ઘટકોમાં વિભાજિત કરવામાં આવે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025233,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "Three collinear horizontal forces of 250 N, 350 N, and 150 N act on a body, with the 150 N force acting in the opposite direction to the other two. What is the magnitude of the resultant force?",
+    "gujaratiQuestion": "250 N, 350 N અને 150 N ના ત્રણ સમરેખ સમક્ષિતિજ બળો પદાર્થ પર લાગે છે, જેમાં 150 N નું બળ બાકીના બેથી વિરુદ્ધ દિશામાં છે. પરિણામી બળ કેટલું હશે?",
+    "options": [
+      "750 N",
+      "550 N",
+      "450 N",
+      "250 N"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "R = 250 + 350 − 150 = 450 N.\n\nપરિણામી બળ R = 250 + 350 − 150 = 450 N.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025234,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "A coplanar force system is one in which:",
+    "gujaratiQuestion": "કોપ્લેનર ફોર્સ સિસ્ટમ (Coplanar force system) એટલે શું?",
+    "options": [
+      "All forces lie in the same plane (બધા બળો એક જ સમતલ (same plane) માં આવેલા હોય)",
+      "All forces are parallel only (બધા બળો ફક્ત સમાંતર હોય)",
+      "All forces act in different 3D planes (બધા બળો અલગ-અલગ 3D સમતલમાં હોય)",
+      "All forces cancel out to zero (બધા બળો શૂન્ય થઈ જાય)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Coplanar means lying in the same geometric plane (e.g., X-Y plane).\n\nજે સિસ્ટમમાં તમામ બળો એક જ સમતલમાં આવેલા હોય તેને કોપ્લેનર ફોર્સ સિસ્ટમ કહેવાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 706001,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Free-Body Diagrams & Equilibrium",
+    "question": "Lami's theorem is applicable only when:",
+    "gujaratiQuestion": "લામીનો પ્રમેય (Lami's theorem) ક્યારે લાગુ પડે છે?",
+    "options": [
+      "Three coplanar, concurrent forces are in equilibrium (ત્રણ સમતલીય, એકબિંદુગામી (coplanar, concurrent) બળો સંતુલનમાં હોય ત્યારે)",
+      "Four parallel forces are in equilibrium (ચાર સમાંતર બળો સંતુલનમાં હોય ત્યારે)",
+      "Two non-coplanar forces act on a body (બે અસમતલીય બળો લાગતા હોય ત્યારે)",
+      "Any number of forces act in space (અવકાશમાં ગમે તેટલા બળો લાગતા હોય ત્યારે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Lami's theorem (P/sin α = Q/sin β = R/sin γ) applies strictly to three coplanar, concurrent, non-collinear forces in static equilibrium.\n\nલામીનો પ્રમેય ફક્ત ત્રણ સમતલીય અને એકબિંદુગામી બળો સંતુલનમાં હોય ત્યારે જ લાગુ પડે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 706002,
+    "subject": "Engineering Mechanics",
+    "subTopic": "Virtual Work",
+    "question": "According to the principle of virtual work, for a system of connected rigid bodies in static equilibrium, the total virtual work done by all external active forces during any compatible virtual displacement is:",
+    "gujaratiQuestion": "વર્ચ્યુઅલ વર્ક (Virtual work) ના સિદ્ધાંત મુજબ, સ્થિર સંતુલનમાં રહેલી રિજિડ બોડી સિસ્ટમ માટે તમામ બાહ્ય સક્રિય બળો દ્વારા થતું કુલ વર્ચ્યુઅલ કાર્ય કેટલું હોય છે?",
+    "options": [
+      "Maximum (મહત્તમ)",
+      "Infinite (અનંત)",
+      "Zero",
+      "Equal to kinetic energy (ગતિઊર્જા જેટલું)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "The principle of virtual work states δW = 0 for a body or mechanism in static equilibrium under frictionless constraints.\n\nસ્થિર સંતુલનમાં રહેલી સિસ્ટમ માટે કુલ વર્ચ્યુઅલ કાર્ય હંમેશા શૂન્ય (δW = 0) હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 706003,
     "subject": "Engineering Mechanics",
     "subTopic": "Dynamics of Particles",
-    "question": "08. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "08. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "D'Alembert's principle converts a dynamics problem into an equivalent static equilibrium problem by introducing:",
+    "gujaratiQuestion": "ડી'એલેમ્બર્ટનો સિદ્ધાંત (D'Alembert's principle) શેનો ઉમેરો કરીને ડાયનેમિક્સની સમસ્યાને સમકક્ષ સ્ટેટિક સંતુલનમાં ફેરવે છે?",
     "options": [
-      "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Dynamics of Particles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Dynamics of Particles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Dynamics of Particles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Frictional force (ઘર્ષણ બળ)",
+      "Inertia force (−m·a) acting opposite to the direction of acceleration (પ્રવેગની વિરુદ્ધ દિશામાં લાગતું ઇનર્શિયા બળ (−m·a))",
+      "Centripetal force only (ફક્ત સેન્ટ્રીપેટલ બળ)",
+      "Gravitational potential (ગુરુત્વાકર્ષણ પોટેન્શિયલ)"
     ],
-    "answer": "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Dynamics of Particles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "D'Alembert's principle writes F − ma = 0, treating (−ma) as a fictitious inertia force opposing acceleration.\n\nડી'એલેમ્બર્ટના સિદ્ધાંતમાં પ્રવેગની વિરુદ્ધ દિશામાં (−ma) ઇનર્શિયા બળ ઉમેરીને F − ma = 0 સ્ટેટિક સંતુલન બનાવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200172,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Dynamics of Particles",
-    "question": "09. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "09. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Dynamics of Particles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Dynamics of Particles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Dynamics of Particles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Dynamics of Particles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200173,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Dynamics of Particles",
-    "question": "10. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "10. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Dynamics of Particles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Dynamics of Particles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Dynamics of Particles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Dynamics of Particles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200174,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Dynamics of Particles",
-    "question": "11. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "11. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Dynamics of Particles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Dynamics of Particles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Dynamics of Particles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Dynamics of Particles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200175,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Dynamics of Particles",
-    "question": "12. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "12. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Dynamics of Particles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Dynamics of Particles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Dynamics of Particles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Dynamics of Particles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200176,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Dynamics of Particles",
-    "question": "13. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "13. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Dynamics of Particles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Dynamics of Particles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Dynamics of Particles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Dynamics of Particles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200177,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Dynamics of Particles",
-    "question": "14. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "14. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Dynamics of Particles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Dynamics of Particles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Dynamics of Particles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Dynamics of Particles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200178,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Dynamics of Particles",
-    "question": "15. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "15. Dynamics of Particles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Dynamics of Particles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Dynamics of Particles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Dynamics of Particles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Dynamics of Particles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Dynamics of Particles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200179,
+    "id": 706004,
     "subject": "Engineering Mechanics",
     "subTopic": "Impulse & Linear/Angular Momentum",
-    "question": "13. Impulse & Linear/Angular Momentum ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "13. Impulse & Linear/Angular Momentum ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "The impulse of a force acting on a particle over a time interval is equal to:",
+    "gujaratiQuestion": "ચોક્કસ સમયગાળા દરમિયાન કણ પર લાગતા બળનો આઘાત (Impulse) શાના બરાબર હોય છે?",
     "options": [
-      "Impulse & Linear/Angular Momentum નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Impulse & Linear/Angular Momentum માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Impulse & Linear/Angular Momentum નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Impulse & Linear/Angular Momentum માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Change in kinetic energy (ગતિઊર્જાનો ફેરફાર)",
+      "Change in linear momentum of the particle (કણના રેખીય વેગમાન (linear momentum) નો ફેરફાર)",
+      "Rate of change of velocity (વેગના ફેરફારનો દર)",
+      "Total work done (કુલ કાર્ય)"
     ],
-    "answer": "Impulse & Linear/Angular Momentum નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Impulse & Linear/Angular Momentum ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By the impulse-momentum theorem, Impulse = ∫ F dt = m v₂ − m v₁ = Δp.\n\nઆઘાત-વેગમાન પ્રમેય મુજબ બળનો આઘાત (F·Δt) કણના રેખીય વેગમાનના ફેરફાર બરાબર હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200180,
+    "id": 706005,
     "subject": "Engineering Mechanics",
-    "subTopic": "Impulse & Linear/Angular Momentum",
-    "question": "14. Impulse & Linear/Angular Momentum ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "14. Impulse & Linear/Angular Momentum ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Trusses & Frames",
+    "question": "For a 2D plane pin-jointed truss with 'm' members and 'j' joints to be a perfect (statically determinate) truss, the required condition is:",
+    "gujaratiQuestion": "'m' સભ્યો અને 'j' સાંધા ધરાવતા 2D પરફેક્ટ ટ્રસ (perfect truss) માટે જરૂરી શરત કઈ છે?",
     "options": [
-      "Impulse & Linear/Angular Momentum નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Impulse & Linear/Angular Momentum માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Impulse & Linear/Angular Momentum નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Impulse & Linear/Angular Momentum માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "m = 2j − 3",
+      "m = 3j − 6",
+      "m = 2j + 3",
+      "m = j − 2"
     ],
-    "answer": "Impulse & Linear/Angular Momentum નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Impulse & Linear/Angular Momentum ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "For a 2D plane truss, m = 2j − 3 is a perfect truss (m < 2j − 3 is deficient, m > 2j − 3 is redundant). For 3D space truss, m = 3j − 6.\n\n2D પરફેક્ટ ટ્રસ માટે m = 2j − 3 (અને 3D સ્પેસ ટ્રસ માટે m = 3j − 6) શરત છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200181,
+    "id": 706006,
     "subject": "Engineering Mechanics",
-    "subTopic": "Impulse & Linear/Angular Momentum",
-    "question": "15. Impulse & Linear/Angular Momentum ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "15. Impulse & Linear/Angular Momentum ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Kinematics of Particles",
+    "question": "For a projectile launched on level ground with initial velocity u, at what angle of projection θ is the horizontal range maximum?",
+    "gujaratiQuestion": "સમતલ જમીન પરથી u વેગથી ફેંકાયેલા પ્રોજેક્ટાઇલ માટે કયા ખૂણે (θ) સમક્ષિતિજ અંતર (horizontal range) મહત્તમ મળે છે?",
     "options": [
-      "Impulse & Linear/Angular Momentum નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Impulse & Linear/Angular Momentum માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Impulse & Linear/Angular Momentum નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Impulse & Linear/Angular Momentum માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "30°",
+      "45°",
+      "60°",
+      "90°"
     ],
-    "answer": "Impulse & Linear/Angular Momentum નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Impulse & Linear/Angular Momentum ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Horizontal range R = (u² sin 2θ) / g, which is maximum when sin 2θ = 1 → 2θ = 90° → θ = 45°.\n\nR = (u² sin 2θ) / g મહત્તમ થવા માટે sin 2θ = 1 હોવું જોઈએ, એટલે θ = 45°.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200182,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "03. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "03. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200183,
+    "id": 706007,
     "subject": "Engineering Mechanics",
     "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "04. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "04. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "question": "For a solid circular disc of mass m and radius R rolling without slipping, what is its mass moment of inertia about its central polar axis?",
+    "gujaratiQuestion": "m દળ અને R ત્રિજ્યા ધરાવતી સોલિડ વર્તુળાકાર ડિસ્કની તેના કેન્દ્રીય અક્ષને અનુલક્ષીને માસ મોમેન્ટ ઓફ ઇનર્શિયા કેટલી હોય છે?",
     "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "m R²",
+      "½ m R²",
+      "¼ m R²",
+      "⅔ m R²"
     ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "For a solid disc/cylinder about its polar axis, I = ½ m R² (whereas for a thin ring, I = m R²).\n\nસોલિડ ડિસ્ક માટે I = ½ m R² (જ્યારે પાતળી રિંગ માટે I = m R² હોય છે).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200184,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "05. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "05. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200185,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "06. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "06. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200186,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "07. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "07. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200187,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "08. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "08. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200188,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "09. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "09. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200189,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "10. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "10. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200190,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "11. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "11. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200191,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "12. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "12. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200192,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "13. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "13. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200193,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "14. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "14. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200194,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Plane Motion of Rigid Bodies",
-    "question": "15. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "15. Plane Motion of Rigid Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "options": [
-      "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Plane Motion of Rigid Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Plane Motion of Rigid Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Plane Motion of Rigid Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Plane Motion of Rigid Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Plane Motion of Rigid Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200195,
+    "id": 706008,
     "subject": "Engineering Mechanics",
     "subTopic": "Energy Formulations & Collisions",
-    "question": "07. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "07. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In a perfectly elastic collision between two bodies, which of the following quantities are conserved?",
+    "gujaratiQuestion": "બે પદાર્થો વચ્ચેની સંપૂર્ણ ઇલાસ્ટિક અથડામણ (perfectly elastic collision) માં નીચેનામાંથી શું સંરક્ષિત રહે છે?",
     "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Linear momentum only (ફક્ત રેખીય વેગમાન)",
+      "Kinetic energy only (ફક્ત ગતિઊર્જા)",
+      "Both linear momentum and kinetic energy (e = 1) (રેખીય વેગમાન અને ગતિઊર્જા બંને (e = 1))",
+      "Neither momentum nor kinetic energy (વેગમાન કે ગતિઊર્જામાંથી કશું જ નહીં)"
     ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200196,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Energy Formulations & Collisions",
-    "question": "08. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "08. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200197,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Energy Formulations & Collisions",
-    "question": "09. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "09. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200198,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Energy Formulations & Collisions",
-    "question": "10. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "10. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200199,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Energy Formulations & Collisions",
-    "question": "11. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "11. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200200,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Energy Formulations & Collisions",
-    "question": "12. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "12. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200201,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Energy Formulations & Collisions",
-    "question": "13. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "13. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200202,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Energy Formulations & Collisions",
-    "question": "14. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "14. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200203,
-    "subject": "Engineering Mechanics",
-    "subTopic": "Energy Formulations & Collisions",
-    "question": "15. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "15. Energy Formulations & Collisions ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Energy Formulations & Collisions માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Energy Formulations & Collisions નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Energy Formulations & Collisions માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Energy Formulations & Collisions નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Energy Formulations & Collisions ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "isMSQ": false,
+    "explanation": "In a perfectly elastic collision (coefficient of restitution e = 1), both linear momentum and total kinetic energy are conserved.\n\nસંપૂર્ણ ઇલાસ્ટિક અથડામણ (e = 1) માં રેખીય વેગમાન અને કુલ ગતિઊર્જા બંને સંરક્ષિત રહે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

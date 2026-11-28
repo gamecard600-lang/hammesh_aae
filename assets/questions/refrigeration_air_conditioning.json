@@ -6235,237 +6235,509 @@
     "gujaratiQuestion": "ડ્રાય આઈસ કઈ રીતે બનાવવામાં આવે છે?"
   },
   {
-    "id": 200145,
+    "id": 348035,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Heat Pump Cycles",
-    "question": "08. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "08. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "subTopic": "Vapour Compression Refrigeration System",
+    "question": "In a cascade refrigeration system, the heat rejected by the low-temperature (LT) side condenser is absorbed by:",
+    "gujaratiQuestion": "કેસ્કેડ રેફ્રિજરેશન સિસ્ટમમાં લો-ટેમ્પરેચર (LT) સાઇડ દ્વારા છોડવામાં આવેલી ગરમી કોના દ્વારા શોષવામાં આવે છે?",
     "options": [
-      "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heat Pump Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heat Pump Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heat Pump Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Ambient air (વાતાવરણની હવા દ્વારા)",
+      "Cooling tower water (કૂલિંગ ટાવરના પાણી દ્વારા)",
+      "The high-temperature (HT) side evaporator (હાઇ-ટેમ્પરેચર (HT) સાઇડના ઇવેપોરેટર દ્વારા)",
+      "The low-temperature compressor (લો-ટેમ્પરેચર કોમ્પ્રેસર દ્વારા)"
     ],
-    "answer": "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heat Pump Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In a cascade heat exchanger, the condenser of the LT cycle rejects heat directly to the evaporator of the HT cycle.\n\nકેસ્કેડ હીટ એક્સચેન્જરમાં લો-ટેમ્પરેચર સાઇડની ગરમી હાઇ-ટેમ્પરેચર સાઇડના ઇવેપોરેટર દ્વારા શોષવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200146,
+    "id": 348036,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Heat Pump Cycles",
-    "question": "09. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "09. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Vapour Compression Refrigeration System",
+    "question": "What is the main risk if saturated liquid enters the expansion valve without subcooling?",
+    "gujaratiQuestion": "જો સેચ્યુરેટેડ લિક્વિડ સબકૂલિંગ વગર એક્સપાન્શન વાલ્વમાં દાખલ થાય તો મુખ્ય જોખમ શું છે?",
     "options": [
-      "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heat Pump Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heat Pump Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heat Pump Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Overheating of the condenser (કન્ડેન્સરનું ઓવરહીટિંગ)",
+      "Formation of liquid-vapour mixture (flash gas) and unstable flow (લિક્વિડ-વેપર મિશ્રણ (ફ્લેશ ગેસ) બનવું અને અસ્થિર પ્રવાહ)",
+      "Increase in COP (COP માં વધારો)",
+      "Freezing of the compressor (કોમ્પ્રેસરનું જામી જવું)"
     ],
-    "answer": "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heat Pump Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Without subcooling, any slight pressure drop before or inside the expansion valve flashes liquid into vapour, creating a two-phase mixture, unstable flow, and reduced refrigerating effect.\n\nસબકૂલિંગ ન હોય તો પ્રવાહી અને વરાળનું મિશ્રણ બને છે જેનાથી પ્રવાહ અસ્થિર બને છે અને રેફ્રિજરેશન અસર ઘટે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200147,
+    "id": 348037,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Heat Pump Cycles",
-    "question": "10. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "10. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Vapour Compression Refrigeration System",
+    "question": "What type of compression is carried out in a Bell-Coleman cycle?",
+    "gujaratiQuestion": "બેલ-કોલેમન સાયકલમાં (Bell-Coleman cycle) કયા પ્રકારનું કોમ્પ્રેશન કરવામાં આવે છે?",
     "options": [
-      "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heat Pump Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heat Pump Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heat Pump Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Isentropic compression (આઇસેન્ટ્રોપિક કોમ્પ્રેશન)",
+      "Isothermal compression (આઇસોથર્મલ કોમ્પ્રેશન)",
+      "Isobaric compression (આઇસોબેરિક કોમ્પ્રેશન)",
+      "Adiabatic compression with heat loss (ઉષ્મા નુકસાન સાથે એડિયાબેટિક કોમ્પ્રેશન)"
     ],
-    "answer": "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heat Pump Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "The Bell-Coleman (reversed Brayton) cycle consists of isentropic compression, constant-pressure cooling, isentropic expansion, and constant-pressure heat absorption.\n\nબેલ-કોલેમન (રિવર્સ બ્રેટન) સાયકલમાં આઇસેન્ટ્રોપિક કોમ્પ્રેશન થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200148,
+    "id": 348038,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Heat Pump Cycles",
-    "question": "11. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "11. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
+    "subTopic": "Vapour Compression Refrigeration System",
+    "question": "In an Electrolux refrigerator, liquid ammonia evaporates when exposed to which inert gas atmosphere?",
+    "gujaratiQuestion": "ઇલેક્ટ્રોલક્સ રેફ્રિજરેટરમાં પ્રવાહી એમોનિયા કયા નિષ્ક્રિય વાયુના વાતાવરણમાં બાષ્પીભવન થાય છે?",
     "options": [
-      "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heat Pump Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heat Pump Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heat Pump Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Nitrogen gas (નાઇટ્રોજન વાયુ)",
+      "Oxygen gas (ઓક્સિજન વાયુ)",
+      "Carbon dioxide gas (કાર્બન ડાયોક્સાઇડ વાયુ)",
+      "Hydrogen gas (હાઇડ્રોજન વાયુ)"
     ],
-    "answer": "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heat Pump Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "An Electrolux (three-fluid) refrigerator uses ammonia (refrigerant), water (absorbent), and hydrogen gas to maintain low partial pressure of ammonia in the evaporator.\n\nઇલેક્ટ્રોલક્સ રેફ્રિજરેટરમાં એમોનિયા, પાણી અને હાઇડ્રોજન વાયુ એમ ત્રણ પ્રવાહી/વાયુનો ઉપયોગ થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200149,
+    "id": 348039,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Heat Pump Cycles",
-    "question": "12. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "12. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
+    "subTopic": "Vapour Compression Refrigeration System",
+    "question": "In a vapour absorption refrigeration system, what happens to the refrigerant vapour leaving the evaporator?",
+    "gujaratiQuestion": "વેપર એબ્સોર્પ્શન રેફ્રિજરેશન સિસ્ટમમાં ઇવેપોરેટરમાંથી બહાર નીકળતી રેફ્રિજરન્ટ વરાળનું શું થાય છે?",
     "options": [
-      "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heat Pump Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heat Pump Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heat Pump Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "It is compressed by a mechanical compressor (તે મિકેનિકલ કોમ્પ્રેસર દ્વારા દબાય છે)",
+      "It is absorbed by a weak solution forming a strong solution (તે નબળા દ્રાવણ (weak solution) દ્વારા શોષાઈને મજબૂત દ્રાવણ (strong solution) બનાવે છે)",
+      "It is directly sent to the condenser (તે સીધી કન્ડેન્સરમાં જાય છે)",
+      "It is vented to the atmosphere (તે વાતાવરણમાં છોડી દેવામાં આવે છે)"
     ],
-    "answer": "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heat Pump Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In VARS, the refrigerant vapour from the evaporator enters the absorber where it is absorbed by the weak solution to form a strong solution.\n\nVARS માં ઇવેપોરેટરમાંથી આવતી વરાળ એબ્સોર્બરમાં નબળા દ્રાવણમાં શોષાઈને મજબૂત દ્રાવણ બનાવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200150,
+    "id": 348040,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Heat Pump Cycles",
-    "question": "13. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "13. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
+    "subTopic": "Vapor Refrigeration Cycles",
+    "question": "How does air get dehumidified in a rotating drum system?",
+    "gujaratiQuestion": "રોટેટિંગ ડ્રમ સિસ્ટમમાં હવાનું ડીહ્યુમિડિફિકેશન (ભેજ દૂર કરવાની ક્રિયા) કેવી રીતે થાય છે?",
     "options": [
-      "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heat Pump Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heat Pump Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heat Pump Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "By passing over a cold coil (ઠંડી કોઈલ પરથી પસાર કરીને)",
+      "By mixing with dry outlet air (સૂકી હવા સાથે મિક્સ કરીને)",
+      "By condensation on a metal surface (ધાતુની સપાટી પર સંઘનન કરીને)",
+      "By passing over a ribbon/drum coated with silica gel (સિલિકા જેલનું કોટિંગ ધરાવતા રિબન/ડ્રમ પરથી પસાર કરીને)"
     ],
-    "answer": "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heat Pump Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Rotating desiccant drum dehumidifiers pass moist air over a rotor coated with a desiccant like silica gel that adsorbs water vapour.\n\nસિલિકા જેલનું કોટિંગ ધરાવતા ડ્રમ પરથી હવા પસાર થતાં તેમાં રહેલો ભેજ શોષાઈ જાય છે (કેમિકલ ડીહ્યુમિડિફિકેશન).",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200151,
+    "id": 348041,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Heat Pump Cycles",
-    "question": "14. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "14. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
+    "subTopic": "Refrigerants - Environmental Impact",
+    "question": "What is the main advantage of using two different refrigerants in a cascade refrigeration system?",
+    "gujaratiQuestion": "કેસ્કેડ રેફ્રિજરેશન સિસ્ટમમાં બે અલગ-અલગ રેફ્રિજરન્ટ વાપરવાનો મુખ્ય ફાયદો શું છે?",
     "options": [
-      "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heat Pump Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heat Pump Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heat Pump Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "To use a low normal boiling point (NBP) refrigerant on the LT side and a high NBP refrigerant on the HT side (લો-ટેમ્પરેચર સાઇડ પર નીચા ઉત્કલનબિંદુ (low NBP) અને હાઇ-ટેમ્પરેચર સાઇડ પર ઊંચા ઉત્કલનબિંદુ (high NBP) વાળું રેફ્રિજરન્ટ વાપરવા માટે)",
+      "To eliminate the condenser (કન્ડેન્સર દૂર કરવા માટે)",
+      "To operate with a single compressor (ફક્ત એક જ કોમ્પ્રેસરથી ચલાવવા માટે)",
+      "To avoid using any heat exchanger (હીટ એક્સચેન્જર ટાળવા માટે)"
     ],
-    "answer": "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heat Pump Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Selecting a low-NBP refrigerant for the low-temperature stage and a high-NBP refrigerant for the high-temperature stage avoids extreme operating pressures and improves performance at ultra-low temperatures.\n\nલો-ટેમ્પરેચર બાજુ નીચા ઉત્કલનબિંદુ અને હાઇ-ટેમ્પરેચર બાજુ ઊંચા ઉત્કલનબિંદુ વાળું રેફ્રિજરન્ટ વાપરવાથી અત્યંત નીચું તાપમાન કાર્યક્ષમ રીતે મેળવી શકાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200152,
+    "id": 348042,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Heat Pump Cycles",
-    "question": "15. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "15. Heat Pump Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
+    "subTopic": "Vapour Compression Refrigeration System",
+    "question": "In a vapour absorption refrigeration system, which components are common with a mechanical vapour compression system?",
+    "gujaratiQuestion": "વેપર એબ્સોર્પ્શન સિસ્ટમ અને મિકેનિકલ વેપર કોમ્પ્રેશન સિસ્ટમ બંનેમાં કયા ઘટકો સમાન (common) હોય છે?",
     "options": [
-      "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Heat Pump Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Heat Pump Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Heat Pump Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Compressor, condenser and evaporator (કોમ્પ્રેસર, કન્ડેન્સર અને ઇવેપોરેટર)",
+      "Absorber, generator and pump (એબ્સોર્બર, જનરેટર અને પંપ)",
+      "Compressor and expansion valve (કોમ્પ્રેસર અને એક્સપાન્શન વાલ્વ)",
+      "Condenser, expansion valve and evaporator (કન્ડેન્સર, એક્સપાન્શન વાલ્વ અને ઇવેપોરેટર)"
     ],
-    "answer": "Heat Pump Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Heat Pump Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "VARS replaces only the compressor of VCRS with an absorber, pump, and generator; condenser, expansion valve, and evaporator remain common.\n\nVARS માં ફક્ત કોમ્પ્રેસરની જગ્યાએ એબ્સોર્બર, પંપ અને જનરેટર આવે છે; કન્ડેન્સર, એક્સપાન્શન વાલ્વ અને ઇવેપોરેટર બંનેમાં સમાન હોય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200153,
+    "id": 2026135,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Refrigeration Effect & COP",
+    "question": "In an ideal Vapour Absorption Refrigeration System (VARS), heating (generator), cooling (ambient), and refrigeration (evaporator) take place at 100 °C, 20 °C, and −10 °C respectively. What is the maximum COP of the system?",
+    "gujaratiQuestion": "આદર્શ વેપર એબ્સોર્પ્શન રેફ્રિજરેશન સિસ્ટમ (VARS) માં જનરેટરનું તાપમાન 100 °C, વાતાવરણનું તાપમાન 20 °C અને ઇવેપોરેટરનું તાપમાન −10 °C છે. સિસ્ટમનો મહત્તમ COP કેટલો હશે?",
+    "options": [
+      "1.25",
+      "1.88",
+      "2.45",
+      "3.10"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "T_g = 373 K, T_a = 293 K, T_e = 263 K. COP_max = [(T_g − T_a)/T_g] × [T_e / (T_a − T_e)] = (80 / 373) × (263 / 30) ≈ 1.88.\n\nCOP_max = [(373 − 293)/373] × [263/(293 − 263)] = (80/373) × (263/30) ≈ 1.88.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024216,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Refrigerants - Environmental Impact",
+    "question": "In a _______ compressor, both the compressor and electric motor are mounted on the same shaft and housed inside a single welded steel casing.",
+    "gujaratiQuestion": "_______ કોમ્પ્રેસરમાં કોમ્પ્રેસર અને ઇલેક્ટ્રિક મોટર બંને એક જ શાફ્ટ પર અને એક જ વેલ્ડેડ સ્ટીલ કેસિંગની અંદર બંધ હોય છે.",
+    "options": [
+      "Open-type (ઓપન-ટાઇપ)",
+      "Hermetically sealed",
+      "Belt-driven (બેલ્ટ-ડ્રિવન)",
+      "Axial-flow (એક્સિયલ-ફ્લો)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Hermetically sealed compressors enclose both motor and compressor in a welded shell to prevent refrigerant leakage and reduce noise (widely used in domestic refrigerators).\n\nહર્મેટિકલી સીલ્ડ કોમ્પ્રેસરમાં મોટર અને કોમ્પ્રેસર એક જ વેલ્ડેડ કેસિંગમાં બંધ હોવાથી લીકેજ અને અવાજ અટકે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024220,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Refrigeration Effect & COP",
+    "question": "In a Vapour Compression Refrigeration System (VCRS), the COP is _______ proportional to evaporator temperature and _______ proportional to condenser temperature.",
+    "gujaratiQuestion": "વેપર કોમ્પ્રેશન રેફ્રિજરેશન સિસ્ટમ (VCRS) માં COP ઇવેપોરેટર તાપમાનના _______ પ્રમાણમાં અને કન્ડેન્સર તાપમાનના _______ પ્રમાણમાં હોય છે.",
+    "options": [
+      "inversely, directly (વ્યસ્ત, સમ)",
+      "directly, directly (સમ, સમ)",
+      "inversely, inversely (વ્યસ્ત, વ્યસ્ત)",
+      "directly, inversely (સમ (directly), વ્યસ્ત (inversely))"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Increasing evaporator temperature increases COP (direct relation), whereas increasing condenser temperature reduces refrigerating effect and raises compressor work, decreasing COP (inverse relation).\n\nઇવેપોરેટર તાપમાન વધતાં COP વધે છે (સમપ્રમાણ) અને કન્ડેન્સર તાપમાન વધતાં COP ઘટે છે (વ્યસ્ત પ્રમાણ).",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024224,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Psychrometry",
+    "question": "The temperature at which liquid droplets just begin to appear when moist air is cooled continuously at constant pressure is called:",
+    "gujaratiQuestion": "ભેજવાળી હવાને અચળ દબાણે સતત ઠંડી પાડતા જે તાપમાને પાણીના પ્રથમ ટીપાં દેખાવા લાગે તેને શું કહેવાય છે?",
+    "options": [
+      "Dry-bulb temperature (ડ્રાય-બલ્બ તાપમાન)",
+      "Wet-bulb temperature (વેટ-બલ્બ તાપમાન)",
+      "Dew point temperature",
+      "Critical temperature (ક્રિટિકલ તાપમાન)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Cooling moist air at constant pressure reaches 100% relative humidity and begins condensation at the Dew Point Temperature (DPT).\n\nઅચળ દબાણે હવાને ઠંડી પાડતા જે તાપમાને સંઘનન (ઝાકળ) શરૂ થાય તેને ડ્યુ પોઇન્ટ તાપમાન કહેવાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024249,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Refrigerants - Environmental Impact",
+    "question": "Which of the following are desirable properties of an ideal refrigerant?\n1. High boiling point\n2. High latent heat of vaporisation\n3. Low freezing point",
+    "gujaratiQuestion": "આદર્શ રેફ્રિજરન્ટના ઇચ્છનીય ગુણધર્મો કયા છે?\n1. ઊંચું ઉત્કલનબિંદુ (High boiling point)\n2. ઊંચી લેટન્ટ હીટ ઓફ વેપરાઇઝેશન\n3. નીચું ઠારબિંદુ (Low freezing point)",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "An ideal refrigerant should have a LOW boiling point (not high), high latent heat of vaporisation, and low freezing point.\n\nઆદર્શ રેફ્રિજરન્ટનું ઉત્કલનબિંદુ નીચું, લેટન્ટ હીટ ઊંચી અને ઠારબિંદુ નીચું હોવું જોઈએ; તેથી 2 અને 3 સાચા છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 705001,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Vapor Refrigeration Cycles",
+    "question": "In a Vapour Compression Refrigeration System (VCRS), why is subcooling of liquid refrigerant leaving the condenser beneficial?",
+    "gujaratiQuestion": "વેપર કોમ્પ્રેશન રેફ્રિજરેશન સિસ્ટમ (VCRS) માં કન્ડેન્સરમાંથી નીકળતા પ્રવાહી રેફ્રિજરન્ટનું સબકૂલિંગ (subcooling) શા માટે ફાયદાકારક છે?",
+    "options": [
+      "It increases compressor work (તે કોમ્પ્રેસરનું કાર્ય વધારે છે)",
+      "It increases refrigerating effect without increasing compressor work, thereby increasing COP (તે કોમ્પ્રેસરનું કાર્ય વધાર્યા વગર રેફ્રિજરેશન અસર વધારે છે, જેનાથી COP વધે છે)",
+      "It reduces condenser heat rejection (તે કન્ડેન્સરનો ઉષ્મા નિકાલ ઘટાડે છે)",
+      "It converts liquid into superheated vapour (તે પ્રવાહીને સુપરહીટેડ વરાળમાં ફેરવે છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Subcooling lowers the enthalpy entering the expansion valve, reducing flash gas and increasing refrigerating effect while keeping compressor work unchanged.\n\nસબકૂલિંગથી એક્સપાન્શન વાલ્વમાં જતી એન્થાલ્પી ઘટે છે, જેનાથી કોમ્પ્રેસર કાર્ય વધ્યા વગર રેફ્રિજરેશન અસર અને COP વધે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 705002,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Vapor Refrigeration Cycles",
+    "question": "In an Ammonia-Water Vapour Absorption Refrigeration System (VARS), which substance acts as the refrigerant and which acts as the absorbent?",
+    "gujaratiQuestion": "એમોનિયા-પાણી વેપર એબ્સોર્પ્શન સિસ્ટમ (VARS) માં કયો પદાર્થ રેફ્રિજરન્ટ અને કયો એબ્સોર્બન્ટ તરીકે કાર્ય કરે છે?",
+    "options": [
+      "Water is refrigerant, Ammonia is absorbent (પાણી રેફ્રિજરન્ટ, એમોનિયા એબ્સોર્બન્ટ)",
+      "Ammonia is refrigerant, Water is absorbent (એમોનિયા રેફ્રિજરન્ટ, પાણી એબ્સોર્બન્ટ)",
+      "Both act as refrigerants (બંને રેફ્રિજરન્ટ તરીકે)",
+      "Hydrogen is absorbent, Water is refrigerant (હાઇડ્રોજન એબ્સોર્બન્ટ, પાણી રેફ્રિજરન્ટ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In NH₃–H₂O VARS, ammonia is the refrigerant and water is the absorbent. (In LiBr–H₂O VARS, water is the refrigerant and LiBr is the absorbent).\n\nNH₃–H₂O સિસ્ટમમાં એમોનિયા રેફ્રિજરન્ટ અને પાણી એબ્સોર્બન્ટ છે (જ્યારે LiBr–H₂O માં પાણી રેફ્રિજરન્ટ છે).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 705003,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Heat Pump Cycles",
+    "question": "A heat pump absorbs 12 kW of heat from the cold outdoors and requires 3 kW of electrical work input. What is its heating COP?",
+    "gujaratiQuestion": "એક હીટ પંપ બહારના ઠંડા વાતાવરણમાંથી 12 kW ઉષ્મા શોષે છે અને 3 kW ઇલેક્ટ્રિકલ કાર્ય વાપરે છે. તેનો હીટિંગ COP કેટલો હશે?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "0.25"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Heat delivered Q_H = Q_L + W = 12 + 3 = 15 kW. COP_HP = Q_H / W = 15 / 3 = 5.\n\nકુલ આપેલી ઉષ્મા Q_H = 12 + 3 = 15 kW. COP_HP = Q_H / W = 15 / 3 = 5.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 705004,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Psychrometric Chart",
+    "question": "On a standard psychrometric chart, constant specific humidity (humidity ratio ω) lines are:",
+    "gujaratiQuestion": "પ્રમાણભૂત સાયક્રોમેટ્રિક ચાર્ટ પર અચળ સ્પેસિફિક હ્યુમિડિટી (ω) ની રેખાઓ કેવી હોય છે?",
+    "options": [
+      "Vertical lines (ઊભી રેખાઓ (Vertical))",
+      "Horizontal lines (આડી રેખાઓ (Horizontal))",
+      "Inclined lines sloping downward to the right (જમણી બાજુ નીચે ઢળતી ત્રાંસી રેખાઓ)",
+      "Curved lines (વક્ર રેખાઓ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "On a psychrometric chart: DBT lines are vertical, specific humidity (ω) & DPT lines are horizontal, WBT & enthalpy lines are inclined, and RH lines are curved.\n\nસાયક્રોમેટ્રિક ચાર્ટ પર DBT રેખાઓ ઊભી, સ્પેસિફિક હ્યુમિડિટી (ω) રેખાઓ આડી અને RH રેખાઓ વક્ર હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 705005,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Refrigeration Effect & COP",
+    "question": "One Ton of Refrigeration (1 TR) is equivalent to a heat removal rate of:",
+    "gujaratiQuestion": "એક ટન રેફ્રિજરેશન (1 TR) એટલે કેટલો ઉષ્મા નિકાલ દર?",
+    "options": [
+      "1.5 kW",
+      "3.5 kW (210 kJ/min)",
+      "5.0 kW",
+      "10.5 kW"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "1 TR is the heat required to melt 1 short ton (907 kg) of ice at 0 °C in 24 hours, which equals 3.517 kW (commonly taken as 3.5 kW or 210 kJ/min).\n\n1 TR = 3.517 kW (સામાન્ય રીતે 3.5 kW અથવા 210 kJ/min).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 705006,
     "subject": "Refrigeration & Air Conditioning",
     "subTopic": "Gas Refrigeration Cycles",
-    "question": "13. Gas Refrigeration Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "13. Gas Refrigeration Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Why are air refrigeration cycles (Bell-Coleman / reversed Brayton) widely used in aircraft air conditioning despite having a lower COP than VCRS?",
+    "gujaratiQuestion": "VCRS કરતાં ઓછો COP હોવા છતાં એરક્રાફ્ટ એર કન્ડિશનિંગમાં એર રેફ્રિજરેશન સાયકલ કેમ વ્યાપકપણે વપરાય છે?",
     "options": [
-      "Gas Refrigeration Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gas Refrigeration Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gas Refrigeration Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gas Refrigeration Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Air is heavier than Freon (હવા ફ્રિયોન કરતાં ભારે છે)",
+      "Low equipment weight per ton of refrigeration, availability of bleed air, and non-toxic refrigerant (પ્રતિ ટન રેફ્રિજરેશન સાધનોનું વજન ખૂબ ઓછું હોય છે, બ્લીડ એર ઉપલબ્ધ હોય છે અને હવા બિન-ઝેરી છે)",
+      "It requires no compressor (તેમાં કોમ્પ્રેસરની જરૂર નથી)",
+      "It has the highest possible COP (તેનો COP સૌથી વધુ હોય છે)"
     ],
-    "answer": "Gas Refrigeration Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gas Refrigeration Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Aircraft prioritize low weight/volume and safety; compressed bleed air from the jet engine is readily available and air is non-toxic and non-flammable.\n\nએરક્રાફ્ટમાં ઓછું વજન અને સલામતી મહત્વના છે; હવા બિન-ઝેરી છે અને એન્જિનમાંથી બ્લીડ એર સરળતાથી મળી રહે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200154,
-    "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Gas Refrigeration Cycles",
-    "question": "14. Gas Refrigeration Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "14. Gas Refrigeration Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Gas Refrigeration Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gas Refrigeration Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gas Refrigeration Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gas Refrigeration Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gas Refrigeration Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gas Refrigeration Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200155,
-    "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Gas Refrigeration Cycles",
-    "question": "15. Gas Refrigeration Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "15. Gas Refrigeration Cycles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Gas Refrigeration Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Gas Refrigeration Cycles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Gas Refrigeration Cycles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Gas Refrigeration Cycles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Gas Refrigeration Cycles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Gas Refrigeration Cycles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200156,
+    "id": 705007,
     "subject": "Refrigeration & Air Conditioning",
     "subTopic": "Properties of Moist Air",
-    "question": "14. Properties of Moist Air ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "14. Properties of Moist Air ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "For completely saturated air (100% relative humidity), what is the relationship between Dry Bulb Temperature (DBT), Wet Bulb Temperature (WBT), and Dew Point Temperature (DPT)?",
+    "gujaratiQuestion": "સંપૂર્ણ સંતૃપ્ત હવા (100% રિલેટિવ હ્યુમિડિટી) માટે DBT, WBT અને DPT વચ્ચે શું સંબંધ હોય છે?",
     "options": [
-      "Properties of Moist Air નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Properties of Moist Air માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Properties of Moist Air નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Properties of Moist Air માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "DBT > WBT > DPT",
+      "DBT < WBT < DPT",
+      "DBT = WBT = DPT",
+      "DBT = WBT > DPT"
     ],
-    "answer": "Properties of Moist Air નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Properties of Moist Air ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "At 100% relative humidity, no evaporation occurs from the wet wick, so DBT = WBT = DPT (wet-bulb depression is zero).\n\n100% રિલેટિવ હ્યુમિડિટીએ બાષ્પીભવન થતું ન હોવાથી DBT = WBT = DPT ત્રણેય સરખા થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200157,
+    "id": 705008,
     "subject": "Refrigeration & Air Conditioning",
-    "subTopic": "Properties of Moist Air",
-    "question": "15. Properties of Moist Air ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "15. Properties of Moist Air ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Basic Psychrometric Processes",
+    "question": "During a sensible heating process of moist air, which of the following occurs?",
+    "gujaratiQuestion": "ભેજવાળી હવાના સેન્સિબલ હીટિંગ (Sensible heating) દરમિયાન નીચેનામાંથી શું થાય છે?",
     "options": [
-      "Properties of Moist Air નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Properties of Moist Air માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Properties of Moist Air નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Properties of Moist Air માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Specific humidity increases and RH increases (સ્પેસિફિક હ્યુમિડિટી અને RH બંને વધે છે)",
+      "Specific humidity remains constant, DBT increases, and Relative Humidity (RH) decreases (સ્પેસિફિક હ્યુમિડિટી અચળ રહે છે, DBT વધે છે અને રિલેટિવ હ્યુમિડિટી (RH) ઘટે છે)",
+      "DBT decreases and DPT increases (DBT ઘટે છે અને DPT વધે છે)",
+      "Both DBT and RH remain constant (DBT અને RH બંને અચળ રહે છે)"
     ],
-    "answer": "Properties of Moist Air નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Properties of Moist Air ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Sensible heating adds heat without adding/removing moisture (ω = constant, DPT = constant), while DBT rises and moisture-holding capacity rises, so RH decreases.\n\nસેન્સિબલ હીટિંગમાં ભેજ (ω) અચળ રહે છે, તાપમાન (DBT) વધે છે અને રિલેટિવ હ્યુમિડિટી (RH) ઘટે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 705009,
+    "subject": "Refrigeration & Air Conditioning",
+    "subTopic": "Air Conditioning Fundamentals",
+    "question": "Sensible Heat Factor (SHF) in air conditioning is defined as:",
+    "gujaratiQuestion": "એર કન્ડિશનિંગમાં સેન્સિબલ હીટ ફેક્ટર (SHF) ની વ્યાખ્યા શું છે?",
+    "options": [
+      "Latent heat / Total heat (લેટન્ટ હીટ / કુલ હીટ)",
+      "Sensible heat / Latent heat (સેન્સિબલ હીટ / લેટન્ટ હીટ)",
+      "Sensible heat / (Sensible heat + Latent heat) (સેન્સિબલ હીટ / (સેન્સિબલ હીટ + લેટન્ટ હીટ))",
+      "Total heat / Sensible heat (કુલ હીટ / સેન્સિબલ હીટ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "SHF = Sensible Heat / Total Heat = SH / (SH + LH).\n\nSHF = સેન્સિબલ હીટ / કુલ હીટ = SH / (SH + LH).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

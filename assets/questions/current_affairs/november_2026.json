@@ -3,727 +3,402 @@
     "id": 210151,
     "subject": "Current Affairs",
     "subTopic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "topic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
     "question": "બિરસા મુંડા આદિવાસી યુનિવર્સિટી નવું કેમ્પસ રાજપીપળા વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "બિરસા મુંડા આદિવાસી યુનિવર્સિટી નવું કેમ્પસ રાજપીપળા વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "રાજપીપળા (નર્મદા)",
-      "ડાંગ",
       "દાહોદ",
+      "ડાંગ",
       "અંબાજી"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
-    ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "રાજપીપળા (નર્મદા)",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ૧૫ નવેમ્બર જનજાતિય ગૌરવ દિવસે રાજપીપળા ખાતે નવા કેમ્પસનું લોકાર્પણ થયું.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: ગુજરાત રાજ્યના વર્તમાન પ્રવાહો | સ્રોત: https://tribal.gujarat.gov.in/]",
-    "source": "tribal.gujarat.gov.in",
-    "sourceLabel": "tribal.gujarat.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Gujarat Current Affairs",
-    "primaryCategoryGujarati": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "tribal.gujarat.gov.in",
-    "officialSourceUrl": "https://tribal.gujarat.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Gujarat Current Affairs"
   },
   {
     "id": 210152,
     "subject": "Current Affairs",
     "subTopic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "topic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
     "question": "વાયબ્રન્ટ ગુજરાત સમિટ ૨૦૨૭ રોડ-શો લોન્ચ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "વાયબ્રન્ટ ગુજરાત સમિટ ૨૦૨૭ રોડ-શો લોન્ચ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "વાયબ્રન્ટ ગુજરાત ૨૦૨૭",
-      "G20 સમિટ",
       "ઇન્ડિયા ગ્લોબલ સમિટ",
-      "એશિયન ટ્રેડ સમિટ"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "એશિયન ટ્રેડ સમિટ",
+      "G20 સમિટ"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "વાયબ્રન્ટ ગુજરાત ૨૦૨૭",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ગાંધીનગર ખાતે ૧૧મા વાયબ્રન્ટ ગુજરાત ગ્લોબલ સમિટના રોડ-શોનો પ્રારંભ થયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: ગુજરાત રાજ્યના વર્તમાન પ્રવાહો | સ્રોત: https://vibrantgujarat.com/]",
-    "source": "vibrantgujarat.com",
-    "sourceLabel": "vibrantgujarat.com",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Gujarat Current Affairs",
-    "primaryCategoryGujarati": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "vibrantgujarat.com",
-    "officialSourceUrl": "https://vibrantgujarat.com/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Gujarat Current Affairs"
   },
   {
     "id": 210153,
     "subject": "Current Affairs",
     "subTopic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "રાષ્ટ્રીય દરિયાઈ વારસો સંકુલ (NMHC) લોથલ ફેઝ-૧ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "રાષ્ટ્રીય દરિયાઈ વારસો સંકુલ (NMHC) લોથલ ફેઝ-૧ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "લોથલ (ગુજરાત)",
       "કાંડલા",
+      "કોચી",
       "મુંબઈ",
-      "કોચી"
+      "લોથલ (ગુજરાત)"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "લોથલ (ગુજરાત)",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: લોથલ ખાતે વિશ્વના સૌથી મોટા નેશનલ મેરિટાઇમ હેરિટેજ કૉમ્પ્લેક્સનો પ્રથમ તબક્કો તૈયાર થયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://shipmin.gov.in/]",
-    "source": "shipmin.gov.in",
-    "sourceLabel": "shipmin.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "shipmin.gov.in",
-    "officialSourceUrl": "https://shipmin.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210154,
     "subject": "Current Affairs",
     "subTopic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "G20 સમિટ ૨૦૨૬ જોહાનિસબર્ગ ડીકલેરેશન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "G20 સમિટ ૨૦૨૬ જોહાનિસબર્ગ ડીકલેરેશન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "દક્ષિણ આફ્રિકા",
-      "ભારત",
       "બ્રાઝિલ",
-      "ઇન્ડોનેશિયા"
+      "ઇન્ડોનેશિયા",
+      "ભારત",
+      "દક્ષિણ આફ્રિકા"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "દક્ષિણ આફ્રિકા",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: દક્ષિણ આફ્રિકાની અધ્યક્ષતામાં યોજાયેલી G20 સમિટમાં ગ્લોબલ સાઉથ પ્રસ્તાવ મંજૂર થયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://g20.org/]",
-    "source": "g20.org",
-    "sourceLabel": "g20.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "g20.org",
-    "officialSourceUrl": "https://g20.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210155,
     "subject": "Current Affairs",
     "subTopic": "સરકારી યોજનાઓ અને નીતિઓ",
-    "topic": "સરકારી યોજનાઓ અને નીતિઓ",
     "question": "PM-ABHIM ૫૦૦ ક્રિટિકલ કેર હેલ્થ બ્લોક્સ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "PM-ABHIM ૫૦૦ ક્રિટિકલ કેર હેલ્થ બ્લોક્સ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "૫૦૦ ક્રિટિકલ કેર બ્લોક્સ",
-      "૨૦૦ બ્લોક્સ",
+      "૧૦૦૦ બ્લોક્સ",
       "૩૦૦ બ્લોક્સ",
-      "૧૦૦૦ બ્લોક્સ"
+      "૨૦૦ બ્લોક્સ",
+      "૫૦૦ ક્રિટિકલ કેર બ્લોક્સ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "૫૦૦ ક્રિટિકલ કેર બ્લોક્સ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: આયુષ્માન ભારત હેલ્થ ઇન્ફ્રાસ્ટ્રક્ચર મિશન હેઠળ ૫૦૦ ક્રિટિકલ કેર બ્લોક્સ શરૂ થયા.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: સરકારી યોજનાઓ અને નીતિઓ | સ્રોત: https://mohfw.gov.in/]",
-    "source": "mohfw.gov.in",
-    "sourceLabel": "mohfw.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Government Schemes",
-    "primaryCategoryGujarati": "સરકારી યોજનાઓ અને નીતિઓ",
-    "secondaryCategory": "સરકારી યોજનાઓ અને નીતિઓ",
-    "officialSourceTitle": "mohfw.gov.in",
-    "officialSourceUrl": "https://mohfw.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Government Schemes"
   },
   {
     "id": 210156,
     "subject": "Current Affairs",
     "subTopic": "અર્થતંત્ર અને બજેટ",
-    "topic": "અર્થતંત્ર અને બજેટ",
     "question": "યુનિફાઇડ પેન્શન સ્કીમ (UPS) વિકલ્પ પોર્ટલ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "યુનિફાઇડ પેન્શન સ્કીમ (UPS) વિકલ્પ પોર્ટલ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "UPS (Unified Pension Scheme)",
       "NPS",
+      "EPFO-Lite",
       "OPS",
-      "EPFO-Lite"
+      "UPS (Unified Pension Scheme)"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "UPS (Unified Pension Scheme)",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: કેન્દ્રીય કર્મચારીઓ માટે નવી યુનિફાઇડ પેન્શન સ્કીમનો વિકલ્પ પસંદ કરવાનો પોર્ટલ શરૂ થયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: અર્થતંત્ર અને બજેટ | સ્રોત: https://pfrda.org.in/]",
-    "source": "pfrda.org.in",
-    "sourceLabel": "pfrda.org.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Economy and Budget",
-    "primaryCategoryGujarati": "અર્થતંત્ર અને બજેટ",
-    "secondaryCategory": "અર્થતંત્ર અને બજેટ",
-    "officialSourceTitle": "pfrda.org.in",
-    "officialSourceUrl": "https://pfrda.org.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Economy and Budget"
   },
   {
     "id": 210157,
     "subject": "Current Affairs",
     "subTopic": "વિજ્ઞાન અને ટેકનોલોજી",
-    "topic": "વિજ્ઞાન અને ટેકનોલોજી",
     "question": "ISRO ભારતીય અંતરિક્ષ સ્ટેશન (BAS-1) ડિઝાઇન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ISRO ભારતીય અંતરિક્ષ સ્ટેશન (BAS-1) ડિઝાઇન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "BAS-1 (Bharatiya Antariksha Station)",
-      "ISS-India",
+      "Antariksh-1",
       "GaganStation",
-      "Antariksh-1"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "ISS-India"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "BAS-1 (Bharatiya Antariksha Station)",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ભારતના પોતાના સ્પેસ સ્ટેશન BAS-૧ ના પ્રથમ મોડ્યુલની ડિઝાઇન પૂર્ણ થઈ.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: વિજ્ઞાન અને ટેકનોલોજી | સ્રોત: https://isro.gov.in/]",
-    "source": "isro.gov.in",
-    "sourceLabel": "isro.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Science and Technology",
-    "primaryCategoryGujarati": "વિજ્ઞાન અને ટેકનોલોજી",
-    "secondaryCategory": "વિજ્ઞાન અને ટેકનોલોજી",
-    "officialSourceTitle": "isro.gov.in",
-    "officialSourceUrl": "https://isro.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Science and Technology"
   },
   {
     "id": 210158,
     "subject": "Current Affairs",
     "subTopic": "રમતગમત અને ટુર્નામેન્ટ",
-    "topic": "રમતગમત અને ટુર્નામેન્ટ",
     "question": "વિશ્વ વેઇટલિફ્ટિંગ ચેમ્પિયનશિપ ૨૦૨૬ મીરાબાઈ ચાનુ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "વિશ્વ વેઇટલિફ્ટિંગ ચેમ્પિયનશિપ ૨૦૨૬ મીરાબાઈ ચાનુ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "સિલ્વર મેડલ (રજત)",
-      "ગોલ્ડ મેડલ",
       "બ્રોન્ઝ મેડલ",
-      "ચોથું સ્થાન"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "ચોથું સ્થાન",
+      "ગોલ્ડ મેડલ"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "સિલ્વર મેડલ (રજત)",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: મીરાબાઈ ચાનુએ ૪૯ કિગ્રા કેટેગરીમાં રજતચંદ્રક (સિલ્વર) જીત્યો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: રમતગમત અને ટુર્નામેન્ટ | સ્રોત: https://iwf.sport/]",
-    "source": "iwf.sport",
-    "sourceLabel": "iwf.sport",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Sports",
-    "primaryCategoryGujarati": "રમતગમત અને ટુર્નામેન્ટ",
-    "secondaryCategory": "રમતગમત અને ટુર્નામેન્ટ",
-    "officialSourceTitle": "iwf.sport",
-    "officialSourceUrl": "https://iwf.sport/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Sports"
   },
   {
     "id": 210159,
     "subject": "Current Affairs",
     "subTopic": "પુરસ્કારો અને સન્માન",
-    "topic": "પુરસ્કારો અને સન્માન",
     "question": "બુકર પ્રાઇઝ ૨૦૨૬ સાહિત્યિક પુરસ્કાર લંડન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "બુકર પ્રાઇઝ ૨૦૨૬ સાહિત્યિક પુરસ્કાર લંડન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "લંડન (UK)",
       "ન્યૂ યોર્ક",
+      "ટોરોન્ટો",
       "પેરિસ",
-      "ટોરોન્ટો"
+      "લંડન (UK)"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "લંડન (UK)",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: લંડન ખાતે વર્ષ ૨૦૨૬ નો પ્રતિષ્ઠિત ફિક્શન સાહિત્ય માટેનો બુકર પ્રાઇઝ એનાયત કરાયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: પુરસ્કારો અને સન્માન | સ્રોત: https://thebookerprizes.com/]",
-    "source": "thebookerprizes.com",
-    "sourceLabel": "thebookerprizes.com",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Awards and Honours",
-    "primaryCategoryGujarati": "પુરસ્કારો અને સન્માન",
-    "secondaryCategory": "પુરસ્કારો અને સન્માન",
-    "officialSourceTitle": "thebookerprizes.com",
-    "officialSourceUrl": "https://thebookerprizes.com/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Awards and Honours"
   },
   {
     "id": 210160,
     "subject": "Current Affairs",
     "subTopic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "topic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
     "question": "ઇન્ટરનેશનલ મેરિટાઇમ ઓર્ગેનાઇઝેશન (IMO) કાઉન્સિલ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ઇન્ટરનેશનલ મેરિટાઇમ ઓર્ગેનાઇઝેશન (IMO) કાઉન્સિલ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "ભારત",
       "ચીન",
-      "જાપાન",
-      "ઓસ્ટ્રેલિયા"
+      "ભારત",
+      "ઓસ્ટ્રેલિયા",
+      "જાપાન"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "ભારત",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ભારત IMO કાઉન્સિલમાં કેટેગરી B હેઠળ સળંગ ફરીથી ચૂંટાઈ આવ્યું.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: મહત્વની નિમણૂકો અને હોદ્દાઓ | સ્રોત: https://imo.org/]",
-    "source": "imo.org",
-    "sourceLabel": "imo.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Important Appointments",
-    "primaryCategoryGujarati": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "secondaryCategory": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "officialSourceTitle": "imo.org",
-    "officialSourceUrl": "https://imo.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Important Appointments"
   },
   {
     "id": 210161,
     "subject": "Current Affairs",
     "subTopic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "PM એકતા મોલ રાષ્ટ્રીય નેટવર્ક ફાઉન્ડેશન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "PM એકતા મોલ રાષ્ટ્રીય નેટવર્ક ફાઉન્ડેશન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "PM એકતા મોલ",
+      "PM હસ્તકળા મોલ",
       "PM ઓડીઓપી મોલ",
       "PM ભારત મોલ",
-      "PM હસ્તકળા મોલ"
+      "PM એકતા મોલ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "PM એકતા મોલ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: તમામ રાજ્યોની રાજધાનીઓમાં 'One District One Product' માટે એકતા મોલ તૈયાર થયા.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://pib.gov.in/]",
-    "source": "pib.gov.in",
-    "sourceLabel": "pib.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "pib.gov.in",
-    "officialSourceUrl": "https://pib.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210162,
     "subject": "Current Affairs",
     "subTopic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "ચંદ્રયાન-૪ લૂનાર સેમ્પલ રિટર્ન મિશન કેબિનેટ મંજૂરી વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ચંદ્રયાન-૪ લૂનાર સેમ્પલ રિટર્ન મિશન કેબિનેટ મંજૂરી વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "ચંદ્રયાન-૪",
       "ચંદ્રયાન-૩",
       "ચંદ્રયાન-૫",
+      "ચંદ્રયાન-૪",
       "લૂપ્રેક્સ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "ચંદ્રયાન-૪",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ચંદ્ર પરથી માટીના નમૂના પરત લાવવા માટેના ચંદ્રયાન-૪ મિશન માટે ગ્રાન્ટ મંજૂર થઈ.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://pib.gov.in/]",
-    "source": "pib.gov.in",
-    "sourceLabel": "pib.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "pib.gov.in",
-    "officialSourceUrl": "https://pib.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210163,
     "subject": "Current Affairs",
     "subTopic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "COP31 ક્લાઇમેટ ચેન્જ કોન્ફરન્સ પાર્ટનરશિપ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "COP31 ક્લાઇમેટ ચેન્જ કોન્ફરન્સ પાર્ટનરશિપ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "UNFCCC",
+      "IPCC",
       "UNEP",
       "WMO",
-      "IPCC"
+      "UNFCCC"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "UNFCCC",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: હવામાન પરિવર્તન અંગેના વૈશ્વિક COP સમિટના એજન્ડા આખરી કરાયા.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://unfccc.int/]",
-    "source": "unfccc.int",
-    "sourceLabel": "unfccc.int",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "unfccc.int",
-    "officialSourceUrl": "https://unfccc.int/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210164,
     "subject": "Current Affairs",
     "subTopic": "સરકારી યોજનાઓ અને નીતિઓ",
-    "topic": "સરકારી યોજનાઓ અને નીતિઓ",
     "question": "PM-SURYA GHAR રૂરલ ગ્રીડ એકીકરણ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "PM-SURYA GHAR રૂરલ ગ્રીડ એકીકરણ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "MNRE",
-      "NITI",
       "PowerGrid",
+      "NITI",
+      "MNRE",
       "REC"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "MNRE",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ગામડાઓમાં સોલાર નેટવર્ક પાવર ગ્રીડ સાથે સાંકળવામાં આવ્યા.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: સરકારી યોજનાઓ અને નીતિઓ | સ્રોત: https://pmsuryaghar.gov.in/]",
-    "source": "pmsuryaghar.gov.in",
-    "sourceLabel": "pmsuryaghar.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Government Schemes",
-    "primaryCategoryGujarati": "સરકારી યોજનાઓ અને નીતિઓ",
-    "secondaryCategory": "સરકારી યોજનાઓ અને નીતિઓ",
-    "officialSourceTitle": "pmsuryaghar.gov.in",
-    "officialSourceUrl": "https://pmsuryaghar.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Government Schemes"
   },
   {
     "id": 210165,
     "subject": "Current Affairs",
     "subTopic": "અર્થતંત્ર અને બજેટ",
-    "topic": "અર્થતંત્ર અને બજેટ",
     "question": "RBI ડિજિટલ કરન્સી ઇન્ટરઓપરેબિલિટી વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "RBI ડિજિટલ કરન્સી ઇન્ટરઓપરેબિલિટી વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "RBI CBDC",
+      "RTGS",
       "UPI-X",
-      "NEFT",
-      "RTGS"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "NEFT"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "RBI CBDC",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ડિજિટલ રૂપિયો અને યુપીઆઈ ક્યૂઆર કોડ એકીકૃત કરવામાં આવ્યા.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: અર્થતંત્ર અને બજેટ | સ્રોત: https://rbi.org.in/]",
-    "source": "rbi.org.in",
-    "sourceLabel": "rbi.org.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Economy and Budget",
-    "primaryCategoryGujarati": "અર્થતંત્ર અને બજેટ",
-    "secondaryCategory": "અર્થતંત્ર અને બજેટ",
-    "officialSourceTitle": "rbi.org.in",
-    "officialSourceUrl": "https://rbi.org.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Economy and Budget"
   },
   {
     "id": 210166,
     "subject": "Current Affairs",
     "subTopic": "વિજ્ઞાન અને ટેકનોલોજી",
-    "topic": "વિજ્ઞાન અને ટેકનોલોજી",
     "question": "ઇન્ડિયા સેમિકન્ડક્ટર R&D સેન્ટર (ISRC) બેંગલુરુ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ઇન્ડિયા સેમિકન્ડક્ટર R&D સેન્ટર (ISRC) બેંગલુરુ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "ISRC બેંગલુરુ",
-      "ISRC પુણે",
       "ISRC અમદાવાદ",
+      "ISRC પુણે",
+      "ISRC બેંગલુરુ",
       "ISRC ચેન્નઈ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "ISRC બેંગલુરુ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: બેંગલુરુ ટેક સમિટમાં સેમિકન્ડક્ટર સંશોધન કેન્દ્રની પાયાવિધિ કરાઈ.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: વિજ્ઞાન અને ટેકનોલોજી | સ્રોત: https://meity.gov.in/]",
-    "source": "meity.gov.in",
-    "sourceLabel": "meity.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Science and Technology",
-    "primaryCategoryGujarati": "વિજ્ઞાન અને ટેકનોલોજી",
-    "secondaryCategory": "વિજ્ઞાન અને ટેકનોલોજી",
-    "officialSourceTitle": "meity.gov.in",
-    "officialSourceUrl": "https://meity.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Science and Technology"
   },
   {
     "id": 210167,
     "subject": "Current Affairs",
     "subTopic": "રમતગમત અને ટુર્નામેન્ટ",
-    "topic": "રમતગમત અને ટુર્નામેન્ટ",
     "question": "મેન્સ એશિયન કબડ્ડી ચેમ્પિયનશિપ ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "મેન્સ એશિયન કબડ્ડી ચેમ્પિયનશિપ ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "ભારત",
-      "ઈરાન",
       "દક્ષિણ કોરિયા",
-      "પાકિસ્તાન"
+      "ભારત",
+      "પાકિસ્તાન",
+      "ઈરાન"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "ભારત",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ભારતીય કબડ્ડી ટીમે ઈરાનને હરાવી એશિયન ચૅમ્પિયનશિપ જાળવી રાખી.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: રમતગમત અને ટુર્નામેન્ટ | સ્રોત: https://ikf.org/]",
-    "source": "ikf.org",
-    "sourceLabel": "ikf.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Sports",
-    "primaryCategoryGujarati": "રમતગમત અને ટુર્નામેન્ટ",
-    "secondaryCategory": "રમતગમત અને ટુર્નામેન્ટ",
-    "officialSourceTitle": "ikf.org",
-    "officialSourceUrl": "https://ikf.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Sports"
   },
   {
     "id": 210168,
     "subject": "Current Affairs",
     "subTopic": "પુરસ્કારો અને સન્માન",
-    "topic": "પુરસ્કારો અને સન્માન",
     "question": "યુનેસ્કો ક્રિએટિવ સિટીઝ નેટવર્ક (UCCN) ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "યુનેસ્કો ક્રિએટિવ સિટીઝ નેટવર્ક (UCCN) ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "UNESCO",
       "UN Tourism",
+      "INTECH",
       "ASI",
-      "INTECH"
+      "UNESCO"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "UNESCO",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ભારતના નગરને યુનેસ્કો સાહિત્યિક/સાંસ્કૃતિક સિટી તરીકે માન્યતા મળી.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: પુરસ્કારો અને સન્માન | સ્રોત: https://unesco.org/]",
-    "source": "unesco.org",
-    "sourceLabel": "unesco.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Awards and Honours",
-    "primaryCategoryGujarati": "પુરસ્કારો અને સન્માન",
-    "secondaryCategory": "પુરસ્કારો અને સન્માન",
-    "officialSourceTitle": "unesco.org",
-    "officialSourceUrl": "https://unesco.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Awards and Honours"
   },
   {
     "id": 210169,
     "subject": "Current Affairs",
     "subTopic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "topic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
     "question": "ચીફ ઓફ ડિફેન્સ સ્ટાફ (CDS) સંયુક્ત કમાન્ડ સમીક્ષા વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ચીફ ઓફ ડિફેન્સ સ્ટાફ (CDS) સંયુક્ત કમાન્ડ સમીક્ષા વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
@@ -732,471 +407,322 @@
       "PMO",
       "Cabinet"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
-    ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "સંરક્ષણ મંત્રાલય",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ત્રણેય પાંખોની એકીકૃત થિયેટર કમાન્ડની પ્રગતિની સમીક્ષા થઈ.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: મહત્વની નિમણૂકો અને હોદ્દાઓ | સ્રોત: https://mod.gov.in/]",
-    "source": "mod.gov.in",
-    "sourceLabel": "mod.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Important Appointments",
-    "primaryCategoryGujarati": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "secondaryCategory": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "officialSourceTitle": "mod.gov.in",
-    "officialSourceUrl": "https://mod.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Important Appointments"
   },
   {
     "id": 210170,
     "subject": "Current Affairs",
     "subTopic": "અહેવાલો અને સૂચકાંક",
-    "topic": "અહેવાલો અને સૂચકાંક",
     "question": "ક્લાઇમેટ ચેન્જ પરફોર્મન્સ ઇન્ડેક્સ (CCPI) ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ક્લાઇમેટ ચેન્જ પરફોર્મન્સ ઇન્ડેક્સ (CCPI) ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "Germanwatch & CCPI",
-      "UNEP",
+      "Greenpeace",
       "WWF",
-      "Greenpeace"
+      "Germanwatch & CCPI",
+      "UNEP"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "Germanwatch & CCPI",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: CCPI ૨૦૨૬ માં ભારતે ટોચના ૧૦ દેશોમાં પોતાનું સ્થાન જાળવી રાખ્યું.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: અહેવાલો અને સૂચકાંક | સ્રોત: https://ccpi.org/]",
-    "source": "ccpi.org",
-    "sourceLabel": "ccpi.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Reports and Indexes",
-    "primaryCategoryGujarati": "અહેવાલો અને સૂચકાંક",
-    "secondaryCategory": "અહેવાલો અને સૂચકાંક",
-    "officialSourceTitle": "ccpi.org",
-    "officialSourceUrl": "https://ccpi.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Reports and Indexes"
   },
   {
     "id": 210171,
     "subject": "Current Affairs",
     "subTopic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "topic": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
     "question": "ગુજરાત આદિજાતિ રમતગમતોત્સવ ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ગુજરાત આદિજાતિ રમતગમતોત્સવ ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "દાહોદ",
       "ડાંગ",
       "નર્મદા",
+      "દાહોદ",
       "વલસાડ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "દાહોદ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: આદિજાતિ રમતવીરોને પ્રોત્સાહન આપવા રાજ્યકક્ષાનો મહોત્સવ યોજાયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: ગુજરાત રાજ્યના વર્તમાન પ્રવાહો | સ્રોત: https://tribal.gujarat.gov.in/]",
-    "source": "tribal.gujarat.gov.in",
-    "sourceLabel": "tribal.gujarat.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Gujarat Current Affairs",
-    "primaryCategoryGujarati": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ગુજરાત રાજ્યના વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "tribal.gujarat.gov.in",
-    "officialSourceUrl": "https://tribal.gujarat.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Gujarat Current Affairs"
   },
   {
     "id": 210172,
     "subject": "Current Affairs",
     "subTopic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "ભારતીય નૌકાદળ મિસાઇલ ડિસ્ટ્રોયર INS સુરત વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ભારતીય નૌકાદળ મિસાઇલ ડિસ્ટ્રોયર INS સુરત વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "INS સુરત",
-      "INS વિશાખાપટ્ટનમ",
       "INS મરમગાઓ",
-      "INS ઈમ્ફાલ"
+      "INS વિશાખાપટ્ટનમ",
+      "INS ઈમ્ફાલ",
+      "INS સુરત"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "INS સુરત",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: ગાઇડેડ મિસાઇલ ડિસ્ટ્રોયર INS સુરતે દરિયાઈ ટ્રાયલ્સ પૂર્ણ કર્યા.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://indiannavy.nic.in/]",
-    "source": "indiannavy.nic.in",
-    "sourceLabel": "indiannavy.nic.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "ભારતના રાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "indiannavy.nic.in",
-    "officialSourceUrl": "https://indiannavy.nic.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210173,
     "subject": "Current Affairs",
     "subTopic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "topic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
     "question": "APEC સમિટ ૨૦૨૬ પેરુ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "APEC સમિટ ૨૦૨૬ પેરુ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "પેરુ (Lima)",
       "ચિલી",
       "મેક્સિકો",
-      "જાપાન"
+      "જાપાન",
+      "પેરુ (Lima)"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "પેરુ (Lima)",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: એશિયા-પેસિફિક આર્થિક સહયોગ સમિટમાં મુક્ત વેપાર પર ચર્ચા થઈ.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://apec.org/]",
-    "source": "apec.org",
-    "sourceLabel": "apec.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "National Current Affairs",
-    "primaryCategoryGujarati": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "secondaryCategory": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
-    "officialSourceTitle": "apec.org",
-    "officialSourceUrl": "https://apec.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "National Current Affairs"
   },
   {
     "id": 210174,
     "subject": "Current Affairs",
     "subTopic": "સરકારી યોજનાઓ અને નીતિઓ",
-    "topic": "સરકારી યોજનાઓ અને નીતિઓ",
     "question": "PM વિશ્વકર્મા ટૂલકિટ પ્રોત્સાહન વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "PM વિશ્વકર્મા ટૂલકિટ પ્રોત્સાહન વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "MSME મંત્રાલય",
       "વાણિજ્ય",
       "શ્રમ",
-      "કૌશલ્ય"
+      "કૌશલ્ય",
+      "MSME મંત્રાલય"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "MSME મંત્રાલય",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: કારીગરોને ઈ-વાઉચર દ્વારા ₹૧૫,૦૦૦ ની ટૂલકિટ સહાય આપવાનું શરૂ થયું.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: સરકારી યોજનાઓ અને નીતિઓ | સ્રોત: https://pmvishwakarma.gov.in/]",
-    "source": "pmvishwakarma.gov.in",
-    "sourceLabel": "pmvishwakarma.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Government Schemes",
-    "primaryCategoryGujarati": "સરકારી યોજનાઓ અને નીતિઓ",
-    "secondaryCategory": "સરકારી યોજનાઓ અને નીતિઓ",
-    "officialSourceTitle": "pmvishwakarma.gov.in",
-    "officialSourceUrl": "https://pmvishwakarma.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Government Schemes"
   },
   {
     "id": 210175,
     "subject": "Current Affairs",
     "subTopic": "અર્થતંત્ર અને બજેટ",
-    "topic": "અર્થતંત્ર અને બજેટ",
     "question": "ઇન્ડિયન પબ્લિક ફાઇનાન્સ રિપોર્ટ CAG વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ઇન્ડિયન પબ્લિક ફાઇનાન્સ રિપોર્ટ CAG વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "CAG (Comptroller & Auditor General)",
-      "CGA",
       "RBI",
-      "NITI"
+      "NITI",
+      "CGA",
+      "CAG (Comptroller & Auditor General)"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "CAG (Comptroller & Auditor General)",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: CAG દ્વારા રાજ્યોના નાણાકીય શિસ્ત અને હિસાબો અંગેનો રિપોર્ટ રજૂ કરાયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: અર્થતંત્ર અને બજેટ | સ્રોત: https://cag.gov.in/]",
-    "source": "cag.gov.in",
-    "sourceLabel": "cag.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Economy and Budget",
-    "primaryCategoryGujarati": "અર્થતંત્ર અને બજેટ",
-    "secondaryCategory": "અર્થતંત્ર અને બજેટ",
-    "officialSourceTitle": "cag.gov.in",
-    "officialSourceUrl": "https://cag.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Economy and Budget"
   },
   {
     "id": 210176,
     "subject": "Current Affairs",
     "subTopic": "વિજ્ઞાન અને ટેકનોલોજી",
-    "topic": "વિજ્ઞાન અને ટેકનોલોજી",
     "question": "IIA બાઈનરી સ્ટાર સિસ્ટમ શોષણ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "IIA બાઈનરી સ્ટાર સિસ્ટમ શોષણ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "IIA બેંગલુરુ",
       "IUCAA",
-      "PRL અમદાવાદ",
-      "ARIES"
+      "ARIES",
+      "IIA બેંગલુરુ",
+      "PRL અમદાવાદ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "IIA બેંગલુરુ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: મિલ્કી વે ગેલેક્સીમાં દુર્લભ બાઈનરી સ્ટાર સિસ્ટમની શોધ થઈ.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: વિજ્ઞાન અને ટેકનોલોજી | સ્રોત: https://iiap.res.in/]",
-    "source": "iiap.res.in",
-    "sourceLabel": "iiap.res.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Science and Technology",
-    "primaryCategoryGujarati": "વિજ્ઞાન અને ટેકનોલોજી",
-    "secondaryCategory": "વિજ્ઞાન અને ટેકનોલોજી",
-    "officialSourceTitle": "iiap.res.in",
-    "officialSourceUrl": "https://iiap.res.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Science and Technology"
   },
   {
     "id": 210177,
     "subject": "Current Affairs",
     "subTopic": "રમતગમત અને ટુર્નામેન્ટ",
-    "topic": "રમતગમત અને ટુર્નામેન્ટ",
     "question": "PKL સીઝન ૧૧ રાઉન્ડ-રોબિન તબક્કો વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "PKL સીઝન ૧૧ રાઉન્ડ-રોબિન તબક્કો વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "પ્રો કબડ્ડી લીગ",
       "ISL",
+      "WPL",
       "IPL",
-      "WPL"
+      "પ્રો કબડ્ડી લીગ"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
     ],
-    "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "પ્રો કબડ્ડી લીગ",
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: પ્રો કબડ્ડી લીગના ૧૧મા તબક્કાની મેચો યોજાઈ.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: રમતગમત અને ટુર્નામેન્ટ | સ્રોત: https://prokabaddi.com/]",
-    "source": "prokabaddi.com",
-    "sourceLabel": "prokabaddi.com",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Sports",
-    "primaryCategoryGujarati": "રમતગમત અને ટુર્નામેન્ટ",
-    "secondaryCategory": "રમતગમત અને ટુર્નામેન્ટ",
-    "officialSourceTitle": "prokabaddi.com",
-    "officialSourceUrl": "https://prokabaddi.com/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Sports"
   },
   {
     "id": 210178,
     "subject": "Current Affairs",
     "subTopic": "પુરસ્કારો અને સન્માન",
-    "topic": "પુરસ્કારો અને સન્માન",
     "question": "ઇન્દિરા ગાંધી શાંતિ પુરસ્કાર ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ઇન્દિરા ગાંધી શાંતિ પુરસ્કાર ૨૦૨૬ વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "ઇન્દિરા ગાંધી મેમોરિયલ ટ્રસ્ટ",
+      "ભારત રત્ન",
       "સાહિત્ય અકાદમી",
-      "જ્ઞાનપીઠ",
-      "ભારત રત્ન"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "જ્ઞાનપીઠ"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "ઇન્દિરા ગાંધી મેમોરિયલ ટ્રસ્ટ",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: શાંતિ અને નિઃશસ્ત્રીકરણ માટે વાર્ષિક પુરસ્કાર જાહેર થયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: પુરસ્કારો અને સન્માન | સ્રોત: https://indiragandhi.org/]",
-    "source": "indiragandhi.org",
-    "sourceLabel": "indiragandhi.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Awards and Honours",
-    "primaryCategoryGujarati": "પુરસ્કારો અને સન્માન",
-    "secondaryCategory": "પુરસ્કારો અને સન્માન",
-    "officialSourceTitle": "indiragandhi.org",
-    "officialSourceUrl": "https://indiragandhi.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Awards and Honours"
   },
   {
     "id": 210179,
     "subject": "Current Affairs",
     "subTopic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "topic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
     "question": "ઇન્ડિયન કોસ્ટ ગાર્ડ ડાયરેક્ટર જનરલ સમીક્ષા વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ઇન્ડિયન કોસ્ટ ગાર્ડ ડાયરેક્ટર જનરલ સમીક્ષા વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
       "ભારતીય કોસ્ટ ગાર્ડ",
       "નૌકાદળ",
-      "મરીન પોલીસ",
-      "BSF"
-    ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+      "BSF",
+      "મરીન પોલીસ"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "ભારતીય કોસ્ટ ગાર્ડ",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
     "explanation": "સ્પષ્ટીકરણ: દરિયાઈ સુરક્ષા મોનિટરિંગ અને પેટ્રોલિંગનું નિરીક્ષણ કરાયું.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: મહત્વની નિમણૂકો અને હોદ્દાઓ | સ્રોત: https://indiancoastguard.gov.in/]",
-    "source": "indiancoastguard.gov.in",
-    "sourceLabel": "indiancoastguard.gov.in",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "examSource": "Current Affairs - November",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Important Appointments",
-    "primaryCategoryGujarati": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "secondaryCategory": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
-    "officialSourceTitle": "indiancoastguard.gov.in",
-    "officialSourceUrl": "https://indiancoastguard.gov.in/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Important Appointments"
   },
   {
     "id": 210180,
     "subject": "Current Affairs",
     "subTopic": "અહેવાલો અને સૂચકાંક",
-    "topic": "અહેવાલો અને સૂચકાંક",
     "question": "ગ્લોબલ જેન્ડર ગેપ રિપોર્ટ ૨૦૨૬ WEF વિશે કયો વિકલ્પ સાચો છે?",
     "gujaratiQuestion": "ગ્લોબલ જેન્ડર ગેપ રિપોર્ટ ૨૦૨૬ WEF વિશે કયો વિકલ્પ સાચો છે?",
     "options": [
-      "WEF",
       "UNDP",
+      "WEF",
       "UN Women",
       "World Bank"
     ],
-    "optionLabels": [
-      "અ",
-      "બ",
-      "ક",
-      "ડ"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: WEF ના જેન્ડર ગેપ સૂચકાંકમાં ભારતીય મહિલાઓના આર્થિક પ્રદાનનો ડેટા રજૂ કરાયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: અહેવાલો અને સૂચકાંક | સ્રોત: https://weforum.org/]",
+    "examSource": "Current Affairs - November",
+    "monthYear": "November 2026",
+    "primaryCategory": "Reports and Indexes"
+  },
+  {
+    "id": 210208,
+    "subject": "Current Affairs",
+    "subTopic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
+    "question": "વર્ષ 2026 માં ભારતના 53મા મુખ્ય ન્યાયાધીશ (CJI) તરીકે કોણ કાર્યરત છે?",
+    "gujaratiQuestion": "વર્ષ 2026 માં ભારતના 53મા મુખ્ય ન્યાયાધીશ (CJI) તરીકે કોણ કાર્યરત છે?",
+    "options": [
+      "જસ્ટિસ સૂર્યકાંત",
+      "જસ્ટિસ બી. આર. ગવઈ",
+      "જસ્ટિસ સંજીવ ખન્ના",
+      "જસ્ટિસ ડી. વાય. ચંદ્રચુડ"
     ],
     "correctAnswer": 0,
-    "correctAnswerIndex": 0,
-    "correctOptionLabel": "અ",
-    "answerText": "WEF",
-    "explanation": "સ્પષ્ટીકરણ: WEF ના જેન્ડર ગેપ સૂચકાંકમાં ભારતીય મહિલાઓના આર્થિક પ્રદાનનો ડેટા રજૂ કરાયો.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: અહેવાલો અને સૂચકાંક | સ્રોત: https://weforum.org/]",
-    "source": "weforum.org",
-    "sourceLabel": "weforum.org",
-    "sourceType": "CURRENT_AFFAIRS",
-    "examSource": "Current Affairs - November 2026",
-    "verificationStatus": "VERIFIED",
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: જસ્ટિસ સૂર્યકાંત નવેમ્બર 2025 થી ભારતના 53મા મુખ્ય ન્યાયાધીશ (CJI) તરીકે કાર્યરત છે.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: મહત્વની નિમણૂકો અને હોદ્દાઓ | સ્રોત: https://www.sci.gov.in/]",
+    "examSource": "Current Affairs - November 2026 (Expected)",
     "monthYear": "November 2026",
-    "monthGujarati": "નવેમ્બર ૨૦૨૬",
-    "eventDate": "2026-nov-15",
-    "publicationDate": "2026-nov-16",
-    "primaryCategory": "Reports and Indexes",
-    "primaryCategoryGujarati": "અહેવાલો અને સૂચકાંક",
-    "secondaryCategory": "અહેવાલો અને સૂચકાંક",
-    "officialSourceTitle": "weforum.org",
-    "officialSourceUrl": "https://weforum.org/",
-    "difficultyLevel": "Medium"
+    "primaryCategory": "Important Appointments"
+  },
+  {
+    "id": 210209,
+    "subject": "Current Affairs",
+    "subTopic": "મહત્વની નિમણૂકો અને હોદ્દાઓ",
+    "question": "ભારતના 26મા મુખ્ય ચૂંટણી કમિશનર (CEC) તરીકે કોણ કાર્યરત છે?",
+    "gujaratiQuestion": "ભારતના 26મા મુખ્ય ચૂંટણી કમિશનર (CEC) તરીકે કોણ કાર્યરત છે?",
+    "options": [
+      "અરૂણ ગોયલ",
+      "જ્ઞાનેશ કુમાર",
+      "રાજીવ કુમાર",
+      "સુશીલ ચંદ્રા"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: જ્ઞાનેશ કુમાર ફેબ્રુઆરી 2025 થી ભારતના 26મા મુખ્ય ચૂંટણી કમિશનર (CEC) તરીકે કાર્યરત છે.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: મહત્વની નિમણૂકો અને હોદ્દાઓ | સ્રોત: https://eci.gov.in/]",
+    "examSource": "Current Affairs - November 2026 (Expected)",
+    "monthYear": "November 2026",
+    "primaryCategory": "Important Appointments"
+  },
+  {
+    "id": 210214,
+    "subject": "Current Affairs",
+    "subTopic": "આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો",
+    "question": "ભારતે વર્ષ 2030 ની કોમનવેલ્થ ગેમ્સ (Commonwealth Games 2030) ના આયોજન માટે કયા શહેરની યજમાની માટે તૈયારીઓ અને સ્પોર્ટ્સ કોમ્પ્લેક્સ ઇન્ફ્રાસ્ટ્રક્ચર પર ભાર મૂક્યો છે?",
+    "gujaratiQuestion": "ભારતે વર્ષ 2030 ની કોમનવેલ્થ ગેમ્સ (Commonwealth Games 2030) ના આયોજન માટે કયા શહેરની યજમાની માટે તૈયારીઓ અને સ્પોર્ટ્સ કોમ્પ્લેક્સ ઇન્ફ્રાસ્ટ્રક્ચર પર ભાર મૂક્યો છે?",
+    "options": [
+      "ભોપાલ",
+      "અમદાવાદ (ગુજરાત)",
+      "પુણે",
+      "જયપુર"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "સ્પષ્ટીકરણ: ગુજરાત સરકારના બજેટ 2026-27 માં અમદાવાદ ખાતે આંતરરાષ્ટ્રીય સ્તરના સ્પોર્ટ્સ ઇન્ફ્રાસ્ટ્રક્ચર અને કોમનવેલ્થ 2030 માટે ખાસ ફાળવણી કરવામાં આવી છે.\n[મહિનો: નવેમ્બર ૨૦૨૬ | વિષય: આંતરરાષ્ટ્રીય વર્તમાન પ્રવાહો | સ્રોત: https://cmogujarat.gov.in/]",
+    "examSource": "Current Affairs - November 2026 (Expected)",
+    "monthYear": "November 2026",
+    "primaryCategory": "International Current Affairs"
   }
 ]

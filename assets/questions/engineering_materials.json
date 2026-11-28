@@ -6577,1083 +6577,877 @@
     "gujaratiQuestion": "Two-phase simplex method માં Phase-I નો મુખ્ય ઉદ્દેશ્ય શું હોય છે?"
   },
   {
-    "id": 200359,
+    "id": 348069,
     "subject": "Engineering Materials",
-    "subTopic": "Young's Modulus & Generalized Hooke's Law",
-    "question": "13. Young's Modulus & Generalized Hooke's Law ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "13. Young's Modulus & Generalized Hooke's Law ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "subTopic": "Metallurgical Heat Treatment & Transformations",
+    "question": "Select the feature that is NOT enhanced by the cyaniding process:",
+    "gujaratiQuestion": "નીચેનામાંથી કયો ગુણધર્મ સાયનાઇડિંગ (Cyaniding) પ્રક્રિયા દ્વારા વધતો નથી?",
     "options": [
-      "Young's Modulus & Generalized Hooke's Law નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Young's Modulus & Generalized Hooke's Law માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Young's Modulus & Generalized Hooke's Law નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Young's Modulus & Generalized Hooke's Law માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Improves wear resistance (ઘસારા પ્રતિકાર (Wear resistance) સુધારે છે)",
+      "Enhances surface hardness (સપાટીની કઠિનતા વધારે છે)",
+      "Reduces internal stresses (આંતરિક સ્ટ્રેસ ઘટાડે છે)",
+      "Increases corrosion resistance (કાટ પ્રતિકાર વધારે છે)"
     ],
-    "answer": "Young's Modulus & Generalized Hooke's Law નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Young's Modulus & Generalized Hooke's Law ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Cyaniding is a case-hardening process (diffusing carbon and nitrogen into the surface) to improve surface hardness, wear resistance, and slight corrosion resistance; reducing internal stress is done by stress-relieving annealing.\n\nસાયનાઇડિંગ એ કેસ-હાર્ડનિંગ પ્રક્રિયા છે જે સપાટીની કઠિનતા અને ઘસારા પ્રતિકાર વધારે છે; આંતરિક સ્ટ્રેસ ઘટાડવા માટે સ્ટ્રેસ-રિલીવિંગ પ્રક્રિયા વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200360,
-    "subject": "Engineering Materials",
-    "subTopic": "Young's Modulus & Generalized Hooke's Law",
-    "question": "14. Young's Modulus & Generalized Hooke's Law ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "14. Young's Modulus & Generalized Hooke's Law ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Young's Modulus & Generalized Hooke's Law નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Young's Modulus & Generalized Hooke's Law માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Young's Modulus & Generalized Hooke's Law નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Young's Modulus & Generalized Hooke's Law માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Young's Modulus & Generalized Hooke's Law નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Young's Modulus & Generalized Hooke's Law ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200361,
-    "subject": "Engineering Materials",
-    "subTopic": "Young's Modulus & Generalized Hooke's Law",
-    "question": "15. Young's Modulus & Generalized Hooke's Law ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "15. Young's Modulus & Generalized Hooke's Law ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Young's Modulus & Generalized Hooke's Law નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Young's Modulus & Generalized Hooke's Law માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Young's Modulus & Generalized Hooke's Law નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Young's Modulus & Generalized Hooke's Law માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Young's Modulus & Generalized Hooke's Law નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Young's Modulus & Generalized Hooke's Law ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200362,
+    "id": 348070,
     "subject": "Engineering Materials",
     "subTopic": "Hardness Testing (Rockwell, Brinell & Vickers)",
-    "question": "13. Hardness Testing (Rockwell, Brinell & Vickers) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "13. Hardness Testing (Rockwell, Brinell & Vickers) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Which alloying element enhances the toughness of High Speed Steel (HSS) while maintaining hardness?",
+    "gujaratiQuestion": "કયું એલોયિંગ તત્વ હાઇ સ્પીડ સ્ટીલ (HSS) ની કઠિનતા જાળવી રાખીને તેની ટફનેસ (Toughness) વધારે છે?",
     "options": [
-      "Hardness Testing (Rockwell, Brinell & Vickers) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hardness Testing (Rockwell, Brinell & Vickers) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hardness Testing (Rockwell, Brinell & Vickers) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hardness Testing (Rockwell, Brinell & Vickers) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Vanadium (વેનેડિયમ)",
+      "Cobalt (કોબાલ્ટ)",
+      "Molybdenum",
+      "Carbon (કાર્બન)"
     ],
-    "answer": "Hardness Testing (Rockwell, Brinell & Vickers) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hardness Testing (Rockwell, Brinell & Vickers) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Molybdenum enhances toughness while maintaining hardness in HSS; cobalt boosts red hardness, vanadium boosts wear resistance/grain refinement, and excess carbon lowers toughness.\n\nમોલિબ્ડેનમ HSS માં કઠિનતા જાળવીને ટફનેસ વધારે છે; કોબાલ્ટ રેડ હાર્ડનેસ વધારે છે અને વેનેડિયમ ઘસારા પ્રતિકાર વધારે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200363,
+    "id": 348071,
+    "subject": "Engineering Materials",
+    "subTopic": "Static Failure Theories",
+    "question": "The main objective of superalloy development is to achieve high:",
+    "gujaratiQuestion": "સુપરએલોય (Superalloy) વિકસાવવાનો મુખ્ય ઉદ્દેશ્ય શું વધારવાનો છે?",
+    "options": [
+      "Electrical conductivity (વિદ્યુત વાહકતા)",
+      "Creep resistance",
+      "Magnetic permeability (ચુંબકીય ગુણધર્મ)",
+      "Low-temperature softness (નીચા તાપમાને નરમાશ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Superalloys (Ni, Co, Fe-based) are engineered for gas turbines and jet engines primarily for superior creep resistance and strength at elevated temperatures.\n\nસુપરએલોય ઊંચા તાપમાને (જેમ કે ગેસ ટર્બાઇનમાં) ઉત્તમ ક્રીપ રેઝિસ્ટન્સ અને મજબૂતાઈ માટે બનાવવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348072,
     "subject": "Engineering Materials",
     "subTopic": "Hardness Testing (Rockwell, Brinell & Vickers)",
-    "question": "14. Hardness Testing (Rockwell, Brinell & Vickers) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "14. Hardness Testing (Rockwell, Brinell & Vickers) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "question": "The function of alloying vanadium in High Speed Steel (HSS) is to enhance:",
+    "gujaratiQuestion": "હાઇ સ્પીડ સ્ટીલ (HSS) માં વેનેડિયમ ઉમેરવાનું મુખ્ય કાર્ય શું વધારવાનું છે?",
     "options": [
-      "Hardness Testing (Rockwell, Brinell & Vickers) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hardness Testing (Rockwell, Brinell & Vickers) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hardness Testing (Rockwell, Brinell & Vickers) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hardness Testing (Rockwell, Brinell & Vickers) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Hardness and grain refinement (કઠિનતા (Hardness) અને ગ્રેઇન રિફાઇનમેન્ટ)",
+      "Softness (નરમાશ)",
+      "Oxidation (ઓક્સિડેશન)",
+      "Brittleness (બ્રિટલનેસ)"
     ],
-    "answer": "Hardness Testing (Rockwell, Brinell & Vickers) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hardness Testing (Rockwell, Brinell & Vickers) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Vanadium forms very hard vanadium carbides (VC) that refine grain size and boost hardness and wear resistance.\n\nવેનેડિયમ સખત વેનેડિયમ કાર્બાઇડ બનાવે છે જેનાથી કઠિનતા અને ગ્રેઇન રિફાઇનમેન્ટ સુધરે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200364,
+    "id": 348073,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "The phase diagram of an isomorphous system represents:",
+    "gujaratiQuestion": "આઇસોમોર્ફસ સિસ્ટમનો ફેઝ ડાયાગ્રામ શું દર્શાવે છે?",
+    "options": [
+      "Single solid solution (સિંગલ સોલિડ સોલ્યુશન)",
+      "Eutectic structure (યુટેક્ટિક સ્ટ્રક્ચર)",
+      "Peritectic structure (પેરિટેક્ટિક સ્ટ્રક્ચર)",
+      "Immiscible liquid phases (અદ્રાવ્ય પ્રવાહી અવસ્થાઓ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "An isomorphous alloy system (e.g., Cu-Ni) exhibits complete solubility in both liquid and solid states, forming a single solid solution.\n\nઆઇસોમોર્ફસ સિસ્ટમમાં બંને ધાતુઓ પ્રવાહી અને ઘન અવસ્થામાં સંપૂર્ણ દ્રાવ્ય હોવાથી સિંગલ સોલિડ સોલ્યુશન બને છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348074,
+    "subject": "Engineering Materials",
+    "subTopic": "Crystal Structure & Phase Diagrams",
+    "question": "Cleavage fracture is most commonly observed in which type of material?",
+    "gujaratiQuestion": "ક્લીવેજ ફ્રેક્ચર (Cleavage fracture) સામાન્ય રીતે કયા પ્રકારના મટિરિયલમાં જોવા મળે છે?",
+    "options": [
+      "Highly ductile metals (અત્યંત ડક્ટાઇલ ધાતુઓ)",
+      "Amorphous polymers (એમોર્ફસ પોલિમર)",
+      "Brittle crystalline materials (બ્રિટલ ક્રિસ્ટલાઇન મટિરિયલ)",
+      "Elastomers (ઇલાસ્ટોમર)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Cleavage fracture occurs by direct separation along specific crystallographic planes and is characteristic of brittle crystalline materials (e.g., ceramics, cast iron, BCC metals at low temperature).\n\nક્લીવેજ ફ્રેક્ચર મુખ્યત્વે બ્રિટલ ક્રિસ્ટલાઇન મટિરિયલ (જેમ કે સિરામિક, કાસ્ટ આયર્ન) માં જોવા મળે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348075,
+    "subject": "Engineering Materials",
+    "subTopic": "Iron-Carbon Equilibrium Diagram",
+    "question": "The main purpose of hardening tool steel is to:",
+    "gujaratiQuestion": "ટૂલ સ્ટીલના હાર્ડનિંગ (Hardening) નો મુખ્ય ઉદ્દેશ્ય શું છે?",
+    "options": [
+      "Reduce strength (મજબૂતાઈ ઘટાડવી)",
+      "Increase machinability (મશીનેબિલિટી વધારવી)",
+      "Improve wear resistance (ઘસારા પ્રતિકાર (Wear resistance) સુધારવો)",
+      "Improve corrosion resistance (કાટ પ્રતિકાર સુધારવો)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Hardening tool steel (heating above critical temperature followed by rapid quenching) forms martensite to maximise hardness and wear resistance.\n\nટૂલ સ્ટીલનું હાર્ડનિંગ તેની કઠિનતા અને ઘસારા પ્રતિકાર (wear resistance) વધારવા માટે કરવામાં આવે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348076,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "Normalising improves machinability because it:",
+    "gujaratiQuestion": "નોર્મલાઇઝિંગ (Normalising) મશીનેબિલિટી કેમ સુધારે છે?",
+    "options": [
+      "Hardens the metal excessively (ધાતુને અત્યંત સખત બનાવે છે)",
+      "Refines the grain structure (ગ્રેઇન સ્ટ્રક્ચરને રિફાઇન (સૂક્ષ્મ અને એકસમાન) કરે છે)",
+      "Removes chemical impurities (રાસાયણિક અશુદ્ધિઓ દૂર કરે છે)",
+      "Increases carbon percentage (કાર્બનનું પ્રમાણ વધારે છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Normalising (austenitising followed by air cooling) produces a fine, uniform pearlitic grain structure that improves machinability.\n\nનોર્મલાઇઝિંગ પ્રક્રિયા ગ્રેઇન સ્ટ્રક્ચરને સૂક્ષ્મ અને એકસમાન બનાવે છે, જેનાથી મશીનેબિલિટી સુધરે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348077,
     "subject": "Engineering Materials",
     "subTopic": "Hardness Testing (Rockwell, Brinell & Vickers)",
-    "question": "15. Hardness Testing (Rockwell, Brinell & Vickers) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "15. Hardness Testing (Rockwell, Brinell & Vickers) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "question": "Which property mainly affects the impact strength of a material?",
+    "gujaratiQuestion": "નીચેનામાંથી કયો ગુણધર્મ મટિરિયલની ઇમ્પેક્ટ સ્ટ્રેન્થ (Impact strength) ને મુખ્યત્વે અસર કરે છે?",
     "options": [
-      "Hardness Testing (Rockwell, Brinell & Vickers) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Hardness Testing (Rockwell, Brinell & Vickers) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Hardness Testing (Rockwell, Brinell & Vickers) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Hardness Testing (Rockwell, Brinell & Vickers) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Grain size",
+      "Density (ઘનતા)",
+      "Porosity only (ફક્ત પોરોસિટી)",
+      "Thermal conductivity (ઉષ્મા વાહકતા)"
     ],
-    "answer": "Hardness Testing (Rockwell, Brinell & Vickers) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Hardness Testing (Rockwell, Brinell & Vickers) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "According to the Hall-Petch relationship, finer (smaller) grain size increases both strength and impact toughness.\n\nહોલ-પેચ સંબંધ મુજબ ગ્રેઇન સાઇઝ નાની અને સૂક્ષ્મ હોય તેમ મટિરિયલની ઇમ્પેક્ટ સ્ટ્રેન્થ વધે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200365,
-    "subject": "Engineering Materials",
-    "subTopic": "Static Failure Theories",
-    "question": "12. Static Failure Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "12. Static Failure Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Static Failure Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Static Failure Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Static Failure Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Static Failure Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Static Failure Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Static Failure Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200366,
-    "subject": "Engineering Materials",
-    "subTopic": "Static Failure Theories",
-    "question": "13. Static Failure Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "13. Static Failure Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Static Failure Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Static Failure Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Static Failure Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Static Failure Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Static Failure Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Static Failure Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200367,
-    "subject": "Engineering Materials",
-    "subTopic": "Static Failure Theories",
-    "question": "14. Static Failure Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "14. Static Failure Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Static Failure Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Static Failure Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Static Failure Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Static Failure Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Static Failure Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Static Failure Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200368,
-    "subject": "Engineering Materials",
-    "subTopic": "Static Failure Theories",
-    "question": "15. Static Failure Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "15. Static Failure Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Static Failure Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Static Failure Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Static Failure Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Static Failure Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Static Failure Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Static Failure Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200369,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "05. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "05. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200370,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "06. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "06. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200371,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "07. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "07. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200372,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "08. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "08. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200373,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "09. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "09. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200374,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "10. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "10. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200375,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "11. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "11. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200376,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "12. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "12. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200377,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "13. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "13. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200378,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "14. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "14. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200379,
-    "subject": "Engineering Materials",
-    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
-    "question": "15. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "15. Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200380,
+    "id": 348078,
     "subject": "Engineering Materials",
     "subTopic": "Introduction to Non-Destructive Testing (NDT)",
-    "question": "14. Introduction to Non-Destructive Testing (NDT) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "14. Introduction to Non-Destructive Testing (NDT) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "What is the major safety concern during radiographic testing (NDT)?",
+    "gujaratiQuestion": "રેડિયોગ્રાફિક ટેસ્ટિંગ (NDT) દરમિયાન સુરક્ષાની મુખ્ય ચિંતા કઈ છે?",
     "options": [
-      "Introduction to Non-Destructive Testing (NDT) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Introduction to Non-Destructive Testing (NDT) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Introduction to Non-Destructive Testing (NDT) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Introduction to Non-Destructive Testing (NDT) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "High noise level (ઊંચો અવાજ)",
+      "Toxic fumes (ઝેરી ધુમાડો)",
+      "Exposure to ionising radiation (આયોનાઇઝિંગ રેડિયેશનનું એક્સપોઝર)",
+      "Electric shock (ઇલેક્ટ્રિક શોક)"
     ],
-    "answer": "Introduction to Non-Destructive Testing (NDT) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Introduction to Non-Destructive Testing (NDT) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Radiographic testing uses X-rays or gamma rays, so exposure to harmful ionising radiation is the primary safety hazard.\n\nરેડિયોગ્રાફિક ટેસ્ટિંગમાં X-રે અથવા ગામા-રે વપરાતા હોવાથી આયોનાઇઝિંગ રેડિયેશનનું જોખમ સૌથી મુખ્ય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200381,
+    "id": 348117,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "Which property of a composite material is strongly influenced by the orientation of its fibres?",
+    "gujaratiQuestion": "કમ્પોઝિટ મટિરિયલનો કયો ગુણધર્મ તેના ફાઇબરની ગોઠવણી (orientation) થી સૌથી વધુ પ્રભાવિત થાય છે?",
+    "options": [
+      "Melting point (ગલનબિંદુ)",
+      "Thermal conductivity only (ફક્ત ઉષ્મા વાહકતા)",
+      "Colour (રંગ)",
+      "Mechanical stiffness"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Fibre-reinforced composites are anisotropic; their mechanical stiffness and strength are highest along the fibre direction.\n\nફાઇબરની દિશા પ્રમાણે કમ્પોઝિટ મટિરિયલની મિકેનિકલ સ્ટિફનેસ અને મજબૂતાઈમાં મોટો ફેરફાર થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026102,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "Consider the following statements regarding Griffith's theory of brittle fracture:\n1. Brittle materials always contain micro-cracks which concentrate stress at their tips.\n2. Cracks originate from dislocations, solidification flaws, or surface scratches.\n3. Fracture stress is directly proportional to the square root of crack length.\nWhich statements are correct?",
+    "gujaratiQuestion": "ગ્રિફિથની બ્રિટલ ફ્રેક્ચર થીયરી વિશે નીચેના વિધાનો તપાસો:\n1. બ્રિટલ મટિરિયલમાં સૂક્ષ્મ તિરાડો (micro-cracks) હોય છે જેની ટોચ પર સ્ટ્રેસ કેન્દ્રિત થાય છે.\n2. તિરાડો ડિસલોકેશન, ઘનીકરણની ખામી કે સપાટીના સ્ક્રેચથી ઉદ્ભવે છે.\n3. ફ્રેક્ચર સ્ટ્રેસ તિરાડની લંબાઈના વર્ગમૂળના સમપ્રમાણમાં હોય છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Griffith's fracture stress σ_f = √(2Eγ / πa), which is INVERSELY proportional to the square root of crack length a. Hence 1 and 2 are correct.\n\nફ્રેક્ચર સ્ટ્રેસ σ_f = √(2Eγ/πa) તિરાડની લંબાઈના વર્ગમૂળના વ્યસ્ત પ્રમાણમાં હોય છે, તેથી વિધાન 1 અને 2 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026103,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "Which of the following characteristics belong to DUCTILE fracture?\n1. Material fractures after appreciable plastic deformation\n2. Significant reduction in cross-sectional area (necking)\n3. Little or no plastic deformation\n4. Virtually no change in cross-sectional area\n5. Fracture surface appears dull and fibrous",
+    "gujaratiQuestion": "નીચેનામાંથી કયા લક્ષણો ડક્ટાઇલ ફ્રેક્ચર (Ductile fracture) ના છે?\n1. નોંધપાત્ર પ્લાસ્ટિક ડિફોર્મેશન પછી તૂટવું\n2. આડછેદના ક્ષેત્રફળમાં ઘટાડો (નેકિંગ)\n3. નહિવત અથવા બિલકુલ પ્લાસ્ટિક ડિફોર્મેશન નહીં\n4. આડછેદના ક્ષેત્રફળમાં કોઈ ફેરફાર નહીં\n5. તૂટેલી સપાટી ઝાંખી (dull) અને રેસાદાર (fibrous) દેખાય છે",
+    "options": [
+      "1, 2 and 5 (1, 2 અને 5)",
+      "1, 3 and 5 (1, 3 અને 5)",
+      "2, 3 and 4 (2, 3 અને 4)",
+      "3 and 4 only (ફક્ત 3 અને 4)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Ductile fracture exhibits plastic deformation, necking (area reduction), and a dull, fibrous cup-and-cone fracture surface (1, 2, 5); statements 3 and 4 describe brittle fracture.\n\nડક્ટાઇલ ફ્રેક્ચરમાં પ્લાસ્ટિક ડિફોર્મેશન, નેકિંગ અને ઝાંખી રેસાદાર સપાટી જોવા મળે છે (1, 2 અને 5).",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026104,
     "subject": "Engineering Materials",
     "subTopic": "Introduction to Non-Destructive Testing (NDT)",
-    "question": "15. Introduction to Non-Destructive Testing (NDT) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "15. Introduction to Non-Destructive Testing (NDT) ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "question": "Consider the following statements regarding Liquid Penetrant Testing:\n1. It is a destructive testing method as it uses a developer.\n2. It uses both colour dye and fluorescent dye.\n3. It detects only surface-breaking cracks.\nWhich statements are correct?",
+    "gujaratiQuestion": "લિક્વિડ પેનિટ્રન્ટ ટેસ્ટિંગ વિશે નીચેના વિધાનો તપાસો:\n1. તે ડેવલપર વાપરતી હોવાથી ડિસ્ટ્રક્ટિવ ટેસ્ટિંગ પદ્ધતિ છે.\n2. તેમાં કલર ડાઈ અને ફ્લોરોસન્ટ ડાઈ બંને વપરાય છે.\n3. તે ફક્ત સપાટી પર ખુલ્લી હોય તેવી તિરાડો જ શોધી શકે છે.\nકયા વિધાનો સાચા છે?",
     "options": [
-      "Introduction to Non-Destructive Testing (NDT) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Introduction to Non-Destructive Testing (NDT) માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Introduction to Non-Destructive Testing (NDT) નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Introduction to Non-Destructive Testing (NDT) માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
     ],
-    "answer": "Introduction to Non-Destructive Testing (NDT) નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Introduction to Non-Destructive Testing (NDT) ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Liquid penetrant testing is a Non-Destructive Testing (NDT) method that uses visible or fluorescent dyes to detect surface-open discontinuities.\n\nલિક્વિડ પેનિટ્રન્ટ ટેસ્ટિંગ એ નોન-ડિસ્ટ્રક્ટિવ (NDT) પદ્ધતિ છે, જે ફક્ત સપાટીની તિરાડો શોધે છે; તેથી 2 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200382,
+    "id": 2026105,
+    "subject": "Engineering Materials",
+    "subTopic": "Iron-Carbon Equilibrium Diagram",
+    "question": "The pearlite phase in steel is made up of alternating layers of:",
+    "gujaratiQuestion": "સ્ટીલમાં પર્લાઇટ (Pearlite) ફેઝ શેના એકાંતરે આવેલા સ્તરોથી બનેલો હોય છે?",
+    "options": [
+      "Austenite and Martensite (ઓસ્ટેનાઇટ અને માર્ટેન્સાઇટ)",
+      "Ferrite and Cementite",
+      "Bainite and Austenite (બેનાઇટ અને ઓસ્ટેનાઇટ)",
+      "Ferrite and Martensite (ફેરાઇટ અને માર્ટેન્સાઇટ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Pearlite is the eutectoid lamellar mixture consisting of alternating layers of α-ferrite and cementite (Fe₃C).\n\nપર્લાઇટ એ ફેરાઇટ અને સિમેન્ટાઇટ (Fe₃C) ના એકાંતરે આવેલા સ્તરોનું મિશ્રણ છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026106,
+    "subject": "Engineering Materials",
+    "subTopic": "Iron-Carbon Equilibrium Diagram",
+    "question": "Which of the following invariant reactions on the Iron-Carbon phase diagram is CORRECTLY matched?\n1. Eutectic: Liquid → Solid₁ + Solid₂\n2. Eutectoid: Solid₁ → Solid₂ + Solid₃\n3. Peritectic: Liquid + Solid₁ → Solid₂",
+    "gujaratiQuestion": "આયર્ન-કાર્બન ફેઝ ડાયાગ્રામની નીચેનામાંથી કઈ પ્રક્રિયાઓ સાચી રીતે જોડાયેલી છે?\n1. યુટેક્ટિક: પ્રવાહી → ઘન₁ + ઘન₂\n2. યુટેક્ટોઇડ: ઘન₁ → ઘન₂ + ઘન₃\n3. પેરિટેક્ટિક: પ્રવાહી + ઘન₁ → ઘન₂",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "All three invariant cooling reactions (eutectic at 1147 °C, eutectoid at 723/727 °C, and peritectic at 1495 °C) are correctly represented.\n\nયુટેક્ટિક, યુટેક્ટોઇડ અને પેરિટેક્ટિક ત્રણેય પ્રક્રિયાઓ સાચી રીતે દર્શાવેલી છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026107,
+    "subject": "Engineering Materials",
+    "subTopic": "Hardness Testing (Rockwell, Brinell & Vickers)",
+    "question": "Consider the following statements regarding increasing carbon content in plain carbon steel:\n1. Hardness increases.\n2. Tensile strength increases (up to ~0.8–1.0% C).\n3. Toughness increases.\n4. Machinability and ductility decrease.\nWhich statements are correct?",
+    "gujaratiQuestion": "સ્ટીલમાં કાર્બનનું પ્રમાણ વધારવા વિશે નીચેના વિધાનો તપાસો:\n1. કઠિનતા (Hardness) વધે છે.\n2. ટેન્સાઇલ સ્ટ્રેન્થ વધે છે.\n3. ટફનેસ (Toughness) વધે છે.\n4. મશીનેબિલિટી અને ડક્ટિલિટી ઘટે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1, 2 and 3 (1, 2 અને 3)",
+      "1, 2 and 4 (1, 2 અને 4)",
+      "2, 3 and 4 (2, 3 અને 4)",
+      "1, 3 and 4 (1, 3 અને 4)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Increasing carbon increases hardness and strength while decreasing ductility, toughness, and machinability.\n\nકાર્બન વધવાથી કઠિનતા અને સ્ટ્રેન્થ વધે છે, જ્યારે ડક્ટિલિટી, ટફનેસ અને મશીનેબિલિટી ઘટે છે; તેથી 1, 2, 4 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026108,
+    "subject": "Engineering Materials",
+    "subTopic": "Metallurgical Heat Treatment & Transformations",
+    "question": "Which of the following is NOT a surface hardening process?",
+    "gujaratiQuestion": "નીચેનામાંથી કઈ સરફેસ હાર્ડનિંગ (Surface hardening) પ્રક્રિયા નથી?",
+    "options": [
+      "Carburising (કાર્બ્યુરાઇઝિંગ)",
+      "Nitriding (નાઇટ્રાઇડિંગ)",
+      "Flame hardening (ફ્લેમ હાર્ડનિંગ)",
+      "Tempering"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Tempering is a bulk heat treatment used after quenching to reduce brittleness and internal stresses, not a surface hardening method.\n\nટેમ્પરિંગ એ હાર્ડનિંગ પછી બ્રિટલનેસ ઘટાડવાની હીટ ટ્રીટમેન્ટ પ્રક્રિયા છે, સરફેસ હાર્ડનિંગ પ્રક્રિયા નથી.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026109,
+    "subject": "Engineering Materials",
+    "subTopic": "Metallurgical Heat Treatment & Transformations",
+    "question": "Consider the following statements regarding the Bauschinger effect:\n1. It occurs when the direction of loading is reversed beyond the yield point.\n2. Due to this effect, the yield stress in the reverse direction increases.\n3. It shows the directionality of strain hardening where material strength becomes anisotropic.\nWhich statements are correct?",
+    "gujaratiQuestion": "બોશિંગર અસર (Bauschinger effect) વિશે નીચેના વિધાનો તપાસો:\n1. તે ત્યારે થાય છે જ્યારે યીલ્ડ પોઇન્ટ પછી લોડિંગની દિશા ઉલટાવવામાં આવે છે.\n2. આ અસરને કારણે વિરુદ્ધ દિશામાં યીલ્ડ સ્ટ્રેસ વધે છે.\n3. તે સ્ટ્રેઇન હાર્ડનિંગની દિશાત્મકતા (એનિસોટ્રોપી) દર્શાવે છે.\nકયા વિધાનો સાચા છે?",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In the Bauschinger effect, reversing the load after plastic yielding DECREASES (not increases) the yield stress in the opposite direction.\n\nબોશિંગર અસરમાં લોડની દિશા ઉલટાવવાથી વિરુદ્ધ દિશામાં યીલ્ડ સ્ટ્રેસ ઘટે છે, તેથી વિધાન 1 અને 3 સાચા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024228,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "Identify the INCORRECT statement about stainless steel:",
+    "gujaratiQuestion": "સ્ટેનલેસ સ્ટીલ વિશે નીચેનામાંથી કયું વિધાન ખોટું (INCORRECT) છે?",
+    "options": [
+      "Stainless steels are a type of non-ferrous alloy (સ્ટેનલેસ સ્ટીલ નોન-ફેરસ એલોયનો પ્રકાર છે)",
+      "Stainless steels are a type of alloy steel (સ્ટેનલેસ સ્ટીલ એલોય સ્ટીલનો પ્રકાર છે)",
+      "Stainless steels are corrosion resistant (સ્ટેનલેસ સ્ટીલ કાટ પ્રતિરોધક છે)",
+      "Stainless steels contain chromium (સ્ટેનલેસ સ્ટીલમાં ક્રોમિયમ હોય છે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Stainless steel is an iron-based (ferrous) alloy steel containing chromium; it is NOT non-ferrous.\n\nસ્ટેનલેસ સ્ટીલ લોખંડ આધારિત (ફેરસ) એલોય છે, નોન-ફેરસ નથી; તેથી વિકલ્પ A ખોટું છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025246,
+    "subject": "Engineering Materials",
+    "subTopic": "Metallurgical Heat Treatment & Transformations",
+    "question": "Which of the following is NOT a standard type of nitriding surface hardening process?",
+    "gujaratiQuestion": "નીચેનામાંથી કયો નાઇટ્રાઇડિંગ (Nitriding) સરફેસ હાર્ડનિંગ પ્રક્રિયાનો પ્રમાણભૂત પ્રકાર નથી?",
+    "options": [
+      "Vacuum nitriding",
+      "Gas nitriding (ગેસ નાઇટ્રાઇડિંગ)",
+      "Liquid (salt-bath) nitriding (લિક્વિડ નાઇટ્રાઇડિંગ)",
+      "Plasma (ion) nitriding (પ્લાઝ્મા (આયન) નાઇટ્રાઇડિંગ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "The three standard nitriding processes are gas nitriding, liquid (salt bath) nitriding, and plasma (ion) nitriding.\n\nનાઇટ્રાઇડિંગના ત્રણ મુખ્ય પ્રકારો ગેસ, લિક્વિડ અને પ્લાઝ્મા નાઇટ્રાઇડિંગ છે; વેક્યુમ નાઇટ્રાઇડિંગ તેમાં આવતું નથી.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025247,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "Which of the following elements is NOT a primary alloying element in stainless steel?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું તત્વ સ્ટેનલેસ સ્ટીલનું મુખ્ય એલોયિંગ તત્વ નથી?",
+    "options": [
+      "Chromium (ક્રોમિયમ)",
+      "Nickel (નિકલ)",
+      "Carbon (કાર્બન)",
+      "Lead"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Stainless steel primarily alloys iron with chromium, nickel, and carbon; lead is not a primary alloying element.\n\nસ્ટેનલેસ સ્ટીલમાં મુખ્યત્વે ક્રોમિયમ, નિકલ અને કાર્બન હોય છે; લેડ મુખ્ય એલોયિંગ તત્વ નથી.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025248,
+    "subject": "Engineering Materials",
+    "subTopic": "Iron-Carbon Equilibrium Diagram",
+    "question": "What happens to the mechanical properties of mild steel when carbon content is increased?",
+    "gujaratiQuestion": "માઇલ્ડ સ્ટીલમાં કાર્બનનું પ્રમાણ વધારવાથી તેના યાંત્રિક ગુણધર્મો પર શું અસર થાય છે?",
+    "options": [
+      "Strength decreases and ductility increases (મજબૂતાઈ ઘટે અને ડક્ટિલિટી વધે)",
+      "Both strength and ductility increase (મજબૂતાઈ અને ડક્ટિલિટી બંને વધે)",
+      "Strength and hardness increase while ductility decreases (મજબૂતાઈ અને કઠિનતા વધે છે જ્યારે ડક્ટિલિટી ઘટે છે)",
+      "No change in mechanical properties (કોઈ ફેરફાર થતો નથી)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Increasing carbon increases cementite (Fe₃C) content, boosting hardness and tensile strength while lowering ductility.\n\nકાર્બન વધવાથી સિમેન્ટાઇટ વધે છે, જેનાથી મજબૂતાઈ અને કઠિનતા વધે છે અને ડક્ટિલિટી ઘટે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025249,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "Which mechanical test is commonly associated with evaluating malleability of a metal?",
+    "gujaratiQuestion": "ધાતુની મેલિએબિલિટી (Malleability) ચકાસવા માટે સામાન્ય રીતે કયો ટેસ્ટ સંકળાયેલો છે?",
+    "options": [
+      "Tensile test (ટેન્સાઇલ ટેસ્ટ)",
+      "Compression test",
+      "Torsion test (ટોર્શન ટેસ્ટ)",
+      "Creep test (ક્રીપ ટેસ્ટ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Malleability is the ability of a metal to be plastically deformed into thin sheets under compressive loads (hammering/rolling), whereas ductility is under tensile loads.\n\nમેલિએબિલિટી એ કોમ્પ્રેસિવ ભાર હેઠળ ધાતુના પાતળા પતરા બનવાનો ગુણધર્મ છે, તેથી તે કોમ્પ્રેશન ટેસ્ટ સાથે સંકળાયેલી છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025250,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "Which microstructural factor primarily influences the toughness of a metal?",
+    "gujaratiQuestion": "કયું માઇક્રોસ્ટ્રક્ચરલ પરિબળ મુખ્યત્વે ધાતુની ટફનેસ (Toughness) ને પ્રભાવિત કરે છે?",
+    "options": [
+      "Grain size",
+      "Surface colour (સપાટીનો રંગ)",
+      "Electrical resistance (વિદ્યુત અવરોધ)",
+      "Magnetic pole (ચુંબકીય ધ્રુવ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Finer grain size impedes crack propagation across grain boundaries, significantly increasing both strength and toughness.\n\nસૂક્ષ્મ ગ્રેઇન સાઇઝ (Fine grain size) તિરાડને આગળ વધતી અટકાવે છે, જેનાથી ટફનેસ વધે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 709001,
+    "subject": "Engineering Materials",
+    "subTopic": "Structure & Properties of Engineering Materials",
+    "question": "What is the Atomic Packing Factor (APF) of a Face-Centred Cubic (FCC) crystal structure (such as Copper, Aluminium, Austenite)?",
+    "gujaratiQuestion": "ફેસ-સેન્ટર્ડ ક્યુબિક (FCC) ક્રિસ્ટલ સ્ટ્રક્ચર (જેમ કે કોપર, એલ્યુમિનિયમ, ઓસ્ટેનાઇટ) નું એટોમિક પેકિંગ ફેક્ટર (APF) કેટલું હોય છે?",
+    "options": [
+      "0.52",
+      "0.68",
+      "0.74",
+      "0.85"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "APF values: Simple Cubic = 0.52, BCC = 0.68, FCC = 0.74, HCP = 0.74. FCC has 4 atoms per unit cell.\n\nFCC અને HCP નું APF 0.74 હોય છે (BCC = 0.68, Simple Cubic = 0.52).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 709002,
+    "subject": "Engineering Materials",
+    "subTopic": "Metallurgical Heat Treatment & Transformations",
+    "question": "Which heat treatment process involves heating steel above its upper critical temperature followed by very slow cooling inside the furnace to achieve maximum softness and ductility?",
+    "gujaratiQuestion": "કઈ હીટ ટ્રીટમેન્ટ પ્રક્રિયામાં સ્ટીલને અપર ક્રિટિકલ તાપમાનથી ઉપર ગરમ કરીને ફર્નેસની અંદર જ અત્યંત ધીમે ઠંડું પાડવામાં આવે છે?",
+    "options": [
+      "Full annealing",
+      "Normalising (નોર્મલાઇઝિંગ)",
+      "Quenching (ક્વેન્ચિંગ)",
+      "Case hardening (કેસ હાર્ડનિંગ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Full annealing uses slow furnace cooling to soften steel and relieve stresses; normalising uses air cooling; hardening uses rapid water/oil quenching.\n\nફુલ એનિલિંગમાં ફર્નેસમાં ધીમું કૂલિંગ (નોર્મલાઇઝિંગમાં હવામાં અને હાર્ડનિંગમાં પાણી/તેલમાં ઝડપી કૂલિંગ) થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 709003,
+    "subject": "Engineering Materials",
+    "subTopic": "Young's Modulus & Generalized Hooke's Law",
+    "question": "Generalized Hooke's Law for an isotropic linearly elastic material requires how many independent elastic constants?",
+    "gujaratiQuestion": "આઇસોટ્રોપિક લીનિયરલી ઇલાસ્ટિક મટિરિયલ માટે જનરલાઇઝ્ડ હૂકના નિયમમાં કેટલા સ્વતંત્ર ઇલાસ્ટિક કોન્સ્ટન્ટ્સ (independent elastic constants) જરૂરી છે?",
+    "options": [
+      "1",
+      "2",
+      "9",
+      "21"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "An isotropic material needs only 2 independent elastic constants (e.g., E and ν); orthotropic needs 9; general anisotropic needs 21.\n\nઆઇસોટ્રોપિક મટિરિયલ માટે ફક્ત 2 સ્વતંત્ર ઇલાસ્ટિક કોન્સ્ટન્ટ્સ (E અને ν) જરૂરી છે (ઓર્થોટ્રોપિક = 9, એનિસોટ્રોપિક = 21).",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 709004,
+    "subject": "Engineering Materials",
+    "subTopic": "Hardness Testing (Rockwell, Brinell & Vickers)",
+    "question": "Which hardness test uses a hardened steel or tungsten carbide ball indenter of 10 mm standard diameter?",
+    "gujaratiQuestion": "કયા હાર્ડનેસ ટેસ્ટમાં 10 mm પ્રમાણભૂત વ્યાસના હાર્ડન્ડ સ્ટીલ અથવા ટંગસ્ટન કાર્બાઇડ બોલ ઇન્ડેન્ટરનો ઉપયોગ થાય છે?",
+    "options": [
+      "Brinell hardness test (બ્રિનેલ હાર્ડનેસ ટેસ્ટ (Brinell test))",
+      "Rockwell C test (રોકવેલ C ટેસ્ટ)",
+      "Vickers hardness test (વિકર્સ હાર્ડનેસ ટેસ્ટ)",
+      "Shore scleroscope (શોર સ્ક્લેરોસ્કોપ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Brinell uses a 10 mm steel/WC ball; Rockwell C uses a 120° diamond cone; Vickers uses a 136° diamond square pyramid.\n\nબ્રિનેલ ટેસ્ટમાં 10 mm બોલ ઇન્ડેન્ટર, રોકવેલ C માં ડાયમંડ કોન અને વિકર્સમાં 136° ડાયમંડ પિરામિડ વપરાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 709005,
+    "subject": "Engineering Materials",
+    "subTopic": "Static Failure Theories",
+    "question": "Which static failure theory gives the most accurate prediction of yielding for ductile materials under complex multiaxial stresses?",
+    "gujaratiQuestion": "જટિલ મલ્ટિએક્સિયલ સ્ટ્રેસ હેઠળ ડક્ટાઇલ મટિરિયલના યીલ્ડિંગ માટે કઈ સ્ટેટિક ફેલિયર થીયરી સૌથી ચોક્કસ પરિણામ આપે છે?",
+    "options": [
+      "Maximum principal stress theory (Rankine) (મેક્સિમમ પ્રિન્સિપલ સ્ટ્રેસ થીયરી (રેન્કાઇન))",
+      "Distortion energy theory (Von Mises) (ડિસ્ટોર્શન એનર્જી થીયરી (વોન માઇસિસ))",
+      "Maximum principal strain theory (St. Venant) (મેક્સિમમ પ્રિન્સિપલ સ્ટ્રેઇન થીયરી)",
+      "Mohr-Coulomb theory (મોહર-કુલંબ થીયરી)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Von Mises (Maximum Distortion Energy) theory closely matches experimental yield data for ductile metals; Tresca is slightly more conservative.\n\nડક્ટાઇલ મટિરિયલ માટે વોન માઇસિસ (ડિસ્ટોર્શન એનર્જી) થીયરી સૌથી ચોક્કસ પરિણામ આપે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 709006,
+    "subject": "Engineering Materials",
+    "subTopic": "Maximum Normal Stress, Mohr-Coulomb & Modified Mohr-Coulomb Theories",
+    "question": "Why is the Mohr-Coulomb (or Modified Mohr) theory preferred over Rankine's theory for brittle materials like grey cast iron?",
+    "gujaratiQuestion": "ગ્રે કાસ્ટ આયર્ન જેવા બ્રિટલ મટિરિયલ માટે રેન્કાઇન થીયરી કરતાં મોહર-કુલંબ (અથવા મોડિફાઇડ મોહર) થીયરી કેમ વધુ યોગ્ય છે?",
+    "options": [
+      "Because brittle materials have equal tensile and compressive strengths (કારણ કે બ્રિટલ મટિરિયલમાં ટેન્સાઇલ અને કોમ્પ્રેસિવ સ્ટ્રેન્થ સરખી હોય છે)",
+      "Because it accounts for the unequal ultimate strengths in tension and compression (S_uc >> S_ut) (કારણ કે તે ટેન્શન અને કોમ્પ્રેશનમાં અસમાન અલ્ટીમેટ સ્ટ્રેન્થ (S_uc >> S_ut) ને ધ્યાનમાં લે છે)",
+      "Because it applies only to rubber (કારણ કે તે ફક્ત રબર માટે છે)",
+      "Because it ignores shear stress (કારણ કે તે શીયર સ્ટ્રેસને અવગણે છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Brittle materials like cast iron are much stronger in compression than in tension; Coulomb-Mohr and Modified Mohr theories incorporate both S_ut and S_uc.\n\nકાસ્ટ આયર્નમાં કોમ્પ્રેસિવ સ્ટ્રેન્થ ટેન્સાઇલ કરતાં ઘણી વધુ હોય છે, જેને મોહર-કુલંબ થીયરી ધ્યાનમાં લે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 709007,
+    "subject": "Engineering Materials",
+    "subTopic": "Introduction to Non-Destructive Testing (NDT)",
+    "question": "Which Non-Destructive Testing (NDT) method is suitable ONLY for ferromagnetic materials (like carbon steel and cast iron) to detect surface and near-surface cracks?",
+    "gujaratiQuestion": "સપાટી અને સપાટીની નજીકની તિરાડો શોધવા માટે કઈ NDT પદ્ધતિ ફક્ત ફેરોમેગ્નેટિક મટિરિયલ (જેમ કે સ્ટીલ) માટે જ યોગ્ય છે?",
+    "options": [
+      "Liquid penetrant testing (લિક્વિડ પેનિટ્રન્ટ ટેસ્ટિંગ)",
+      "Magnetic particle inspection (MPI) (મેગ્નેટિક પાર્ટિકલ ઇન્સ્પેક્શન (MPI))",
+      "Ultrasonic testing (અલ્ટ્રાસોનિક ટેસ્ટિંગ)",
+      "Radiographic testing (રેડિયોગ્રાફિક ટેસ્ટિંગ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Magnetic Particle Inspection (MPI) uses magnetic flux leakage at cracks to attract iron particles, so it works only on ferromagnetic metals.\n\nમેગ્નેટિક પાર્ટિકલ ઇન્સ્પેક્શન (MPI) ફક્ત ફેરોમેગ્નેટિક ધાતુઓમાં જ વાપરી શકાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 709008,
     "subject": "Engineering Materials",
     "subTopic": "Phase Diagrams & Phase Transformations",
-    "question": "11. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "11. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "On the Iron-Carbon equilibrium diagram, at what carbon percentage and temperature does the eutectoid transformation (Austenite → Pearlite) occur?",
+    "gujaratiQuestion": "આયર્ન-કાર્બન ડાયાગ્રામ પર યુટેક્ટોઇડ રૂપાંતરણ (ઓસ્ટેનાઇટ → પર્લાઇટ) કેટલા ટકા કાર્બન અને તાપમાને થાય છે?",
     "options": [
-      "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Phase Diagrams & Phase Transformations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Phase Diagrams & Phase Transformations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Phase Diagrams & Phase Transformations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "0.8% C at 727 °C (723 °C) (0.8% C અને 727 °C (723 °C))",
+      "4.3% C at 1147 °C (4.3% C અને 1147 °C)",
+      "2.1% C at 1147 °C (2.1% C અને 1147 °C)",
+      "0.18% C at 1495 °C (0.18% C અને 1495 °C)"
     ],
-    "answer": "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Phase Diagrams & Phase Transformations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Eutectoid point: 0.8% C at 727 °C (Austenite → Pearlite). Eutectic point: 4.3% C at 1147 °C (Liquid → Ledeburite).\n\nયુટેક્ટોઇડ પોઇન્ટ 0.8% કાર્બન અને 727 °C તાપમાને (અને યુટેક્ટિક 4.3% C, 1147 °C પર) આવે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200383,
-    "subject": "Engineering Materials",
-    "subTopic": "Phase Diagrams & Phase Transformations",
-    "question": "12. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "12. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Phase Diagrams & Phase Transformations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Phase Diagrams & Phase Transformations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Phase Diagrams & Phase Transformations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Phase Diagrams & Phase Transformations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200384,
-    "subject": "Engineering Materials",
-    "subTopic": "Phase Diagrams & Phase Transformations",
-    "question": "13. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "13. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Phase Diagrams & Phase Transformations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Phase Diagrams & Phase Transformations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Phase Diagrams & Phase Transformations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Phase Diagrams & Phase Transformations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200385,
-    "subject": "Engineering Materials",
-    "subTopic": "Phase Diagrams & Phase Transformations",
-    "question": "14. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "14. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Phase Diagrams & Phase Transformations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Phase Diagrams & Phase Transformations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Phase Diagrams & Phase Transformations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Phase Diagrams & Phase Transformations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200386,
-    "subject": "Engineering Materials",
-    "subTopic": "Phase Diagrams & Phase Transformations",
-    "question": "15. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "15. Phase Diagrams & Phase Transformations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Phase Diagrams & Phase Transformations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Phase Diagrams & Phase Transformations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Phase Diagrams & Phase Transformations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Phase Diagrams & Phase Transformations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Phase Diagrams & Phase Transformations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200387,
+    "id": 709009,
     "subject": "Engineering Materials",
     "subTopic": "Stress-Strain Behaviour of Engineering Materials",
-    "question": "15. Stress-Strain Behaviour of Engineering Materials ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "15. Stress-Strain Behaviour of Engineering Materials ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Why does mild steel exhibit a distinct upper and lower yield point on its engineering stress-strain curve?",
+    "gujaratiQuestion": "માઇલ્ડ સ્ટીલના સ્ટ્રેસ-સ્ટ્રેઇન વક્ર પર સ્પષ્ટ અપર અને લોઅર યીલ્ડ પોઇન્ટ કેમ જોવા મળે છે?",
     "options": [
-      "Stress-Strain Behaviour of Engineering Materials નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Stress-Strain Behaviour of Engineering Materials માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Stress-Strain Behaviour of Engineering Materials નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Stress-Strain Behaviour of Engineering Materials માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Due to high brittleness (ઊંચી બ્રિટલનેસના કારણે)",
+      "Due to pinning and sudden unpinning of dislocations by interstitial carbon/nitrogen atoms (Cottrell atmosphere) (કાર્બન/નાઇટ્રોજન પરમાણુઓ દ્વારા ડિસલોકેશનના પિનિંગ અને અચાનક મુક્ત થવાના (Cottrell atmosphere) કારણે)",
+      "Due to zero Poisson's ratio (શૂન્ય પોઇઝન રેશિયોના કારણે)",
+      "Due to thermal expansion (થર્મલ એક્સપાન્શનના કારણે)"
     ],
-    "answer": "Stress-Strain Behaviour of Engineering Materials નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Stress-Strain Behaviour of Engineering Materials ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Interstitial carbon/nitrogen atoms pin dislocations; extra stress (upper yield) is needed to break them free, after which yielding continues at lower stress (lower yield).\n\nકાર્બન/નાઇટ્રોજન પરમાણુઓ ડિસલોકેશનને જકડી રાખે છે, જેનાથી મુક્ત કરવા અપર યીલ્ડ પોઇન્ટ અને ત્યારબાદ લોઅર યીલ્ડ પોઇન્ટ મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200388,
+    "id": 709010,
+    "subject": "Engineering Materials",
+    "subTopic": "Yield Strength, Ductility, Resilience, Toughness & Elastic Recovery",
+    "question": "When a metal is loaded slightly beyond its yield point into the plastic region and then completely unloaded, the elastic strain recovered during unloading is known as:",
+    "gujaratiQuestion": "જ્યારે ધાતુને યીલ્ડ પોઇન્ટથી થોડું આગળ પ્લાસ્ટિક રીજનમાં લોડ કરીને સંપૂર્ણપણે અનલોડ કરવામાં આવે, ત્યારે પાછું મળતું ઇલાસ્ટિક સ્ટ્રેઇન શું કહેવાય છે?",
+    "options": [
+      "Creep (ક્રીપ)",
+      "Elastic recovery (springback) (ઇલાસ્ટિક રિકવરી (Springback))",
+      "Fatigue (ફટીગ)",
+      "Necking (નેકિંગ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Unloading follows a line parallel to the initial elastic slope E, recovering the elastic strain component (springback) while leaving permanent plastic set.\n\nઅનલોડિંગ દરમિયાન ઇલાસ્ટિક સ્ટ્રેઇન પાછું મળે છે તેને ઇલાસ્ટિક રિકવરી (સ્પ્રિંગબેક) કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 709011,
     "subject": "Engineering Materials",
     "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "01. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "01. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "For plain carbon and low-alloy steels, the Ultimate Tensile Strength (UTS in MPa) is approximately related to the Brinell Hardness Number (BHN) by:",
+    "gujaratiQuestion": "પ્લેઇન કાર્બન અને લો-એલોય સ્ટીલ માટે અલ્ટીમેટ ટેન્સાઇલ સ્ટ્રેન્થ (UTS, MPa માં) અને બ્રિનેલ હાર્ડનેસ નંબર (BHN) વચ્ચેનો અંદાજિત સંબંધ કયો છે?",
     "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "UTS ≈ 3.45 × BHN",
+      "UTS ≈ 0.345 × BHN",
+      "UTS ≈ 34.5 × BHN",
+      "UTS ≈ BHN / 3.45"
     ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Empirical relation for steels: UTS (MPa) ≈ 3.45 × BHN (or ~500 × BHN in psi).\n\nસ્ટીલ માટે પ્રમાણભૂત સંબંધ UTS (MPa) ≈ 3.45 × BHN છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200389,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "02. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "02. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200390,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "03. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "03. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200391,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "04. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "04. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200392,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "05. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "05. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200393,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "06. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "06. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200394,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "07. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "07. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200395,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "08. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "08. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200396,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "09. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "09. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200397,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "10. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "10. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200398,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "11. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "11. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200399,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "12. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "12. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200400,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "13. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "gujaratiQuestion": "13. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 13)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200401,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "14. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 14)",
-    "gujaratiQuestion": "14. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 14)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200402,
-    "subject": "Engineering Materials",
-    "subTopic": "Relationship Between Hardness & Material Strength",
-    "question": "15. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 15)",
-    "gujaratiQuestion": "15. Relationship Between Hardness & Material Strength ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 15)",
-    "options": [
-      "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Relationship Between Hardness & Material Strength માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Relationship Between Hardness & Material Strength નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Relationship Between Hardness & Material Strength માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Relationship Between Hardness & Material Strength નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Relationship Between Hardness & Material Strength ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200403,
+    "id": 709012,
     "subject": "Engineering Materials",
     "subTopic": "Ductile & Brittle Failure Mechanisms",
-    "question": "12. Ductile & Brittle Failure Mechanisms ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "12. Ductile & Brittle Failure Mechanisms ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "Under uniaxial tensile loading, a ductile circular bar fails along a plane inclined at approximately _______ to the tensile axis, whereas a brittle bar fails at _______.",
+    "gujaratiQuestion": "ટેન્સાઇલ ભાર હેઠળ ડક્ટાઇલ સળિયો અક્ષ સાથે આશરે _______ ના ખૂણે તૂટે છે, જ્યારે બ્રિટલ સળિયો _______ ના ખૂણે તૂટે છે.",
     "options": [
-      "Ductile & Brittle Failure Mechanisms નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Ductile & Brittle Failure Mechanisms માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Ductile & Brittle Failure Mechanisms નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Ductile & Brittle Failure Mechanisms માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "90° and 45° (90° અને 45°)",
+      "45° (cup-and-cone shear) and 90° (normal cleavage) (45° (શીયર દ્વારા કપ-એન્ડ-કોન) અને 90° (નોર્મલ ફ્રેક્ચર))",
+      "30° and 60° (30° અને 60°)",
+      "0° and 90° (0° અને 90°)"
     ],
-    "answer": "Ductile & Brittle Failure Mechanisms નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Ductile & Brittle Failure Mechanisms ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Ductile metals are weak in shear (maximum shear plane is at 45°), while brittle materials fail by maximum normal tensile stress at 90°.\n\nડક્ટાઇલ ધાતુ શીયરમાં નબળી હોવાથી 45° ના ખૂણે અને બ્રિટલ ધાતુ નોર્મલ સ્ટ્રેસથી 90° ના ખૂણે તૂટે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   },
   {
-    "id": 200404,
-    "subject": "Engineering Materials",
-    "subTopic": "Ductile & Brittle Failure Mechanisms",
-    "question": "13. Ductile & Brittle Failure Mechanisms ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "13. Ductile & Brittle Failure Mechanisms ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Ductile & Brittle Failure Mechanisms નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Ductile & Brittle Failure Mechanisms માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Ductile & Brittle Failure Mechanisms નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Ductile & Brittle Failure Mechanisms માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Ductile & Brittle Failure Mechanisms નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Ductile & Brittle Failure Mechanisms ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200405,
-    "subject": "Engineering Materials",
-    "subTopic": "Ductile & Brittle Failure Mechanisms",
-    "question": "14. Ductile & Brittle Failure Mechanisms ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "14. Ductile & Brittle Failure Mechanisms ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Ductile & Brittle Failure Mechanisms નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Ductile & Brittle Failure Mechanisms માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Ductile & Brittle Failure Mechanisms નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Ductile & Brittle Failure Mechanisms માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Ductile & Brittle Failure Mechanisms નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Ductile & Brittle Failure Mechanisms ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200406,
-    "subject": "Engineering Materials",
-    "subTopic": "Ductile & Brittle Failure Mechanisms",
-    "question": "15. Ductile & Brittle Failure Mechanisms ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "15. Ductile & Brittle Failure Mechanisms ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Ductile & Brittle Failure Mechanisms નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Ductile & Brittle Failure Mechanisms માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Ductile & Brittle Failure Mechanisms નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Ductile & Brittle Failure Mechanisms માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Ductile & Brittle Failure Mechanisms નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Ductile & Brittle Failure Mechanisms ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200407,
+    "id": 709013,
     "subject": "Engineering Materials",
     "subTopic": "Fracture Mechanics",
-    "question": "04. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "04. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "question": "In Linear Elastic Fracture Mechanics (LEFM), the material property that measures resistance to brittle fracture in the presence of a sharp crack is:",
+    "gujaratiQuestion": "લીનિયર ઇલાસ્ટિક ફ્રેક્ચર મિકેનિક્સ (LEFM) માં તીક્ષ્ણ તિરાડની હાજરીમાં બ્રિટલ ફ્રેક્ચર સામેનો પ્રતિકાર માપતો ગુણધર્મ કયો છે?",
     "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Young's modulus (E) (યંગ્સ મોડ્યુલસ (E))",
+      "Plane-strain fracture toughness (K_Ic) (પ્લેન-સ્ટ્રેઇન ફ્રેક્ચર ટફનેસ (K_Ic))",
+      "Endurance limit (S_e) (એન્ડ્યુરન્સ લિમિટ (S_e))",
+      "Poisson's ratio (ν) (પોઇઝન રેશિયો (ν))"
     ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200408,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "05. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "05. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
     ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200409,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "06. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "06. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200410,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "07. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "07. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200411,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "08. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "08. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200412,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "09. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "09. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200413,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "10. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "10. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200414,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "11. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "11. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200415,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "12. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "12. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200416,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "13. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "13. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200417,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "14. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "14. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200418,
-    "subject": "Engineering Materials",
-    "subTopic": "Fracture Mechanics",
-    "question": "15. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "15. Fracture Mechanics ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "options": [
-      "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fracture Mechanics માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fracture Mechanics નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fracture Mechanics માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fracture Mechanics નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fracture Mechanics ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "isMSQ": false,
+    "explanation": "Fracture occurs when stress intensity factor K_I reaches the critical plane-strain fracture toughness K_Ic (unit: MPa√m).\n\nજ્યારે સ્ટ્રેસ ઇન્ટેન્સિટી ફેક્ટર ફ્રેક્ચર ટફનેસ (K_Ic) સુધી પહોંચે ત્યારે તિરાડ ઝડપથી ફેલાઈને ફ્રેક્ચર થાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]

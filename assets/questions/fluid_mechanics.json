@@ -6611,132 +6611,6 @@
     "correctAnswerIndex": 0
   },
   {
-    "id": 200015,
-    "subject": "Fluid Mechanics",
-    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
-    "question": "13. Manometry, Buoyancy & Stability of Floating Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "13. Manometry, Buoyancy & Stability of Floating Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Manometry, Buoyancy & Stability of Floating Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Manometry, Buoyancy & Stability of Floating Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Manometry, Buoyancy & Stability of Floating Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Manometry, Buoyancy & Stability of Floating Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Manometry, Buoyancy & Stability of Floating Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Manometry, Buoyancy & Stability of Floating Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200016,
-    "subject": "Fluid Mechanics",
-    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
-    "question": "14. Manometry, Buoyancy & Stability of Floating Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "14. Manometry, Buoyancy & Stability of Floating Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Manometry, Buoyancy & Stability of Floating Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Manometry, Buoyancy & Stability of Floating Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Manometry, Buoyancy & Stability of Floating Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Manometry, Buoyancy & Stability of Floating Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Manometry, Buoyancy & Stability of Floating Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Manometry, Buoyancy & Stability of Floating Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200017,
-    "subject": "Fluid Mechanics",
-    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
-    "question": "15. Manometry, Buoyancy & Stability of Floating Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "15. Manometry, Buoyancy & Stability of Floating Bodies ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Manometry, Buoyancy & Stability of Floating Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Manometry, Buoyancy & Stability of Floating Bodies માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Manometry, Buoyancy & Stability of Floating Bodies નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Manometry, Buoyancy & Stability of Floating Bodies માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Manometry, Buoyancy & Stability of Floating Bodies નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Manometry, Buoyancy & Stability of Floating Bodies ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200018,
-    "subject": "Fluid Mechanics",
-    "subTopic": "Fluid Acceleration, Continuity & Momentum Equations",
-    "question": "12. Fluid Acceleration, Continuity & Momentum Equations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "12. Fluid Acceleration, Continuity & Momentum Equations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "options": [
-      "Fluid Acceleration, Continuity & Momentum Equations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fluid Acceleration, Continuity & Momentum Equations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fluid Acceleration, Continuity & Momentum Equations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fluid Acceleration, Continuity & Momentum Equations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fluid Acceleration, Continuity & Momentum Equations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fluid Acceleration, Continuity & Momentum Equations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200019,
-    "subject": "Fluid Mechanics",
-    "subTopic": "Fluid Acceleration, Continuity & Momentum Equations",
-    "question": "13. Fluid Acceleration, Continuity & Momentum Equations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "13. Fluid Acceleration, Continuity & Momentum Equations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "options": [
-      "Fluid Acceleration, Continuity & Momentum Equations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fluid Acceleration, Continuity & Momentum Equations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fluid Acceleration, Continuity & Momentum Equations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fluid Acceleration, Continuity & Momentum Equations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fluid Acceleration, Continuity & Momentum Equations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fluid Acceleration, Continuity & Momentum Equations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200020,
-    "subject": "Fluid Mechanics",
-    "subTopic": "Fluid Acceleration, Continuity & Momentum Equations",
-    "question": "14. Fluid Acceleration, Continuity & Momentum Equations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "14. Fluid Acceleration, Continuity & Momentum Equations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "options": [
-      "Fluid Acceleration, Continuity & Momentum Equations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fluid Acceleration, Continuity & Momentum Equations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fluid Acceleration, Continuity & Momentum Equations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fluid Acceleration, Continuity & Momentum Equations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fluid Acceleration, Continuity & Momentum Equations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fluid Acceleration, Continuity & Momentum Equations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
-    "id": 200021,
-    "subject": "Fluid Mechanics",
-    "subTopic": "Fluid Acceleration, Continuity & Momentum Equations",
-    "question": "15. Fluid Acceleration, Continuity & Momentum Equations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "15. Fluid Acceleration, Continuity & Momentum Equations ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "options": [
-      "Fluid Acceleration, Continuity & Momentum Equations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Fluid Acceleration, Continuity & Momentum Equations માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Fluid Acceleration, Continuity & Momentum Equations નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Fluid Acceleration, Continuity & Momentum Equations માં માત્ર તાપમાનનો ફેરફાર થાય છે"
-    ],
-    "answer": "Fluid Acceleration, Continuity & Momentum Equations નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Fluid Acceleration, Continuity & Momentum Equations ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
-  },
-  {
     "id": 200022,
     "subject": "Fluid Mechanics",
     "subTopic": "Control-Volume Analysis of Mass, Momentum & Energy",
@@ -6755,219 +6629,1912 @@
     "correctAnswer": 0
   },
   {
-    "id": 200034,
+    "id": 348009,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "04. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
-    "gujaratiQuestion": "04. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 1)",
+    "subTopic": "Mass Density, Specific Volume & Specific Gravity",
+    "question": "If the density of water is 1000 kg/m³, acceleration due to gravity is 10 m/s², and the pressure head is 3 m at a point in a pipe, what is the gauge pressure in kPa?",
+    "gujaratiQuestion": "જો પાણીની ઘનતા 1000 kg/m³, ગુરુત્વપ્રવેગ 10 m/s² અને પાઇપના એક બિંદુએ પ્રેશર હેડ 3 મીટર હોય, તો દબાણ kPa માં કેટલું હશે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "3 kPa",
+      "30 kPa",
+      "300 kPa",
+      "3000 kPa"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "P = ρ × g × h = 1000 × 10 × 3 = 30,000 Pa = 30 kPa.\n\nP = ρgh = 1000 × 10 × 3 = 30,000 Pa = 30 kPa.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200035,
+    "id": 348010,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "05. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
-    "gujaratiQuestion": "05. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 2)",
+    "subTopic": "Bernoulli Equation & Applications",
+    "question": "Which of the following principles is used to measure the discharge of a fluid through an orifice?",
+    "gujaratiQuestion": "ઓરિફિસમાંથી પ્રવાહીનો ડિસ્ચાર્જ (વહન દર) માપવા માટે નીચેનામાંથી કયા સિદ્ધાંતનો ઉપયોગ થાય છે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Pascal's law (પાસ્કલનો નિયમ)",
+      "Archimedes' principle (આર્કિમિડીઝનો સિદ્ધાંત)",
+      "Bernoulli's equation (બર્નોલીનું સમીકરણ)",
+      "Newton's law of viscosity (ન્યૂટનનો સ્નિગ્ધતાનો નિયમ)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Flow measuring devices like venturimeters, orifice meters, and pitot tubes operate on Bernoulli's equation.\n\nવેન્ચ્યુરીમીટર અને ઓરિફિસ મીટર જેવા ડિસ્ચાર્જ માપવાના સાધનો બર્નોલીના સમીકરણ પર કાર્ય કરે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200036,
+    "id": 348011,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "06. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
-    "gujaratiQuestion": "06. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 3)",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Which of the following represents the Hydraulic Gradient Line (HGL)?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું હાઇડ્રોલિક ગ્રેડિયન્ટ લાઇન (HGL) દર્શાવે છે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Pressure head + Velocity head (પ્રેશર હેડ + વેલોસિટી હેડ)",
+      "Velocity head + Datum head (વેલોસિટી હેડ + ડેટમ હેડ)",
+      "Pressure head + Datum head (પ્રેશર હેડ + ડેટમ હેડ)",
+      "Pressure head + Velocity head + Datum head (પ્રેશર હેડ + વેલોસિટી હેડ + ડેટમ હેડ)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "HGL represents the piezometric head, which is the sum of pressure head (P/ρg) and datum head (Z).\n\nહાઇડ્રોલિક ગ્રેડિયન્ટ લાઇન (HGL) એટલે પિઝોમેટ્રિક હેડ, જે પ્રેશર હેડ (P/ρg) અને ડેટમ હેડ (Z) નો સરવાળો છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200037,
+    "id": 348012,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "07. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
-    "gujaratiQuestion": "07. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 4)",
+    "subTopic": "Bernoulli Equation & Applications",
+    "question": "Bernoulli's equation is applicable to which type of fluid flow?",
+    "gujaratiQuestion": "બર્નોલીનું સમીકરણ કયા પ્રકારના પ્રવાહ માટે લાગુ પડે છે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Steady and incompressible flow (સ્ટેડી અને ઇનકોમ્પ્રેસિબલ (અસંકોચનીય) પ્રવાહ)",
+      "Unsteady and compressible flow (અનસ્ટેડી અને કોમ્પ્રેસિબલ પ્રવાહ)",
+      "Viscous and rotational flow (વિસ્કસ અને રોટેશનલ પ્રવાહ)",
+      "Unsteady and incompressible flow (અનસ્ટેડી અને ઇનકોમ્પ્રેસિબલ પ્રવાહ)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Standard Bernoulli's equation assumes steady, incompressible, non-viscous (inviscid), and irrotational flow along a streamline.\n\nબર્નોલીનું સમીકરણ સ્ટેડી, ઇનકોમ્પ્રેસિબલ, નોન-વિસ્કસ અને ઇરરોટેશનલ પ્રવાહ માટે લાગુ પડે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200038,
+    "id": 348013,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "08. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
-    "gujaratiQuestion": "08. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 5)",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "In a fluid flow, the ratio of inertia force to viscous force is known as:",
+    "gujaratiQuestion": "પ્રવાહીના વહનમાં ઇનર્શિયા ફોર્સ (જડત્વ બળ) અને વિસ્કસ ફોર્સ (સ્નિગ્ધ બળ) ના ગુણોત્તરને શું કહેવામાં આવે છે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Euler's number (યુલર નંબર)",
+      "Froude number (ફ્રાઉડ નંબર)",
+      "Weber number (વેબર નંબર)",
+      "Reynolds number (રેનોલ્ડ્સ નંબર)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Reynolds number (Re) = Inertia Force / Viscous Force = ρVL / μ.\n\nરેનોલ્ડ્સ નંબર (Re) એ ઇનર્શિયા ફોર્સ અને વિસ્કસ ફોર્સનો ગુણોત્તર છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200039,
+    "id": 348014,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "09. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
-    "gujaratiQuestion": "09. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 6)",
+    "subTopic": "Mass Density, Specific Volume & Specific Gravity",
+    "question": "A water jet with a cross-sectional area of 0.001 m² strikes a flat vertical stationary plate normally with a velocity of 20 m/s (density of water = 1000 kg/m³). What is the force exerted by the jet in the direction of flow?",
+    "gujaratiQuestion": "0.001 m² આડછેદનું ક્ષેત્રફળ ધરાવતો પાણીનો જેટ 20 m/s ના વેગથી એક સ્થિર ઊભી સપાટ પ્લેટ પર લંબરૂપે અથડાય છે (પાણીની ઘનતા = 1000 kg/m³). પ્રવાહની દિશામાં જેટ દ્વારા લાગતું બળ કેટલું હશે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "200 N",
+      "300 N",
+      "400 N",
+      "800 N"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Force F = ρ × A × V² = 1000 × 0.001 × (20)² = 1 × 400 = 400 N.\n\nબળ F = ρ A V² = 1000 × 0.001 × 20² = 400 N.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200040,
+    "id": 348015,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "10. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
-    "gujaratiQuestion": "10. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 7)",
+    "subTopic": "Mass Density, Specific Volume & Specific Gravity",
+    "question": "A plane flat body having surface area A is immersed in a liquid of density ρ with its centre of gravity at depth x below the free surface. The total hydrostatic force acting on the body is:",
+    "gujaratiQuestion": "A ક્ષેત્રફળ ધરાવતી સપાટ વસ્તુને ρ ઘનતા ધરાવતા પ્રવાહીમાં ડુબાડવામાં આવે છે અને તેનું ગુરુત્વકેન્દ્ર મુક્ત સપાટીથી x ઊંડાઈએ છે. વસ્તુ પર લાગતું કુલ હાઇડ્રોસ્ટેટિક બળ કેટલું હશે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "ρgA / x",
+      "ρgAx",
+      "ρgx / A",
+      "ρAx / g"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Total hydrostatic force on an immersed plane surface is F = ρgAx (where x is the depth of the centre of gravity from the free surface).\n\nડૂબેલી સપાટ સપાટી પર લાગતું કુલ હાઇડ્રોસ્ટેટિક દબાણ બળ F = ρgAx હોય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200041,
+    "id": 348016,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "11. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
-    "gujaratiQuestion": "11. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 8)",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "The radially inward flow reaction turbine used for a medium head range (60 m to 300 m) is:",
+    "gujaratiQuestion": "મધ્યમ હેડ (60 મીટર થી 300 મીટર) માટે વપરાતું રેડિયલ ઇનવર્ડ ફ્લો રિએક્શન ટર્બાઇન કયું છે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Pelton wheel turbine (પેલ્ટન વ્હીલ ટર્બાઇન)",
+      "Francis turbine (ફ્રાન્સિસ ટર્બાઇન)",
+      "Kaplan turbine (કાપ્લાન ટર્બાઇન)",
+      "Propeller turbine (પ્રોપેલર ટર્બાઇન)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Francis turbine is a radially inward (or mixed) flow reaction turbine suited for medium heads, whereas Pelton is for high head and Kaplan for low head.\n\nફ્રાન્સિસ ટર્બાઇન મધ્યમ હેડ માટે વપરાતું રિએક્શન ટર્બાઇન છે (પેલ્ટન ઊંચા હેડ અને કાપ્લાન નીચા હેડ માટે વપરાય છે).",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200042,
+    "id": 348017,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "12. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
-    "gujaratiQuestion": "12. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 9)",
+    "subTopic": "Bernoulli Equation & Applications",
+    "question": "The coefficient of discharge (Cd) of a venturimeter is defined as:",
+    "gujaratiQuestion": "વેન્ચ્યુરીમીટરનો કોએફિશિયન્ટ ઓફ ડિસ્ચાર્જ (Cd) કેવી રીતે વ્યાખ્યાયિત કરવામાં આવે છે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Ratio of actual velocity to theoretical velocity (વાસ્તવિક વેગ અને સૈદ્ધાંતિક વેગનો ગુણોત્તર)",
+      "Ratio of actual discharge to theoretical discharge (વાસ્તવિક ડિસ્ચાર્જ અને સૈદ્ધાંતિક ડિસ્ચાર્જનો ગુણોત્તર)",
+      "Ratio of theoretical discharge to actual discharge (સૈદ્ધાંતિક ડિસ્ચાર્જ અને વાસ્તવિક ડિસ્ચાર્જનો ગુણોત્તર)",
+      "Ratio of area at vena contracta to area of pipe (વેના કોન્ટ્રાક્ટાના ક્ષેત્રફળ અને પાઇપના ક્ષેત્રફળનો ગુણોત્તર)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Coefficient of discharge Cd = Q_actual / Q_theoretical.\n\nકોએફિશિયન્ટ ઓફ ડિસ્ચાર્જ Cd = વાસ્તવિક ડિસ્ચાર્જ / સૈદ્ધાંતિક ડિસ્ચાર્જ.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200043,
+    "id": 348018,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "13. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
-    "gujaratiQuestion": "13. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 10)",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "A Bourdon pressure gauge is used to measure:",
+    "gujaratiQuestion": "બોર્ડન પ્રેશર ગેજ (Bourdon pressure gauge) નો ઉપયોગ શું માપવા માટે થાય છે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Atmospheric pressure (વાતાવરણીય દબાણ)",
+      "Absolute pressure (એબ્સોલ્યુટ દબાણ)",
+      "Gauge pressure",
+      "Velocity head (વેલોસિટી હેડ)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "A Bourdon tube pressure gauge measures gauge pressure, i.e., pressure relative to local atmospheric pressure.\n\nબોર્ડન પ્રેશર ગેજ વાતાવરણીય દબાણની સાપેક્ષે ગેજ દબાણ (Gauge pressure) માપવા માટે વપરાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200044,
+    "id": 348019,
     "subject": "Fluid Mechanics",
-    "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "14. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
-    "gujaratiQuestion": "14. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 11)",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "Which of the following compressors is an intermittent flow type positive displacement compressor?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું કોમ્પ્રેસર ઇન્ટરમિટન્ટ ફ્લો ટાઇપ પોઝિટિવ ડિસ્પ્લેસમેન્ટ કોમ્પ્રેસર છે?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "Reciprocating compressor (રેસીપ્રોકેટિંગ કોમ્પ્રેસર)",
+      "Centrifugal compressor (સેન્ટ્રીફ્યુગલ કોમ્પ્રેસર)",
+      "Axial flow compressor (એક્સિયલ ફ્લો કોમ્પ્રેસર)",
+      "Radial flow compressor (રેડિયલ ફ્લો કોમ્પ્રેસર)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Reciprocating compressors trap air in a cylinder and reduce its volume intermittently, classifying them as intermittent positive displacement compressors.\n\nરેસીપ્રોકેટિંગ કોમ્પ્રેસરમાં પિસ્ટન-સિલિન્ડર દ્વારા હવાનું કદ ઘટાડીને દબાણ વધારવામાં આવે છે, તેથી તે પોઝિટિવ ડિસ્પ્લેસમેન્ટ કોમ્પ્રેસર છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
   },
   {
-    "id": 200045,
+    "id": 348020,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Units, Dimensions & Fluid Properties",
+    "question": "Which of the following is NOT a function/application of compressed air?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું કોમ્પ્રેસ્ડ એર (દબાયેલી હવા) નું કાર્ય/ઉપયોગ નથી?",
+    "options": [
+      "Compressed air is used in vehicle tyres (વાહનોના ટાયરમાં ઉપયોગ)",
+      "Compressed air is used in gas turbines and propulsion units (ગેસ ટર્બાઇન અને પ્રોપલ્શન યુનિટમાં ઉપયોગ)",
+      "Compressed air is used to power hydraulic presses (હાઇડ્રોલિક પ્રેસ ચલાવવા માટે ઉપયોગ)",
+      "Compressed air is used in pneumatic tools (ન્યુમેટિક ટૂલ્સમાં ઉપયોગ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Hydraulic presses use incompressible liquids (hydraulic oil/water), not compressed air.\n\nહાઇડ્રોલિક પ્રેસમાં હવાને બદલે પ્રવાહી (હાઇડ્રોલિક ઓઇલ) નો ઉપયોગ થાય છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348021,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Units, Dimensions & Fluid Properties",
+    "question": "The compressor that has rows of rotor and stator blades and in which air flows parallel to the axis of rotation is called:",
+    "gujaratiQuestion": "જે કોમ્પ્રેસરમાં રોટર અને સ્ટેટર બ્લેડની હરોળ હોય છે અને હવા પરિભ્રમણની અક્ષને સમાંતર વહે છે તેને શું કહેવાય?",
+    "options": [
+      "Centrifugal compressor (સેન્ટ્રીફ્યુગલ કોમ્પ્રેસર)",
+      "Reciprocating compressor (રેસીપ્રોકેટિંગ કોમ્પ્રેસર)",
+      "Rotary vane compressor (રોટરી વેન કોમ્પ્રેસર)",
+      "Axial flow compressor (એક્સિયલ ફ્લો કોમ્પ્રેસર)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "In an axial flow compressor, air flows parallel to the shaft's axis of rotation through alternating rows of rotor and stator blades.\n\nએક્સિયલ ફ્લો કોમ્પ્રેસરમાં હવાનો પ્રવાહ શાફ્ટની પરિભ્રમણ અક્ષને સમાંતર રહે છે.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 348022,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Find the pressure ratio of a compressor if the suction pressure is 100 kPa and the delivery pressure is 800 kPa.",
+    "gujaratiQuestion": "જો કોમ્પ્રેસરનું સક્શન દબાણ 100 kPa અને ડિલિવરી દબાણ 800 kPa હોય, તો તેનો પ્રેશર રેશિયો શોધો.",
+    "options": [
+      "4",
+      "8",
+      "10",
+      "0.125"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Pressure ratio r_p = Delivery pressure / Suction pressure = 800 / 100 = 8.\n\nપ્રેશર રેશિયો = ડિલિવરી દબાણ / સક્શન દબાણ = 800 / 100 = 8.",
+    "examSource": "GSSSB AAE Mechanical 2025 (Advt 348/2025-26)",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026035,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Bernoulli Equation & Applications",
+    "question": "The standard Bernoulli's equation (with a single constant throughout the flow field) CANNOT be applied between:",
+    "gujaratiQuestion": "પ્રમાણભૂત બર્નોલીનું સમીકરણ (સમગ્ર પ્રવાહમાં એક જ અચળાંક સાથે) કયા બે બિંદુઓ વચ્ચે લાગુ પાડી શકાતું નથી?",
+    "options": [
+      "Any two points along a streamline in steady, inviscid, incompressible flow (સ્ટેડી, ઇન્વિસિડ, ઇનકોમ્પ્રેસિબલ પ્રવાહમાં એક જ સ્ટ્રીમલાઇન પરના કોઈપણ બે બિંદુઓ વચ્ચે)",
+      "Any two arbitrary points in a steady, inviscid, incompressible, irrotational flow (સ્ટેડી, ઇન્વિસિડ, ઇનકોમ્પ્રેસિબલ, ઇરરોટેશનલ પ્રવાહમાં કોઈપણ બે બિંદુઓ વચ્ચે)",
+      "Any two arbitrary points in a rotational flow (રોટેશનલ પ્રવાહમાં કોઈપણ બે અલગ-અલગ બિંદુઓ વચ્ચે)",
+      "Two points in a horizontal frictionless venturimeter (સમક્ષિતિજ ઘર્ષણરહિત વેન્ચ્યુરીમીટરના બે બિંદુઓ વચ્ચે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "In a rotational flow, the Bernoulli constant varies from streamline to streamline, so it cannot be applied between two arbitrary points not on the same streamline.\n\nરોટેશનલ પ્રવાહમાં દરેક સ્ટ્રીમલાઇન માટે બર્નોલી અચળાંક અલગ હોય છે, તેથી કોઈપણ બે બિંદુઓ વચ્ચે લાગુ પાડી શકાતું નથી.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026036,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Mass Density, Specific Volume & Specific Gravity",
+    "question": "If the pressure of water increases by 100 N/cm² and its density increases by 0.1%, what is the bulk modulus of elasticity of water?",
+    "gujaratiQuestion": "જો પાણીના દબાણમાં 100 N/cm² નો વધારો થવાથી તેની ઘનતામાં 0.1% નો વધારો થાય, તો પાણીનો બલ્ક મોડ્યુલસ (Bulk modulus) કેટલો હશે?",
+    "options": [
+      "0.1 GPa",
+      "1 GPa",
+      "10 GPa",
+      "100 GPa"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "ΔP = 100 N/cm² = 10⁶ Pa. Δρ/ρ = 0.1% = 0.001. Bulk modulus K = ΔP / (Δρ/ρ) = 10⁶ / 10⁻³ = 10⁹ Pa = 1 GPa.\n\nK = ΔP / (Δρ/ρ) = 10⁶ / 0.001 = 10⁹ Pa = 1 GPa.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026037,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Mass Density, Specific Volume & Specific Gravity",
+    "question": "If 2 litres of an oil weighs 16 N (density of water = 998 kg/m³, g = 9.81 m/s²), what is the specific gravity of the oil?",
+    "gujaratiQuestion": "જો 2 લિટર તેલનું વજન 16 N હોય (પાણીની ઘનતા = 998 kg/m³), તો તેલની સ્પેસિફિક ગ્રેવિટી કેટલી હશે?",
+    "options": [
+      "0.750",
+      "0.816",
+      "0.885",
+      "0.920"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "ρ_oil = (W / g) / V = (16 / 9.81) / 0.002 = 815.5 kg/m³. SG = 815.5 / 998 ≈ 0.817 (closest option 0.816).\n\nતેલની ઘનતા = (16/9.81)/0.002 = 815.5 kg/m³. સ્પેસિફિક ગ્રેવિટી = 815.5 / 998 ≈ 0.816.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026038,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "For a floating body, stable equilibrium is achieved when:",
+    "gujaratiQuestion": "તરતા પદાર્થ (floating body) માટે સ્થિર સંતુલન (stable equilibrium) ક્યારે મળે છે?",
+    "options": [
+      "Metacentre (M) is above the Centre of Gravity (G) (મેટાસેન્ટર (M) ગુરુત્વકેન્દ્ર (G) ની ઉપર હોય ત્યારે)",
+      "Metacentre (M) is below the Centre of Gravity (G) (મેટાસેન્ટર (M) ગુરુત્વકેન્દ્ર (G) ની નીચે હોય ત્યારે)",
+      "Metacentre (M) coincides with the Centre of Gravity (G) (મેટાસેન્ટર (M) અને ગુરુત્વકેન્દ્ર (G) એક જ બિંદુએ હોય ત્યારે)",
+      "Centre of Buoyancy is above the water surface (ઉત્પ્લાવકતા કેન્દ્ર પાણીની સપાટીની ઉપર હોય ત્યારે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A floating body is stable when M is above G (positive metacentric height GM > 0), unstable when M is below G, and neutral when M coincides with G.\n\nતરતા પદાર્થમાં જ્યારે મેટાસેન્ટર M ગુરુત્વકેન્દ્ર G ની ઉપર હોય ત્યારે પદાર્થ સ્થિર સંતુલનમાં રહે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026039,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Bernoulli Equation & Applications",
+    "question": "Which of the following flow-measuring instrument pairings is CORRECT?\n1. Pitot tube — Velocity in pipe or channel\n2. Rotameter — Vertical upward flow in a pipe\n3. Weir — Flow in an open channel\n4. Orifice meter — Pipe flow discharge",
+    "gujaratiQuestion": "નીચેનામાંથી ફ્લો માપવાના સાધનોની કઈ જોડીઓ સાચી છે?\n1. પિટોટ ટ્યુબ — પાઇપ કે ચેનલમાં વેગ\n2. રોટામીટર — પાઇપમાં ઊભો ઉપર તરફનો પ્રવાહ\n3. વિયર (Weir) — ઓપન ચેનલમાં પ્રવાહ\n4. ઓરિફિસ મીટર — પાઇપમાં ડિસ્ચાર્જ",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1, 3 and 4 only (ફક્ત 1, 3 અને 4)",
+      "1, 2, 3 and 4 (1, 2, 3 અને 4 ચારેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "All four pairings accurately match each instrument to its primary flow-measurement application.\n\nચારેય સાધનો તેમના મુખ્ય ઉપયોગ સાથે સાચી રીતે જોડાયેલા છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026040,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Bernoulli Equation & Applications",
+    "question": "Water flows vertically downward from a tap of 20 mm diameter at a uniform velocity of 2 m/s. Neglecting friction and surface tension, what is the approximate diameter of the water stream 0.5 m below the tap opening?",
+    "gujaratiQuestion": "20 mm વ્યાસના નળમાંથી પાણી 2 m/s ના વેગથી સીધું નીચે પડે છે. નળથી 0.5 મીટર નીચે પાણીના પ્રવાહનો વ્યાસ આશરે કેટલો હશે?",
+    "options": [
+      "10 mm",
+      "15 mm",
+      "18 mm",
+      "20 mm"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By Bernoulli's equation, V₂ = √(V₁² + 2gh) = √(4 + 2×9.81×0.5) = √13.81 ≈ 3.716 m/s. By continuity, d₂ = d₁√(V₁/V₂) = 20 × √(2/3.716) ≈ 14.67 mm ≈ 15 mm.\n\nબર્નોલી સમીકરણથી V₂ ≈ 3.72 m/s. કન્ટિન્યુટી સમીકરણથી d₂ = 20√(2/3.72) ≈ 14.7 mm ≈ 15 mm.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026041,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "For fully developed laminar flow through a circular pipe at a fixed average velocity, the pressure drop per unit length (ΔP/L) is inversely proportional to:",
+    "gujaratiQuestion": "અચળ સરેરાશ વેગ સાથે ગોળાકાર પાઇપમાં લેમિનાર પ્રવાહ માટે એકમ લંબાઈ દીઠ દબાણ ઘટાડો (ΔP/L) શાના વ્યસ્ત પ્રમાણમાં હોય છે?",
+    "options": [
+      "Diameter (d) (વ્યાસ (d))",
+      "Cross-sectional area (A ∝ d²) (આડછેદનું ક્ષેત્રફળ (A ∝ d²))",
+      "Cube of diameter (d³) (વ્યાસનો ઘન (d³))",
+      "Fourth power of diameter (d⁴) (વ્યાસની ચાર ઘાત (d⁴))"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By Hagen-Poiseuille equation, ΔP/L = 32μV / d², which for fixed velocity V is inversely proportional to d² (cross-sectional area A).\n\nહેગન-પોઇઝ્યુઇલી સમીકરણ ΔP/L = 32μV / d² મુજબ અચળ વેગ માટે તે d² (આડછેદના ક્ષેત્રફળ) ના વ્યસ્ત પ્રમાણમાં છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026042,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "For laminar flow in a circular pipe carrying a constant discharge (Q), the head loss due to friction is inversely proportional to:",
+    "gujaratiQuestion": "અચળ ડિસ્ચાર્જ (Q) સાથે ગોળાકાર પાઇપમાં લેમિનાર પ્રવાહ માટે ઘર્ષણના કારણે થતો હેડ લોસ શાના વ્યસ્ત પ્રમાણમાં હોય છે?",
+    "options": [
+      "d²",
+      "d³",
+      "d⁴",
+      "d⁵"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "For laminar flow, h_f = 128μQL / (πρgd⁴), so for constant Q, h_f ∝ 1/d⁴.\n\nલેમિનાર પ્રવાહમાં h_f = 128μQL / (πρgd⁴) હોવાથી અચળ Q માટે હેડ લોસ d⁴ ના વ્યસ્ત પ્રમાણમાં હોય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026043,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Units, Dimensions & Fluid Properties",
+    "question": "Which of the following is used specifically to measure the flow of water in an open channel?",
+    "gujaratiQuestion": "ઓપન ચેનલમાં પાણીનો પ્રવાહ માપવા માટે નીચેનામાંથી શેનો ઉપયોગ થાય છે?",
+    "options": [
+      "Venturimeter (વેન્ચ્યુરીમીટર)",
+      "Orifice meter (ઓરિફિસ મીટર)",
+      "Rotameter (રોટામીટર)",
+      "Weir"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Weirs and notches are standard devices used for measuring discharge in open channels.\n\nઓપન ચેનલમાં પાણીનો પ્રવાહ માપવા માટે વિયર (Weir) અને નોચનો ઉપયોગ થાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026044,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "Which equation is used for finding the major (friction) head loss in a pipe?",
+    "gujaratiQuestion": "પાઇપમાં ઘર્ષણના કારણે થતો મુખ્ય હેડ લોસ (major head loss) શોધવા માટે કયું સમીકરણ વપરાય છે?",
+    "options": [
+      "Darcy-Weisbach equation",
+      "Euler's equation (યુલરનું સમીકરણ)",
+      "Continuity equation (કન્ટિન્યુટી સમીકરણ)",
+      "Laplace equation (લાપ્લાસ સમીકરણ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Major head loss due to friction in pipes is given by the Darcy-Weisbach equation: h_f = 4fLV² / (2gd).\n\nપાઇપમાં મુખ્ય હેડ લોસ શોધવા માટે ડાર્સી-વાઇસબાક સમીકરણ (h_f = 4fLV²/2gd) વપરાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026045,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "The head loss in a pipe of a certain length carrying a flow rate Q is h. If the pipe diameter is doubled and the flow rate is also doubled (keeping length and friction factor same), the new head loss will be:",
+    "gujaratiQuestion": "ચોક્કસ લંબાઈની પાઇપમાં Q ફ્લો રેટ માટે હેડ લોસ h છે. જો પાઇપનો વ્યાસ બમણો અને ફ્લો રેટ પણ બમણો કરવામાં આવે, તો નવો હેડ લોસ કેટલો થશે?",
+    "options": [
+      "h / 2",
+      "h / 4",
+      "h / 8",
+      "h / 16"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Since h_f = fLQ² / (12.1 d⁵) ∝ Q² / d⁵, doubling both Q and d gives h₂ / h₁ = 2² / 2⁵ = 4 / 32 = 1/8 → h₂ = h/8.\n\nh_f ∝ Q² / d⁵ હોવાથી Q અને d બંને બમણા કરતાં h₂ = (2²/2⁵)h = h/8 થાય છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026046,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "With tuberculation of a pipe, the roughness of the pipe _______ and the carrying capacity of the pipe _______.",
+    "gujaratiQuestion": "પાઇપમાં ટ્યુબરક્યુલેશન (tuberculation) થવાથી પાઇપની ખરબચડાપણું (roughness) _______ છે અને પાઇપની વહન ક્ષમતા _______ છે.",
+    "options": [
+      "increases, increases (વધે, વધે)",
+      "increases, decreases (વધે, ઘટે)",
+      "decreases, increases (ઘટે, વધે)",
+      "decreases, decreases (ઘટે, ઘટે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Tuberculation (corrosion/deposit buildup inside pipes) increases surface roughness and friction losses, thereby reducing the discharge carrying capacity.\n\nપાઇપની અંદર ક્ષાર કે કાટ જામવાથી (tuberculation) ખરબચડાપણું વધે છે અને વહન ક્ષમતા ઘટે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026047,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "In a hydroelectric power plant, the available head is 24.5 m, turbine runs at 4 rps (240 rpm), and develops approximately 2400 kW power at 90% overall efficiency. Which turbine is most suitable?",
+    "gujaratiQuestion": "એક હાઇડ્રોઇલેક્ટ્રિક પાવર પ્લાન્ટમાં ઉપલબ્ધ હેડ 24.5 m છે, ટર્બાઇન 4 rps (240 rpm) પર ચાલે છે અને 90% કાર્યક્ષમતાએ આશરે 2400 kW પાવર ઉત્પન્ન કરે છે. કયું ટર્બાઇન સૌથી યોગ્ય છે?",
+    "options": [
+      "Pelton wheel (પેલ્ટન વ્હીલ)",
+      "Francis turbine (ફ્રાન્સિસ ટર્બાઇન)",
+      "Kaplan turbine (કાપ્લાન ટર્બાઇન)",
+      "Propeller turbine (પ્રોપેલર ટર્બાઇન)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Specific speed N_s = N√P / H^(5/4) = 240 × √2400 / (24.5)^1.25 ≈ 203, which falls squarely in the Francis turbine range (60 to 300).\n\nસ્પેસિફિક સ્પીડ N_s ≈ 203 આવે છે, જે ફ્રાન્સિસ ટર્બાઇનની રેન્જ (60 થી 300) માં આવે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026048,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "An inward-flow reaction turbine has an outer diameter of 1 m and runs at 600 rpm. The normal (flow) component of absolute velocity at inlet is 10 m/s and the guide vane angle is 15°. What is the inlet vane angle of the runner?",
+    "gujaratiQuestion": "1 મીટર બાહ્ય વ્યાસ ધરાવતું ઇનવર્ડ-ફ્લો રિએક્શન ટર્બાઇન 600 rpm પર ફરે છે. ઇનલેટ પર ફ્લો વેલોસિટી 10 m/s અને ગાઇડ વેન એંગલ 15° છે, તો રનરનો ઇનલેટ વેન એંગલ કેટલો હશે?",
+    "options": [
+      "30.5°",
+      "45.0°",
+      "59.54°",
+      "75.0°"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "u₁ = πDN/60 = 10π ≈ 31.42 m/s. V_w1 = V_f1 / tan 15° = 10 / 0.2679 ≈ 37.32 m/s. tan θ = V_f1 / (V_w1 − u₁) = 10 / (37.32 − 31.42) = 1.695 → θ ≈ 59.5°.\n\nu₁ = 31.42 m/s, V_w1 = 10/tan15° = 37.32 m/s. tan θ = 10/(37.32 − 31.42) → θ ≈ 59.54°.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026049,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "A hydraulic press works on the principle of:",
+    "gujaratiQuestion": "હાઇડ્રોલિક પ્રેસ કયા સિદ્ધાંત પર કાર્ય કરે છે?",
+    "options": [
+      "Bernoulli's theorem (બર્નોલીનો સિદ્ધાંત)",
+      "Pascal's law (પાસ્કલનો નિયમ)",
+      "Archimedes' principle (આર્કિમિડીઝનો સિદ્ધાંત)",
+      "Newton's law of viscosity (ન્યૂટનનો સ્નિગ્ધતાનો નિયમ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Pascal's law states that pressure applied to an enclosed incompressible fluid is transmitted equally in all directions, enabling force multiplication in a hydraulic press.\n\nહાઇડ્રોલિક પ્રેસ પાસ્કલના નિયમ પર કાર્ય કરે છે.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026050,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "Consider the following statements about a hydraulic torque converter:\n1. A torque converter is a modified form of a fluid coupling.\n2. A reciprocating pump is used inside a torque converter.\nWhich statement is correct?",
+    "gujaratiQuestion": "હાઇડ્રોલિક ટોર્ક કન્વર્ટર વિશે નીચેના વિધાનો તપાસો:\n1. ટોર્ક કન્વર્ટર એ ફ્લુઇડ કપલિંગનું સુધારેલું સ્વરૂપ છે.\n2. ટોર્ક કન્વર્ટરમાં રેસીપ્રોકેટિંગ પંપનો ઉપયોગ થાય છે.\nકયું વિધાન સાચું છે?",
+    "options": [
+      "1 only (ફક્ત 1)",
+      "2 only (ફક્ત 2)",
+      "Both 1 and 2 (1 અને 2 બંને)",
+      "Neither 1 nor 2 (એકપણ નહીં)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A torque converter is a modified fluid coupling with an added stationary stator/guide vanes, and it uses a centrifugal impeller (not a reciprocating pump).\n\nટોર્ક કન્વર્ટર ફ્લુઇડ કપલિંગનું સુધારેલું સ્વરૂપ છે અને તેમાં સેન્ટ્રીફ્યુગલ ઇમ્પેલર વપરાય છે (રેસીપ્રોકેટિંગ પંપ નહીં).",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2026051,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "A hydraulic turbine develops 10 MW under a head of 25 m at 135 rpm. What are its specific speed and its normal speed under a reduced head of 20 m?",
+    "gujaratiQuestion": "એક હાઇડ્રોલિક ટર્બાઇન 25 m હેડ હેઠળ 135 rpm પર 10 MW પાવર ઉત્પન્ન કરે છે. તેની સ્પેસિફિક સ્પીડ અને 20 m હેડ પર તેની નોર્મલ સ્પીડ કેટલી હશે?",
+    "options": [
+      "241.5 and 120.7 rpm (241.5 અને 120.7 rpm)",
+      "185.0 and 120.7 rpm (185.0 અને 120.7 rpm)",
+      "241.5 and 108.0 rpm (241.5 અને 108.0 rpm)",
+      "310.2 and 120.7 rpm (310.2 અને 120.7 rpm)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "N_s = 135 × √10000 / (25)^1.25 = 13500 / 55.90 ≈ 241.5. Since N ∝ √H, N₂ = 135 × √(20/25) = 135 × 0.8944 ≈ 120.7 rpm.\n\nN_s = 135√10000 / 25^(5/4) ≈ 241.5 અને N₂ = 135√(20/25) ≈ 120.7 rpm.",
+    "examSource": "GPSC AE / DEE Mechanical Official Paper / GPSC AE / DEE Mechanical Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024201,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "Which of the following turbine classifications is correctly matched?",
+    "gujaratiQuestion": "નીચેનામાંથી ટર્બાઇનનું કયું વર્ગીકરણ સાચી રીતે જોડાયેલું છે?",
+    "options": [
+      "Reaction turbine — Pelton wheel (રિએક્શન ટર્બાઇન — પેલ્ટન વ્હીલ)",
+      "Mixed flow turbine — Modern Francis turbine (મિક્સ્ડ ફ્લો ટર્બાઇન — મોડર્ન ફ્રાન્સિસ ટર્બાઇન)",
+      "Impulse turbine — Kaplan turbine (ઇમ્પલ્સ ટર્બાઇન — કાપ્લાન ટર્બાઇન)",
+      "Axial flow turbine — Pelton wheel (એક્સિયલ ફ્લો ટર્બાઇન — પેલ્ટન વ્હીલ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Modern Francis turbine is a mixed-flow reaction turbine (water enters radially and leaves axially). Pelton is a tangential-flow impulse turbine and Kaplan is an axial-flow reaction turbine.\n\nમોડર્ન ફ્રાન્સિસ ટર્બાઇન મિક્સ્ડ-ફ્લો રિએક્શન ટર્બાઇન છે. પેલ્ટન ઇમ્પલ્સ ટર્બાઇન અને કાપ્લાન એક્સિયલ ફ્લો રિએક્શન ટર્બાઇન છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024203,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "Which of the following compressor types is correctly matched with its feature?\n1. Screw compressor — Rotary type\n2. Hermetically sealed compressor — Motor and compressor on same shaft in a welded shell\n3. Reciprocating compressor — Piston-cylinder assembly for high pressure",
+    "gujaratiQuestion": "નીચેનામાંથી કોમ્પ્રેસરના પ્રકાર અને તેની લાક્ષણિકતાની કઈ જોડીઓ સાચી છે?\n1. સ્ક્રુ કોમ્પ્રેસર — રોટરી પ્રકાર\n2. હર્મેટિકલી સીલ્ડ કોમ્પ્રેસર — એક જ શાફ્ટ પર મોટર અને કોમ્પ્રેસર વેલ્ડેડ શેલમાં\n3. રેસીપ્રોકેટિંગ કોમ્પ્રેસર — ઊંચા દબાણ માટે પિસ્ટન-સિલિન્ડર એસેમ્બલી",
+    "options": [
+      "1 and 2 only (ફક્ત 1 અને 2)",
+      "2 and 3 only (ફક્ત 2 અને 3)",
+      "1 and 3 only (ફક્ત 1 અને 3)",
+      "1, 2 and 3 (1, 2 અને 3 ત્રણેય)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "All three compressor descriptions are accurate.\n\nત્રણેય કોમ્પ્રેસરની લાક્ષણિકતાઓ સાચી રીતે જોડાયેલી છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024204,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Bernoulli Equation & Applications",
+    "question": "Which of the following is NOT a standard classification of an orifice?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું ઓરિફિસ (Orifice) નું પ્રમાણભૂત વર્ગીકરણ નથી?",
+    "options": [
+      "Submerged orifice (સબમર્જ્ડ ઓરિફિસ)",
+      "Drowned orifice (ડ્રાઉન્ડ ઓરિફિસ)",
+      "Blocked orifice",
+      "Free discharging orifice (ફ્રી ડિસ્ચાર્જિંગ ઓરિફિસ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Orifices are classified as free discharging, submerged/drowned, sharp-edged, bell-mouthed, etc. There is no classification called 'blocked orifice'.\n\nઓરિફિસના પ્રકારોમાં ફ્રી ડિસ્ચાર્જિંગ અને સબમર્જ્ડ/ડ્રાઉન્ડ આવે છે; 'બ્લોક્ડ ઓરિફિસ' નામનો કોઈ પ્રકાર નથી.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024207,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "For a vertical triangular lamina of height h immersed in a liquid with its base at the free surface and apex pointing downward, the depth of centre of pressure from the free surface is:",
+    "gujaratiQuestion": "h ઊંચાઈ ધરાવતી ઊભી ત્રિકોણાકાર પ્લેટનો પાયો પ્રવાહીની મુક્ત સપાટી પર હોય અને શિરોબિંદુ નીચે તરફ હોય, તો મુક્ત સપાટીથી સેન્ટર ઓફ પ્રેશરની ઊંડાઈ કેટલી હશે?",
+    "options": [
+      "h / 3",
+      "h / 2",
+      "2h / 3",
+      "3h / 4"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "h_cp = x̄ + I_G / (A x̄) = (h/3) + (bh³/36) / [(bh/2)(h/3)] = h/3 + h/6 = h/2.\n\nh_cp = h/3 + (bh³/36) / [(bh/2)(h/3)] = h/3 + h/6 = h/2.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024208,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Which of the following is NOT an assumption made in deriving Euler's equation of motion along a streamline?",
+    "gujaratiQuestion": "સ્ટ્રીમલાઇન પર યુલરનું ગતિનું સમીકરણ મેળવતી વખતે નીચેનામાંથી કઈ ધારણા કરવામાં આવતી નથી?",
+    "options": [
+      "Fluid is inviscid (frictionless) (પ્રવાહી ઘર્ષણરહિત (inviscid) છે)",
+      "Flow is steady along a streamline (પ્રવાહ સ્ટ્રીમલાઇન પર સ્ટેડી છે)",
+      "Velocity of flow varies across the cross-section (આડછેદ પર પ્રવાહનો વેગ બદલાય છે (non-uniform))",
+      "Only gravity and pressure forces are considered (ફક્ત ગુરુત્વાકર્ષણ અને દબાણ બળો ધ્યાનમાં લેવાય છે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Euler's equation assumes inviscid, steady, uniform flow along a streamline considering gravity and pressure forces only.\n\nયુલરના સમીકરણમાં પ્રવાહ યુનિફોર્મ, સ્ટેડી અને ઘર્ષણરહિત માનવામાં આવે છે; આડછેદ પર વેગ બદલાતો હોવાની ધારણા નથી.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024214,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "In Reynolds' dye-injection experiment in a glass tube, when the dye filament breaks up into irregular eddies and diffuses throughout the pipe cross-section, the flow is:",
+    "gujaratiQuestion": "રેનોલ્ડ્સના ગ્લાસ ટ્યુબ પ્રયોગમાં જ્યારે રંગીન ડાઈનો તાંતણો તૂટીને અનિયમિત વમળો બનાવી સમગ્ર પાઇપમાં ફેલાઈ જાય છે, ત્યારે તે પ્રવાહ કયો કહેવાય?",
+    "options": [
+      "Turbulent flow",
+      "Laminar flow (લેમિનાર પ્રવાહ)",
+      "Uniform static flow (સ્થિર પ્રવાહ)",
+      "Creeping flow (ક્રીપિંગ પ્રવાહ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "A straight, unbroken dye filament indicates laminar flow, whereas rapid diffusion and intermixing across the tube indicates turbulent flow.\n\nડાઈનો તાંતણો તૂટીને સમગ્ર પ્રવાહીમાં ભળી જવો તે ટર્બ્યુલન્ટ પ્રવાહ (Turbulent flow) દર્શાવે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024215,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "In a centrifugal pump's power vs. discharge characteristic curves, which impeller vane shape has the highest rising power curve at high discharge?",
+    "gujaratiQuestion": "સેન્ટ્રીફ્યુગલ પંપના પાવર વિરુદ્ધ ડિસ્ચાર્જ ગ્રાફમાં વધુ ડિસ્ચાર્જ પર કયા પ્રકારની વેન્સ (vanes) નો પાવર સૌથી વધુ વધે છે?",
+    "options": [
+      "Backward-curved vanes (બેકવર્ડ-કર્વ્ડ વેન્સ)",
+      "Radial vanes (રેડિયલ વેન્સ)",
+      "Forward-curved vanes",
+      "Straight axial vanes (સીધી એક્સિયલ વેન્સ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Forward-curved vanes produce a steeply rising power curve (risk of motor overload), radial vanes give a linear rising curve, and backward-curved vanes are self-limiting.\n\nફોરવર્ડ-કર્વ્ડ વેન્સમાં ડિસ્ચાર્જ વધવાની સાથે પાવરની જરૂરિયાત સૌથી ઝડપથી વધે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024217,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Barometric pressure is also known as:",
+    "gujaratiQuestion": "બેરોમેટ્રિક દબાણ (Barometric pressure) ને બીજા કયા નામે ઓળખવામાં આવે છે?",
+    "options": [
+      "Atmospheric pressure",
+      "Gauge pressure (ગેજ દબાણ)",
+      "Vacuum pressure (વેક્યુમ દબાણ)",
+      "Stagnation pressure (સ્ટેગ્નેશન દબાણ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Local atmospheric pressure is measured by a barometer and is therefore called barometric pressure.\n\nબેરોમીટર દ્વારા મપાતા વાતાવરણીય દબાણને બેરોમેટ્રિક દબાણ કહેવામાં આવે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024219,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Mass Density, Specific Volume & Specific Gravity",
+    "question": "An oil of specific gravity 0.9 flows through a 0.1 m diameter pipe at 100 kPa pressure. The pipe centreline is 5 m above datum and total energy head is 40 m (0.04 kJ/N). What is the approximate discharge in litres/s?",
+    "gujaratiQuestion": "0.9 સ્પેસિફિક ગ્રેવિટી ધરાવતું તેલ 0.1 m વ્યાસની પાઇપમાં 100 kPa દબાણે વહે છે. પાઇપ ડેટમથી 5 m ઊંચે છે અને કુલ એનર્જી હેડ 40 m છે. ડિસ્ચાર્જ આશરે કેટલા લિટર/સેકન્ડ હશે?",
+    "options": [
+      "85 L/s",
+      "125 L/s",
+      "169 L/s",
+      "240 L/s"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "P/ρg + z = 100000/(900×9.81) + 5 = 11.33 + 5 = 16.33 m. Velocity head V²/2g = 40 − 16.33 = 23.67 m → V = √(2×9.81×23.67) ≈ 21.55 m/s. Q = (π/4)(0.1)²(21.55) = 0.169 m³/s = 169 L/s.\n\nપિઝોમેટ્રિક હેડ = 16.33 m, વેલોસિટી હેડ = 23.67 m → V ≈ 21.55 m/s. Q = (π/4)(0.1)²(21.55) ≈ 0.169 m³/s = 169 L/s.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024221,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "A circular plate of diameter d is immersed vertically in water such that its top edge just touches the free surface. What is the depth of its centre of pressure from the free surface?",
+    "gujaratiQuestion": "d વ્યાસની વર્તુળાકાર પ્લેટ પાણીમાં ઊભી ડુબાડેલી છે અને તેની ઉપરની ધાર પાણીની સપાટીને અડકે છે. મુક્ત સપાટીથી સેન્ટર ઓફ પ્રેશરની ઊંડાઈ કેટલી હશે?",
+    "options": [
+      "d / 2",
+      "5d / 8",
+      "3d / 4",
+      "2d / 3"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "h_cp = x̄ + I_G / (A x̄) = d/2 + (πd⁴/64) / [(πd²/4)(d/2)] = d/2 + d/8 = 5d/8.\n\nh_cp = d/2 + (πd⁴/64) / [(πd²/4)(d/2)] = d/2 + d/8 = 5d/8.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024222,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "According to the Darcy-Weisbach equation for pipe flow, the head loss due to friction is inversely proportional to:",
+    "gujaratiQuestion": "ડાર્સી-વાઇસબાક સમીકરણ મુજબ પાઇપમાં ઘર્ષણના કારણે થતો હેડ લોસ શાના વ્યસ્ત પ્રમાણમાં હોય છે?",
+    "options": [
+      "Length of the pipe (પાઇપની લંબાઈ)",
+      "Diameter of the pipe",
+      "Square of velocity (વેગનો વર્ગ)",
+      "Friction factor (ફ્રિક્શન ફેક્ટર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "h_f = 4fLV² / (2gd), so for a given velocity V, head loss is inversely proportional to pipe diameter d.\n\nh_f = 4fLV² / (2gd) હોવાથી હેડ લોસ પાઇપના વ્યાસ (d) ના વ્યસ્ત પ્રમાણમાં હોય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024227,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Which law is also known as the 'Principle of Transmission of Fluid Pressure'?",
+    "gujaratiQuestion": "કયા નિયમને 'પ્રિન્સિપલ ઓફ ટ્રાન્સમિશન ઓફ ફ્લુઇડ પ્રેશર' તરીકે પણ ઓળખવામાં આવે છે?",
+    "options": [
+      "Archimedes' principle (આર્કિમિડીઝનો સિદ્ધાંત)",
+      "Newton's law of viscosity (ન્યૂટનનો સ્નિગ્ધતાનો નિયમ)",
+      "Bernoulli's theorem (બર્નોલીનો પ્રમેય)",
+      "Pascal's law"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Pascal's law states that pressure applied at any point in a confined static fluid is transmitted undiminished in all directions.\n\nપાસ્કલનો નિયમ બંધ સ્થિર પ્રવાહીમાં દબાણના સમાન પ્રસરણનો સિદ્ધાંત આપે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024232,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Definition of Fluid, Newton's Law of Viscosity",
+    "question": "In the case of liquids, _______ arises primarily due to cohesive forces between the liquid molecules.",
+    "gujaratiQuestion": "પ્રવાહીઓના કિસ્સામાં _______ મુખ્યત્વે પ્રવાહીના અણુઓ વચ્ચેના કોહેસિવ (સંસંજક) બળોને કારણે ઉદ્ભવે છે.",
+    "options": [
+      "Viscosity",
+      "Compressibility (સંકોચનીયતા)",
+      "Buoyancy (ઉત્પ્લાવકતા)",
+      "Vapour pressure (બાષ્પ દબાણ)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "In liquids, viscosity is primarily caused by intermolecular cohesive forces (whereas in gases it is due to molecular momentum transfer).\n\nપ્રવાહીમાં સ્નિગ્ધતા (Viscosity) મુખ્યત્વે અણુઓ વચ્ચેના કોહેસિવ બળોને કારણે હોય છે (જ્યારે વાયુઓમાં મોમેન્ટમ ટ્રાન્સફરના કારણે).",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024234,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Archimedes' principle deals with:",
+    "gujaratiQuestion": "આર્કિમિડીઝનો સિદ્ધાંત શાની સાથે સંબંધિત છે?",
+    "options": [
+      "Illuminance (પ્રકાશની તીવ્રતા)",
+      "Viscosity (સ્નિગ્ધતા)",
+      "Surface tension (પૃષ્ઠતાણ)",
+      "Buoyancy"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Archimedes' principle states that an immersed body experiences an upward buoyant force equal to the weight of the fluid displaced.\n\nઆર્કિમિડીઝનો સિદ્ધાંત પ્રવાહીમાં ડૂબેલા પદાર્થ પર લાગતા ઉત્પ્લાવક બળ (Buoyancy) સાથે સંબંધિત છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024238,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "Which of the following is NOT a minor head loss in pipe flow?",
+    "gujaratiQuestion": "પાઇપ ફ્લોમાં નીચેનામાંથી કયું માઇનર હેડ લોસ (Minor head loss) નથી?",
+    "options": [
+      "Loss due to sudden expansion (અચાનક વિસ્તરણ (sudden expansion) થી થતું નુકસાન)",
+      "Loss due to sudden contraction (અચાનક સંકોચન (sudden contraction) થી થતું નુકસાન)",
+      "Loss due to pipe bend (પાઇપના વળાંક (bend) થી થતું નુકસાન)",
+      "Loss due to pipe friction (પાઇપના ઘર્ષણ (friction) થી થતું નુકસાન)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Friction loss along the pipe length is the major head loss; bends, fittings, expansions, and contractions are minor losses.\n\nપાઇપના ઘર્ષણથી થતું નુકસાન મેજર (મુખ્ય) હેડ લોસ છે, માઇનર લોસ નથી.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024241,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "In a hydroelectric power plant, the head available at the inlet of the turbine after accounting for friction losses in the penstock is called:",
+    "gujaratiQuestion": "હાઇડ્રોઇલેક્ટ્રિક પાવર પ્લાન્ટમાં પેનસ્ટોકના ઘર્ષણ નુકસાન બાદ કર્યા પછી ટર્બાઇનના ઇનલેટ પર ઉપલબ્ધ હેડને શું કહેવાય છે?",
+    "options": [
+      "Gross head (ગ્રોસ હેડ)",
+      "Net head (effective head) (નેટ હેડ (Net / effective head))",
+      "Static head (સ્ટેટિક હેડ)",
+      "Datum head (ડેટમ હેડ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Net head H = Gross head (H_g) − Friction head loss in penstock (h_f).\n\nનેટ હેડ = ગ્રોસ હેડ − પેનસ્ટોકમાં ઘર્ષણ હેડ લોસ.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024242,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "In which hydraulic turbine does water flow parallel to the axis of rotation of the shaft?",
+    "gujaratiQuestion": "કયા હાઇડ્રોલિક ટર્બાઇનમાં પાણી શાફ્ટની પરિભ્રમણ અક્ષને સમાંતર વહે છે?",
+    "options": [
+      "Kaplan turbine",
+      "Pelton wheel (પેલ્ટન વ્હીલ)",
+      "Old Francis turbine (ઓલ્ડ ફ્રાન્સિસ ટર્બાઇન)",
+      "Turgo turbine (ટર્ગો ટર્બાઇન)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Kaplan (and propeller) turbines are axial-flow reaction turbines in which water flows parallel to the runner shaft axis.\n\nકાપ્લાન ટર્બાઇન એક્સિયલ-ફ્લો ટર્બાઇન છે જેમાં પાણી શાફ્ટની અક્ષને સમાંતર વહે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024244,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "For a vertical rectangular lamina of height h immersed in water with its top edge at the free surface, the depth of centre of pressure from the free surface is:",
+    "gujaratiQuestion": "h ઊંચાઈ ધરાવતી ઊભી લંબચોરસ પ્લેટની ઉપરની ધાર પાણીની મુક્ત સપાટી પર હોય, તો સેન્ટર ઓફ પ્રેશરની ઊંડાઈ કેટલી હશે?",
+    "options": [
+      "h / 2",
+      "2h / 3",
+      "h / 3",
+      "3h / 4"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "h_cp = h/2 + (bh³/12) / [(bh)(h/2)] = h/2 + h/6 = 2h/3.\n\nલંબચોરસ પ્લેટ માટે h_cp = h/2 + h/6 = 2h/3.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024247,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Units, Dimensions & Fluid Properties",
+    "question": "Velocity potential function (φ) in fluid kinematics is a:",
+    "gujaratiQuestion": "ફ્લુઇડ કાઇનેમેટિક્સમાં વેલોસિટી પોટેન્શિયલ ફંક્શન (φ) કેવી રાશિ છે?",
+    "options": [
+      "Vector quantity (સદિશ રાશિ (Vector))",
+      "Scalar quantity (અદિશ રાશિ (Scalar))",
+      "Tensor quantity (ટેન્સર રાશિ)",
+      "Complex imaginary quantity only (કાલ્પનિક રાશિ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Velocity potential φ(x, y, z) is a scalar function of space and time whose negative gradient gives the velocity vector for irrotational flow.\n\nવેલોસિટી પોટેન્શિયલ ફંક્શન φ એ અદિશ રાશિ (scalar function) છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024248,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Units, Dimensions & Fluid Properties",
+    "question": "In a rotameter, the vertical equilibrium position of the float indicates:",
+    "gujaratiQuestion": "રોટામીટરમાં ફ્લોટ (float) ની ઊભી સ્થિતિ શું દર્શાવે છે?",
+    "options": [
+      "Fluid temperature (પ્રવાહીનું તાપમાન)",
+      "Volumetric flow rate (discharge) (વોલ્યુમેટ્રિક ફ્લો રેટ (ડિસ્ચાર્જ))",
+      "Fluid density only (ફક્ત પ્રવાહીની ઘનતા)",
+      "Surface tension (પૃષ્ઠતાણ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A rotameter is a variable-area flowmeter in which the height of the suspended float directly reads the volumetric flow rate.\n\nરોટામીટરમાં ફ્લોટની ઊંચાઈ સીધો જ વોલ્યુમેટ્રિક ફ્લો રેટ (ડિસ્ચાર્જ) દર્શાવે છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024255,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Units, Dimensions & Fluid Properties",
+    "question": "The efficiency of a Roots blower (positive displacement rotary compressor) is defined as the ratio of:",
+    "gujaratiQuestion": "રૂટ્સ બ્લોઅર (Roots blower) ની કાર્યક્ષમતા એટલે શેનો ગુણોત્તર?",
+    "options": [
+      "Actual work to isentropic work (વાસ્તવિક કાર્ય અને આઇસેન્ટ્રોપિક કાર્યનો ગુણોત્તર)",
+      "Isothermal work to adiabatic work (આઇસોથર્મલ કાર્ય અને એડિયાબેટિક કાર્યનો ગુણોત્તર)",
+      "Isentropic work to actual (Roots) work (આઇસેન્ટ્રોપિક કાર્ય અને વાસ્તવિક (રૂટ્સ) કાર્યનો ગુણોત્તર)",
+      "Brake power to friction power (બ્રેક પાવર અને ફ્રિક્શન પાવરનો ગુણોત્તર)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Roots efficiency η_roots = Isentropic work required / Actual work required by the Roots blower.\n\nરૂટ્સ બ્લોઅરની કાર્યક્ષમતા = આઇસેન્ટ્રોપિક કાર્ય / વાસ્તવિક કાર્ય.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024257,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Negative gauge pressure is also known as:",
+    "gujaratiQuestion": "નેગેટિવ ગેજ દબાણ (Negative gauge pressure) ને બીજા કયા નામે ઓળખવામાં આવે છે?",
+    "options": [
+      "Barometric pressure (બેરોમેટ્રિક દબાણ)",
+      "Vacuum pressure",
+      "Atmospheric pressure (વાતાવરણીય દબાણ)",
+      "Absolute zero pressure (એબ્સોલ્યુટ ઝીરો દબાણ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Pressure below local atmospheric pressure is negative gauge pressure, commonly called vacuum pressure.\n\nવાતાવરણીય દબાણથી નીચેના દબાણને નેગેટિવ ગેજ દબાણ અથવા વેક્યુમ દબાણ કહેવાય છે.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024258,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "Which of the following efficiencies is NOT defined for a hydraulic turbine?",
+    "gujaratiQuestion": "નીચેનામાંથી કઈ કાર્યક્ષમતા હાઇડ્રોલિક ટર્બાઇન માટે વ્યાખ્યાયિત નથી?",
+    "options": [
+      "Hydraulic efficiency (હાઇડ્રોલિક એફિશિયન્સી)",
+      "Volumetric efficiency (વોલ્યુમેટ્રિક એફિશિયન્સી)",
+      "Mechanical efficiency (મિકેનિકલ એફિશિયન્સી)",
+      "Machine efficiency"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Hydraulic turbines have hydraulic, mechanical, volumetric, and overall efficiencies; there is no standard term 'machine efficiency'.\n\nટર્બાઇનમાં હાઇડ્રોલિક, વોલ્યુમેટ્રિક, મિકેનિકલ અને ઓવરઓલ એફિશિયન્સી હોય છે; 'મશીન એફિશિયન્સી' હોતી નથી.",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2024260,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "Consider the following statements regarding reciprocating compressors:\nStatement A: In a double-acting compressor, suction and compression take place in two different strokes.\nStatement B: In a single-acting compressor, suction and compression take place in two different strokes.\nWhich is correct?",
+    "gujaratiQuestion": "રેસીપ્રોકેટિંગ કોમ્પ્રેસર વિશે નીચેના વિધાનો તપાસો:\nવિધાન A: ડબલ-એક્ટિંગ કોમ્પ્રેસરમાં સક્શન અને કોમ્પ્રેશન બે અલગ-અલગ સ્ટ્રોકમાં થાય છે.\nવિધાન B: સિંગલ-એક્ટિંગ કોમ્પ્રેસરમાં સક્શન અને કોમ્પ્રેશન બે અલગ-અલગ સ્ટ્રોકમાં થાય છે.\nકયું સાચું છે?",
+    "options": [
+      "Both A and B are true (A અને B બંને સાચા છે)",
+      "Both A and B are false (A અને B બંને ખોટા છે)",
+      "A is true, B is false (A સાચું છે, B ખોટું છે)",
+      "A is false, B is true (A ખોટું છે, B સાચું છે)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "In a double-acting compressor, suction occurs on one side of the piston while compression occurs simultaneously on the other side in the SAME stroke. In a single-acting compressor, they occur in separate strokes.\n\nડબલ-એક્ટિંગમાં એક જ સ્ટ્રોકમાં એક બાજુ સક્શન અને બીજી બાજુ કોમ્પ્રેશન થાય છે (A ખોટું); સિંગલ-એક્ટિંગમાં બંને અલગ સ્ટ્રોકમાં થાય છે (B સાચું).",
+    "examSource": "SSC JE Mechanical 2024 CBT-2 Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025203,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Which of the following statements accurately describes vacuum pressure?",
+    "gujaratiQuestion": "નીચેનામાંથી કયું વિધાન વેક્યુમ દબાણ (Vacuum pressure) નું સાચું વર્ણન કરે છે?",
+    "options": [
+      "Pressure due to the weight of fluid above atmospheric pressure (વાતાવરણીય દબાણથી ઉપર પ્રવાહીના વજનના કારણે લાગતું દબાણ)",
+      "Pressure below local atmospheric pressure in a system (સિસ્ટમમાં સ્થાનિક વાતાવરણીય દબાણથી નીચેનું દબાણ)",
+      "Sum of atmospheric and gauge pressure (વાતાવરણીય અને ગેજ દબાણનો સરવાળો)",
+      "Pressure equal to absolute zero only (ફક્ત એબ્સોલ્યુટ ઝીરો બરાબર દબાણ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Vacuum pressure is any pressure measured below local atmospheric pressure (P_vac = P_atm − P_abs).\n\nસ્થાનિક વાતાવરણીય દબાણથી ઓછા દબાણને વેક્યુમ દબાણ કહેવાય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025204,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "A centrifugal pump has a hydraulic (water) power output of 10 kW and consumes 15 kW of mechanical shaft power. What is its overall efficiency?",
+    "gujaratiQuestion": "એક સેન્ટ્રીફ્યુગલ પંપનો હાઇડ્રોલિક (વોટર) પાવર આઉટપુટ 10 kW છે અને તે 15 kW મિકેનિકલ શાફ્ટ પાવર વાપરે છે. તેની ઓવરઓલ એફિશિયન્સી કેટલી હશે?",
+    "options": [
+      "66.67%",
+      "75.00%",
+      "60.00%",
+      "50.00%"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "Overall efficiency η_o = (Water power output / Shaft power input) × 100 = (10 / 15) × 100 = 66.67%.\n\nઓવરઓલ એફિશિયન્સી = (10 / 15) × 100 = 66.67%.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025205,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Bernoulli Equation & Applications",
+    "question": "When using a venturimeter, a decrease in cross-sectional area at the throat causes:",
+    "gujaratiQuestion": "વેન્ચ્યુરીમીટરમાં થ્રોટ પર આડછેદનું ક્ષેત્રફળ ઘટવાથી શું થાય છે?",
+    "options": [
+      "A decrease in static pressure (and increase in velocity) (સ્ટેટિક દબાણમાં ઘટાડો (અને વેગમાં વધારો))",
+      "No change in velocity (વેગમાં કોઈ ફેરફાર નહીં)",
+      "An increase in fluid density (પ્રવાહીની ઘનતામાં વધારો)",
+      "An increase in static pressure (સ્ટેટિક દબાણમાં વધારો)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "By continuity, smaller area increases velocity; by Bernoulli's equation, higher velocity leads to a drop in static pressure.\n\nક્ષેત્રફળ ઘટતાં વેગ વધે છે અને બર્નોલીના નિયમ મુજબ સ્ટેટિક દબાણ ઘટે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025206,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Mass Density, Specific Volume & Specific Gravity",
+    "question": "What is the standard density of pure water at room temperature?",
+    "gujaratiQuestion": "સામાન્ય ઓરડાના તાપમાને શુદ્ધ પાણીની ઘનતા કેટલી હોય છે?",
+    "options": [
+      "100 kg/m³",
+      "1000 kg/m³",
+      "10,000 kg/m³",
+      "1 kg/m³"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Standard density of water is 1000 kg/m³ (or 1 g/cm³).\n\nપાણીની પ્રમાણભૂત ઘનતા 1000 kg/m³ (અથવા 1 g/cm³) હોય છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025207,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "In a radial-flow centrifugal pump, the fluid primarily flows:",
+    "gujaratiQuestion": "રેડિયલ-ફ્લો સેન્ટ્રીફ્યુગલ પંપમાં પ્રવાહી મુખ્યત્વે કઈ દિશામાં વહે છે?",
+    "options": [
+      "In a pure circular path only (ફક્ત વર્તુળાકાર માર્ગે)",
+      "Parallel to the pump shaft (પંપના શાફ્ટને સમાંતર)",
+      "Outward radially from the impeller centre (ઇમ્પેલરના કેન્દ્રથી બહારની તરફ રેડિયલી (Outward radially))",
+      "Inward radially towards the shaft (કેન્દ્ર તરફ અંદરની દિશામાં)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Fluid enters axially at the eye (centre) of the impeller and is thrown radially outward by centrifugal action.\n\nસેન્ટ્રીફ્યુગલ પંપમાં પ્રવાહી કેન્દ્રમાંથી દાખલ થઈને બહારની તરફ રેડિયલી (Outward radially) વહે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025208,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "The manometric efficiency of a centrifugal pump is defined as the ratio of:",
+    "gujaratiQuestion": "સેન્ટ્રીફ્યુગલ પંપની મેનોમેટ્રિક એફિશિયન્સી એટલે શેનો ગુણોત્તર?",
+    "options": [
+      "Actual manometric head developed by the pump to the theoretical head imparted by the impeller (પંપ દ્વારા વિકસિત વાસ્તવિક મેનોમેટ્રિક હેડ અને ઇમ્પેલર દ્વારા અપાયેલ સૈદ્ધાંતિક હેડનો ગુણોત્તર)",
+      "Shaft power to water power (શાફ્ટ પાવર અને વોટર પાવરનો ગુણોત્તર)",
+      "Theoretical head to actual head (સૈદ્ધાંતિક હેડ અને વાસ્તવિક હેડનો ગુણોત્તર)",
+      "Suction head to delivery head (સક્શન હેડ અને ડિલિવરી હેડનો ગુણોત્તર)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "η_mano = H_m / (V_w2 u_2 / g) = Actual manometric head developed / Theoretical head imparted by impeller.\n\nમેનોમેટ્રિક એફિશિયન્સી = વાસ્તવિક મેનોમેટ્રિક હેડ / ઇમ્પેલર દ્વારા મળતો સૈદ્ધાંતિક હેડ.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025209,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Gauge pressure is measured as:",
+    "gujaratiQuestion": "ગેજ દબાણ (Gauge pressure) કેવી રીતે માપવામાં આવે છે?",
+    "options": [
+      "Sum of absolute pressure and atmospheric pressure (એબ્સોલ્યુટ અને વાતાવરણીય દબાણનો સરવાળો)",
+      "Difference between absolute pressure and atmospheric pressure (એબ્સોલ્યુટ દબાણ અને વાતાવરણીય દબાણનો તફાવત)",
+      "Difference between vacuum pressure and atmospheric pressure (વેક્યુમ અને વાતાવરણીય દબાણનો તફાવત)",
+      "Product of density and volume (ઘનતા અને કદનો ગુણાકાર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "P_gauge = P_abs − P_atm.\n\nગેજ દબાણ = એબ્સોલ્યુટ દબાણ − વાતાવરણીય દબાણ.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025210,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "The design of a semi-open impeller in a centrifugal pump makes it most suitable for:",
+    "gujaratiQuestion": "સેન્ટ્રીફ્યુગલ પંપમાં સેમી-ઓપન ઇમ્પેલરની ડિઝાઇન શાના માટે સૌથી યોગ્ય છે?",
+    "options": [
+      "Ultra-pure distilled water only (ફક્ત અત્યંત શુદ્ધ પાણી માટે)",
+      "Highest efficiency clean water applications only (ફક્ત સર્વોચ્ચ કાર્યક્ષમતાવાળા ચોખ્ખા પાણી માટે)",
+      "Fluids with moderate amounts of suspended solids while giving better efficiency than open impellers (મધ્યમ પ્રમાણમાં ઘન કણો (suspended solids) ધરાવતા પ્રવાહી માટે, ઓપન ઇમ્પેલર કરતાં વધુ કાર્યક્ષમતા સાથે)",
+      "Pumping dry gases only (ફક્ત સૂકા વાયુઓ માટે)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Closed impellers handle clean liquids, open impellers handle heavy slurries/sewage, and semi-open impellers handle moderate suspended solids with better efficiency than open ones.\n\nસેમી-ઓપન ઇમ્પેલર મધ્યમ પ્રમાણમાં ઘન કણો ધરાવતા પ્રવાહી માટે યોગ્ય છે અને ઓપન ઇમ્પેલર કરતાં સારી કાર્યક્ષમતા આપે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025211,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "What is the basic function of a single volute casing in a centrifugal pump?",
+    "gujaratiQuestion": "સેન્ટ્રીફ્યુગલ પંપમાં સિંગલ વોલ્યુટ કેસિંગ (volute casing) નું મૂળભૂત કાર્ય શું છે?",
+    "options": [
+      "To increase fluid velocity at exit (એક્ઝિટ પર પ્રવાહીનો વેગ વધારવો)",
+      "To direct fluid flow and convert kinetic energy into pressure energy (પ્રવાહીના પ્રવાહને દિશા આપવી અને ગતિઊર્જાનું દબાણ ઊર્જામાં રૂપાંતર કરવું)",
+      "To filter solid particles (ઘન કણોને ગાળવા)",
+      "To reduce discharge pressure (ડિસ્ચાર્જ દબાણ ઘટાડવું)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A spiral volute casing has a gradually increasing cross-sectional area that guides fluid to the discharge nozzle while converting velocity head into pressure head.\n\nવોલ્યુટ કેસિંગ પ્રવાહીને દિશા આપે છે અને તેનું વધતું ક્ષેત્રફળ ગતિઊર્જાને દબાણ ઊર્જામાં ફેરવે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025212,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Units, Dimensions & Fluid Properties",
+    "question": "Compared to a single volute casing, a double volute casing with vaned diffuser generally provides:",
+    "gujaratiQuestion": "સિંગલ વોલ્યુટ કેસિંગની સરખામણીમાં વેન્ડ ડિફ્યુઝર સાથેનું ડબલ વોલ્યુટ કેસિંગ સામાન્ય રીતે શું આપે છે?",
+    "options": [
+      "Lower pressure generation (ઓછું દબાણ ઉત્પાદન)",
+      "Increased wear of pump bearings (પંપ બેરિંગમાં વધુ ઘસારો)",
+      "Lower hydraulic efficiency (ઓછી હાઇડ્રોલિક કાર્યક્ષમતા)",
+      "Better hydraulic performance, balanced radial thrust, and higher efficiency (વધુ સારું હાઇડ્રોલિક પ્રદર્શન, સંતુલિત રેડિયલ થ્રસ્ટ અને ઊંચી કાર્યક્ષમતા)"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Double volute casings balance radial hydraulic forces on the shaft and improve hydraulic efficiency across off-design flow rates.\n\nડબલ વોલ્યુટ કેસિંગ રેડિયલ બળોને સંતુલિત કરે છે અને વધુ સારું હાઇડ્રોલિક પ્રદર્શન તથા ઊંચી કાર્યક્ષમતા આપે છે.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 2025213,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Definition of Fluid, Newton's Law of Viscosity",
+    "question": "Which factor does NOT directly affect the shaft power required to drive a centrifugal pump?",
+    "gujaratiQuestion": "સેન્ટ્રીફ્યુગલ પંપ ચલાવવા માટે જરૂરી પાવર પર નીચેનામાંથી કયા પરિબળની સીધી અસર પડતી નથી?",
+    "options": [
+      "Fluid viscosity (પ્રવાહીની સ્નિગ્ધતા)",
+      "Flow rate (discharge) (ફ્લો રેટ (ડિસ્ચાર્જ))",
+      "Fluid density (પ્રવાહીની ઘનતા)",
+      "Atmospheric pressure"
+    ],
+    "correctAnswer": 3,
+    "correctAnswers": [
+      3
+    ],
+    "isMSQ": false,
+    "explanation": "Pump power P = ρgQH / η depends directly on density, flow rate, head, and viscosity (via losses), not directly on ambient atmospheric pressure.\n\nપંપનો પાવર ઘનતા, ફ્લો રેટ, હેડ અને સ્નિગ્ધતા પર આધાર રાખે છે; વાતાવરણીય દબાણની સીધી અસર પડતી નથી.",
+    "examSource": "RRB JE Mechanical 2025 CBT-2 Re-Exam Official Paper",
+    "isPYQ": true,
+    "isVerified": true,
+    "sourceType": "ORIGINAL_PYQ"
+  },
+  {
+    "id": 702001,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Definition of Fluid, Newton's Law of Viscosity",
+    "question": "According to Newton's law of viscosity, the shear stress in a Newtonian fluid is directly proportional to:",
+    "gujaratiQuestion": "ન્યૂટનના સ્નિગ્ધતાના નિયમ મુજબ, ન્યુટોનિયન પ્રવાહીમાં શીયર સ્ટ્રેસ શાના સમપ્રમાણમાં હોય છે?",
+    "options": [
+      "Shear strain (શીયર સ્ટ્રેઇન)",
+      "Rate of shear strain (velocity gradient du/dy) (શીયર સ્ટ્રેઇનનો દર (વેલોસિટી ગ્રેડિયન્ટ du/dy))",
+      "Fluid pressure (પ્રવાહીનું દબાણ)",
+      "Square of velocity (વેગનો વર્ગ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Newton's law of viscosity states τ = μ (du/dy), where du/dy is the rate of shear deformation.\n\nન્યૂટનના નિયમ મુજબ τ = μ (du/dy), એટલે શીયર સ્ટ્રેસ વેલોસિટી ગ્રેડિયન્ટના સમપ્રમાણમાં હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702002,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Definition of Fluid, Newton's Law of Viscosity",
+    "question": "What happens to the dynamic viscosity of liquids and gases respectively when temperature increases?",
+    "gujaratiQuestion": "તાપમાન વધારવાથી પ્રવાહીઓ અને વાયુઓની ડાયનેમિક વિસ્કોસિટી (સ્નિગ્ધતા) પર અનુક્રમે શું અસર થાય છે?",
+    "options": [
+      "Increases for liquids, decreases for gases (પ્રવાહીમાં વધે, વાયુમાં ઘટે)",
+      "Decreases for liquids, increases for gases (પ્રવાહીમાં ઘટે, વાયુમાં વધે)",
+      "Increases for both (બંનેમાં વધે)",
+      "Decreases for both (બંનેમાં ઘટે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In liquids, heating weakens cohesive forces so viscosity decreases; in gases, heating increases molecular collisions/momentum transfer so viscosity increases.\n\nતાપમાન વધતાં પ્રવાહીમાં કોહેસિવ બળ ઘટવાથી સ્નિગ્ધતા ઘટે છે, જ્યારે વાયુઓમાં અણુઓની અથડામણ વધવાથી સ્નિગ્ધતા વધે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702003,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Mass Density, Specific Volume & Specific Gravity",
+    "question": "If the specific gravity of mercury is 13.6, what is its mass density?",
+    "gujaratiQuestion": "જો પારા (Mercury) ની સ્પેસિફિક ગ્રેવિટી 13.6 હોય, તો તેની માસ ડેન્સિટી કેટલી હશે?",
+    "options": [
+      "136 kg/m³",
+      "1360 kg/m³",
+      "13600 kg/m³",
+      "1.36 kg/m³"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Density ρ = SG × ρ_water = 13.6 × 1000 = 13,600 kg/m³.\n\nઘનતા = 13.6 × 1000 = 13,600 kg/m³.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702004,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "For a completely submerged body, stable equilibrium is achieved when:",
+    "gujaratiQuestion": "સંપૂર્ણપણે ડૂબેલા પદાર્થ (submerged body) માટે સ્થિર સંતુલન ક્યારે મળે છે?",
+    "options": [
+      "Centre of buoyancy (B) is above Centre of gravity (G) (ઉત્પ્લાવકતા કેન્દ્ર (B) ગુરુત્વકેન્દ્ર (G) ની ઉપર હોય ત્યારે)",
+      "Centre of buoyancy (B) is below Centre of gravity (G) (B એ G ની નીચે હોય ત્યારે)",
+      "B and G coincide (B અને G એક જ બિંદુએ હોય ત્યારે)",
+      "Metacentre is below G (મેટાસેન્ટર G ની નીચે હોય ત્યારે)"
+    ],
+    "correctAnswer": 0,
+    "correctAnswers": [
+      0
+    ],
+    "isMSQ": false,
+    "explanation": "For submerged bodies, stability requires B above G; for floating bodies, stability requires Metacentre (M) above G.\n\nસંપૂર્ણ ડૂબેલા પદાર્થમાં B એ G ની ઉપર હોય ત્યારે સ્થિર સંતુલન મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702005,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Manometry, Buoyancy & Stability of Floating Bodies",
+    "question": "Why is a differential U-tube manometer preferred for measuring small pressure differences between two points in a pipe?",
+    "gujaratiQuestion": "પાઇપના બે બિંદુઓ વચ્ચેના નાના દબાણ તફાવતને માપવા માટે ડિફરન્શિયલ U-ટ્યુબ મેનોમીટર કેમ વપરાય છે?",
+    "options": [
+      "It measures absolute pressure directly (તે સીધું એબ્સોલ્યુટ દબાણ માપે છે)",
+      "Using a manometric liquid with specific gravity close to the pipe fluid amplifies the column deflection (પાઇપના પ્રવાહીની નજીકની સ્પેસિફિક ગ્રેવિટી ધરાવતું મેનોમેટ્રિક પ્રવાહી વાપરવાથી રીડિંગ મોટું અને સ્પષ્ટ મળે છે)",
+      "It requires no fluid inside (તેમાં કોઈ પ્રવાહીની જરૂર નથી)",
+      "It works only for gases (તે ફક્ત વાયુઓ માટે જ કામ કરે છે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "In an inverted or differential U-tube manometer, choosing a manometric liquid with density close to the flowing fluid magnifies the height difference h for high sensitivity.\n\nડિફરન્શિયલ મેનોમીટરમાં યોગ્ય સ્પેસિફિક ગ્રેવિટીવાળું પ્રવાહી વાપરવાથી નાના દબાણ તફાવતનું સ્પષ્ટ અને મોટું રીડિંગ મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702006,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Fluid Acceleration, Continuity & Momentum Equations",
+    "question": "The continuity equation in fluid mechanics is based on the principle of conservation of:",
+    "gujaratiQuestion": "ફ્લુઇડ મિકેનિક્સમાં કન્ટિન્યુટી સમીકરણ (Continuity equation) કયા સંરક્ષણના સિદ્ધાંત પર આધારિત છે?",
+    "options": [
+      "Energy (ઊર્જા)",
+      "Mass",
+      "Momentum (વેગમાન)",
+      "Angular momentum (કોણીય વેગમાન)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Continuity equation (A₁V₁ = A₂V₂ for incompressible flow) expresses conservation of mass.\n\nકન્ટિન્યુટી સમીકરણ દળ સંરક્ષણ (Conservation of mass) ના નિયમ પર આધારિત છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702007,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Euler's Equation & Rotodynamic Machines",
+    "question": "Integrating Euler's equation of motion along a streamline for a steady, incompressible, inviscid fluid yields:",
+    "gujaratiQuestion": "સ્ટેડી, ઇનકોમ્પ્રેસિબલ અને ઘર્ષણરહિત પ્રવાહી માટે સ્ટ્રીમલાઇન પર યુલરના સમીકરણનું સંકલન કરવાથી શું મળે છે?",
+    "options": [
+      "Navier-Stokes equation (નેવિયર-સ્ટોક્સ સમીકરણ)",
+      "Bernoulli's equation (બર્નોલીનું સમીકરણ)",
+      "Darcy-Weisbach equation (ડાર્સી-વાઇસબાક સમીકરણ)",
+      "Hagen-Poiseuille equation (હેગન-પોઇઝ્યુઇલી સમીકરણ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Integrating Euler's equation dP/ρ + V dV + g dz = 0 gives P/ρg + V²/2g + z = constant (Bernoulli's equation).\n\nયુલરના સમીકરણનું સંકલન કરવાથી બર્નોલીનું સમીકરણ (P/ρg + V²/2g + z = અચળ) મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702008,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "What is the friction factor (Darcy's f) for fully developed laminar flow through a circular pipe with Reynolds number Re = 1600?",
+    "gujaratiQuestion": "Re = 1600 રેનોલ્ડ્સ નંબર ધરાવતા ગોળાકાર પાઇપમાં લેમિનાર પ્રવાહ માટે ડાર્સી ફ્રિક્શન ફેક્ટર (f) કેટલો થશે?",
+    "options": [
+      "0.01",
+      "0.04",
+      "0.16",
+      "0.64"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "For laminar pipe flow, Darcy friction factor f = 64 / Re = 64 / 1600 = 0.04.\n\nલેમિનાર પ્રવાહ માટે ડાર્સી ફ્રિક્શન ફેક્ટર f = 64 / Re = 64 / 1600 = 0.04.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702009,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Flow Through Pipes & Head Losses",
+    "question": "The Total Energy Line (TEL) always lies above the Hydraulic Gradient Line (HGL) by an amount equal to:",
+    "gujaratiQuestion": "ટોટલ એનર્જી લાઇન (TEL) હંમેશા હાઇડ્રોલિક ગ્રેડિયન્ટ લાઇન (HGL) થી કેટલી ઊંચાઈએ હોય છે?",
+    "options": [
+      "Pressure head (P/ρg) (પ્રેશર હેડ (P/ρg))",
+      "Datum head (z) (ડેટમ હેડ (z))",
+      "Velocity head (V²/2g) (વેલોસિટી હેડ (V²/2g))",
+      "Friction head loss (h_f) (ફ્રિક્શન હેડ લોસ (h_f))"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "TEL = P/ρg + z + V²/2g and HGL = P/ρg + z, so TEL − HGL = V²/2g (velocity head).\n\nTEL અને HGL વચ્ચેનો તફાવત વેલોસિટી હેડ (V²/2g) જેટલો હોય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702010,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Units, Dimensions & Fluid Properties",
+    "question": "What is the SI unit of kinematic viscosity (ν)?",
+    "gujaratiQuestion": "કાઇનેમેટિક વિસ્કોસિટી (ν) નો SI એકમ કયો છે?",
+    "options": [
+      "Pa·s",
+      "m²/s",
+      "N·s/m²",
+      "kg/(m·s)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Kinematic viscosity ν = μ / ρ has SI unit m²/s (CGS unit is Stokes, 1 Stokes = 10⁻⁴ m²/s).\n\nકાઇનેમેટિક વિસ્કોસિટી ν = μ / ρ નો SI એકમ m²/s છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702011,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Compressibility, Surface Tension & Fluid Statics",
+    "question": "Why does a small liquid droplet take a spherical shape?",
+    "gujaratiQuestion": "પ્રવાહીનું નાનું ટીપું ગોળાકાર આકાર કેમ ધારણ કરે છે?",
+    "options": [
+      "Due to viscosity (સ્નિગ્ધતાના કારણે)",
+      "Due to surface tension minimising surface area for a given volume (પૃષ્ઠતાણ (Surface tension) ના કારણે જે આપેલા કદ માટે લઘુતમ સપાટી ક્ષેત્રફળ રાખે છે)",
+      "Due to compressibility (સંકોચનીયતાના કારણે)",
+      "Due to gravity (ગુરુત્વાકર્ષણના કારણે)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Surface tension pulls surface molecules inward to minimise surface energy/area; a sphere has the smallest surface area for a given volume.\n\nપૃષ્ઠતાણ સપાટીનું ક્ષેત્રફળ લઘુતમ રાખવાનો પ્રયત્ન કરે છે અને ગોળાનું ક્ષેત્રફળ સૌથી ઓછું હોવાથી ટીપું ગોળાકાર બને છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702012,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Compressibility, Surface Tension & Fluid Statics",
+    "question": "Cavitation in hydraulic machines occurs when the local static pressure of the liquid drops below its:",
+    "gujaratiQuestion": "હાઇડ્રોલિક મશીનોમાં કેવિટેશન (Cavitation) ત્યારે થાય છે જ્યારે પ્રવાહીનું સ્થાનિક દબાણ શાના કરતાં નીચે જાય?",
+    "options": [
+      "Atmospheric pressure (વાતાવરણીય દબાણ)",
+      "Vapour pressure",
+      "Critical pressure (ક્રિટિકલ દબાણ)",
+      "Gauge pressure (ગેજ દબાણ)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "When local pressure falls below the liquid's vapour pressure, vapour bubbles form and collapse violently in high-pressure zones, causing pitting/cavitation.\n\nસ્થાનિક દબાણ બાષ્પ દબાણથી નીચે જતાં વરાળના પરપોટા બને છે અને ફૂટે છે, જેને કેવિટેશન કહેવાય છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702013,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Control-Volume Analysis of Mass, Momentum & Energy",
+    "question": "A water jet of cross-sectional area 0.002 m² strikes a stationary flat vertical plate normally at 10 m/s (ρ = 1000 kg/m³). What is the force exerted on the plate?",
+    "gujaratiQuestion": "0.002 m² ક્ષેત્રફળ ધરાવતો પાણીનો જેટ 10 m/s ના વેગથી સ્થિર ઊભી પ્લેટ પર લંબરૂપે અથડાય છે. પ્લેટ પર લાગતું બળ કેટલું હશે?",
+    "options": [
+      "100 N",
+      "200 N",
+      "400 N",
+      "20 N"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "By linear momentum equation, F = ρ A V² = 1000 × 0.002 × 10² = 200 N.\n\nરેખીય વેગમાનના સમીકરણ મુજબ F = ρ A V² = 1000 × 0.002 × 100 = 200 N.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702014,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Bernoulli's Equation & Dimensional Analysis",
+    "question": "Which dimensionless number is the ratio of inertia force to gravitational force, important in open-channel flow and ship modelling?",
+    "gujaratiQuestion": "ઓપન-ચેનલ ફ્લોમાં મહત્વનો કયો ડાયમેન્શનલેસ નંબર ઇનર્શિયા ફોર્સ અને ગુરુત્વાકર્ષણ બળનો ગુણોત્તર છે?",
+    "options": [
+      "Reynolds number (રેનોલ્ડ્સ નંબર)",
+      "Froude number",
+      "Weber number (વેબર નંબર)",
+      "Mach number (મેક નંબર)"
+    ],
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "Froude number Fr = √(Inertia force / Gravity force) = V / √(gL).\n\nફ્રાઉડ નંબર એ ઇનર્શિયા ફોર્સ અને ગ્રેવિટી ફોર્સના ગુણોત્તરનું વર્ગમૂળ છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702015,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Viscous Flow, Boundary Layer & Turbulent Flow",
+    "question": "Boundary layer separation occurs when the flow encounters:",
+    "gujaratiQuestion": "બાઉન્ડરી લેયર સેપરેશન (Boundary layer separation) ક્યારે થાય છે?",
+    "options": [
+      "A favourable pressure gradient (dP/dx < 0) (ફેવરેબલ પ્રેશર ગ્રેડિયન્ટ (dP/dx < 0))",
+      "Zero pressure gradient (dP/dx = 0) (શૂન્ય પ્રેશર ગ્રેડિયન્ટ (dP/dx = 0))",
+      "An adverse pressure gradient (dP/dx > 0) (એડવર્સ પ્રેશર ગ્રેડિયન્ટ (dP/dx > 0))",
+      "Infinite velocity (અનંત વેગ)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "An adverse (positive) pressure gradient decelerates fluid near the wall until (du/dy)_wall = 0 and flow reverses/separates.\n\nએડવર્સ (ધન) પ્રેશર ગ્રેડિયન્ટ (dP/dx > 0) ને કારણે દીવાલ પાસે પ્રવાહ ધીમો પડી છૂટો પડે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702016,
     "subject": "Fluid Mechanics",
     "subTopic": "Water Turbines, Heads, Efficiencies & Velocity Triangles",
-    "question": "15. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
-    "gujaratiQuestion": "15. Water Turbines, Heads, Efficiencies & Velocity Triangles ના ટેકનિકલ સિદ્ધાંત અને ગણતરી મુજબ કયો વિકલ્પ સાચો છે? (પ્રશ્ન સેટ 12)",
+    "question": "Why is a draft tube used at the exit of a reaction turbine (like Francis or Kaplan), but NOT in a Pelton wheel?",
+    "gujaratiQuestion": "ફ્રાન્સિસ કે કાપ્લાન જેવા રિએક્શન ટર્બાઇનના એક્ઝિટ પર ડ્રાફ્ટ ટ્યુબ (Draft tube) કેમ વપરાય છે, પરંતુ પેલ્ટન વ્હીલમાં નહીં?",
     "options": [
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં ન્યૂનતમ કાર્યક્ષમતા પ્રાપ્ત થાય છે",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles નો ઉપયોગ સીધા ગણિતમાં થતો નથી",
-      "Water Turbines, Heads, Efficiencies & Velocity Triangles માં માત્ર તાપમાનનો ફેરફાર થાય છે"
+      "To increase water velocity at exit (એક્ઝિટ પર પાણીનો વેગ વધારવા)",
+      "To recover exit kinetic energy into pressure energy and utilise tailrace head safely (એક્ઝિટની ગતિઊર્જાને દબાણ ઊર્જામાં ફેરવીને અને ટેઇલરેસ હેડનો ઉપયોગ કરી કાર્યક્ષમતા વધારવા)",
+      "To reduce turbine speed (ટર્બાઇનની ઝડપ ઘટાડવા)",
+      "To filter silt from water (પાણીમાંથી કાંપ ગાળવા)"
     ],
-    "answer": "Water Turbines, Heads, Efficiencies & Velocity Triangles નો પ્રમાણિત સિદ્ધાંત અને વ્યાખ્યા યોગ્ય છે",
-    "explanation": "Water Turbines, Heads, Efficiencies & Velocity Triangles ના આ પ્રશ્નમાં GSSSB AAE Mechanical ના સિલેબસ મુજબ પ્રમાણિત વ્યાખ્યા અને ટેકનિકલ નિયમો લાગુ પડે છે.",
-    "examSource": "GSSSB AAE Technical Practice Bank",
-    "correctAnswerIndex": 0,
-    "correctAnswer": 0
+    "correctAnswer": 1,
+    "correctAnswers": [
+      1
+    ],
+    "isMSQ": false,
+    "explanation": "A diverging draft tube recovers exit kinetic energy and allows the reaction turbine to be installed above the tailrace without losing head; Pelton wheels operate at atmospheric pressure.\n\nડ્રાફ્ટ ટ્યુબ રિએક્શન ટર્બાઇનમાં એક્ઝિટ ગતિઊર્જાનું દબાણ ઊર્જામાં રૂપાંતર કરી હેડનો પૂરો ઉપયોગ કરે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
+  },
+  {
+    "id": 702017,
+    "subject": "Fluid Mechanics",
+    "subTopic": "Pelton Wheel, Francis Turbine & Kaplan Turbine",
+    "question": "Which turbine has adjustable runner blades to maintain high efficiency under part-load conditions?",
+    "gujaratiQuestion": "પાર્ટ-લોડ સ્થિતિમાં પણ ઊંચી કાર્યક્ષમતા જાળવી રાખવા માટે કયા ટર્બાઇનમાં એડજસ્ટેબલ રનર બ્લેડ હોય છે?",
+    "options": [
+      "Pelton wheel (પેલ્ટન વ્હીલ)",
+      "Francis turbine (ફ્રાન્સિસ ટર્બાઇન)",
+      "Kaplan turbine",
+      "Propeller turbine (પ્રોપેલર ટર્બાઇન)"
+    ],
+    "correctAnswer": 2,
+    "correctAnswers": [
+      2
+    ],
+    "isMSQ": false,
+    "explanation": "Kaplan turbine is an axial-flow reaction turbine with adjustable runner vanes (whereas propeller turbine has fixed runner vanes).\n\nકાપ્લાન ટર્બાઇનમાં એડજસ્ટેબલ રનર બ્લેડ હોય છે જેનાથી પાર્ટ-લોડ પર પણ ઊંચી કાર્યક્ષમતા મળે છે.",
+    "examSource": "GSSSB AAE Technical Practice Question",
+    "isPYQ": false,
+    "isVerified": true,
+    "sourceType": "PRACTICE"
   }
 ]
